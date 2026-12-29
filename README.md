@@ -27,6 +27,10 @@ Use the [entry skill](SKILL/universal-history-entry/SKILL.md) or fetch it from `
 
 Browse supports full-text search, undated records and exact label matches. Write accepts Markdown without a date. [Optional analysis](docs/spec/how/17-historical-evidence.md) uses UH_AI_URL (full chat completions endpoint), UH_AI_MODEL and optionally UH_AI_KEY. Only an explicit request sends the body to the configured service.
 
+The top bar switches between English and Simplified Chinese. The first visit follows browser preferences. Manual choices persist per origin. Language changes preserve the draft, viewport and Live state.
+
+To add a locale, copy [zh-CN.js](universal_history/service/web/zh-CN.js), change the locale code, native name and values, then load it after i18n.js and before i18n.init() in index.html. English text is the fallback key. Use tr("Saved {file}", {file}) for dynamic text and keep named placeholders intact.
+
 Run the [standalone CLI](SKILL/universal-history-entry/scripts/uh.py) with Python 3.10+. Set `UH_URL` to the running workspace URL if it differs from http://127.0.0.1:8000. Use `/?year=211&years=46` to open a 46-year view centered on 211.
 
 ```bash

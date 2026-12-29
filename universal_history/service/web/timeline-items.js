@@ -95,7 +95,7 @@ function paintItem(item) {
       ctx.fillRect(left, 4, 3, height-8);
     }
     if (visible >= 26) {
-      const title = event.abstract || "(untitled)";
+      const title = event.abstract || tr("(untitled)");
       const date = item.level === 3 && point && visible > 110 ? fmtIndexTime(event) : "";
       const suffix = date ? "  ·  " + date : "";
       const label = ctx.measureText(title + suffix).width < visible-12 ? title + suffix : title;
@@ -136,10 +136,10 @@ function paintEvents(dirty) {
 
 function showGroup(item) {
   const page = document.getElementById("text-body");
-  showTextDialog(item.group.length + " events · " + fileLabel(item.thread.source), "");
+  showTextDialog(tr("{count} events · {file}", {count:item.group.length, file:fileLabel(item.thread.source)}), "");
   const zoom = document.createElement("button");
   zoom.className = "btn btn-primary";
-  zoom.textContent = "Zoom to group";
+  zoom.textContent = tr("Zoom to group");
   zoom.onclick = () => {
     const times = item.group.map(e => usToJd(e.since));
     const lo = Math.min(...times), hi = Math.max(...times);
@@ -151,7 +151,7 @@ function showGroup(item) {
   for (const event of item.group) {
     const row = document.createElement("button");
     row.className = "menu-item";
-    row.textContent = fmtIndexTime(event) + "   " + (event.abstract || "(untitled)");
+    row.textContent = fmtIndexTime(event) + "   " + (event.abstract || tr("(untitled)"));
     row.onclick = () => { closeDialog("text-dialog"); showEvent(event.uuid); };
     page.append(row);
   }

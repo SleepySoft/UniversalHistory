@@ -38,6 +38,10 @@ python -m universal_history --allow-root ../History/depot
 
 Browse 支持全文检索、无日期筛选和同标签查找。Write 可以只写 Markdown。AI 分析由用户手动触发，需配置 UH_AI_URL、UH_AI_MODEL 和可选的 UH_AI_KEY。详见[资料与复合事件设计](docs/spec/how/17-historical-evidence.md)。
 
+顶栏可即时切换简体中文和英文。首次使用跟随浏览器，手动选择保存在当前站点。切换语言不修改史料、文件名或 API 字段。
+
+新增语言时复制 [zh-CN.js](universal_history/service/web/zh-CN.js)，修改语言代码、自称和译文，在 index.html 中将新脚本放在 i18n.js 之后、i18n.init() 之前。以英文原句作键和回退值。初始界面文字及标题、提示、无障碍标签自动绑定，动态文本调用 tr("Saved {file}", {file})。保留命名占位符，避免翻译用户内容和内部标识符。
+
 [命令脚本](SKILL/universal-history-entry/scripts/uh.py) 只需 Python 3.10+。在当前 README 所在目录运行。若网页使用其他端口，在子命令前加 `--url http://127.0.0.1:端口`。用 `/?year=211&years=46` 可将网页定位到以 211 年为中心的约 46 年范围。
 
 ```bash

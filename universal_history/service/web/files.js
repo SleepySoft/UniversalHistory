@@ -8,7 +8,7 @@ function remoteUrl(value, base) {
   const url = new URL(value, base);
   if (url.username || url.password || !(url.protocol === "https:" ||
       (url.protocol === "http:" && ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname)))) {
-    throw new Error("Use HTTPS or a local development URL.");
+    throw new Error(tr("Use HTTPS or a local development URL."));
   }
   if (url.hostname === "github.com" && /^\/[^/]+\/[^/]+\/blob\//.test(url.pathname)) {
     url.hostname = "raw.githubusercontent.com";
@@ -19,7 +19,7 @@ function remoteUrl(value, base) {
 async function fetchRemote(url) {
   const response = await fetch(url, {credentials:"omit", referrerPolicy:"no-referrer",
     signal:AbortSignal.timeout(30000)});
-  if (!response.ok) throw new Error(`Remote server returned ${response.status}`);
+  if (!response.ok) throw new Error(tr("Remote server returned {status}", {status:response.status}));
   const reader = response.body.getReader(), chunks = [];
   let size = 0;
   while (true) {
@@ -28,7 +28,7 @@ async function fetchRemote(url) {
     size += value.length;
     if (size > maxBytes) {
       await reader.cancel();
-      throw new Error("File exceeds 16 MiB.");
+      throw new Error(tr("File exceeds 16 MiB."));
     }
     chunks.push(value);
   }
@@ -46,8 +46,8 @@ async function openLoadedFile(result) {
   }
 }
 async function importCopy(name, data) {
-  if (!name || !/\.(his|json)$/i.test(name)) throw new Error("Choose a .his or .json file.");
-  if (data.size > maxBytes) throw new Error("File exceeds 16 MiB.");
+  if (!name || !/\.(his|json)$/i.test(name)) throw new Error(tr("Choose a .his or .json file."));
+  if (data.size > maxBytes) throw new Error(tr("File exceeds 16 MiB."));
   let result;
   try {
     result = await api("/api/files/import?" + new URLSearchParams({name}), {
@@ -55,12 +55,12 @@ async function importCopy(name, data) {
     });
   } catch (error) {
     if (error.status !== 409 || !error.message.startsWith("File already exists")) throw error;
-    const nextName = prompt("A file with this name already exists. Name the new copy:", name);
+    const nextName = prompt(tr("A file with this name already exists. Name the new copy:"), name);
     if (!nextName || nextName === name) return;
     return importCopy(nextName, data);
   }
   await openLoadedFile(result);
-  setStatus("Opened " + sourceDisplay(result.sources[0]));
+  setStatus(tr("Opened {file}", {file:sourceDisplay(result.sources[0])}));
 }
 function runFileAction(button, task) {
   button.onclick = async () => {
@@ -69,13 +69,13 @@ function runFileAction(button, task) {
     try { await task(); }
     catch (error) {
       fileError.textContent = error.message === "Failed to fetch"
-        ? "Cannot fetch this URL. Check network and CORS, or import a downloaded copy." : error.message;
+        ? tr("Cannot fetch this URL. Check network and CORS, or import a downloaded copy.") : localError(error);
     } finally { button.disabled = false; }
   };
 }
 async function importRemote(url, name) {
   const {blob} = await fetchRemote(url);
-  if (!blob.size) throw new Error("Remote file is empty.");
+  if (!blob.size) throw new Error(tr("Remote file is empty."));
   await importCopy(name, blob);
 }
 const remoteInput = byId("remote-url");
@@ -87,7 +87,7 @@ runFileAction(byId("fetch-list"), async () => {
   const {blob, url} = await fetchRemote(remoteUrl(remoteInput.value.trim()));
   const catalog = JSON.parse(await blob.text());
   const files = Array.isArray(catalog) ? catalog : catalog?.files;
-  if (!Array.isArray(files)) throw new Error("Expected a files array.");
+  if (!Array.isArray(files)) throw new Error(tr("Expected a files array."));
   const rows = [];
   for (const file of files) {
     const link = file?.download_url || file?.url;
@@ -104,14 +104,14 @@ runFileAction(byId("fetch-list"), async () => {
     info.append(title, path);
     const action = document.createElement("button");
     action.className = "btn";
-    action.textContent = "Import copy";
+    action.textContent = tr("Import copy");
     runFileAction(action, () => importRemote(target, file.name));
     row.append(info, action);
     rows.push(row);
   }
   byId("file-query").value = "";
   fileList.replaceChildren(...rows);
-  if (!rows.length) fileList.textContent = "No supported files in this catalog.";
+  if (!rows.length) fileList.textContent = tr("No supported files in this catalog.");
 });
 runFileAction(byId("create-file"), () => importCopy(byId("new-name").value.trim(), new Blob()));
 byId("browse-local").onclick = () => byId("local-file").click();
@@ -120,7 +120,7 @@ byId("local-file").onchange = async event => {
   event.target.value = "";
   if (!file) return;
   try { await importCopy(file.name, file); }
-  catch (error) { fileError.textContent = error.message; }
+  catch (error) { fileError.textContent = localError(error); }
 };
 byId("local-list").onclick = refreshFiles;
 byId("file-query").oninput = event => {

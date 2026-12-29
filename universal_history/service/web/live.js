@@ -22,7 +22,7 @@ function queueChange(change) {
   if (pending.size > 500) needsSnapshot = true;
   if (needsSnapshot) pending.clear();
   if (!following) {
-    liveToggle.textContent = "Resume · updates pending";
+    liveToggle.textContent = tr("Resume · updates pending");
     return;
   }
   scheduleChanges();
@@ -144,7 +144,7 @@ function reconcileSnapshot(events, matches) {
   }
   for (const id of old.keys()) changes.set(id, null);
   if (changes.size) patchWorkspace(changes, after);
-  else setStatus(`Live · ${allEvents.length} events`);
+  else setStatus(tr("Live · {count} events", {count:allEvents.length}));
 }
 
 function patchWorkspace(changes, matches) {
@@ -159,14 +159,14 @@ function patchWorkspace(changes, matches) {
     if (document.activeElement.id !== "ed-record") refreshRecordList();
     if (selected && changes.has(selected.uuid)) refreshSelection(changes.get(selected.uuid));
   }
-  setStatus(`${changes.size} updated · ${allEvents.length} events`);
+  setStatus(tr("{updates} updated · {count} events", {updates:changes.size, count:allEvents.length}));
 }
 
 async function refreshSelection(next) {
   const current = selected, version = selectionVersion, tab = editorTab;
   const message = document.getElementById("editor-error");
   if (!next) {
-    message.textContent = "This event was deleted. The open copy is preserved.";
+    message.textContent = tr("This event was deleted. The open copy is preserved.");
     document.getElementById("ed-delete").disabled = true;
     return;
   }
@@ -181,9 +181,9 @@ async function refreshSelection(next) {
     message.textContent = "";
     document.getElementById("ed-delete").disabled = !owners.get(event.source);
     renderDetails(event);
-    document.getElementById("editor-title").textContent = event.abstract || "Event";
+    document.getElementById("editor-title").textContent = event.abstract || tr("Event");
     page.scrollTop = scroll;
-  } catch (error) { setStatus(error.message); }
+  } catch (error) { setStatus(localError(error)); }
 }
 
 // Local writes are already committed. Reflect them even if Live is paused.
@@ -198,7 +198,7 @@ async function applyLocalChange(id, event) {
     if (filter === activeFilter) patchWorkspace(changes, matches);
     else queueChange({type:"resync"});
   } catch (error) {
-    setStatus(`Saved. Sync failed: ${error.message}`);
+    setStatus(tr("Saved. Sync failed: {error}", {error:localError(error)}));
     queueChange({type:"resync"});
   }
 }
@@ -231,7 +231,7 @@ async function flushChanges() {
     }
   } catch (error) {
     needsSnapshot = true;
-    setStatus(`Sync failed: ${error.message}`);
+    setStatus(tr("Sync failed: {error}", {error:localError(error)}));
     refreshTimer = setTimeout(flushChanges, 2000);
   } finally {
     applyingChanges = false;
@@ -240,9 +240,15 @@ async function flushChanges() {
 }
 liveToggle.onclick = () => {
   following = !following;
-  liveToggle.setAttribute("aria-pressed", following);
-  liveToggle.textContent = following ? "Live" : "Resume updates";
-  liveToggle.title = following ? "Pause incoming timeline updates" : "Catch up with the workspace";
+  updateLiveButton();
   if (following && (pending.size || needsSnapshot)) scheduleChanges(0);
 };
+function updateLiveButton() {
+  liveToggle.setAttribute("aria-pressed", following);
+  liveToggle.textContent = following ? tr("Live") : tr("Resume updates");
+  liveToggle.title = following ? tr("Pause incoming timeline updates") : tr("Catch up with the workspace");
+  if (!following && (pending.size || needsSnapshot)) liveToggle.textContent = tr("Resume · updates pending");
+}
+updateLiveButton();
+document.addEventListener("languagechange", updateLiveButton);
 connectWs();

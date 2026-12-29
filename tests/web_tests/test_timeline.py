@@ -264,6 +264,38 @@ class TimelineTest(unittest.TestCase):
             return partial === canvas.toDataURL();
         }"""))
 
+    def test_language_switch_keeps_draft(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_browser(create_app(library_dir=Path(tmp)), self.check_language, "zh-CN")
+
+    def check_language(self, page):
+        self.assertEqual(page.inner_text("#browse"), "浏览")
+        self.assertEqual(page.evaluate("fmtYear(0)"), "公元前1")
+        self.assertEqual(page.evaluate("tr('Untranslated {n}', {n:3})"), "Untranslated 3")
+        page.click("#toolbar [data-action=files]")
+        page.fill("#new-name", "File.json")
+        page.click("#create-file")
+        page.fill("#ed-event", "Title")
+        page.click("#preview")
+        page.wait_for_selector("#note-preview p")
+        page.click("#live-toggle")
+        state = "[viewState.centerJd, viewState.pxPerDay, editorDirty, selectionVersion]"
+        before = page.evaluate(state)
+        page.select_option("#language", "en")
+        self.assertEqual(page.inner_text("#browse"), "Browse")
+        self.assertEqual(page.inner_text("#live-toggle"), "Resume updates")
+        self.assertEqual(page.evaluate("fmtYear(0)"), "1 BC")
+        self.assertEqual(page.evaluate(state), before)
+        page.select_option("#language", "zh-CN")
+        self.assertEqual(page.inner_text("#live-toggle"), "恢复更新")
+        self.assertEqual(page.inner_text("#note-preview p"), "Title")
+        self.assertEqual(page.input_value("#ed-event"), "Title")
+        self.assertIn("File.json", page.inner_text("#owner-path"))
+        page.select_option("#language", "en")
+        page.reload()
+        self.assertEqual(page.get_attribute("html", "lang"), "en")
+        self.assertEqual(page.inner_text("#browse"), "Browse")
+
     def test_markdown_note(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.run_browser(create_app(library_dir=Path(tmp)), self.check_markdown)
@@ -415,7 +447,7 @@ class TimelineTest(unittest.TestCase):
         page.mouse.move(x+25, y+25)
         self.assertTrue(page.is_hidden("#guides"))
 
-    def run_browser(self, app, check):
+    def run_browser(self, app, check, locale="en-US"):
         app.mount("/", StaticFiles(directory=str(_WEB_DIR), html=True))
         server = uvicorn.Server(uvicorn.Config(app, log_level="error"))
         with socket.socket() as sock, sync_playwright() as pw:
@@ -436,7 +468,7 @@ class TimelineTest(unittest.TestCase):
             worker.start()
             try:
                 browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))
-                page = browser.new_page(viewport={"width": 1200, "height": 760})
+                page = browser.new_page(locale=locale, viewport={"width": 1200, "height": 760})
                 page.set_default_timeout(5000)
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))

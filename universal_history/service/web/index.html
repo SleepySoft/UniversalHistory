@@ -29,6 +29,7 @@
     font-size:11px; font-weight:700; letter-spacing:.04em; }
   .brand-title { font-size:14px; font-weight:700; letter-spacing:.01em; }
   .brand-subtitle { color:var(--muted); font-size:11px; }
+  #language { padding:5px 7px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:inherit; }
   .menu { position:relative; }
   .menu>button { border:0; background:transparent; padding:7px 10px; border-radius:6px; }
   .menu>button:hover,.menu.open>button { background:var(--accent-soft); color:var(--accent); }
@@ -72,7 +73,9 @@
   .field input,.field textarea,.field select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
   .field textarea { min-height:78px; resize:vertical; }
   .field-row { display:flex; gap:8px; align-items:center; }
-  .field-row input[type=text] { flex:1; }
+  .field-row input[type=text] { flex:1; min-width:0; }
+  .field-row label { white-space:nowrap; }
+  .field-row input[type=checkbox] { width:auto; }
   .field-row label { display:flex; gap:4px; align-items:center; margin:0; }
   .radio-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; }
   .radio-grid label { display:flex; align-items:center; gap:3px; font-size:12px; }
@@ -189,6 +192,7 @@
       <button class="menu-item" data-action="about">About UniversalHistory</button>
     </div></div>
     <span class="spacer"></span>
+    <select id="language" aria-label="Language"></select>
   </nav>
   <div id="toolbar" aria-label="Timeline controls">
     <button id="browse">Browse</button>
@@ -344,10 +348,14 @@
     <div class="dialog-body" id="text-body" style="white-space:pre-wrap"></div><div class="dialog-footer"><button class="btn btn-primary" data-close="text-dialog">Close</button></div></div>
 </div>
 <div id="context-menu"></div>
+<script src="i18n.js"></script>
+<script src="zh-CN.js"></script>
 <script src="layout.js"></script>
 <script src="timeline-items.js"></script>
 <script>
 "use strict";
+i18n.init();
+setStatus(tr("connecting…"));
 
 const US_PER_DAY = 86400e6;
 function jdToGregorian(jd) {
@@ -386,14 +394,14 @@ const LEVELS = [
   { name: "2000year", days: 2000 * YEAR, step: 2000 }, { name: "5000year", days: 5000 * YEAR, step: 5000 }
 ];
 const FADE_MIN = 50, FADE_FULL = 100, DEMOTE = 300;
-function fmtYear(y) { return y <= 0 ? `${-(y - 1)} BC` : `${y}`; }
+function fmtYear(y) { return y <= 0 ? tr("{year} BC", {year:1-y}) : String(y); }
 function fmtDate(g) {
   return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
 }
 function tickLabel(jd, level) {
   const g = jdToGregorian(jd);
   if (level.name === "month") return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}`;
-  if (level.name === "quarter") return `${fmtYear(g.year)}-Q${Math.floor((g.month - 1) / 3) + 1}`;
+  if (level.name === "quarter") return tr("{year}-Q{quarter}", {year:fmtYear(g.year), quarter:Math.ceil(g.month/3)});
   if (["minute", "10min", "hour", "6hour"].includes(level.name)) {
     return `${fmtDate(g)} ${String(g.hour).padStart(2, "0")}:${String(g.minute).padStart(2, "0")}`;
   }
@@ -501,12 +509,12 @@ async function saveSource(source, force = false) {
     await api(`/api/sources/${encodeURIComponent(source)}/save`, {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ force })
     });
-    setStatus(`Saved ${sourceDisplay(source)}`);
+    setStatus(tr("Saved {file}", {file:sourceDisplay(source)}));
   } catch (error) {
-    if (error.status === 409 && confirm(`The file changed on disk since it was loaded.\nOverwrite ${sourceDisplay(source)} anyway?`)) {
+    if (error.status === 409 && confirm(tr("The file changed on disk since it was loaded.\nOverwrite {file} anyway?", {file:sourceDisplay(source)}))) {
       return saveSource(source, true);
     }
-    alert(`Save Failed\n${error.message}`);
+    alert(tr("Save Failed\n{error}", {error:localError(error)}));
   }
 }
 async function reload(canApply = null) {
@@ -540,7 +548,7 @@ async function reload(canApply = null) {
   }
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || sourceKey(a.source).localeCompare(sourceKey(b.source)));
   layout(); draw(); refreshEditor(); renderThreadManager();
-  setStatus(`${sources.length} sources · ${events.length} events`);
+  setStatus(tr("{sources} sources · {count} events", {sources:sources.length, count:events.length}));
   return true;
 }
 
@@ -706,14 +714,14 @@ function sideAt(x, y) {
 function clickedTimeText(x, y) {
   const jd = axisToTime(viewState.orientation === "horizontal" ? x : y);
   const g = jdToGregorian(jd);
-  return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
+  return `${g.year <= 0 ? (1-g.year) + " BC" : g.year}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
 }
 function fmtIndexTime(index) {
   const fmt = us => {
     const g = jdToGregorian(usToJd(us));
     return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
   };
-  if (index.since == null) return "(no time)";
+  if (index.since == null) return tr("(no time)");
   return index.until != null && index.until !== index.since ? `${fmt(index.since)} ~ ${fmt(index.until)}` : fmt(index.since);
 }
 const tooltip = document.getElementById("tooltip");
@@ -762,21 +770,21 @@ function showTips(pos) {
       const extra = hits.length > 3 ? " +" + (hits.length-3) : "";
       lines.push(fileLabel(thread.source) + " · " + hits.slice(0,3).map(e => e.abstract).join(", ") + extra);
     }
-    if (lines.length === 1) lines.push("No events here");
+    if (lines.length === 1) lines.push(tr("No events here"));
   } else if (item?.group) {
-    lines.push(item.group.length + " events · click to explore");
+    lines.push(tr("{count} events · click to explore", {count:item.group.length}));
     for (const event of item.group.slice(0,5)) lines.push(fmtIndexTime(event) + "  " + event.abstract);
   } else if (item) {
     const e = item.event;
-    lines.push(e.abstract || "(untitled)", fmtIndexTime(e));
+    lines.push(e.abstract || tr("(untitled)"), fmtIndexTime(e));
     if (e.until != null && e.until !== e.since) {
       const start = jdToGregorian(usToJd(e.since)).year;
       const end = jdToGregorian(usToJd(e.until)).year;
-      lines.push(`Year ${clamp(date.year, start, end) - start + 1} / ${end - start + 1}`);
+      lines.push(tr("Year {year} / {total}", {year:clamp(date.year, start, end) - start + 1, total:end - start + 1}));
     }
     lines.push(sourceDisplay(e.source));
   } else if (divider) {
-    lines.push(divider.axis ? "Drag to move axis" : "Drag to resize threads");
+    lines.push(divider.axis ? tr("Drag to move axis") : tr("Drag to resize threads"));
   }
   tooltip.textContent = lines.join("\n");
   guides.hidden = false;
@@ -885,43 +893,43 @@ canvas.addEventListener("contextmenu", event => {
     button.onclick = () => { hideMenus(); handler(); };
     menu.append(button);
   };
-  if (item?.group) addButton("Explore group", () => showGroup(item));
+  if (item?.group) addButton(tr("Explore group"), () => showGroup(item));
   if (item && !item.group) {
     const meta = threadMeta(item.thread.source);
     const pinned = Object.hasOwn(meta.pins || {}, item.event.uuid);
-    addButton(pinned ? "Unpin track" : "Pin to this track", () => {
+    addButton(pinned ? tr("Unpin track") : tr("Pin to this track"), () => {
       setPin(item, pinned ? null : {track:item.track, expanded:item.point});
       layoutBand(bands.find(b => b.thread === item.thread), true);
       layout(); draw();
     });
   }
-  if (item && !item.group && owners.get(item.event.source)) addButton("Edit event", () => showEvent(item.event.uuid, true));
-  if (item && !item.group && !item.thread.custom && owners.get(item.event.source)) addButton("Delete event", () => deleteEvent(item.event.uuid));
+  if (item && !item.group && owners.get(item.event.source)) addButton(tr("Edit event"), () => showEvent(item.event.uuid, true));
+  if (item && !item.group && !item.thread.custom && owners.get(item.event.source)) addButton(tr("Delete event"), () => deleteEvent(item.event.uuid));
   if (item) menu.append(Object.assign(document.createElement("hr")));
-  addButton("Manage timeline layout…", () => openThreadManager(contextThread?.source));
-  addButton("Load file", () => openFileDialog());
+  addButton(tr("Manage timeline layout…"), () => openThreadManager(contextThread?.source));
+  addButton(tr("Load file"), () => openFileDialog());
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
-    addButton("New event", () => openEditorForNew(contextThread.source, clickedTimeText(pos.x, pos.y)));
+    addButton(tr("New event"), () => openEditorForNew(contextThread.source, clickedTimeText(pos.x, pos.y)));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
-    addButton("Quick entry", () => openQuickEntry(contextThread, clickedTimeText(pos.x, pos.y)));
-  if (contextThread) addButton("Pin current tracks", () => {
+    addButton(tr("Quick entry"), () => openQuickEntry(contextThread, clickedTimeText(pos.x, pos.y)));
+  if (contextThread) addButton(tr("Pin current tracks"), () => {
     const meta = threadMeta(contextThread.source);
     const pinned = layoutItems.filter(i => i.thread === contextThread && !i.group).map(i =>
       [i.event.uuid, {track:i.track, offset:i.point ? (i.t0+i.t1)/2-i.anchor : null}]);
     meta.pins = {...Object.fromEntries(pinned), ...meta.pins};
     persist();
   });
-  if (contextThread) addButton("Clear track pins", () => {
+  if (contextThread) addButton(tr("Clear track pins"), () => {
     threadMeta(contextThread.source).pins = {};
     optimizeLayout(contextThread.source);
   }, !!Object.keys(threadMeta(contextThread.source).pins || {}).length);
-  if (contextThread) addButton("Optimize this thread", () => optimizeLayout(contextThread.source));
-  if (contextThread) addButton("Change lane width…", () => openThreadManager(contextThread.source));
-  if (contextThread) addButton("Switch side", () => switchThreadSide(contextThread.source));
-  if (contextThread) addButton("Remove this thread", () => removeThread(contextThread.source));
+  if (contextThread) addButton(tr("Optimize this thread"), () => optimizeLayout(contextThread.source));
+  if (contextThread) addButton(tr("Change lane width…"), () => openThreadManager(contextThread.source));
+  if (contextThread) addButton(tr("Switch side"), () => switchThreadSide(contextThread.source));
+  if (contextThread) addButton(tr("Remove this thread"), () => removeThread(contextThread.source));
   menu.append(Object.assign(document.createElement("hr")));
-  addButton("Fit to view", fitToView);
-  addButton("Toggle orientation", toggleOrientation);
+  addButton(tr("Fit to view"), fitToView);
+  addButton(tr("Toggle orientation"), toggleOrientation);
   menu.style.display = "block";
   menu.style.left = Math.max(0, Math.min(event.clientX, innerWidth-menu.offsetWidth)) + "px";
   menu.style.top = Math.max(0, Math.min(event.clientY, innerHeight-menu.offsetHeight)) + "px";
@@ -952,20 +960,20 @@ async function browse(offset = 0, field = "") {
   const prev = document.getElementById("previous"), next = document.getElementById("next");
   prev.disabled = next.disabled = true;
   list.replaceChildren();
-  count.textContent = "Searching…";
+  count.textContent = tr("Searching…");
   const params = new URLSearchParams({q:queryField.value, offset, field, undated:undated.checked});
   try {
     const result = await api("/api/agent/search?" + params);
     if (version !== searchVersion) return;
-    count.textContent = (field ? "Same " + field + " label · " : "") + result.total + " records";
+    count.textContent = field ? tr("Same {field} label · {count} records", {field:tr(field), count:result.total}) : tr("{count} records", {count:result.total});
     for (const item of result.items) {
       const row = document.createElement("button");
       row.className = "menu-item";
       row.style.cssText = "display:block;white-space:normal;text-align:left;width:100%;padding:10px";
       const meta = document.createElement("div");
       meta.className = "file-meta";
-      meta.textContent = (item.time.join(", ") || item.start || "Undated") + " · " + sourceDisplay(item.source);
-      row.append(item.abstract || "(untitled)", meta);
+      meta.textContent = (item.time.join(", ") || item.start || tr("Undated")) + " · " + sourceDisplay(item.source);
+      row.append(item.abstract || tr("(untitled)"), meta);
       row.onclick = () => { closeDialog("browse-dialog"); showEvent(item.uuid); };
       list.append(row);
     }
@@ -974,7 +982,7 @@ async function browse(offset = 0, field = "") {
     next.disabled = result.next_offset == null;
     prev.onclick = () => browse(Math.max(0, offset - 20), field);
     next.onclick = () => browse(result.next_offset, field);
-  } catch (error) { if (version === searchVersion) count.textContent = error.message; }
+  } catch (error) { if (version === searchVersion) count.textContent = localError(error); }
 }
 function openBrowse(value = "", field = "") {
   openDialog("browse-dialog");
@@ -1001,33 +1009,33 @@ function runAction(action) {
   else if (action === "optimize") optimizeLayout();
   else if (action === "fit") fitToView();
   else if (action === "orientation") toggleOrientation();
-  else if (action === "reload") reload().catch(error => setStatus(`load failed: ${error.message}`));
+  else if (action === "reload") reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));
   else if (action === "save") saveSource(activeEditorSource());
-  else if (action === "help") showTextDialog("Help Contents", [
-    "Navigation",
-    "• Drag to pan; wheel to move time; Ctrl+Wheel to zoom",
-    "• Drag the axis or a divider between threads to adjust the layout",
-    "• Shift compares threads at the cursor. Space freezes or releases the crosshair.",
-    "• Alt + drag a point card to pin its position without changing the date",
-    "• Open a +count badge to inspect hidden events or zoom to the group",
-    "• View → Optimize layout repacks tracks while respecting manual pins",
-    "• Click an event for details; double-click to edit",
+  else if (action === "help") showTextDialog(tr("Help Contents"), [
+    tr("Navigation"),
+    tr("• Drag to pan; wheel to move time; Ctrl+Wheel to zoom"),
+    tr("• Drag the axis or a divider between threads to adjust the layout"),
+    tr("• Shift compares threads at the cursor. Space freezes or releases the crosshair."),
+    tr("• Alt + drag a point card to pin its position without changing the date"),
+    tr("• Open a +count badge to inspect hidden events or zoom to the group"),
+    tr("• View → Optimize layout repacks tracks while respecting manual pins"),
+    tr("• Click an event for details; double-click to edit"),
     "",
-    "Editing",
-    "• Right-click a thread for New event and Quick entry",
-    "• Timeline Layout & Sources controls lanes, sides, widths, and axis offset",
-    "• Ctrl+E opens the editor; Ctrl+S applies editor changes",
+    tr("Editing"),
+    tr("• Right-click a thread for New event and Quick entry"),
+    tr("• Timeline Layout & Sources controls lanes, sides, widths, and axis offset"),
+    tr("• Ctrl+E opens the editor; Ctrl+S applies editor changes"),
     "",
-    "Files",
-    "• Ctrl+O opens the library and import tools",
-    "• Edits save to the displayed file. Imports are editable copies."
+    tr("Files"),
+    tr("• Ctrl+O opens the library and import tools"),
+    tr("• Edits save to the displayed file. Imports are editable copies.")
   ].join("\n"));
-  else if (action === "about") showTextDialog("About UniversalHistory", [
-    "UniversalHistory web workspace",
+  else if (action === "about") showTextDialog(tr("About UniversalHistory"), [
+    tr("UniversalHistory web workspace"),
     "",
-    "A timeline-centric viewer and editor for historical records.",
-    "Times use exact Julian Day Number microseconds and the proleptic Gregorian calendar.",
-    "Astronomical year 0 means 1 BC."
+    tr("A timeline-centric viewer and editor for historical records."),
+    tr("Times use exact Julian Day Number microseconds and the proleptic Gregorian calendar."),
+    tr("Astronomical year 0 means 1 BC.")
   ].join("\n"));
 }
 window.addEventListener("keydown", event => {
@@ -1073,24 +1081,24 @@ function makeFileItem(file) {
   details.querySelector(".file-path").textContent = file.location || file.path;
   details.querySelector(".file-meta").textContent = `${file.format.toUpperCase()} · ${formatFileSize(file.size_bytes)}`;
   const action = document.createElement("button"); action.className = "btn";
-  action.textContent = file.loaded ? "Reload" : "Load";
+  action.textContent = file.loaded ? tr("Reload") : tr("Load");
   action.onclick = async () => {
-    action.disabled = true; action.textContent = "Loading…"; fileError.textContent = "";
+    action.disabled = true; action.textContent = tr("Loading…"); fileError.textContent = "";
     try {
       const result = await api("/api/files/load", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ file_id: file.id })
       });
       await openLoadedFile(result);
-      setStatus(`Loaded ${result.event_count} events from ${file.name}`);
-      action.textContent = "Reload";
+      setStatus(tr("Loaded {count} events from {file}", {count:result.event_count, file:file.name}));
+      action.textContent = tr("Reload");
     } catch (error) {
-      fileError.textContent = error.message;
-      action.textContent = file.loaded ? "Reload" : "Load";
+      fileError.textContent = localError(error);
+      action.textContent = file.loaded ? tr("Reload") : tr("Load");
     } finally { action.disabled = false; }
   };
   if (file.loaded) {
-    const badge = document.createElement("span"); badge.className = "loaded-badge"; badge.textContent = "Loaded";
+    const badge = document.createElement("span"); badge.className = "loaded-badge"; badge.textContent = tr("Loaded");
     row.append(details, badge, action);
   } else row.append(details, action);
   return row;
@@ -1099,38 +1107,39 @@ async function openFileDialog() { openDialog("file-dialog"); await refreshFiles(
 async function refreshFiles() {
   fileError.textContent = ""; fileList.replaceChildren();
   document.getElementById("file-query").value = "";
-  const loading = document.createElement("div"); loading.className = "dialog-empty"; loading.textContent = "Loading…";
+  const loading = document.createElement("div"); loading.className = "dialog-empty"; loading.textContent = tr("Loading…");
   fileList.append(loading);
   try {
     const catalog = await api("/api/files");
     document.getElementById("library-path").textContent = catalog.library_dir
-      ? "New files and copies go to " + catalog.library_dir : "Imports disabled by server";
+      ? tr("New files and copies go to {path}", {path:catalog.library_dir}) : tr("Imports disabled by server");
     fileList.replaceChildren();
     if (!catalog.files.length) {
       const empty = document.createElement("div"); empty.className = "dialog-empty";
-      empty.textContent = "Create a file, import a copy or add a directory with --allow-root.";
+      empty.textContent = tr("Create a file, import a copy or add a directory with --allow-root.");
       fileList.append(empty); return;
     }
     for (const file of catalog.files) fileList.append(makeFileItem(file));
   } catch (error) {
-    fileError.textContent = error.message; loading.textContent = "Unable to load the file list.";
+    fileError.textContent = localError(error); loading.textContent = tr("Unable to load the file list.");
   }
 }
 /* ---------- thread manager -------------------------------------------------- */
 function fileLabel(source) {
+  if (source === "__filter__") return tr("(filter result)");
   return owners.get(source)?.split(/[\\/]/).pop() || sourceKey(source);
 }
 function sourceDisplay(source) {
-  if (source === "__filter__") return "(filter result)";
+  if (source === "__filter__") return tr("(filter result)");
   const path = owners.get(source);
-  if (!path) return source + " (memory only)";
+  if (!path) return source + tr(" (memory only)");
   return source === path ? path : `${path} · ${source}`;
 }
 function activeEditorSource() { return document.getElementById("ed-source").value; }
 function showOwner() {
   const source = activeEditorSource();
-  document.getElementById("owner-path").textContent = !source ? "Choose a file before saving"
-    : owners.get(source) ? "Saves to " + owners.get(source) : "Memory only · no file attached";
+  document.getElementById("owner-path").textContent = !source ? tr("Choose a file before saving")
+    : owners.get(source) ? tr("Saves to {file}", {file:owners.get(source)}) : tr("Memory only · no file attached");
 }
 function allThreadOptions() {
   return workspaceSources.filter(source => source && source !== "__filter__").sort();
@@ -1146,7 +1155,7 @@ function renderThreadManager() {
   const select = document.getElementById("thread-add-source"), oldValue = select.value;
   select.replaceChildren();
   const placeholder = document.createElement("option");
-  placeholder.value = ""; placeholder.textContent = "No source selected";
+  placeholder.value = ""; placeholder.textContent = tr("No source selected");
   select.append(placeholder);
   for (const source of allThreadOptions()) {
     const option = document.createElement("option");
@@ -1164,13 +1173,13 @@ function renderThreadManager() {
     const details = document.createElement("div"); details.className = "thread-details";
     const name = document.createElement("div"); name.textContent = sourceDisplay(thread.source);
     const sub = document.createElement("div"); sub.className = "thread-sub";
-    sub.textContent = `${thread.eventCount} events · weight ${thread.share.toFixed(2)}${thread.custom ? " · memory only" : ""}`;
+    sub.textContent = tr("{count} events · weight {weight}{suffix}", {count:thread.eventCount, weight:thread.share.toFixed(2), suffix:thread.custom ? tr(" · memory only") : ""});
     details.append(name, sub); row.append(details);
     row.onclick = () => { managerSelection = thread.source; renderThreadManager(); };
     container.append(row);
   }
-  if (!left.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = "No left threads"; left.append(empty); }
-  if (!right.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = "No right threads"; right.append(empty); }
+  if (!left.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No left threads"); left.append(empty); }
+  if (!right.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No right threads"); right.append(empty); }
   const selectedThread = threads.find(t => t.source === managerSelection);
   const mode = document.getElementById("thread-mode");
   mode.disabled = !selectedThread;
@@ -1214,7 +1223,7 @@ function addThreadFromSelection(side) {
   managerSelection = source;
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   layout(); draw(); persist(); renderThreadManager();
-  setStatus(`${sourceDisplay(source)} added on the ${side} side`);
+  setStatus(tr("{file} added on the {side} side", {file:sourceDisplay(source), side:tr(side)}));
 }
 document.getElementById("thread-up").onclick = () => moveThread(-1);
 document.getElementById("thread-down").onclick = () => moveThread(1);
@@ -1240,7 +1249,7 @@ function switchThreadSide(source) {
   layout(); draw(); persist(); renderThreadManager();
 }
 function removeThread(source) {
-  if (!confirm(`Remove '${sourceDisplay(source)}' from the view?\nEvents remain in the workspace.`)) return;
+  if (!confirm(tr("Remove '{file}' from the view?\nEvents remain in the workspace.", {file:sourceDisplay(source)}))) return;
   threadMeta(source).visible = false;
   threads = threads.filter(thread => thread.source !== source);
   if (source === "__filter__") { activeFilter = null; filterEvents = null; viewState.filterConfig = null; }
@@ -1252,9 +1261,12 @@ document.getElementById("thread-remove").onclick = () => managerSelection && rem
 
 /* ---------- filter ----------------------------------------------------------- */
 function openFilterDialog() {
+  for (const option of document.querySelectorAll("#focus-list option")) {
+    option.label = fieldName(option.value);
+  }
   const select = document.getElementById("filter-source");
   select.replaceChildren();
-  const empty = document.createElement("option"); empty.value = ""; empty.textContent = "(all sources)";
+  const empty = document.createElement("option"); empty.value = ""; empty.textContent = tr("(all sources)");
   select.append(empty);
   for (const thread of threads.filter(t => t.source !== "__filter__")) {
     const option = document.createElement("option"); option.value = thread.source;
@@ -1263,7 +1275,7 @@ function openFilterDialog() {
   const config = viewState.filterConfig;
   if (config) {
     select.value = config.source || "";
-    document.getElementById("filter-focus").value = config.focus || "";
+    document.getElementById("filter-focus").value = fieldName(config.focus || "");
     document.getElementById("filter-include").value = config.includeText || "";
     document.getElementById("filter-exclude").value = config.excludeText || "";
     document.getElementById("filter-from").value = config.fromText || "";
@@ -1288,6 +1300,9 @@ async function applyFilter() {
     fromText: document.getElementById("filter-from").value.trim(),
     toText: document.getElementById("filter-to").value.trim()
   };
+  const match = Array.from(document.querySelectorAll("#focus-list option"))
+    .find(option => option.label === config.focus);
+  if (match) config.focus = match.value;
   try {
     const lo = await parseFilterBound(config.fromText);
     const hi = await parseFilterBound(config.toText, true);
@@ -1314,10 +1329,10 @@ async function applyFilter() {
     thread.events = filterEvents; thread.eventCount = filterEvents.length;
     threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
     closeDialog("filter-dialog"); layout(); draw(); persist();
-    setStatus(`Filter result: ${filterEvents.length} events`);
+    setStatus(tr("Filter result: {count} events", {count:filterEvents.length}));
     if (filterEvents.length) fitToView();
   } catch (error) {
-    error.textContent = `Parse Error: Cannot parse time: ${error.message}`;
+    error.textContent = tr("Parse Error: Cannot parse time: {error}", {error:localError(error)});
   }
 }
 document.getElementById("filter-apply").onclick = applyFilter;
@@ -1340,19 +1355,24 @@ async function renderMarkdown(node, text) {
   } catch (_) { /* Keep the original text readable. */ }
 }
 let noteVersion = 0;
+function analysisMessage(key) {
+  suggestions.dataset.message = key;
+  suggestions.textContent = tr(key);
+}
 function resetNote() {
+  delete suggestions.dataset.message;
   noteVersion++;
   suggestions.replaceChildren();
   analyzeButton.disabled = false;
   preview.hidden = true;
   bodyField.hidden = false;
-  previewButton.textContent = "Preview";
+  previewButton.textContent = tr("Preview");
 }
 bodyField.addEventListener("input", resetNote);
 previewButton.onclick = () => {
   bodyField.hidden = !bodyField.hidden;
   preview.hidden = !bodyField.hidden;
-  previewButton.textContent = preview.hidden ? "Preview" : "Write";
+  previewButton.textContent = preview.hidden ? tr("Preview") : tr("Write");
   if (!preview.hidden) renderMarkdown(preview, bodyField.value);
 };
 function suggestion(section, field, value, caption) {
@@ -1362,7 +1382,7 @@ function suggestion(section, field, value, caption) {
   button.onclick = () => {
     const input = document.getElementById("ed-" + field);
     if (field === "time") {
-      if (input.value.trim() && input.value !== value && !confirm("Replace the current date?")) return;
+      if (input.value.trim() && input.value !== value && !confirm(tr("Replace the current date?"))) return;
       input.value = value;
     } else {
       const values = input.value.split(",").map(v => v.trim()).filter(Boolean);
@@ -1377,15 +1397,15 @@ function suggestion(section, field, value, caption) {
 }
 analyzeButton.onclick = async () => {
   const text = bodyField.value;
-  if (!text.trim()) { suggestions.textContent = "Enter text first."; return; }
-  if (!confirm("Send the Markdown body to the configured AI service for analysis?")) return;
+  if (!text.trim()) { analysisMessage("Enter text first."); return; }
+  if (!confirm(tr("Send the Markdown body to the configured AI service for analysis?"))) return;
   const version = ++noteVersion;
   analyzeButton.disabled = true;
-  suggestions.textContent = "Analyzing…";
+  analysisMessage("Analyzing…");
   try {
     const {fragments} = await noteRequest("/api/agent/analyze", text);
     if (version !== noteVersion) return;
-    suggestions.textContent = fragments.length ? "Select suggestions to add to this draft." : "No suggestions.";
+    analysisMessage(fragments.length ? "Select suggestions to add to this draft." : "No suggestions.");
     for (const part of fragments) {
       const section = document.createElement("section");
       const title = document.createElement("strong"), quote = document.createElement("blockquote");
@@ -1397,7 +1417,7 @@ analyzeButton.onclick = async () => {
       for (const place of part.places) suggestion(section, "location", place, place);
       suggestions.append(section);
     }
-  } catch (error) { if (version === noteVersion) suggestions.textContent = error.message; }
+  } catch (error) { if (version === noteVersion) analysisMessage(error.message); }
   finally { if (version === noteVersion) analyzeButton.disabled = false; }
 };
 
@@ -1433,7 +1453,7 @@ function refreshEditor() {
   if (document.activeElement === sourceSelect) return;
   sourceSelect.replaceChildren();
   const options = sourceOptions();
-  sourceSelect.append(new Option("Choose a destination file…", ""));
+  sourceSelect.append(new Option(tr("Choose a destination file…"), ""));
   for (const source of options) {
     const unique = options.filter(key => fileLabel(key) === fileLabel(source)).length === 1;
     const option = new Option(unique ? fileLabel(source) : sourceDisplay(source), source);
@@ -1451,12 +1471,12 @@ function refreshRecordList() {
     (a.since ?? Number.MAX_SAFE_INTEGER) - (b.since ?? Number.MAX_SAFE_INTEGER));
   combo.replaceChildren();
   const blank = document.createElement("option");
-  blank.value = ""; blank.textContent = "New record";
+  blank.value = ""; blank.textContent = tr("New record");
   combo.append(blank);
   for (const record of records) {
     const option = document.createElement("option");
     option.value = record.uuid;
-    option.textContent = `[${record.since == null ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] ${record.abstract || "(untitled)"}`;
+    option.textContent = `[${record.since == null ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] ${record.abstract || tr("(untitled)")}`;
     combo.append(option);
   }
   combo.value = selected?.uuid || "";
@@ -1472,7 +1492,7 @@ async function showEvent(uuid, edit = false, content = false) {
     editor.classList.add("open"); resize();
     await loadEventIntoEditor(event, edit && !!owners.get(event.source));
     if (content) switchTab("content");
-  } catch (error) { setStatus(error.message); }
+  } catch (error) { setStatus(localError(error)); }
 }
 function setEditMode(on) {
   editor.classList.toggle("writing", on);
@@ -1491,6 +1511,8 @@ function setEditMode(on) {
 function addLabelRow(label = "", tags = "") {
   const row = document.createElement("div"); row.className = "label-row";
   row.innerHTML = `<input class="label-name" placeholder="label"><input class="label-tags" placeholder="tag1, tag2"><button class="btn">×</button>`;
+  row.querySelector(".label-name").placeholder = tr("label");
+  row.querySelector(".label-tags").placeholder = tr("tag1, tag2");
   row.querySelector(".label-name").value = label;
   const input = row.querySelector(".label-tags");
   input.originalTags = Array.isArray(tags) ? tags : null;
@@ -1579,11 +1601,15 @@ async function loadEventIntoEditor(event, editMode) {
   document.querySelector(`input[name=ed-focus][value="${focus}"]`).checked = true;
   syncTable(event.labels || {});
   document.getElementById("editor-error").textContent = "";
-  document.getElementById("editor-title").textContent = event.uuid ? event.abstract || "Event" : "New Event";
+  document.getElementById("editor-title").textContent = event.uuid ? event.abstract || tr("Event") : tr("New Event");
   refreshRecordList();
   loadingEditor = false;
   editorDirty = !!event.dirty;
   setEditMode(editMode);
+}
+function fieldName(label) {
+  return ["time","people","organization","location","tags","event","brief","author","references"].includes(label)
+    ? tr(label) : label;
 }
 function renderDetails(event) {
   const page = document.getElementById("page-details");
@@ -1592,16 +1618,16 @@ function renderDetails(event) {
   page.replaceChildren();
   if (!event) {
     const empty = document.createElement("p"); empty.className = "dialog-empty";
-    empty.textContent = "No event selected."; page.append(empty); return;
+    empty.textContent = tr("No event selected."); page.append(empty); return;
   }
   const title = document.createElement("h3");
-  title.textContent = (event.labels?.title || ["(untitled)"])[0];
+  title.textContent = (event.labels?.title || [tr("(untitled)")])[0];
   const meta = document.createElement("div"); meta.className = "detail-value";
   meta.textContent = `${fmtIndexTime(event)} · ${sourceDisplay(event.source)}`;
   page.append(title, meta);
   for (const [label, values] of Object.entries(event.labels || {})) {
     if (!values.length) continue;
-    const labelNode = document.createElement("div"); labelNode.className = "detail-label"; labelNode.textContent = label;
+    const labelNode = document.createElement("div"); labelNode.className = "detail-label"; labelNode.textContent = fieldName(label);
     const valueNode = document.createElement("div"); valueNode.className = "detail-value"; valueNode.textContent = values.join("\n");
     if (label === "title") continue;
     const target = ["time", "people", "location", "organization", "tags"].includes(label) ? page : content;
@@ -1611,7 +1637,7 @@ function renderDetails(event) {
         const link = document.createElement("button");
         link.className = "btn";
         link.textContent = value;
-        link.title = "Browse records with this " + label + " label";
+        link.title = tr("Browse records with this {field} label", {field:fieldName(label)});
         link.onclick = () => openBrowse(value, label);
         valueNode.append(link);
       }
@@ -1619,38 +1645,38 @@ function renderDetails(event) {
     target.append(labelNode, valueNode);
     if (["brief", "event"].includes(label)) renderMarkdown(valueNode, values.join("\n\n"));
   }
-  if (!content.childElementCount) content.textContent = "No additional content.";
+  if (!content.childElementCount) content.textContent = tr("No additional content.");
 }
 function markDirty() { if (!loadingEditor) editorDirty = true; }
 document.querySelectorAll("#page-form input, #page-form textarea").forEach(input =>
   input.addEventListener("input", markDirty));
 async function collectEditorEvent() {
   const source = document.getElementById("ed-source").value;
-  if (!owners.get(source)) throw new Error("Choose a destination file first.");
+  if (!owners.get(source)) throw new Error(tr("Choose a destination file first."));
   if (editorTab === "labels") syncFormFromTable();
   const timeText = document.getElementById("ed-time").value.trim();
   const parsed = timeText ? await api("/api/parse_time?text=" + encodeURIComponent(timeText)) : {since:null, until:null};
-  if (timeText && parsed.since == null) throw new Error("Cannot parse time: " + timeText);
+  if (timeText && parsed.since == null) throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
   if (!document.getElementById("page-labels").classList.contains("active")) syncTableFromForm();
   const labels = labelTableLabels();
   if (!selected && !labels.title && labels.event?.length) {
     labels.title = [labels.event[0].trim().split("\n")[0].replace(/^#+\s+/, "").slice(0, 80)];
   }
   const focus = document.querySelector("input[name=ed-focus]:checked").value;
-  if (focus === "location" && !labels.location?.length) throw new Error("Focus is Location but location is empty.");
-  if (focus === "people" && !labels.people?.length) throw new Error("Focus is People but people is empty.");
-  if (focus === "organization" && !labels.organization?.length) throw new Error("Focus is Organization but organization is empty.");
+  if (focus === "location" && !labels.location?.length) throw new Error(tr("Focus is Location but location is empty."));
+  if (focus === "people" && !labels.people?.length) throw new Error(tr("Focus is People but people is empty."));
+  if (focus === "organization" && !labels.organization?.length) throw new Error(tr("Focus is Organization but organization is empty."));
   if (focus === "event" && !(labels.title?.length || labels.brief?.length || labels.event?.length))
-    throw new Error("Focus is Event but title/brief/event are all empty.");
+    throw new Error(tr("Focus is Event but title/brief/event are all empty."));
   return { uuid: selected?.uuid, revision: selected?.revision, source, since: parsed.since, until: parsed.until,
     focus_label: focus, labels };
 }
 async function persistChange(path, options, source) {
-  if (!owners.get(source)) throw new Error("No writable file attached");
+  if (!owners.get(source)) throw new Error(tr("No writable file attached"));
   try { return await api(path + "?persist=true", options); }
   catch (error) {
     if (error.status === 409 && error.message.startsWith("File changed on disk") &&
-        confirm(`Overwrite external changes to ${sourceDisplay(source)}?`)) {
+        confirm(tr("Overwrite external changes to {file}?", {file:sourceDisplay(source)}))) {
       return api(path + "?persist=true&force=true", options);
     }
     throw error;
@@ -1668,18 +1694,18 @@ async function applyEditor() {
     }, payload.source);
     editorDirty = false;
     await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
-  } catch (caught) { error.textContent = caught.message; }
+  } catch (caught) { error.textContent = localError(caught); }
   finally { button.disabled = false; }
 }
 async function deleteEvent(uuid) {
   const index = allEvents.find(event => event.uuid === uuid);
   const event = selected?.uuid === uuid ? selected : index;
   if (!event) return;
-  if (!confirm(`Delete '${index?.abstract || event.abstract || "(untitled)"}' from ${sourceDisplay(event.source)}?`)) return;
+  if (!confirm(tr("Delete '{title}' from {file}?", {title:index?.abstract || event.abstract || tr("(untitled)"), file:sourceDisplay(event.source)}))) return;
   if (editorDirty && !confirmDiscard()) return;
   try {
     await persistChange(`/api/events/${encodeURIComponent(uuid)}`, { method: "DELETE" }, event.source);
-  } catch (error) { alert(error.message); return; }
+  } catch (error) { alert(localError(error)); return; }
   editorDirty = false;
   selected = null; editor.classList.remove("open"); resize();
   await applyLocalChange(uuid, null);
@@ -1704,7 +1730,7 @@ document.getElementById("ed-source").onchange = () => {
   refreshRecordList();
 };
 function confirmDiscard() {
-  if (!editorDirty || confirm("Discard unsaved changes?")) { editorDirty = false; return true; }
+  if (!editorDirty || confirm(tr("Discard unsaved changes?"))) { editorDirty = false; return true; }
   return false;
 }
 function openEditorForNew(source, presetTime = "") {
@@ -1730,9 +1756,9 @@ function openEditorForNew(source, presetTime = "") {
 /* ---------- quick entry ---------------------------------------------------------- */
 function openQuickEntry(thread, timeText) {
   if (!confirmDiscard()) return;
-  if (!thread || thread.custom || !owners.get(thread.source)) { alert("Select a writable source thread first."); return; }
+  if (!thread || thread.custom || !owners.get(thread.source)) { alert(tr("Select a writable source thread first.")); return; }
   quickThread = thread;
-  document.getElementById("quick-target").textContent = `Saves to ${sourceDisplay(thread.source)}`;
+  document.getElementById("quick-target").textContent = tr("Saves to {file}", {file:sourceDisplay(thread.source)});
   document.getElementById("quick-title").value = "";
   document.getElementById("quick-time").value = timeText;
   document.getElementById("quick-error").textContent = "";
@@ -1742,10 +1768,10 @@ document.getElementById("quick-apply").onclick = async () => {
   const error = document.getElementById("quick-error"); error.textContent = "";
   try {
     const title = document.getElementById("quick-title").value.trim();
-    if (!title) throw new Error("Title is required.");
+    if (!title) throw new Error(tr("Title is required."));
     const timeText = document.getElementById("quick-time").value.trim();
     const parsed = await api(`/api/parse_time?text=${encodeURIComponent(timeText)}`);
-    if (parsed.since == null) throw new Error(`Cannot parse time: ${timeText}`);
+    if (parsed.since == null) throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
     const saved = await persistChange("/api/events", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ source: quickThread.source, since: parsed.since, until: parsed.until,
@@ -1753,7 +1779,7 @@ document.getElementById("quick-apply").onclick = async () => {
     }, quickThread.source);
     closeDialog("quick-dialog");
     await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
-  } catch (caught) { error.textContent = caught.message; }
+  } catch (caught) { error.textContent = localError(caught); }
 };
 
 /* ---------- view helpers and websocket -------------------------------------------- */
@@ -1778,6 +1804,21 @@ function revealTime(us) {
     viewState.centerJd = jd; layout(); draw(); persist();
   }
 }
+document.addEventListener("languagechange", () => {
+  hideMenus();
+  refreshEditor();
+  if (editor.classList.contains("open")) {
+    document.getElementById("editor-title").textContent = selected ? selected.abstract || tr("Event") : tr("New Event");
+    if (selected && document.getElementById("ed-apply").hidden) renderDetails(selected);
+    previewButton.textContent = preview.hidden ? tr("Preview") : tr("Write");
+    if (suggestions.dataset.message) suggestions.firstChild.data = tr(suggestions.dataset.message);
+    for (const input of document.querySelectorAll(".label-name")) input.placeholder = tr("label");
+    for (const input of document.querySelectorAll(".label-tags")) input.placeholder = tr("tag1, tag2");
+  }
+  setStatus(tr("{sources} sources · {count} events", {sources:workspaceSources.length, count:allEvents.length}));
+  draw();
+  if (!guides.hidden && lastTipPosition) showTips(lastTipPosition);
+});
 function setStatus(text) { document.getElementById("status").textContent = text; }
 function showTextDialog(title, text) {
   document.getElementById("text-title").textContent = title;
@@ -1789,7 +1830,7 @@ function connectWs() {
   const socket = new WebSocket(`${proto}://${location.host}/ws?index=true`);
   socket.onmessage = message => queueChange(JSON.parse(message.data));
   socket.onclose = () => {
-    setStatus("disconnected — retrying…");
+    setStatus(tr("disconnected — retrying…"));
     setTimeout(connectWs, 2000);
   };
 }
@@ -1805,7 +1846,7 @@ if (initialView.has("year")) {
   }
 }
 resize();
-reload().catch(error => setStatus(`load failed: ${error.message}`));
+reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));
 </script>
 <script src="files.js"></script>
 <script src="live.js"></script>
