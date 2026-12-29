@@ -62,6 +62,9 @@ class AgentCommandTests(unittest.TestCase):
                 self.assertTrue(cli(*batch, data=records)["dry_run"])
                 self.assertEqual(cli(*batch, "--commit", data=records)["added"], 1)
                 self.assertEqual(cli("search", "记录", "--source", name)["total"], 2)
+                note = ["add", "--source", name, "--markdown", "-", "--commit"]
+                self.assertEqual(cli(*note, data="# Heading\n\n**Text**")["added"], 1)
+                self.assertEqual(cli("search", "Heading", "--undated")["total"], 1)
                 self.assertIn("error", cli("batch", "--source", name, "-", data="{}", fail=True))
                 self.assertIn("error", cli("search", "--source", "missing", fail=True))
                 self.assertEqual((root / "existing.his").read_bytes(), b"")

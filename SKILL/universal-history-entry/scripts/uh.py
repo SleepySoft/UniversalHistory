@@ -28,12 +28,15 @@ def options():
     commands.add_parser("open", help="Open an unloaded file by ID").add_argument("file_id")
     commands.add_parser("create", help="Create a new library file").add_argument("name")
     commands.add_parser("time", help="Check a date or period").add_argument("text")
+    commands.add_parser("analyze", help="Send Markdown to configured AI for suggestions").add_argument("file")
     get = commands.add_parser("get", help="Read one event by UUID")
     get.add_argument("uuid")
     get.add_argument("--summary", action="store_true")
     search = commands.add_parser("search", help="Search labels and text, optionally within dates")
     search.add_argument("query", nargs="?", default="")
     search.add_argument("--source")
+    search.add_argument("--undated", action="store_true")
+    search.add_argument("--field", help="Match an exact label value, for example people")
     search.add_argument("--start", help="Inclusive lower date")
     search.add_argument("--end", help="Inclusive upper date")
     search.add_argument("--limit", type=int, default=20)
@@ -45,8 +48,9 @@ def options():
         if mode == "batch":
             cmd.add_argument("file", help="UTF-8 JSON array of events, or - for standard input")
         else:
-            cmd.add_argument("--title", required=True)
-            cmd.add_argument("--time", required=True)
+            cmd.add_argument("--title", default="")
+            cmd.add_argument("--time", default="")
+            cmd.add_argument("--markdown", help="Read Markdown body from a UTF-8 file or -")
             cmd.add_argument("--label", action="append", default=[], metavar="NAME=VALUE",
                              help="Repeat to add people, tags, event, references or other fields")
     return parser.parse_args()
@@ -61,7 +65,7 @@ def run(args):
         if data is not None and not isinstance(data, bytes):
             body = json.dumps(data, ensure_ascii=False).encode("utf-8")
         headers = {"Accept": "application/json", "Content-Type": "application/json"}
-        with urlopen(Request(url, data=body, headers=headers), timeout=30) as response:
+        with urlopen(Request(url, data=body, headers=headers), timeout=70 if endpoint == "agent/analyze" else 30) as response:
             return json.load(response)
 
     def target(value):
@@ -92,23 +96,31 @@ def run(args):
     if command == "get":
         return call("events/" + quote(args.uuid, safe=""), query={"summary": int(args.summary)})
     if command == "search":
-        return call("agent/search", query={"q": args.query, "start": args.start, "end": args.end,
+        return call("agent/search", query={"q": args.query, "field": args.field, "undated": args.undated, "start": args.start, "end": args.end,
                     "source": target(args.source) if args.source else None,
                     "limit": args.limit, "offset": args.offset})
 
+    def read_text(path):
+        raw = sys.stdin.buffer.read() if path == "-" else Path(path).read_bytes()
+        return raw.decode("utf-8-sig")
+
+    if command == "analyze":
+        return call("agent/analyze", data={"text": read_text(args.file)})
     if command == "batch":
-        raw = sys.stdin.buffer.read() if args.file == "-" else Path(args.file).read_bytes()
-        events = json.loads(raw.decode("utf-8-sig"))
+        events = json.loads(read_text(args.file))
         if not isinstance(events, list) or not 1 <= len(events) <= 100:
             raise ValueError("Expected a JSON array of 1 to 100 event objects")
     else:
-        labels = {}
+        labels = {"event": [read_text(args.markdown)]} if args.markdown else {}
         for spec in args.label:
             name, sep, value = spec.partition("=")
             if not sep or not name or not value.strip():
                 raise ValueError("Use --label NAME=VALUE")
             labels.setdefault(name, []).append(value)
-        events = [{"title": args.title, "time": args.time, "labels": labels}]
+        title = args.title
+        if not title and labels.get("event"):
+            title = labels["event"][0].strip().split("\n")[0].lstrip("# ").strip()[:80]
+        events = [{"title": title, "time": args.time, "labels": labels}]
     return call("agent/events", data={"source": target(args.source), "events": events,
                                       "dry_run": not args.commit})
 

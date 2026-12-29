@@ -35,6 +35,7 @@ from universal_history.adapters import (
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
 from universal_history.chrono.time_utils import format_jdn, parse_time_text
 from universal_history.models import Event, Workspace
+from universal_history.service.notes import router as notes_router
 from universal_history.service.agent_entry import EntryBatch, ingest
 from universal_history.service.file_library import AllowedFileLibrary, bind_file, read_events
 
@@ -191,6 +192,7 @@ def create_app(
     fingerprints = FileFingerprints()
 
     app = FastAPI(title="UniversalHistory Agent API", version="1.0")
+    app.include_router(notes_router)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=["*"],
@@ -228,7 +230,7 @@ def create_app(
             "agent": {
                 "skill": "/api/agent/skill", "cli": "/api/agent/cli",
                 "search": "/api/agent/search", "append": "/api/agent/events",
-                "batch_limit": 100, "default_dry_run": True,
+                "analyze": "/api/agent/analyze", "batch_limit": 100, "default_dry_run": True,
                 "example": {"source": "<source from GET /api/sources>", "dry_run": True,
                             "events": [{"title": "Example", "time": "2001-01-01"}]},
                 "conflict": "409: review the file or conflicting event before retrying",
@@ -244,7 +246,7 @@ def create_app(
                 "POST /api/files/import?name=",
                 "GET /api/agent/skill",
                 "GET /api/agent/cli",
-                "GET /api/agent/search?q=&source=&start=&end=&offset=&limit=",
+                "GET /api/agent/search?q=&source=&start=&end=&offset=&limit=&field=&undated=",
                 "POST /api/agent/events (append only, dry_run defaults to true)",
                 "POST /api/events?persist=true",
                 "DELETE /api/events/{uuid}?persist=true",
@@ -318,6 +320,7 @@ def create_app(
     @serialized
     def agent_search(q: str = "", source: Optional[str] = None,
                      start: Optional[str] = None, end: Optional[str] = None,
+                     field: str = "", undated: bool = False,
                      offset: int = Query(0, ge=0), limit: int = Query(20, ge=1, le=100)):
         """Search titles, bodies and labels. Time bounds are inclusive and overlap periods."""
         if source is not None and source not in source_paths and source not in workspace.sources():
@@ -331,7 +334,11 @@ def create_app(
         events = workspace.select(sources=[source] if source else None,
                                   time_range=(lo, hi) if start or end else None)
         term = q.strip().casefold()
-        if term:
+        if undated:
+            events = [e for e in events if e.since is None]
+        if field:
+            events = [e for e in events if any(term == v.casefold() for v in e.labels.get(field, []))]
+        elif term:
             events = [e for e in events if any(term in value.casefold()
                       for tags in e.labels.values() for value in tags)]
         events.sort(key=lambda e: (e.since is None, e.since.value if e.since else 0, e.uuid))

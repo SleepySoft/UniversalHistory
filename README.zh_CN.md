@@ -36,6 +36,8 @@ python -m universal_history --allow-root ../History/depot
 
 在已打开工作台的服务上使用 `$universal-history-entry`。例如，“将这份材料中的事件录入已加载的 中国史.his，保留出处”。技能通过 `GET /api/agent/skill` 提供，仓库副本见 [SKILL.md](SKILL/universal-history-entry/SKILL.md)。
 
+Browse 支持全文检索、无日期筛选和同标签查找。Write 可以只写 Markdown。AI 分析由用户手动触发，需配置 UH_AI_URL、UH_AI_MODEL 和可选的 UH_AI_KEY。详见[资料与复合事件设计](docs/spec/how/17-historical-evidence.md)。
+
 [命令脚本](SKILL/universal-history-entry/scripts/uh.py) 只需 Python 3.10+。在当前 README 所在目录运行。若网页使用其他端口，在子命令前加 `--url http://127.0.0.1:端口`。用 `/?year=211&years=46` 可将网页定位到以 211 年为中心的约 46 年范围。
 
 ```bash

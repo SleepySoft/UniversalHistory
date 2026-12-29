@@ -264,6 +264,42 @@ class TimelineTest(unittest.TestCase):
             return partial === canvas.toDataURL();
         }"""))
 
+    def test_markdown_note(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_browser(create_app(library_dir=Path(tmp)), self.check_markdown)
+
+    def check_markdown(self, page):
+        page.click("#toolbar [data-action=files]")
+        page.fill("#new-name", "notes.his")
+        page.click("#create-file")
+        text = "# Archive\n\n**Alice** went to Rome."
+        page.fill("#ed-event", text)
+        page.click("#preview")
+        page.wait_for_selector("#note-preview strong")
+        page.click("#preview")
+        page.route("**/api/agent/analyze", lambda route: route.fulfill(json={"fragments": [
+            {"action": "Journey", "quote": text, "time": "", "places": ["Rome"],
+             "people": [{"name": "Alice", "role": "traveler"}]}]}))
+        page.once("dialog", lambda dialog: dialog.accept())
+        page.click("#analyze")
+        page.click("#analysis button:first-of-type")
+        self.assertEqual(page.input_value("#ed-people"), "Alice")
+        self.assertEqual(page.input_value("#ed-event"), text)
+        page.click("#ed-apply")
+        page.wait_for_selector("#page-details h3")
+        self.assertEqual(page.inner_text("#page-details h3"), "Archive")
+        page.click("#page-details button")
+        page.wait_for_selector("#matches button")
+        self.assertIn("Same people", page.inner_text("#match-count"))
+        page.check("#undated")
+        page.click("#matches button")
+        page.wait_for_selector("#page-details h3")
+        page.click("[data-tab=content]")
+        page.wait_for_selector("#page-content strong")
+        page.click("#ed-edit")
+        page.wait_for_selector("#ed-event")
+        self.assertEqual(page.input_value("#ed-event"), text)
+
     def test_import_and_ownership(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp).resolve()

@@ -50,13 +50,17 @@
   .toolbar-label { color:var(--muted); font-size:12px; margin-left:auto; }
   .toolbar-divider { width:1px; height:20px; background:var(--line); margin:0 2px; }
   .spacer { flex:1; }
-  #editor { width:390px; display:none; flex-direction:column; min-height:0; background:var(--panel);
+  #editor { width:440px; display:none; flex-direction:column; min-height:0; background:var(--panel);
     border:1px solid var(--line); border-radius:12px; box-shadow:var(--shadow); overflow:hidden; }
   #editor.open { display:flex; }
   .editor-head { padding:15px 16px 12px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fff,#f8faff); }
   .editor-head h2 { margin:0 0 10px; font-size:17px; }
   .source-row,.record-row { display:flex; gap:7px; align-items:center; }
   .record-row { margin-top:7px; }
+  #editor.writing .record-row,#editor.writing [data-tab="details"],#editor.writing [data-tab="content"],
+  #editor:not(.writing) #ed-cancel,#editor.creating #ed-cancel { display:none; }
+  .source-row select { padding:6px; border:1px solid var(--line); border-radius:6px; }
+  .markdown h2 { font-size:1.15em; }
   .source-row select,.record-row select { flex:1; min-width:0; }
   #editor-tabs { display:flex; border-bottom:1px solid var(--line); }
   #editor-tabs button { flex:1; padding:10px 6px; border:0; border-bottom:2px solid transparent; background:#fafbfc; color:var(--muted); }
@@ -79,7 +83,16 @@
   .btn-danger { border-color:#b91c1c; background:#b91c1c; color:#fff; }
   #editor-error { min-height:17px; padding:0 14px 8px; color:#b91c1c; font-size:12px; }
   .detail-label { margin:11px 0 3px; color:var(--muted); font-size:12px; font-weight:600; }
-  .detail-value { white-space:pre-wrap; word-break:break-word; }
+  #ed-event { min-height:240px; line-height:1.65; font-family:inherit; }
+  .markdown { white-space:normal; overflow-wrap:anywhere; line-height:1.75; }
+  .markdown pre,.markdown table { overflow:auto; display:block; background:#f5f7fb; padding:10px; }
+  .markdown th,.markdown td { border-bottom:1px solid var(--line); padding:4px 9px; }
+  .markdown blockquote,#analysis blockquote { margin:8px 0; border-left:3px solid #b8c8ec; padding-left:12px; color:var(--muted); }
+  .markdown h1 { font-size:1.4em; }
+  #page-form summary { cursor:pointer; color:var(--muted); margin:16px 0; }
+  #analysis section { padding:12px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  #analysis button { margin:3px; }
+  .detail-value:not(.markdown) { white-space:pre-wrap; word-break:break-word; }
   .dialog-overlay { position:fixed; inset:0; z-index:50; display:none; align-items:center;
     justify-content:center; background:rgba(20,20,25,.45); }
   .dialog-overlay.open { display:flex; }
@@ -178,6 +191,7 @@
     <span class="spacer"></span>
   </nav>
   <div id="toolbar" aria-label="Timeline controls">
+    <button id="browse">Browse</button>
     <button class="toolbar-primary" data-action="editor">New event</button>
     <button data-action="files">Open files</button>
     <div class="toolbar-divider"></div>
@@ -209,14 +223,25 @@
       <div id="editor-tabs">
         <button data-tab="details" class="active">Details</button>
         <button data-tab="content">Content</button>
-        <button data-tab="form">Form</button>
-        <button data-tab="labels">Label Tags</button>
+        <button data-tab="form">Write</button>
+        <button data-tab="labels">Labels</button>
       </div>
       <div id="page-details" class="editor-page active"></div>
       <div id="page-content" class="editor-page"></div>
       <div id="page-form" class="editor-page">
-        <div class="field"><label>UUID</label><input id="ed-uuid" readonly></div>
-        <div class="field"><label>Time</label><div class="field-row"><input id="ed-time" type="text"><label><input id="lock-time" type="checkbox">Lock</label></div></div>
+        <div class="field"><label>Title</label><input id="ed-title" placeholder="Optional · defaults to the first line" type="text"></div>
+        <div class="field"><label>Time</label><div class="field-row"><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><label><input id="lock-time" type="checkbox">Lock</label></div></div>
+        <div class="field"><label for="ed-event">Markdown</label>
+          <textarea id="ed-event" placeholder="Write or paste your source here…"></textarea>
+          <div id="note-preview" class="markdown" hidden></div>
+        </div>
+        <div class="field-row">
+          <button class="btn" id="preview">Preview</button>
+          <button class="btn" id="analyze">Analyze with AI</button>
+        </div>
+        <div id="analysis" aria-live="polite"></div>
+        <details id="metadata"><summary>People, places &amp; other fields</summary>
+        <div class="field"><label>Brief</label><textarea id="ed-brief"></textarea></div>
         <div class="field"><label>Focus</label><div class="radio-grid">
           <label><input name="ed-focus" type="radio" value="time">Time</label>
           <label><input name="ed-focus" type="radio" value="location">Location</label>
@@ -228,9 +253,8 @@
         <div class="field"><label>People</label><div class="field-row"><input id="ed-people" type="text"><label><input id="lock-people" type="checkbox">Lock</label></div></div>
         <div class="field"><label>Organization</label><div class="field-row"><input id="ed-organization" type="text"><label><input id="lock-organization" type="checkbox">Lock</label></div></div>
         <div class="field"><label>Tags</label><div class="field-row"><input id="ed-tags" type="text"><label><input id="lock-tags" type="checkbox">Lock</label></div></div>
-        <div class="field"><label>Title</label><input id="ed-title" type="text"></div>
-        <div class="field"><label>Brief</label><textarea id="ed-brief"></textarea></div>
-        <div class="field"><label>Event</label><textarea id="ed-event"></textarea></div>
+        <div class="field"><label>UUID</label><input id="ed-uuid" readonly></div>
+        </details>
       </div>
       <div id="page-labels" class="editor-page"><div id="label-table"></div><button class="btn" id="add-label">Add Label</button></div>
       <div id="editor-error"></div>
@@ -241,6 +265,19 @@
         <button class="btn" id="ed-close">Close</button>
       </div>
     </aside>
+  </div>
+</div>
+<div id="browse-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
+  <div class="dialog">
+    <div class="dialog-header"><h3>Browse records</h3><button class="btn" data-close="browse-dialog">×</button></div>
+    <form id="lookup" class="actions">
+      <input type="search" id="query" aria-label="Search records" placeholder="Search titles, text and labels" style="flex:1;min-width:0">
+      <label><input type="checkbox" id="undated"> Undated only</label>
+      <button class="btn">Search</button>
+    </form>
+    <div class="dialog-hint" id="match-count"></div>
+    <div class="dialog-body" id="matches"></div>
+    <div class="dialog-footer"><button class="btn" id="previous">Previous</button><button class="btn" id="next">Next</button></div>
   </div>
 </div>
 <div id="file-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
@@ -906,6 +943,49 @@ document.querySelectorAll("[data-menu-button]").forEach(button => {
 document.addEventListener("click", event => {
   if (!event.target.closest(".menu") && !event.target.closest("#context-menu")) hideMenus();
 });
+let searchVersion = 0;
+const queryField = document.getElementById("query");
+const undated = document.getElementById("undated");
+async function browse(offset = 0, field = "") {
+  const version = ++searchVersion;
+  const list = document.getElementById("matches"), count = document.getElementById("match-count");
+  const prev = document.getElementById("previous"), next = document.getElementById("next");
+  prev.disabled = next.disabled = true;
+  list.replaceChildren();
+  count.textContent = "Searching…";
+  const params = new URLSearchParams({q:queryField.value, offset, field, undated:undated.checked});
+  try {
+    const result = await api("/api/agent/search?" + params);
+    if (version !== searchVersion) return;
+    count.textContent = (field ? "Same " + field + " label · " : "") + result.total + " records";
+    for (const item of result.items) {
+      const row = document.createElement("button");
+      row.className = "menu-item";
+      row.style.cssText = "display:block;white-space:normal;text-align:left;width:100%;padding:10px";
+      const meta = document.createElement("div");
+      meta.className = "file-meta";
+      meta.textContent = (item.time.join(", ") || item.start || "Undated") + " · " + sourceDisplay(item.source);
+      row.append(item.abstract || "(untitled)", meta);
+      row.onclick = () => { closeDialog("browse-dialog"); showEvent(item.uuid); };
+      list.append(row);
+    }
+    list.scrollTop = 0;
+    prev.disabled = offset === 0;
+    next.disabled = result.next_offset == null;
+    prev.onclick = () => browse(Math.max(0, offset - 20), field);
+    next.onclick = () => browse(result.next_offset, field);
+  } catch (error) { if (version === searchVersion) count.textContent = error.message; }
+}
+function openBrowse(value = "", field = "") {
+  openDialog("browse-dialog");
+  queryField.value = value;
+  undated.checked = false;
+  queryField.focus();
+  browse(0, field);
+}
+document.getElementById("browse").onclick = () => openBrowse();
+document.getElementById("lookup").onsubmit = event => { event.preventDefault(); browse(); };
+undated.onchange = () => browse();
 function openDialog(id) { document.getElementById(id).classList.add("open"); }
 function closeDialog(id) { document.getElementById(id).classList.remove("open"); }
 document.querySelectorAll("[data-close]").forEach(button => button.onclick = () => closeDialog(button.dataset.close));
@@ -1241,6 +1321,86 @@ async function applyFilter() {
   }
 }
 document.getElementById("filter-apply").onclick = applyFilter;
+const bodyField = document.getElementById("ed-event");
+const preview = document.getElementById("note-preview");
+const suggestions = document.getElementById("analysis");
+const previewButton = document.getElementById("preview");
+const analyzeButton = document.getElementById("analyze");
+function noteRequest(path, text) {
+  return api(path, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({text})});
+}
+async function renderMarkdown(node, text) {
+  node.textContent = text;
+  try {
+    const result = await noteRequest("/api/markdown", text);
+    if (node.textContent === text) {
+      node.classList.add("markdown");
+      node.innerHTML = result.html;
+    }
+  } catch (_) { /* Keep the original text readable. */ }
+}
+let noteVersion = 0;
+function resetNote() {
+  noteVersion++;
+  suggestions.replaceChildren();
+  analyzeButton.disabled = false;
+  preview.hidden = true;
+  bodyField.hidden = false;
+  previewButton.textContent = "Preview";
+}
+bodyField.addEventListener("input", resetNote);
+previewButton.onclick = () => {
+  bodyField.hidden = !bodyField.hidden;
+  preview.hidden = !bodyField.hidden;
+  previewButton.textContent = preview.hidden ? "Preview" : "Write";
+  if (!preview.hidden) renderMarkdown(preview, bodyField.value);
+};
+function suggestion(section, field, value, caption) {
+  const button = document.createElement("button");
+  button.className = "btn";
+  button.textContent = "+ " + caption;
+  button.onclick = () => {
+    const input = document.getElementById("ed-" + field);
+    if (field === "time") {
+      if (input.value.trim() && input.value !== value && !confirm("Replace the current date?")) return;
+      input.value = value;
+    } else {
+      const values = input.value.split(",").map(v => v.trim()).filter(Boolean);
+      if (!values.includes(value)) values.push(value);
+      input.value = values.join(", ");
+      document.getElementById("metadata").open = true;
+    }
+    markDirty();
+    button.disabled = true;
+  };
+  section.append(button);
+}
+analyzeButton.onclick = async () => {
+  const text = bodyField.value;
+  if (!text.trim()) { suggestions.textContent = "Enter text first."; return; }
+  if (!confirm("Send the Markdown body to the configured AI service for analysis?")) return;
+  const version = ++noteVersion;
+  analyzeButton.disabled = true;
+  suggestions.textContent = "Analyzing…";
+  try {
+    const {fragments} = await noteRequest("/api/agent/analyze", text);
+    if (version !== noteVersion) return;
+    suggestions.textContent = fragments.length ? "Select suggestions to add to this draft." : "No suggestions.";
+    for (const part of fragments) {
+      const section = document.createElement("section");
+      const title = document.createElement("strong"), quote = document.createElement("blockquote");
+      title.textContent = part.action;
+      quote.textContent = part.quote;
+      section.append(title, quote);
+      if (part.time) suggestion(section, "time", part.time, part.time);
+      for (const person of part.people) suggestion(section, "people", person.name, person.name + " · " + person.role);
+      for (const place of part.places) suggestion(section, "location", place, place);
+      suggestions.append(section);
+    }
+  } catch (error) { if (version === noteVersion) suggestions.textContent = error.message; }
+  finally { if (version === noteVersion) analyzeButton.disabled = false; }
+};
+
 /* ---------- event editor ------------------------------------------------------ */
 function switchTab(name) {
   if (!loadingEditor) {
@@ -1275,7 +1435,9 @@ function refreshEditor() {
   const options = sourceOptions();
   sourceSelect.append(new Option("Choose a destination file…", ""));
   for (const source of options) {
-    const option = new Option(sourceDisplay(source), source);
+    const unique = options.filter(key => fileLabel(key) === fileLabel(source)).length === 1;
+    const option = new Option(unique ? fileLabel(source) : sourceDisplay(source), source);
+    option.title = sourceDisplay(source);
     option.disabled = !owners.get(source);
     sourceSelect.append(option);
   }
@@ -1313,6 +1475,8 @@ async function showEvent(uuid, edit = false, content = false) {
   } catch (error) { setStatus(error.message); }
 }
 function setEditMode(on) {
+  editor.classList.toggle("writing", on);
+  editor.classList.toggle("creating", !selected);
   const writable = selected && owners.get(selected.source);
   document.getElementById("ed-apply").hidden = !on;
   document.getElementById("ed-edit").hidden = on || !writable;
@@ -1366,7 +1530,7 @@ function syncTableFromForm() {
     tags: document.getElementById("ed-tags").value.trim(),
     title: document.getElementById("ed-title").value.trim(),
     brief: document.getElementById("ed-brief").value.trim(),
-    event: document.getElementById("ed-event").value.trim()
+    event: bodyField.value.trim() ? bodyField.value : ""
   };
   for (const [label, value] of Object.entries(formValues)) {
     if (["title", "brief", "event"].includes(label) && labels[label]?.[0] === value) continue;
@@ -1379,6 +1543,7 @@ function syncTableFromForm() {
   syncTable(labels);
 }
 function syncFormFromTable() {
+  resetNote();
   const labels = labelTableLabels();
   const join = label => (labels[label] || []).join(", ");
   document.getElementById("ed-time").value = join("time");
@@ -1392,6 +1557,8 @@ function syncFormFromTable() {
 }
 document.getElementById("add-label").onclick = () => addLabelRow();
 async function loadEventIntoEditor(event, editMode) {
+  resetNote();
+  document.getElementById("metadata").open = false;
   loadingEditor = true;
   const sourceSelect = document.getElementById("ed-source");
   sourceSelect.value = event.source;
@@ -1438,7 +1605,19 @@ function renderDetails(event) {
     const valueNode = document.createElement("div"); valueNode.className = "detail-value"; valueNode.textContent = values.join("\n");
     if (label === "title") continue;
     const target = ["time", "people", "location", "organization", "tags"].includes(label) ? page : content;
+    if (["people", "location", "organization", "tags"].includes(label)) {
+      valueNode.replaceChildren();
+      for (const value of values) {
+        const link = document.createElement("button");
+        link.className = "btn";
+        link.textContent = value;
+        link.title = "Browse records with this " + label + " label";
+        link.onclick = () => openBrowse(value, label);
+        valueNode.append(link);
+      }
+    }
     target.append(labelNode, valueNode);
+    if (["brief", "event"].includes(label)) renderMarkdown(valueNode, values.join("\n\n"));
   }
   if (!content.childElementCount) content.textContent = "No additional content.";
 }
@@ -1448,12 +1627,15 @@ document.querySelectorAll("#page-form input, #page-form textarea").forEach(input
 async function collectEditorEvent() {
   const source = document.getElementById("ed-source").value;
   if (!owners.get(source)) throw new Error("Choose a destination file first.");
+  if (editorTab === "labels") syncFormFromTable();
   const timeText = document.getElementById("ed-time").value.trim();
-  if (!timeText) throw new Error("Time is required.");
-  const parsed = await api(`/api/parse_time?text=${encodeURIComponent(timeText)}`);
-  if (parsed.since == null) throw new Error(`Cannot parse time: ${timeText}`);
+  const parsed = timeText ? await api("/api/parse_time?text=" + encodeURIComponent(timeText)) : {since:null, until:null};
+  if (timeText && parsed.since == null) throw new Error("Cannot parse time: " + timeText);
   if (!document.getElementById("page-labels").classList.contains("active")) syncTableFromForm();
   const labels = labelTableLabels();
+  if (!selected && !labels.title && labels.event?.length) {
+    labels.title = [labels.event[0].trim().split("\n")[0].replace(/^#+\s+/, "").slice(0, 80)];
+  }
   const focus = document.querySelector("input[name=ed-focus]:checked").value;
   if (focus === "location" && !labels.location?.length) throw new Error("Focus is Location but location is empty.");
   if (focus === "people" && !labels.people?.length) throw new Error("Focus is People but people is empty.");
@@ -1485,7 +1667,7 @@ async function applyEditor() {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload)
     }, payload.source);
     editorDirty = false;
-    await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); revealTime(saved.since);
+    await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
   } catch (caught) { error.textContent = caught.message; }
   finally { button.disabled = false; }
 }
@@ -1528,8 +1710,9 @@ function confirmDiscard() {
 function openEditorForNew(source, presetTime = "") {
   if (!confirmDiscard()) return;
   selectionVersion++;
-  if (!sourceOptions().some(s => owners.get(s))) { openFileDialog(); return; }
-  if (!owners.get(source)) source = "";
+  const writable = sourceOptions().filter(key => owners.get(key));
+  if (!writable.length) { openFileDialog(); return; }
+  if (!owners.get(source)) source = writable.length === 1 ? writable[0] : "";
   savedLockedValues = {};
   for (const [id, label] of [["lock-time", "time"], ["lock-location", "location"],
     ["lock-people", "people"], ["lock-organization", "organization"], ["lock-tags", "tags"]]) {
@@ -1569,7 +1752,7 @@ document.getElementById("quick-apply").onclick = async () => {
         focus_label: "event", labels: { title: [title], time: [timeText] } })
     }, quickThread.source);
     closeDialog("quick-dialog");
-    await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); revealTime(saved.since);
+    await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
   } catch (caught) { error.textContent = caught.message; }
 };
 

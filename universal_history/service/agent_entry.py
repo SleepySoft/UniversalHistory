@@ -16,7 +16,7 @@ from universal_history.models import Event, Workspace
 
 class Entry(BaseModel, extra="forbid"):
     title: str
-    time: str
+    time: str = ""
     labels: dict[str, list[str]] = Field(default_factory=dict)
 
 
@@ -41,18 +41,20 @@ def ingest(batch: EntryBatch, workspace: Workspace, paths: dict[str, Path],
     results = []
     for i, row in enumerate(batch.events, 1):
         title, time = row.title.strip(), row.time.strip()
-        since, until, _ = parse_time_text(time)
-        if not title or since is None or until is None:
-            raise HTTPException(422, f"Event {i}: title and parseable time required")
+        since, until, _ = parse_time_text(time) if time else (None, None, None)
+        if not title or (time and (since is None or until is None)) or (not time and not row.labels.get("event")):
+            raise HTTPException(422, f"Event {i}: provide a title and a valid date or undated body")
         for key, values in row.labels.items():
             if (key.lower() in {"uuid", "source", "title", "time", "since", "until"}
                     or not re.fullmatch(r"[\w.-]+", key) or not values
                     or any(not value.strip() for value in values)):
                 raise HTTPException(422, f"Event {i}: invalid or reserved label {key}")
-        labels = {**row.labels, "title": [title], "time": [time]}
+        labels = {**row.labels, "title": [title]}
+        if time:
+            labels["time"] = [time]
         if path.suffix.lower() == ".his":
             labels.setdefault("event", ["end"])
-        key = title, since.value, until.value
+        key = title, since.value if since else None, until.value if until else None
         event = existing.get(key)
         duplicate = event is not None
         if duplicate:

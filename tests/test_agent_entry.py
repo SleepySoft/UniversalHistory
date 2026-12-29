@@ -45,6 +45,18 @@ class AgentEntryTests(unittest.TestCase):
             self.assertEqual(self.submit(dict(self.entry, labels={})).status_code, 409)
             self.assertEqual(path.read_bytes(), after)
 
+    def test_undated_markdown(self):
+        text = "# Heading\n\n- First\n- **Second**"
+        for name in ("notes.his", "notes.json"):
+            path = self.open_file(name)
+            entry = {"title": "Heading", "labels": {"event": [text]}}
+            response = self.submit(entry)
+            self.assertEqual(response.status_code, 200, response.text)
+            saved, = read_events(path)
+            self.assertIsNone(saved.since)
+            self.assertEqual(saved.labels["event"], [text])
+            self.assertEqual(self.submit(entry).json()["added"], 0)
+
     def test_no_partial_commit_or_disk_overwrite(self):
         path = self.open_file("events.json")
         before = path.read_bytes()

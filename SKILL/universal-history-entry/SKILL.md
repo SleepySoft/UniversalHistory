@@ -14,6 +14,9 @@ description: 通过 UniversalHistory 工作台的命令行和 API 检索、预�
 ```bash
 python scripts/uh.py schema
 python scripts/uh.py sources
+python scripts/uh.py search --undated
+python scripts/uh.py search 周瑜 --field people
+python scripts/uh.py add --source 示例.json --markdown 资料.md
 python scripts/uh.py files
 python scripts/uh.py open FILE_ID
 python scripts/uh.py create 新文件.json
@@ -28,6 +31,12 @@ python scripts/uh.py batch --source 示例.json events.json
 - search 匹配摘要和所有标签，包括正文。使用 --source 限定文件，--offset 传入 next_offset 翻页。原始时间在 time，解析日期在 start 和 end。要包含整年，结束边界可写为 220-12-31。
 - open 和 create 直接改变工作区。add 和 batch 默认预览。仅在用户要求写入且预览已核实后，在同一命令末尾加 --commit。--label 可重复。batch 的文件为下方 events 数组，使用 - 从标准输入读取。
 - 只有 HTTP 客户端时可调用下列接口。GET /api/agent/search 提供 q、source、start、end、limit、offset 参数。GET /api/agent/cli 返回脚本文本。
+
+## Markdown 与分析
+
+- 用 --markdown 读取 UTF-8 文件或用 - 读取标准输入。未传 --title 时取首行，有正文时允许省略 --time。无日期记录不占用时间轴，可以通过 search --undated 找回。--field 按标签值精确匹配，同名并不说明身份一致。
+- 仅当用户授权将正文发给配置的 AI 服务时，运行 `python scripts/uh.py analyze 资料.md` 或向 POST /api/agent/analyze 发送 {"text":"正文"}。保存不会触发分析。503 表示服务未配置，不要自行切换供应商。
+- fragments 是有待复核的建议。保留多项行动、人物各自的角色及引文，不把不同阶段的日期拼成一个确定时间，也不根据出现顺序推定因果。分析不会写入文件。
 
 ## 确定文件
 
