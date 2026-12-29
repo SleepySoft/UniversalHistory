@@ -1,6 +1,7 @@
 """Browser regression checks. See README for the optional Playwright dependency."""
 from __future__ import annotations
 
+import asyncio
 import os
 import socket
 import threading
@@ -94,6 +95,112 @@ class TimelineTest(unittest.TestCase):
         page.wait_for_function("document.querySelector('#editor-error').textContent.includes('changed')")
         self.assertEqual(page.input_value("#ed-title"), "Edited locally")
 
+    def test_points_periods_and_panning(self):
+        workspace = Workspace()
+        for name, start, end in [("Era", 1200, 2300), ("Reign", 1800, 1930),
+                                 ("A", 1900, 1900), ("B", 1901, 1901), ("C", 1902, 1902)]:
+            workspace.add(Event(name, "Mixed", JDNTimestamp.from_year(start),
+                                JDNTimestamp.from_year(end), "event", {"title": [name]}))
+        self.run_browser(create_app(workspace), self.check_mixed)
+
+    def check_mixed(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        # Walk every detail level in both directions, including the hysteresis
+        # band. A point and its period overlap in time, never in screen space.
+        levels = page.evaluate("""() => {
+            const measure = () => 100;
+            const mixed = allEvents.filter(e => ["Era","A"].includes(e.uuid));
+            let plan;
+            return [.001,.02,.06,.08,.06,.04,1,.001].map(scale => {
+                plan = TimelineLayout.solve(mixed, scale, 4, plan, measure, "auto", {});
+                const period = plan.slots.get("Era"), point = plan.slots.get("A");
+                return [point.level, point.width, point.track > period.track];
+            });
+        }""")
+        self.assertEqual([v[0] for v in levels], [0, 1, 1, 2, 2, 1, 3, 0])
+        self.assertEqual([v[1] for v in levels], [9, 54, 54, 122, 122, 54, 200, 9])
+        self.assertTrue(all(v[2] for v in levels))
+        page.evaluate("""() => {
+            viewState.centerJd = gregorianToJd(1901, 1, 1);
+            viewState.pxPerDay = 0.12;
+            layout(); draw();
+        }""")
+        for vertical in (False, True):
+            if vertical:
+                page.click("#toolbar [data-action=orientation]")
+            box = page.locator("#canvas").bounding_box()
+            cx, cy = box["x"] + box["width"]/2, box["y"] + box["height"]/2
+            page.evaluate("""() => {
+                window.initial = new Map(layoutItems.map(i => [i.event.uuid, [i.track, i.t0]]));
+                window.labels = [];
+                const original = ctx.fillText.bind(ctx);
+                ctx.fillText = (text, x, y) => {
+                    if (text === "Era") labels.push(new DOMPoint(x,y).matrixTransform(ctx.getTransform()));
+                    original(text,x,y);
+                };
+                draw();
+            }""")
+            self.assertTrue(page.evaluate("""labels.some(p => p.x >= 0 && p.x < canvas.width &&
+                p.y >= 0 && p.y < canvas.height)"""))
+            self.assertTrue(page.evaluate("""layoutItems.filter(i => i.event.uuid.length === 1)
+                .every(i => i.track > initial.get('Era')[0] && i.anchor === timeToAxis(usToJd(i.event.since)))"""))
+            x, y = (cx-90, cy) if vertical else (cx, cy-90)
+            page.mouse.move(x, y)
+            page.mouse.down()
+            page.mouse.move(x + (0 if vertical else 73), y + (73 if vertical else 0), steps=6)
+            page.mouse.up()
+            self.assertTrue(page.evaluate("""layoutItems.every(i => {
+                const [track, t] = initial.get(i.event.uuid);
+                return track === i.track && Math.abs(i.t0 - t - 73) < 0.01;
+            })"""))
+            page.mouse.move(cx, cy)
+            page.keyboard.down("Control")
+            for delta in [120]*12 + [-120]*12:
+                prev = page.evaluate("viewState.pxPerDay")
+                page.mouse.wheel(0, delta)
+                page.wait_for_function("value => viewState.pxPerDay !== value", arg=prev)
+                self.assertTrue(page.evaluate("""layoutItems.every((a,k) => a.group ||
+                    (a.event.uuid !== 'Era' || a.track === initial.get('Era')[0]) &&
+                    layoutItems.slice(k+1).every(b => b.group || a.track !== b.track ||
+                        a.t1 <= b.t0 || b.t1 <= a.t0))"""))
+            page.keyboard.up("Control")
+            self.assertTrue(page.evaluate("layoutItems.every(i => i.track === initial.get(i.event.uuid)[0])"))
+
+    def test_dense_group_and_manual_card(self):
+        workspace = Workspace()
+        date = JDNTimestamp.from_year(2000)
+        for i in range(50):
+            workspace.add(Event(f"p{i}", "Dense", date, date, "event", {"title": [f"Entry {i}"]}))
+        self.run_browser(create_app(workspace), self.check_dense)
+
+    def check_dense(self, page):
+        page.wait_for_function("allEvents.length === 50")
+        page.click("#toolbar [data-action=fit]")
+        page.evaluate("window.cluster = layoutItems.find(i => i.group)")
+        self.assertTrue(page.evaluate("cluster.group.length > 1"))
+        self.assertEqual(page.evaluate("""new Set(layoutItems.flatMap(i =>
+            (i.group || [i.event]).map(e => e.uuid))).size"""), 50)
+        box = page.locator("#canvas").bounding_box()
+        x, y = page.evaluate("[cluster.x + cluster.w/2, cluster.y + cluster.h/2]")
+        page.mouse.click(box["x"]+x, box["y"]+y)
+        page.wait_for_selector("#text-dialog.open")
+        self.assertEqual(page.locator("#text-body .menu-item").count(), page.evaluate("cluster.group.length"))
+        page.locator('#text-dialog [data-close="text-dialog"]').last.click()
+        page.evaluate("""() => {
+            window.card = layoutItems.find(i => i.point && i.w > 10);
+            window.anchorTime = card.event.since;
+        }""")
+        x, y = page.evaluate("[card.x + card.w/2, card.y + card.h/2]")
+        page.mouse.move(box["x"]+x, box["y"]+y)
+        page.keyboard.down("Alt")
+        page.mouse.down()
+        page.mouse.move(box["x"]+x+55, box["y"]+y, steps=4)
+        page.mouse.up()
+        page.keyboard.up("Alt")
+        self.assertTrue(page.evaluate("""layoutItems.some(i => i.event.uuid === card.event.uuid &&
+            i.anchor === card.anchor && i.event.since === anchorTime && i.x > card.x + 50)"""))
+        self.assertTrue(page.evaluate("Object.hasOwn(threadMeta('Dense').pins, card.event.uuid)"))
+
     def test_live_canvas(self):
         workspace = Workspace()
         for source in ["One", "Two", "Three"]:
@@ -139,6 +246,13 @@ class TimelineTest(unittest.TestCase):
             self.assertTrue(page.evaluate("layoutItems.includes(oldItem) && bands === oldBands"))
             self.assertTrue(page.is_visible("#guides"))
             self.check_repaint(page)
+            page.mouse.move(box["x"]+31, box["y"]+32)
+            page.mouse.down()
+            page.mouse.move(box["x"]+59, box["y"]+60)
+            page.mouse.up()
+            self.assertTrue(page.evaluate("""layoutItems.every(i => i.event.uuid !== oldItem.event.uuid ||
+                (i.track === oldItem.track && Math.abs(i.anchor - oldItem.anchor - 28) < 0.01))"""))
+            page.evaluate("window.oldBands = bands; window.oldItem = layoutItems.find(i => i.event.uuid === 'One')")
             page.evaluate("queueChange({type: 'resync'})")
             page.wait_for_function("!needsSnapshot && !applyingChanges && !refreshTimer")
             self.assertTrue(page.evaluate("layoutItems.includes(oldItem) && bands === oldBands"))
@@ -238,6 +352,11 @@ class TimelineTest(unittest.TestCase):
             text = page.inner_text("#tooltip")
             self.assertIn("Year 3 / 6", text)
             self.assertIn("3 BC", text)
+            page.keyboard.down("Shift")
+            comparison = page.inner_text("#tooltip")
+            for name in ("First", "Second", "Third"):
+                self.assertIn(name, comparison)
+            page.keyboard.up("Shift")
             self.assertTrue(page.evaluate("""bands.every(b => {
                 const cross = b.start + b.bandSize/2;
                 return (viewState.orientation === "horizontal"
@@ -266,7 +385,18 @@ class TimelineTest(unittest.TestCase):
         with socket.socket() as sock, sync_playwright() as pw:
             sock.bind(("127.0.0.1", 0))
             sock.listen()
-            worker = threading.Thread(target=server.run, kwargs={"sockets": [sock]}, daemon=True)
+            def serve():
+                # Use a socket selector for this in-process HTTP fixture. Windows
+                # Proactor can miss connection_lost on a reset keep-alive socket.
+                loop = asyncio.SelectorEventLoop()
+                try:
+                    loop.run_until_complete(server.serve(sockets=[sock]))
+                    loop.run_until_complete(loop.shutdown_asyncgens())
+                    loop.run_until_complete(loop.shutdown_default_executor())
+                finally:
+                    loop.close()
+
+            worker = threading.Thread(target=serve, daemon=True)
             worker.start()
             try:
                 browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))
@@ -275,9 +405,12 @@ class TimelineTest(unittest.TestCase):
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(f"http://127.0.0.1:{sock.getsockname()[1]}")
-                check(page)
-                self.assertFalse(errors)
-                browser.close()
+                try:
+                    check(page)
+                    self.assertFalse(errors)
+                finally:
+                    page.close()
+                    browser.close()
             finally:
                 server.should_exit = True
                 worker.join(timeout=5)

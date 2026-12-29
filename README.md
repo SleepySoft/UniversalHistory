@@ -25,6 +25,10 @@ Drag the axis or thread dividers to resize regions. Use **Crosshair** to inspect
 
 Use the [entry skill](universal_history/service/skills/universal-history-entry/SKILL.md) or fetch it from `GET /api/agent/skill`. The append-only endpoint `POST /api/agent/events` previews by default. Set `dry_run` to false to persist a verified batch of up to 100 events to one loaded source. **Live** pauses incoming view updates without stopping writes. Resume to apply buffered additions, edits and deletions by UUID. Only affected time spans are repainted. Unchanged events keep their tracks, and the viewport, crosshair and drafts stay in place. Reconnection or queue overflow triggers index reconciliation.
 
+## Reading dense timelines
+
+Duration titles stay inside the visible interval. Zoom from point markers to compact and full cards. Click a count badge to browse overflow. Pan without repacking, or select **View → Optimize layout** to reclaim gaps. Alt-drag a card to pin its position without changing its date. Use Shift to compare threads and Space to freeze a tooltip.
+
 ## Tests and packaging
 
 Run `python -m unittest discover -s tests -v`. See [browser tests](docs/testing.md) for the separate Playwright suite. To bundle the server with PyInstaller installed, run `pyinstaller packaging/service.spec`.

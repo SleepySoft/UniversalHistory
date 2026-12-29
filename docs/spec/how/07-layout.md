@@ -1,6 +1,26 @@
 # HOW · Thread / Track 布局算法（layout）
 
-> 实现：`universal_history/render/layout.py`。旧版对照：`history_legacy_spec/how/09-thread-track-layout.md`；新策略决策：`migration_analysis.md` §8.5。
+## Web 版
+
+[布局计算](../../universal_history/service/web/layout.js) 仅使用沿时间轴的区间和轨道编号。[投影和绘制](../../universal_history/service/web/timeline-items.js) 负责横纵转换、标题、锚点与可展开分组。[Live](../../universal_history/service/web/live.js) 只重新计算变动线索，并裁剪新旧位置重绘范围。
+
+### 稳定性
+
+- 每个 Thread 单独保留 UUID、Track、卡片相对锚点的偏移和宽度。沿轴平移只更新屏幕投影，布局不依赖视口边界。缩放时按像素密度和轨道容量缓存最近 32 种排列，缩放往返时先复用原排列。
+- 同一比例下优先保留原位置，修改时间的事件重新找空位。删除不压缩其余轨道，原分组中的事件可利用释放的空间。新增、时间改变与缩放共用同一求解器。显式整理清空自动缓存。手动固定随浏览器的线索配置保存，空间不足或固定项互相冲突时仍需避让。
+- Auto 先放长区间，再在持续事件外侧就近放置单点。Periods first 从内到外放置持续事件，单点由外向内。Points first 反向。轨道内维护排序的占用区间，二分检查邻居，按轨道变动、离锚点距离和偏移变化为候选位置评分。
+
+### 绘制与密度
+
+持续事件以真实时间定位。极窄区间至少显示 2 像素，命中范围额外扩展 2 像素。标题在可见区间居中，可见宽度不足 26 像素时隐藏。单点使用真实时间锚点，允许卡片左右避让。放大时在每天 0.014、0.065、0.65 像素处分级，缩小时退出阈值为对应值的 82%。从远至近分别显示菱形、短标题、完整度更高的标题和带日期的卡片，拥挤时可降级。
+
+没有空位的事件在线索外沿按时间聚合，点击标记可查看记录或聚焦时间范围。聚合仅影响显示，不改变来源、事件内容或筛选。按住 Shift 可查看当前时间包含的持续事件及附近单点。空格可暂时固定提示，开始拖动或缩放会解除固定。
+
+## 归档桌面实现
+
+以下保留原有 PyQt 设计作为迁移对照。网页端已替换末轨叠放策略。
+
+> 实现：`recycled/universal_history/render/layout.py`。旧版对照：`history_legacy_spec/how/09-thread-track-layout.md`；新策略决策：`migration_analysis.md` §8.5。
 
 ## 0. 概念层级（正式术语）
 

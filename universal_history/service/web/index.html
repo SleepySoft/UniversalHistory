@@ -117,7 +117,7 @@
   .label-row { display:grid; grid-template-columns:minmax(80px,150px) 1fr auto; gap:6px;
     align-items:center; margin-bottom:6px; }
   .label-row input { padding:6px; border:1px solid var(--line); border-radius:4px; }
-  #context-menu { display:none; position:fixed; z-index:70; min-width:190px; padding:4px;
+  #context-menu { display:none; position:fixed; z-index:70; max-height:95vh; overflow:auto; min-width:190px; padding:4px;
     background:var(--panel); border:1px solid var(--line); border-radius:6px;
     box-shadow:0 12px 30px rgba(0,0,0,.18); }
   #context-menu button { display:block; width:100%; padding:7px 10px; border:0;
@@ -167,6 +167,7 @@
       <button class="menu-item" data-action="filter">Filter…<kbd>Ctrl+L</kbd></button>
       <button class="menu-item" data-action="threads">Timeline Layout &amp; Sources…<kbd>Ctrl+M</kbd></button>
       <div class="menu-sep"></div>
+      <button class="menu-item" data-action="optimize">Optimize layout</button>
       <button class="menu-item" data-action="fit">Fit to View<kbd>Ctrl+0</kbd></button>
       <button class="menu-item" data-action="orientation">Toggle Orientation<kbd>Ctrl+T</kbd></button>
     </div></div>
@@ -187,7 +188,7 @@
     <button data-action="orientation">Rotate timeline</button>
     <button id="live-toggle" aria-pressed="true" title="Pause incoming timeline updates">Live</button>
     <button id="tips" aria-pressed="true">Crosshair</button>
-    <span class="toolbar-label">Drag dividers to resize · Ctrl + wheel to zoom</span>
+    <span class="toolbar-label">Shift to compare · Alt + drag a card · Ctrl + wheel to zoom</span>
   </div>
   <div id="workspace">
     <div id="canvas-wrap">
@@ -274,6 +275,7 @@
       </div>
       <div class="two-col"><div><p class="list-title">Left Threads</p><div id="left-threads"></div></div><div><p class="list-title">Right Threads</p><div id="right-threads"></div></div></div>
       <div class="field" style="margin-top:14px"><label>Relative weight (same side)</label><input id="thread-share" type="number" min="0.01" step="any"></div>
+      <div class="field"><label>Placement priority</label><select id="thread-mode"><option value="auto">Auto · stable tracks</option><option value="periods">Periods first</option><option value="points">Points first</option></select></div>
       <div class="control-row"><button class="btn" id="thread-up">Move Up</button><button class="btn" id="thread-down">Move Down</button><button class="btn" id="thread-switch">Switch Side</button><button class="btn btn-danger" id="thread-remove">Remove</button></div>
     </div>
     <div class="dialog-footer"><button class="btn btn-primary" data-close="thread-dialog">Close</button></div>
@@ -305,6 +307,8 @@
     <div class="dialog-body" id="text-body" style="white-space:pre-wrap"></div><div class="dialog-footer"><button class="btn btn-primary" data-close="text-dialog">Close</button></div></div>
 </div>
 <div id="context-menu"></div>
+<script src="layout.js"></script>
+<script src="timeline-items.js"></script>
 <script>
 "use strict";
 
@@ -520,7 +524,7 @@ const crossLength = () => viewState.orientation === "horizontal" ? canvas.client
 const crossCenter = () => crossLength() * (0.15 + 0.70 * viewState.axisOffset / 100);
 function timeToAxis(jd) { return axisLength() / 2 + (jd - viewState.centerJd) * viewState.pxPerDay; }
 function axisToTime(pos) { return viewState.centerJd + (pos - axisLength() / 2) / viewState.pxPerDay; }
-const ITEM_H = 22, TRACK_GAP = 4, POINT_WIDTH = 120;
+const ITEM_H = 22, TRACK_GAP = 4;
 const THREAD_GAP = 6, CROSS_EDGE_MARGIN = 25, AXIS_LABEL_CLEARANCE = 34;
 
 // Tick labels are drawn below a horizontal axis and to the left of a vertical
@@ -540,23 +544,8 @@ function sideBudget(side) {
   return Math.max(ITEM_H, available - CROSS_EDGE_MARGIN - axisGap(side));
 }
 
-function eventSpan(event) {
-  const t0 = timeToAxis(usToJd(event.since));
-  const t1 = event.until != null && event.until !== event.since ? timeToAxis(usToJd(event.until)) : t0 + POINT_WIDTH;
-  return { t0, t1 };
-}
-function trackCapacity(size) {
-  return Math.max(1, Math.floor((size + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
-}
-function placeItem(event, { thread, start, bandSize }, track, { t0, t1 }) {
-  const offset = track * (ITEM_H + TRACK_GAP);
-  const cross = thread.side === "right" ? start + offset : start + bandSize - ITEM_H - offset;
-  const rect = viewState.orientation === "horizontal"
-    ? { x: t0, y: cross, w: t1 - t0, h: ITEM_H }
-    : { x: cross, y: t0, w: ITEM_H, h: t1 - t0 };
-  return { event, thread, t0, t1, track, bandSize, ...rect };
-}
 function layout() {
+  frozenTip = false;
   guides.hidden = true;
   layoutItems = [];
   bands = [];
@@ -566,13 +555,14 @@ function layout() {
     const sideThreads = threads.filter(t => t.side === side);
     if (!sideThreads.length) continue;
     const budget = sideBudget(side) - THREAD_GAP * (sideThreads.length - 1);
-    const free = Math.max(0, budget - ITEM_H * sideThreads.length);
+    const minimum = clamp(budget / sideThreads.length, ITEM_H, ITEM_H + RAIL);
+    const free = Math.max(0, budget - minimum * sideThreads.length);
     const totalShare = sideThreads.reduce((sum, t) => sum + t.share, 0);
     const sign = direction(side);
     let nearEdge = center + sign * axisGap(side);
     let previous = null;
     for (const thread of sideThreads) {
-      const bandSize = ITEM_H + free * thread.share / totalShare;
+      const bandSize = minimum + free * thread.share / totalShare;
       const start = side === "right" ? nearEdge : nearEdge - bandSize;
       const band = { thread, start, bandSize };
       bands.push(band);
@@ -581,20 +571,7 @@ function layout() {
           sign, unitsPerPixel: totalShare / free });
       }
       previous = thread;
-      const maxTracks = trackCapacity(bandSize);
-      const trackEnds = [];
-      const items = thread.events.slice().sort((a, b) => (a.since ?? -1e30) - (b.since ?? -1e30));
-      for (const event of items) {
-        if (event.since == null) continue;
-        const { t0, t1 } = eventSpan(event);
-        let track = trackEnds.findIndex(end => end <= Math.min(t0, t1));
-        if (track === -1) {
-          if (trackEnds.length < maxTracks) { trackEnds.push(-Infinity); track = trackEnds.length - 1; }
-          else track = maxTracks - 1;
-        }
-        trackEnds[track] = Math.max(trackEnds[track], Math.max(t0, t1));
-        layoutItems.push(placeItem(event, band, track, { t0, t1 }));
-      }
+      for (const item of layoutBand(band)) layoutItems.push(item);
       nearEdge = side === "right" ? nearEdge + bandSize + THREAD_GAP : nearEdge - bandSize - THREAD_GAP;
     }
   }
@@ -618,9 +595,11 @@ function draw(dirty = null) {
     ctx.fillStyle = colors[0];
     if (viewState.orientation === "horizontal") { roundRect(ctx, 0, start, W, bandSize, 5); ctx.fill(); }
     else { roundRect(ctx, start, 0, bandSize, H, 5); ctx.fill(); }
+    if (bandSize < ITEM_H + RAIL) continue;
     ctx.fillStyle = "#6b7280"; ctx.save();
-    if (viewState.orientation === "horizontal") ctx.fillText(fileLabel(thread.source), 8, start + 15);
-    else { ctx.translate(start + bandSize - 6, 10); ctx.rotate(Math.PI / 2); ctx.fillText(fileLabel(thread.source), 0, 0); }
+    const labelCross = thread.side === "right" ? start + bandSize - 5 : start + 14;
+    if (viewState.orientation === "horizontal") ctx.fillText(fileLabel(thread.source), 8, labelCross);
+    else { ctx.translate(labelCross - 8, 10); ctx.rotate(Math.PI / 2); ctx.fillText(fileLabel(thread.source), 0, 0); }
     ctx.restore();
   }
   const axisPos = crossCenter();
@@ -655,35 +634,7 @@ function draw(dirty = null) {
     if (viewState.orientation === "horizontal") ctx.fillRect(W / 2 - 18, divider.at - 1, 36, 2);
     else ctx.fillRect(divider.at - 1, H / 2 - 18, 2, 36);
   }
-  for (const item of layoutItems) {
-    if (dirty && !dirty.some(([lo, hi]) => item.t0 <= hi && Math.max(item.t1, item.t0 + 12) >= lo)) continue;
-    const colors = item.thread.fixedColors || THREAD_COLORS[item.thread.colorIdx % THREAD_COLORS.length];
-    const point = item.event.until == null || item.event.until === item.event.since;
-    const color = colors[1];
-    const itemW = viewState.orientation === "horizontal" ? Math.max(item.w, point ? POINT_WIDTH : 12) : ITEM_H;
-    const itemH = viewState.orientation === "horizontal" ? ITEM_H : Math.max(item.h, point ? POINT_WIDTH : 12);
-    if (point && POINT_WIDTH / viewState.pxPerDay > 2 * 365.2425) {
-      ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.beginPath();
-      if (viewState.orientation === "horizontal") { ctx.moveTo(item.x, item.y); ctx.lineTo(item.x, item.y + ITEM_H); }
-      else { ctx.moveTo(item.x, item.y); ctx.lineTo(item.x + ITEM_H, item.y); }
-      ctx.stroke();
-    } else {
-      if (point) { ctx.strokeStyle = "#6e6e6e"; ctx.lineWidth = 1; ctx.beginPath();
-        if (viewState.orientation === "horizontal") { ctx.moveTo(item.x, item.thread.side === "right" ? item.y : item.y + ITEM_H); ctx.lineTo(item.x, connectorEnd(item.thread.side)); }
-        else { ctx.moveTo(item.thread.side === "right" ? item.x : item.x + ITEM_H, item.y); ctx.lineTo(connectorEnd(item.thread.side), item.y); }
-        ctx.stroke();
-      }
-      ctx.fillStyle = color; ctx.strokeStyle = color; ctx.lineWidth = 1.2;
-      roundRect(ctx, item.x, item.y, itemW, itemH, 4); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = "#1e1e1e";
-      if (viewState.orientation === "horizontal") { ctx.textAlign = "left"; ctx.fillText(ellipsize(item.event.abstract, itemW - 8), item.x + 5, item.y + 15); }
-      else { ctx.save(); ctx.translate(item.x + 15, item.y + itemH - 6); ctx.rotate(-Math.PI / 2); ctx.textAlign = "left"; ctx.fillText(ellipsize(item.event.abstract, itemH - 8), 0, 0); ctx.restore(); }
-    }
-    if (point) { ctx.fillStyle = "#5a5a5a"; ctx.beginPath();
-      const x = viewState.orientation === "horizontal" ? item.x : crossCenter();
-      const y = viewState.orientation === "horizontal" ? crossCenter() : item.y;
-      ctx.arc(x, y, 3, 0, Math.PI * 2); ctx.fill(); }
-  }
+  paintEvents(dirty);
 }
 /* ---------- canvas interactions ------------------------------------------- */
 function canvasPosition(event) {
@@ -691,18 +642,17 @@ function canvasPosition(event) {
   return { x: event.clientX - rect.left, y: event.clientY - rect.top };
 }
 function itemAt(x, y) {
+  // A compact thread can place its overflow badge above the final track.
+  for (const item of layoutItems) {
+    if (item.group && x >= item.x && x <= item.x + item.w && y >= item.y && y <= item.y + item.h) return item;
+  }
   for (let i = layoutItems.length - 1; i >= 0; i--) {
     const item = layoutItems[i];
-    const point = item.event.until == null || item.event.until === item.event.since;
-    if (point && POINT_WIDTH / viewState.pxPerDay > 2 * 365.2425) {
-      const horizontal = viewState.orientation === "horizontal";
-      const along = horizontal ? x - item.x : y - item.y;
-      const across = horizontal ? y - item.y : x - item.x;
-      if (Math.abs(along) <= 4 && across >= 0 && across <= ITEM_H) return item;
-      continue;
-    }
-    const w = Math.max(item.w, 12), h = Math.max(item.h, 12);
-    if (x >= item.x && x <= item.x + w && y >= item.y && y <= item.y + h) return item;
+    const pad = item.point ? 0 : 2;
+    const dx = viewState.orientation === "horizontal" ? pad : 0;
+    const dy = viewState.orientation === "horizontal" ? 0 : pad;
+    if (x >= item.x - dx && x <= item.x + item.w + dx &&
+        y >= item.y - dy && y <= item.y + item.h + dy) return item;
   }
   return null;
 }
@@ -741,6 +691,7 @@ tipsButton.onclick = () => {
   persist();
 };
 function hideTips() {
+  frozenTip = false;
   guides.hidden = true;
   canvas.style.cursor = "";
 }
@@ -751,7 +702,7 @@ function tipPosition(cursor, size, limit) {
   const after = cursor + 15;
   return clamp(after + size <= limit ? after : cursor - size - 15, 0, limit - size);
 }
-let lastTipPosition = null;
+let lastTipPosition = null, compareThreads = false, frozenTip = false, movingCard = null;
 function showTips(pos) {
   if (dragStart) return;
   lastTipPosition = pos;
@@ -764,7 +715,21 @@ function showTips(pos) {
   const clock = [date.hour, date.minute, date.second].map(n => String(n).padStart(2, "0")).join(":");
   const lines = [fmtDate(date) + (viewState.pxPerDay >= 24 ? "  " + clock : "")];
   const item = itemAt(pos.x, pos.y);
-  if (item) {
+  if (compareThreads) {
+    const time = jdToUs(axisToTime(axis));
+    for (const thread of threads) {
+      const hits = thread.events.filter(e => e.since != null && (TimelineLayout.isPoint(e)
+        ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
+        : e.since <= time && time <= e.until));
+      if (!hits.length) continue;
+      const extra = hits.length > 3 ? " +" + (hits.length-3) : "";
+      lines.push(fileLabel(thread.source) + " · " + hits.slice(0,3).map(e => e.abstract).join(", ") + extra);
+    }
+    if (lines.length === 1) lines.push("No events here");
+  } else if (item?.group) {
+    lines.push(item.group.length + " events · click to explore");
+    for (const event of item.group.slice(0,5)) lines.push(fmtIndexTime(event) + "  " + event.abstract);
+  } else if (item) {
     const e = item.event;
     lines.push(e.abstract || "(untitled)", fmtIndexTime(e));
     if (e.until != null && e.until !== e.since) {
@@ -788,7 +753,9 @@ canvas.addEventListener("mousedown", event => {
   if (event.button !== 0) return;
   hideTips();
   dragStart = downPosition = canvasPosition(event);
-  resizing = dividerAt(dragStart);
+  const hit = event.altKey && itemAt(dragStart.x, dragStart.y);
+  movingCard = hit?.point ? hit : null;
+  resizing = movingCard ? null : dividerAt(dragStart);
   if (resizing) {
     canvas.style.cursor = viewState.orientation === "horizontal" ? "row-resize" : "col-resize";
     if (!resizing.axis) {
@@ -800,7 +767,9 @@ canvas.addEventListener("mousedown", event => {
 window.addEventListener("mousemove", event => {
   if (!dragStart) return;
   const pos = canvasPosition(event);
-  if (resizing?.axis) {
+  if (movingCard) {
+    moveCard(movingCard, downPosition, pos);
+  } else if (resizing?.axis) {
     viewState.axisOffset = clamp((crossPos(pos) / crossLength() - 0.15) * 100 / 0.70, 0, 100);
   } else if (resizing) {
     const { previous, thread, sign, initial, total, unitsPerPixel } = resizing;
@@ -817,13 +786,13 @@ window.addEventListener("mousemove", event => {
 });
 function finishDrag() {
   if (!dragStart) return;
-  dragStart = resizing = null;
+  dragStart = resizing = movingCard = null;
   canvas.classList.remove("dragging");
   hideTips();
   persist();
 }
 window.addEventListener("mouseup", finishDrag);
-window.addEventListener("blur", () => { finishDrag(); hideTips(); });
+window.addEventListener("blur", () => { compareThreads = false; finishDrag(); hideTips(); });
 canvas.addEventListener("wheel", event => {
   event.preventDefault();
   const pos = canvasPosition(event);
@@ -840,18 +809,28 @@ canvas.addEventListener("wheel", event => {
   layout(); draw(); persist();
   showTips(pos);
 }, { passive: false });
-canvas.addEventListener("mousemove", event => showTips(canvasPosition(event)));
-canvas.addEventListener("mouseleave", hideTips);
+canvas.addEventListener("mousemove", event => {
+  if (!frozenTip) showTips(canvasPosition(event));
+});
+window.addEventListener("keyup", event => {
+  if (event.key === "Shift") {
+    compareThreads = false;
+    if (!guides.hidden && !frozenTip) showTips(lastTipPosition);
+  }
+});
+canvas.addEventListener("mouseleave", () => { if (!frozenTip) hideTips(); });
 canvas.addEventListener("click", event => {
   if (downPosition) {
     const startPosition = canvasPosition(event);
     if (Math.hypot(startPosition.x - downPosition.x, startPosition.y - downPosition.y) > 6) return;
   }
   const pos = canvasPosition(event), item = itemAt(pos.x, pos.y);
-  if (item) showEvent(item.event.uuid);
+  if (item?.group) showGroup(item);
+  else if (item) showEvent(item.event.uuid);
 });
 canvas.addEventListener("dblclick", event => {
   const pos = canvasPosition(event), item = itemAt(pos.x, pos.y);
+  if (item?.group) { showGroup(item); return; }
   if (item) { showEvent(item.event.uuid, true); return; }
   const thread = threadAt(pos.x, pos.y);
   if (thread && !thread.custom && owners.get(thread.source)) openEditorForNew(thread.source, clickedTimeText(pos.x, pos.y));
@@ -869,8 +848,18 @@ canvas.addEventListener("contextmenu", event => {
     button.onclick = () => { hideMenus(); handler(); };
     menu.append(button);
   };
-  if (item && owners.get(item.event.source)) addButton("Edit event", () => showEvent(item.event.uuid, true));
-  if (item && !item.thread.custom && owners.get(item.event.source)) addButton("Delete event", () => deleteEvent(item.event.uuid));
+  if (item?.group) addButton("Explore group", () => showGroup(item));
+  if (item && !item.group) {
+    const meta = threadMeta(item.thread.source);
+    const pinned = Object.hasOwn(meta.pins || {}, item.event.uuid);
+    addButton(pinned ? "Unpin track" : "Pin to this track", () => {
+      setPin(item, pinned ? null : {track:item.track, expanded:item.point});
+      layoutBand(bands.find(b => b.thread === item.thread), true);
+      layout(); draw();
+    });
+  }
+  if (item && !item.group && owners.get(item.event.source)) addButton("Edit event", () => showEvent(item.event.uuid, true));
+  if (item && !item.group && !item.thread.custom && owners.get(item.event.source)) addButton("Delete event", () => deleteEvent(item.event.uuid));
   if (item) menu.append(Object.assign(document.createElement("hr")));
   addButton("Manage timeline layout…", () => openThreadManager(contextThread?.source));
   addButton("Load file", () => openFileDialog());
@@ -878,6 +867,18 @@ canvas.addEventListener("contextmenu", event => {
     addButton("New event", () => openEditorForNew(contextThread.source, clickedTimeText(pos.x, pos.y)));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
     addButton("Quick entry", () => openQuickEntry(contextThread, clickedTimeText(pos.x, pos.y)));
+  if (contextThread) addButton("Pin current tracks", () => {
+    const meta = threadMeta(contextThread.source);
+    const pinned = layoutItems.filter(i => i.thread === contextThread && !i.group).map(i =>
+      [i.event.uuid, {track:i.track, offset:i.point ? (i.t0+i.t1)/2-i.anchor : null}]);
+    meta.pins = {...Object.fromEntries(pinned), ...meta.pins};
+    persist();
+  });
+  if (contextThread) addButton("Clear track pins", () => {
+    threadMeta(contextThread.source).pins = {};
+    optimizeLayout(contextThread.source);
+  }, !!Object.keys(threadMeta(contextThread.source).pins || {}).length);
+  if (contextThread) addButton("Optimize this thread", () => optimizeLayout(contextThread.source));
   if (contextThread) addButton("Change lane width…", () => openThreadManager(contextThread.source));
   if (contextThread) addButton("Switch side", () => switchThreadSide(contextThread.source));
   if (contextThread) addButton("Remove this thread", () => removeThread(contextThread.source));
@@ -885,7 +886,8 @@ canvas.addEventListener("contextmenu", event => {
   addButton("Fit to view", fitToView);
   addButton("Toggle orientation", toggleOrientation);
   menu.style.display = "block";
-  menu.style.left = `${event.clientX}px`; menu.style.top = `${event.clientY}px`;
+  menu.style.left = Math.max(0, Math.min(event.clientX, innerWidth-menu.offsetWidth)) + "px";
+  menu.style.top = Math.max(0, Math.min(event.clientY, innerHeight-menu.offsetHeight)) + "px";
 });
 
 /* ---------- menus and dialogs ---------------------------------------------- */
@@ -916,6 +918,7 @@ function runAction(action) {
   else if (action === "editor") openEditorForNew("", "");
   else if (action === "filter") openFilterDialog();
   else if (action === "threads") openThreadManager();
+  else if (action === "optimize") optimizeLayout();
   else if (action === "fit") fitToView();
   else if (action === "orientation") toggleOrientation();
   else if (action === "reload") reload().catch(error => setStatus(`load failed: ${error.message}`));
@@ -924,7 +927,10 @@ function runAction(action) {
     "Navigation",
     "• Drag to pan; wheel to move time; Ctrl+Wheel to zoom",
     "• Drag the axis or a divider between threads to adjust the layout",
-    "• Crosshair shows the cursor date and event progress",
+    "• Shift compares threads at the cursor. Space freezes or releases the crosshair.",
+    "• Alt + drag a point card to pin its position without changing the date",
+    "• Open a +count badge to inspect hidden events or zoom to the group",
+    "• View → Optimize layout repacks tracks while respecting manual pins",
     "• Click an event for details; double-click to edit",
     "",
     "Editing",
@@ -945,6 +951,17 @@ function runAction(action) {
   ].join("\n"));
 }
 window.addEventListener("keydown", event => {
+  if (event.key === "Shift") {
+    compareThreads = true;
+    if (!guides.hidden && !frozenTip) showTips(lastTipPosition);
+  }
+  if (event.code === "Space" && !guides.hidden && !event.repeat &&
+      !event.target.closest("input, textarea, select, button, [contenteditable]")) {
+    event.preventDefault();
+    frozenTip = !frozenTip;
+    if (!frozenTip) hideTips();
+    return;
+  }
   if (event.key === "Escape") {
     hideMenus();
     document.querySelectorAll(".dialog-overlay.open").forEach(dialog => dialog.classList.remove("open"));
@@ -1075,6 +1092,13 @@ function renderThreadManager() {
   if (!left.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = "No left threads"; left.append(empty); }
   if (!right.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = "No right threads"; right.append(empty); }
   const selectedThread = threads.find(t => t.source === managerSelection);
+  const mode = document.getElementById("thread-mode");
+  mode.disabled = !selectedThread;
+  mode.value = selectedThread ? threadMeta(selectedThread.source).mode || "auto" : "auto";
+  mode.onchange = () => {
+    threadMeta(selectedThread.source).mode = mode.value;
+    optimizeLayout(selectedThread.source);
+  };
   const shareInput = document.getElementById("thread-share");
   shareInput.disabled = !selectedThread || threads.filter(t => t.side === selectedThread.side).length <= 1;
   shareInput.value = selectedThread ? selectedThread.share.toFixed(2) : "";

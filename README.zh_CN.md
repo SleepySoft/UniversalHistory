@@ -42,6 +42,14 @@ python -m universal_history --allow-root ../History/depot
 
 详见 [Agent 接口与同步规则](docs/spec/how/16-agent-api.md)。
 
+### 混合事件布局
+
+持续事件按实际起止日期绘制，标题在可见部分居中。单点的圆点标定日期，引导线连接可避让的卡片。缩小时卡片逐级收起，空间不足时点击 **+数量** 查看分组或放大。
+
+- **Layout & sources** 可按线索选择 Auto、Periods first 或 Points first。平移保留轨道，缩放优先复用最近布局。**View → Optimize layout** 主动整理空隙。
+- **Alt + 拖动** 调整单点卡片位置，不改变日期。右键可固定或释放轨道、批量固定当前排列。固定偏好保存在浏览器，轨道容量不足时仍会避让或分组。
+- **Shift** 对照准星时间上的多条线索，**空格** 冻结或释放当前提示。
+
 ## 测试
 
 ```bash

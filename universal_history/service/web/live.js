@@ -60,52 +60,39 @@ function patchRecords(records, changes, accepts) {
   }
 }
 
-// Pin unchanged items, including their track. Fit moved/new items into gaps
-// without repacking neighbours or rebuilding the axis and thread dividers.
+// Resolve only changed threads with the same planner as pan/zoom. Retain
+// unchanged item objects so editing, hover and partial repaint agree.
 function patchGeometry(changes, matches) {
-  const dirty = [];
-  const waiting = new Map();
-  for (const band of bands) {
-    const events = new Map();
-    for (const [id, event] of changes) {
-      if (event?.since == null) continue;
-      if (band.thread.custom ? matches.has(id) : event.source === band.thread.source) events.set(id, event);
-    }
-    waiting.set(band.thread, events);
-  }
-  layoutItems = layoutItems.filter(item => {
-    const id = item.event.uuid;
-    if (!changes.has(id)) return true;
-    const events = waiting.get(item.thread);
-    const next = events?.get(id);
-    if (next && next.since === item.event.since && next.until === item.event.until) {
-      if (next.abstract !== item.event.abstract) dirty.push(item);
-      item.event = next;
-      events.delete(id);
-      return true;
-    }
-    dirty.push(item);
-    return false;
-  });
-  for (const band of bands) {
-    const events = waiting.get(band.thread);
-    if (!events.size) continue;
-    const tracks = Array.from({ length: trackCapacity(band.bandSize) }, () => []);
-    for (const item of layoutItems) {
-      if (item.thread === band.thread) tracks[item.track].push(item);
-    }
-    for (const event of events.values()) {
-      const span = eventSpan(event);
-      const end = Math.max(span.t1, span.t0 + 12);
-      let track = tracks.findIndex(row => row.every(item =>
-        end <= item.t0 || span.t0 >= Math.max(item.t1, item.t0 + 12)));
-      if (track < 0) track = tracks.length - 1;
-      const item = placeItem(event, band, track, span);
-      tracks[track].push(item);
-      layoutItems.push(item);
-      dirty.push(item);
+  const affected = new Set(layoutItems.filter(i =>
+    i.group ? i.group.some(e => changes.has(e.uuid)) : changes.has(i.event.uuid)
+  ).map(i => i.thread));
+  for (const thread of threads) {
+    if (thread.custom ? matches?.size : [...changes.values()].some(e => e?.source === thread.source)) {
+      affected.add(thread);
     }
   }
+  const dirty = [], replacements = [];
+  for (const band of bands) {
+    if (!affected.has(band.thread)) continue;
+    const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [i.event.uuid, i]));
+    for (const item of layoutBand(band, true)) {
+      const prev = old.get(item.event.uuid);
+      old.delete(item.event.uuid);
+      if (prev && !prev.group && !item.group && prev.track === item.track &&
+          prev.t0 === item.t0 && prev.t1 === item.t1 && prev.point === item.point &&
+          prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
+          prev.event.until === item.event.until) {
+        prev.event = item.event;
+        replacements.push(prev);
+      } else {
+        if (prev) dirty.push(prev);
+        dirty.push(item);
+        replacements.push(item);
+      }
+    }
+    dirty.push(...old.values());
+  }
+  layoutItems = layoutItems.filter(i => !affected.has(i.thread)).concat(replacements);
   repaintChanges(dirty);
 }
 
@@ -113,9 +100,8 @@ function repaintChanges(items) {
   // A point's connector can cross other threads. Clip by time, including
   // both old and new positions, so the underlying grid is restored too.
   const length = axisLength();
-  const ranges = items.map(item => [
-    Math.max(0, Math.floor(item.t0) - 6),
-    Math.min(length, Math.ceil(Math.max(item.t1, item.t0 + 12)) + 6)
+  const ranges = items.map(itemBounds).map(([a,b]) => [
+    Math.max(0, Math.floor(a)), Math.min(length, Math.ceil(b))
   ]).filter(([lo, hi]) => lo < hi).sort((a, b) => a[0] - b[0]);
   if (!ranges.length) return;
   const merged = [];
@@ -124,16 +110,19 @@ function repaintChanges(items) {
     if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
     else merged.push(range);
   }
-  ctx.save();
-  try {
-    ctx.beginPath();
-    for (const [lo, hi] of merged) {
+  // Single rectangular clips avoid differing anti-aliasing at shared paths.
+  // Bound draw calls on large batches by spanning the affected intervals.
+  const clips = merged.length <= 4 ? merged : [[merged[0][0], merged.at(-1)[1]]];
+  for (const [lo, hi] of clips) {
+    ctx.save();
+    try {
+      ctx.beginPath();
       if (viewState.orientation === "horizontal") ctx.rect(lo, 0, hi - lo, crossLength());
       else ctx.rect(0, lo, crossLength(), hi - lo);
-    }
-    ctx.clip();
-    draw(merged);
-  } finally { ctx.restore(); }
+      ctx.clip();
+      draw([[lo, hi]]);
+    } finally { ctx.restore(); }
+  }
   if (!guides.hidden && lastTipPosition) showTips(lastTipPosition);
 }
 
