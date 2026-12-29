@@ -4,6 +4,8 @@ A web timeline for comparing historical events across multiple threads. The Pyth
 
 Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).
 
+The [document and YAML proposal](docs/spec/how/19-document-yaml.md) illustrates three events in one article. It is a format example only.
+
 ## Run locally
 
 From this directory in a virtual environment, replace the sample data path with your own if needed.

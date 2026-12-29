@@ -1,0 +1,26 @@
+version: 1
+document_id: 440ab686-b257-4b1d-9066-ed449ed03269
+events:
+  - id: 886db6bd-91b1-5aee-82d1-251aaa4c1447
+    title: 靖难之役
+    time: "1399/1402"
+    people: [朱棣, 朱允炆]
+    evidence:
+      - quote: 1399年至1402年，燕王朱棣与建文帝朱允炆的朝廷交战。
+
+  - id: a8d86321-3d3c-579d-853b-f10bcc4a0781
+    title: 燕王起兵
+    time: "1399"
+    people: [朱棣]
+    places: [北平]
+    part_of: [886db6bd-91b1-5aee-82d1-251aaa4c1447]
+    evidence:
+      - quote: 1399年，燕王朱棣在北平起兵，打出靖难旗号。
+
+  - id: 8d5b32a5-794c-57ec-80e5-60402d4e4402
+    title: 燕军入南京
+    time: "1402"
+    places: [南京]
+    part_of: [886db6bd-91b1-5aee-82d1-251aaa4c1447]
+    evidence:
+      - quote: 1402年，燕军进入南京。
