@@ -2,7 +2,13 @@
 
 ## Agent 追加事件
 
-从当前工作台的 `GET /api/agent/skill` 获取 [录入技能](../../../universal_history/service/skills/universal-history-entry/SKILL.md)。技能使用同一服务实例。工作区在内存中，另开服务不会更新原网页。未提供认证或权限隔离。
+从当前工作台的 `GET /api/agent/skill` 获取 [录入技能](../../../SKILL/universal-history-entry/SKILL.md)。技能使用同一服务实例。工作区在内存中，另开服务不会更新原网页。未提供认证或权限隔离。
+
+从 `GET /api/schema` 的 agent 字段发现接口，通过 `GET /api/agent/cli` 获取同版本 [Python 脚本](../../../SKILL/universal-history-entry/scripts/uh.py)。脚本向 stdout 输出 UTF-8 JSON，失败时向 stderr 输出 JSON 并返回非零退出码。
+
+`GET /api/agent/search?q=赤壁&start=200年&end=220年&limit=10` 在已加载事件中检索摘要与标签。可传入精确的 source，时间按区间相交筛选。将 next_offset 作为下次请求的 offset，直到返回 null。结果含原始时间、解析日期和 UUID，按需通过 `GET /api/events/{uuid}` 获取正文。
+
+### 批量录入
 
 1. 通过 `GET /api/sources` 的 path 确定目标文件。原样使用对应 source，避免将显示名称或筛选结果当作文件。
 2. 向 `POST /api/agent/events` 发送以下结构，检查返回的 path、start、end、duplicate。

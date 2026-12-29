@@ -1,11 +1,33 @@
 ---
 name: universal-history-entry
-description: 在运行中的 UniversalHistory 网页时间轴中预览、核对并追加历史事件，适用于用户要求把资料、年表或研究结果录入指定历史文件。仅查历史事实或修改项目代码时无需使用。
+description: 通过 UniversalHistory 工作台的命令行和 API 检索、预览、核对或追加历史事件，适用于查询已加载的历史库或将史料录入指定文件。仅查历史事实或修改项目代码时无需使用。
 ---
 
 # UniversalHistory 事件录入
 
-使用当前工作台的 HTTP API。用户提供的地址优先，本机默认 `http://127.0.0.1:8000`。用 Python 标准库 urllib 或可用 HTTP 客户端发送 UTF-8 JSON。先检查 `GET /api/schema` 是否列出 `POST /api/agent/events`。连接失败时告知用户该地址无法连接，避免另开一个与当前网页隔离的工作区。
+使用当前工作台的 HTTP API。用户提供的地址优先，本机默认 `http://127.0.0.1:8000`。优先使用本技能的 [uh.py](scripts/uh.py)，只需 Python 3.10+。通过 UH_URL 环境变量或命令前的 --url 指定其他端口。先用 schema 检查服务能力。连接失败时告知用户该地址无法连接，避免另开一个与当前网页隔离的工作区。
+
+## 命令
+
+以下示例的工作目录为本 SKILL.md 所在目录。在其他目录运行时使用脚本绝对路径。成功时标准输出为 UTF-8 JSON，失败时标准错误为 JSON 且退出码非零。遇到不明确的网络错误先核实状态。
+
+```bash
+python scripts/uh.py schema
+python scripts/uh.py sources
+python scripts/uh.py files
+python scripts/uh.py open FILE_ID
+python scripts/uh.py create 新文件.json
+python scripts/uh.py search 赤壁 --start 200年 --end 220年 --limit 10
+python scripts/uh.py get EVENT_UUID --summary
+python scripts/uh.py get EVENT_UUID
+python scripts/uh.py time "公元前221年"
+python scripts/uh.py add --source 示例.json --title 事件标题 --time 2001-01-01 --label "people=人物" --label "event=正文"
+python scripts/uh.py batch --source 示例.json events.json
+```
+
+- search 匹配摘要和所有标签，包括正文。使用 --source 限定文件，--offset 传入 next_offset 翻页。原始时间在 time，解析日期在 start 和 end。要包含整年，结束边界可写为 220-12-31。
+- open 和 create 直接改变工作区。add 和 batch 默认预览。仅在用户要求写入且预览已核实后，在同一命令末尾加 --commit。--label 可重复。batch 的文件为下方 events 数组，使用 - 从标准输入读取。
+- 只有 HTTP 客户端时可调用下列接口。GET /api/agent/search 提供 q、source、start、end、limit、offset 参数。GET /api/agent/cli 返回脚本文本。
 
 ## 确定文件
 

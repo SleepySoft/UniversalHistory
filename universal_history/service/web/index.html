@@ -1611,6 +1611,16 @@ function connectWs() {
   };
 }
 window.addEventListener("resize", resize);
+// A shared link can open at a specific era without fitting every data source.
+const initialView = new URLSearchParams(location.search);
+if (initialView.has("year")) {
+  const year = Number(initialView.get("year"));
+  const span = Number(initialView.get("years") || 30);
+  if (Number.isInteger(year) && Math.abs(year) <= 999999 && span >= 1 && span <= 1e6) {
+    viewState.centerJd = gregorianToJd(year, 1, 1) - 0.5;
+    viewState.pxPerDay = axisLength() / (span * 365.2425);
+  }
+}
 resize();
 reload().catch(error => setStatus(`load failed: ${error.message}`));
 </script>

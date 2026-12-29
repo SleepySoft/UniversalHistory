@@ -34,7 +34,17 @@ python -m universal_history --allow-root ../History/depot
 
 ## Agent 录入与即时刷新
 
-在已打开工作台的服务上使用 `$universal-history-entry`。例如，“将这份材料中的事件录入已加载的 中国史.his，保留出处”。技能通过 `GET /api/agent/skill` 提供，仓库副本见 [SKILL.md](universal_history/service/skills/universal-history-entry/SKILL.md)。
+在已打开工作台的服务上使用 `$universal-history-entry`。例如，“将这份材料中的事件录入已加载的 中国史.his，保留出处”。技能通过 `GET /api/agent/skill` 提供，仓库副本见 [SKILL.md](SKILL/universal-history-entry/SKILL.md)。
+
+[命令脚本](SKILL/universal-history-entry/scripts/uh.py) 只需 Python 3.10+。在当前 README 所在目录运行。若网页使用其他端口，在子命令前加 `--url http://127.0.0.1:端口`。用 `/?year=211&years=46` 可将网页定位到以 211 年为中心的约 46 年范围。
+
+```bash
+python SKILL/universal-history-entry/scripts/uh.py sources
+python SKILL/universal-history-entry/scripts/uh.py search 赤壁 --start 200年 --end 220年
+python SKILL/universal-history-entry/scripts/uh.py batch --source 中国史.his events.json
+```
+
+`add` 和 `batch` 默认只预览。核对实际路径、日期与重复项后加 `--commit` 保存。
 
 - Agent 按路径核对来源，预览解析日期及重复项，再向 `POST /api/agent/events` 提交。一次最多 100 条，只追加到一个已加载文件。
 - **Live** 默认开启。新增、修改、删除按 UUID 合并，只重绘受影响的时间段。未改动的事件保持轨道位置，视口、分区、准星和编辑草稿保持不变。拖动或打开对话框时暂缓。暂停期间缓存变化，恢复时批量应用。断线或积压过多时会重新获取索引校准。

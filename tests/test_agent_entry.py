@@ -91,6 +91,30 @@ class AgentEntryTests(unittest.TestCase):
         self.assertTrue(path.read_bytes().startswith(before))
         self.assertEqual(len(read_events(path)), 2)
 
+    def test_agent_search_pages_and_date_bounds(self):
+        self.open_file("search.json")
+        result = self.submit(self.entry, {"title": "Earlier", "time": "300 BC",
+                                          "labels": {"people": ["A"]}})
+        self.assertEqual(result.status_code, 200, result.text)
+        url = "/api/agent/search"
+        data = self.client.get(url, params={"q": "a", "limit": 1}).json()
+        self.assertEqual((data["total"], data["next_offset"]), (2, 1))
+        self.assertEqual(data["items"][0]["start"], "300-01-01 BC")
+        self.assertNotIn("labels", data["items"][0])
+        data = self.client.get(url, params={"start": "2000-01-01", "source": self.source}).json()
+        self.assertEqual([item["abstract"] for item in data["items"]], ["First"])
+        self.assertEqual(self.client.get(url, params={"start": "2100-01-01",
+                                                       "end": "2000-01-01"}).status_code, 422)
+        self.assertEqual(self.client.get(url, params={"source": "unknown"}).status_code, 404)
+        self.assertEqual(self.client.get(url, params={"limit": 101}).status_code, 422)
+
+    def test_command_is_discoverable(self):
+        schema = self.client.get("/api/schema").json()["agent"]
+        command = self.client.get(schema["cli"])
+        self.assertEqual(command.status_code, 200)
+        self.assertEqual(command.text, (Path(__file__).resolve().parents[1] / "SKILL" /
+                         "universal-history-entry/scripts/uh.py").read_text(encoding="utf-8"))
+
     def test_agent_cannot_create_unbound_source(self):
         self.source = "unknown"
         self.assertEqual(self.submit(self.entry).status_code, 404)

@@ -24,7 +24,8 @@ universal-history-server = "universal_history.service.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["universal_history*"]
+include = ["universal_history*", "SKILL"]
 
 [tool.setuptools.package-data]
-universal_history = ["service/web/*", "service/skills/*/SKILL.md", "service/skills/*/agents/*.yaml"]
+universal_history = ["service/web/*"]
+SKILL = ["*/SKILL.md", "*/agents/*.yaml", "*/scripts/*.py"]

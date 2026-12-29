@@ -23,7 +23,17 @@ Drag the axis or thread dividers to resize regions. Use **Crosshair** to inspect
 
 ## Agent entry
 
-Use the [entry skill](universal_history/service/skills/universal-history-entry/SKILL.md) or fetch it from `GET /api/agent/skill`. The append-only endpoint `POST /api/agent/events` previews by default. Set `dry_run` to false to persist a verified batch of up to 100 events to one loaded source. **Live** pauses incoming view updates without stopping writes. Resume to apply buffered additions, edits and deletions by UUID. Only affected time spans are repainted. Unchanged events keep their tracks, and the viewport, crosshair and drafts stay in place. Reconnection or queue overflow triggers index reconciliation.
+Use the [entry skill](SKILL/universal-history-entry/SKILL.md) or fetch it from `GET /api/agent/skill`. The append-only endpoint `POST /api/agent/events` previews by default. Set `dry_run` to false to persist a verified batch of up to 100 events to one loaded source. **Live** pauses incoming view updates without stopping writes. Resume to apply buffered additions, edits and deletions by UUID. Only affected time spans are repainted. Unchanged events keep their tracks, and the viewport, crosshair and drafts stay in place. Reconnection or queue overflow triggers index reconciliation.
+
+Run the [standalone CLI](SKILL/universal-history-entry/scripts/uh.py) with Python 3.10+. Set `UH_URL` to the running workspace URL if it differs from http://127.0.0.1:8000. Use `/?year=211&years=46` to open a 46-year view centered on 211.
+
+```bash
+python SKILL/universal-history-entry/scripts/uh.py sources
+python SKILL/universal-history-entry/scripts/uh.py search Rome --limit 10
+python SKILL/universal-history-entry/scripts/uh.py batch --source example.json events.json
+```
+
+Both `add` and `batch` preview the target path, dates and duplicates. Append `--commit` to save.
 
 ## Reading dense timelines
 

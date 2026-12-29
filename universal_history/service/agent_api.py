@@ -33,7 +33,7 @@ from universal_history.adapters import (
     event_to_dict,
 )
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
-from universal_history.chrono.time_utils import parse_time_text
+from universal_history.chrono.time_utils import format_jdn, parse_time_text
 from universal_history.models import Event, Workspace
 from universal_history.service.agent_entry import EntryBatch, ingest
 from universal_history.service.file_library import AllowedFileLibrary, bind_file, read_events
@@ -225,6 +225,14 @@ def create_app(
             "format": "universal-history/v1",
             "time": "JDN microsecond integers; astronomical year numbering "
                     "(year 0 = 1 BC); null = no time",
+            "agent": {
+                "skill": "/api/agent/skill", "cli": "/api/agent/cli",
+                "search": "/api/agent/search", "append": "/api/agent/events",
+                "batch_limit": 100, "default_dry_run": True,
+                "example": {"source": "<source from GET /api/sources>", "dry_run": True,
+                            "events": [{"title": "Example", "time": "2001-01-01"}]},
+                "conflict": "409: review the file or conflicting event before retrying",
+            },
             "endpoints": [
                 "GET /api/sources",
                 "GET /api/events?source=&focus_label=&include_labels=&exclude_labels=&time_from=&time_to=",
@@ -235,6 +243,8 @@ def create_app(
                 "POST /api/files/load",
                 "POST /api/files/import?name=",
                 "GET /api/agent/skill",
+                "GET /api/agent/cli",
+                "GET /api/agent/search?q=&source=&start=&end=&offset=&limit=",
                 "POST /api/agent/events (append only, dry_run defaults to true)",
                 "POST /api/events?persist=true",
                 "DELETE /api/events/{uuid}?persist=true",
@@ -299,11 +309,45 @@ def create_app(
         return {
             "since": since.value if since is not None else None,
             "until": until.value if until is not None else None,
+            "start": format_jdn(since), "end": format_jdn(until),
         }
+
+    skill_dir = Path(__file__).resolve().parents[2] / "SKILL" / "universal-history-entry"
+
+    @app.get("/api/agent/search")
+    @serialized
+    def agent_search(q: str = "", source: Optional[str] = None,
+                     start: Optional[str] = None, end: Optional[str] = None,
+                     offset: int = Query(0, ge=0), limit: int = Query(20, ge=1, le=100)):
+        """Search titles, bodies and labels. Time bounds are inclusive and overlap periods."""
+        if source is not None and source not in source_paths and source not in workspace.sources():
+            raise HTTPException(404, "Unknown source. Check GET /api/sources.")
+        lo = parse_time_text(start)[0] if start is not None else None
+        hi = parse_time_text(end)[1] if end is not None else None
+        if (start is not None and lo is None) or (end is not None and hi is None):
+            raise HTTPException(422, "Invalid date. Check GET /api/parse_time.")
+        if lo is not None and hi is not None and hi < lo:
+            raise HTTPException(422, "end must be on or after start")
+        events = workspace.select(sources=[source] if source else None,
+                                  time_range=(lo, hi) if start or end else None)
+        term = q.strip().casefold()
+        if term:
+            events = [e for e in events if any(term in value.casefold()
+                      for tags in e.labels.values() for value in tags)]
+        events.sort(key=lambda e: (e.since is None, e.since.value if e.since else 0, e.uuid))
+        items = [{"uuid": e.uuid, "source": e.source, "abstract": e.abstract(),
+                  "time": e.labels.get("time", []), "start": format_jdn(e.since),
+                  "end": format_jdn(e.until)} for e in events[offset:offset+limit]]
+        return {"total": len(events), "offset": offset, "items": items,
+                "next_offset": offset + limit if offset + limit < len(events) else None}
+
+    @app.get("/api/agent/cli", response_class=PlainTextResponse)
+    def entry_cli():
+        return (skill_dir / "scripts" / "uh.py").read_text(encoding="utf-8")
 
     @app.get("/api/agent/skill", response_class=PlainTextResponse)
     def entry_skill():
-        skill = Path(__file__).parent / "skills" / "universal-history-entry" / "SKILL.md"
+        skill = skill_dir / "SKILL.md"
         return skill.read_text(encoding="utf-8")
 
     @app.post("/api/agent/events")
