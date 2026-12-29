@@ -1,0 +1,1000 @@
+{
+  "format": "universal-history/v1",
+  "source": "明朝纪事.json",
+  "events": [
+    {
+      "uuid": "0bffc8c6-72e7-58c0-a73d-bcb51dc96838",
+      "source": "明朝纪事.json",
+      "since": 191869473600000000,
+      "until": 200579198400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "明朝"
+        ],
+        "time": [
+          "1368年—1644年"
+        ],
+        "event": [
+          "以朱元璋称帝至北京失守为本线范围。南明各政权另列。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [南明](https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8E) · [故宫博物院](https://www.dpm.org.cn/journal_detail/108060.html)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8E",
+          "https://www.dpm.org.cn/journal_detail/108060.html"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "59f8db9d-265c-58dc-86ba-9149ea84a41d",
+      "source": "明朝纪事.json",
+      "since": 191869473600000000,
+      "until": 191869473600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "朱元璋建明"
+        ],
+        "time": [
+          "1368年"
+        ],
+        "people": [
+          "朱元璋"
+        ],
+        "location": [
+          "应天府"
+        ],
+        "event": [
+          "朱元璋在应天称帝，定国号大明，建元洪武。\n\n资料来源　[明太祖](https://zh.wikipedia.org/wiki/%E6%98%8E%E5%A4%AA%E7%A5%96)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%A4%AA%E7%A5%96"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "6edb11b3-a9f5-5afc-a95a-92e577b3d387",
+      "source": "明朝纪事.json",
+      "since": 192279787200000000,
+      "until": 192279787200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "出兵云南"
+        ],
+        "time": [
+          "1381年"
+        ],
+        "people": [
+          "傅友德",
+          "沐英"
+        ],
+        "location": [
+          "云南"
+        ],
+        "event": [
+          "明廷派傅友德等率军进攻云南的梁王政权。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "d7485a81-3a0a-5de4-9378-99ac8c49b199",
+      "source": "明朝纪事.json",
+      "since": 192469089600000000,
+      "until": 192469089600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "纳哈出降明"
+        ],
+        "time": [
+          "1387年"
+        ],
+        "people": [
+          "冯胜",
+          "纳哈出"
+        ],
+        "location": [
+          "辽东"
+        ],
+        "event": [
+          "冯胜率军向辽东北部推进，纳哈出率众归降。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "2fb3338c-5b53-5dd3-bca4-951eff1c4963",
+      "source": "明朝纪事.json",
+      "since": 192816244800000000,
+      "until": 192816244800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "建文帝即位"
+        ],
+        "time": [
+          "1398年"
+        ],
+        "people": [
+          "朱元璋",
+          "朱允炆"
+        ],
+        "location": [
+          "应天府"
+        ],
+        "event": [
+          "朱元璋去世，皇太孙朱允炆继位。\n\n资料来源　[建文帝](https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "886db6bd-91b1-5aee-82d1-251aaa4c1447",
+      "source": "明朝纪事.json",
+      "since": 192847780800000000,
+      "until": 192942388800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "靖难之役"
+        ],
+        "time": [
+          "1399年—1402年"
+        ],
+        "people": [
+          "朱棣",
+          "朱允炆"
+        ],
+        "event": [
+          "削藩引发燕王与建文朝廷间的战争，战事由北方向长江下游推进。\n\n资料来源　[建文帝](https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D) · [明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D",
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "a8d86321-3d3c-579d-853b-f10bcc4a0781",
+      "source": "明朝纪事.json",
+      "since": 192847780800000000,
+      "until": 192847780800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "燕王起兵"
+        ],
+        "time": [
+          "1399年"
+        ],
+        "people": [
+          "朱棣"
+        ],
+        "location": [
+          "北平"
+        ],
+        "event": [
+          "燕王朱棣在北平起兵，打出靖难旗号。\n\n资料来源　[建文帝](https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D"
+        ],
+        "part_of": [
+          "886db6bd-91b1-5aee-82d1-251aaa4c1447"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "8d5b32a5-794c-57ec-80e5-60402d4e4402",
+      "source": "明朝纪事.json",
+      "since": 192942388800000000,
+      "until": 192942388800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "燕军入南京"
+        ],
+        "time": [
+          "1402年"
+        ],
+        "people": [
+          "朱棣",
+          "朱允炆"
+        ],
+        "location": [
+          "南京"
+        ],
+        "event": [
+          "燕军进入南京。宫中起火，建文帝下落有争议。\n\n资料来源　[建文帝](https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D) · [南京故宫](https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E6%95%85%E5%AE%AB)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BB%BA%E6%96%87%E5%B8%9D",
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E6%95%85%E5%AE%AB"
+        ],
+        "part_of": [
+          "886db6bd-91b1-5aee-82d1-251aaa4c1447"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "c9576527-d850-5474-8b28-60709e66c1b5",
+      "source": "明朝纪事.json",
+      "since": 193037083200000000,
+      "until": 193920696000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "郑和下西洋"
+        ],
+        "time": [
+          "1405年—1433年"
+        ],
+        "people": [
+          "郑和"
+        ],
+        "location": [
+          "印度洋"
+        ],
+        "event": [
+          "明廷先后七次遣船队远航，经东南亚进入印度洋。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [明代年表](https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "bc8d216e-0d46-53c4-868e-e80bafd52461",
+      "source": "明朝纪事.json",
+      "since": 193037083200000000,
+      "until": 193037083200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "船队首次下西洋"
+        ],
+        "time": [
+          "1405年"
+        ],
+        "people": [
+          "郑和"
+        ],
+        "event": [
+          "郑和率船队启航，明廷由此展开连续多次的远航。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [明代年表](https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty"
+        ],
+        "part_of": [
+          "c9576527-d850-5474-8b28-60709e66c1b5"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "66e5ad74-a583-5a60-be87-7c4984c44481",
+      "source": "明朝纪事.json",
+      "since": 193920696000000000,
+      "until": 193920696000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "末次远航船队回国"
+        ],
+        "time": [
+          "1433年"
+        ],
+        "people": [
+          "郑和"
+        ],
+        "event": [
+          "第七次下西洋的船队回国，官方大规模远航告一段落。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [明代年表](https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty"
+        ],
+        "part_of": [
+          "c9576527-d850-5474-8b28-60709e66c1b5"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "bf957160-533d-5f30-a8f9-e15ac4b0dbcb",
+      "source": "明朝纪事.json",
+      "since": 193542004800000000,
+      "until": 193542004800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "迁都北京"
+        ],
+        "time": [
+          "1421年"
+        ],
+        "people": [
+          "朱棣"
+        ],
+        "location": [
+          "南京",
+          "北京"
+        ],
+        "event": [
+          "明成祖正式迁都北京，南京保留留都地位。\n\n资料来源　[北京](https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC) · [南京](https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC",
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "9eac35ef-e545-574c-8214-cac0ddfdd075",
+      "source": "明朝纪事.json",
+      "since": 193636612800000000,
+      "until": 193636612800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "朱高炽即位"
+        ],
+        "time": [
+          "1424年"
+        ],
+        "people": [
+          "朱棣",
+          "朱高炽"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "明成祖北征返程中病逝，太子朱高炽继位。\n\n资料来源　[明仁宗](https://zh.wikipedia.org/wiki/%E6%98%8E%E4%BB%81%E5%AE%97)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E4%BB%81%E5%AE%97"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "bc29af73-187c-594d-b45b-9e64eb6191b2",
+      "source": "明朝纪事.json",
+      "since": 194425617600000000,
+      "until": 194425617600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "土木之变"
+        ],
+        "time": [
+          "1449年"
+        ],
+        "people": [
+          "朱祁镇",
+          "也先"
+        ],
+        "location": [
+          "土木堡"
+        ],
+        "event": [
+          "英宗亲征瓦剌，明军在撤返途中溃败，英宗被俘。\n\n资料来源　[土木堡之變](https://zh.wikipedia.org/wiki/%E5%9C%9F%E6%9C%A8%E5%A0%A1%E4%B9%8B%E8%AE%8A)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%9C%9F%E6%9C%A8%E5%A0%A1%E4%B9%8B%E8%AE%8A"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "46225ee5-b80b-537f-bc1e-a0573f7c55b0",
+      "source": "明朝纪事.json",
+      "since": 194425617600000000,
+      "until": 194425617600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "北京保卫战"
+        ],
+        "time": [
+          "1449年"
+        ],
+        "people": [
+          "于谦",
+          "也先"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "于谦主持京师防御，瓦剌军进攻北京未克。\n\n资料来源　[京师保卫战](https://zh.wikipedia.org/wiki/%E4%BA%AC%E5%B8%88%E4%BF%9D%E5%8D%AB%E6%88%98) · [于謙](https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E4%BA%AC%E5%B8%88%E4%BF%9D%E5%8D%AB%E6%88%98",
+          "https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99"
+        ],
+        "related_events": [
+          "bc29af73-187c-594d-b45b-9e64eb6191b2"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "9912803f-9fdf-5551-ac38-156883c3491c",
+      "source": "明朝纪事.json",
+      "since": 194678078400000000,
+      "until": 194678078400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "夺门之变"
+        ],
+        "time": [
+          "1457年"
+        ],
+        "people": [
+          "石亨",
+          "徐有贞",
+          "朱祁镇"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "石亨、徐有贞等迎英宗复位，景泰帝失去帝位。\n\n资料来源　[于謙](https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99) · [明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99",
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "related_events": [
+          "bc29af73-187c-594d-b45b-9e64eb6191b2"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "9b57daa4-2b16-5fbe-b2fa-c94199cc6cee",
+      "source": "明朝纪事.json",
+      "since": 197612827200000000,
+      "until": 197612827200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "庚戌之变"
+        ],
+        "time": [
+          "1550年"
+        ],
+        "people": [
+          "俺答"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "俺答率兵逼近北京，京畿遭受侵扰。\n\n资料来源　[明世宗](https://zh.wikipedia.org/wiki/%E6%98%8E%E4%B8%96%E5%AE%97)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E4%B8%96%E5%AE%97"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "5e066767-622b-5c8a-b9c2-fc95e6cab2d0",
+      "source": "明朝纪事.json",
+      "since": 197802129600000000,
+      "until": 197802129600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "嘉靖大地震"
+        ],
+        "time": [
+          "1556年"
+        ],
+        "location": [
+          "陕西",
+          "山西"
+        ],
+        "event": [
+          "渭河流域发生强震，陕西、山西等地受灾。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "7c533f84-429d-5a7f-8a2e-e8aa3128341e",
+      "source": "明朝纪事.json",
+      "since": 198275515200000000,
+      "until": 198275515200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "俺答封贡"
+        ],
+        "time": [
+          "1571年"
+        ],
+        "people": [
+          "俺答"
+        ],
+        "event": [
+          "明廷封俺答为顺义王，边境互市随之展开。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [明代年表](https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty"
+        ],
+        "related_events": [
+          "9b57daa4-2b16-5fbe-b2fa-c94199cc6cee"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "3aeeb04a-7f06-59c5-be0a-b3b06e9088cd",
+      "source": "明朝纪事.json",
+      "since": 198307051200000000,
+      "until": 198307051200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "万历帝即位"
+        ],
+        "time": [
+          "1572年"
+        ],
+        "people": [
+          "朱翊钧",
+          "张居正",
+          "高拱"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "明穆宗去世，朱翊钧即位，张居正继任首辅。\n\n资料来源　[張居正](https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B1%85%E6%AD%A3) · [高拱](https://zh.wikipedia.org/wiki/%E9%AB%98%E6%8B%B1)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B1%85%E6%AD%A3",
+          "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%8B%B1"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "58867d59-41e7-5a99-9fad-633640c89719",
+      "source": "明朝纪事.json",
+      "since": 198938203200000000,
+      "until": 199190664000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "万历三大征"
+        ],
+        "time": [
+          "1592年—1600年"
+        ],
+        "event": [
+          "后人将宁夏、援朝、播州三场战事合称三大征。三地战事各有起因。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [寧夏之役](https://zh.wikipedia.org/wiki/%E5%AF%A7%E5%A4%8F%E4%B9%8B%E5%BD%B9) · [播州之役](https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://zh.wikipedia.org/wiki/%E5%AF%A7%E5%A4%8F%E4%B9%8B%E5%BD%B9",
+          "https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "b89791fb-00cf-58de-87c4-5f13fa36ace5",
+      "source": "明朝纪事.json",
+      "since": 198938203200000000,
+      "until": 198938203200000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "宁夏之役"
+        ],
+        "time": [
+          "1592年"
+        ],
+        "people": [
+          "哱拜"
+        ],
+        "location": [
+          "宁夏"
+        ],
+        "event": [
+          "哱拜等在宁夏起兵，明军围城后平定叛乱。\n\n资料来源　[寧夏之役](https://zh.wikipedia.org/wiki/%E5%AF%A7%E5%A4%8F%E4%B9%8B%E5%BD%B9)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%A7%E5%A4%8F%E4%B9%8B%E5%BD%B9"
+        ],
+        "part_of": [
+          "58867d59-41e7-5a99-9fad-633640c89719"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "d23bc505-a867-5fca-b228-09df64430c2f",
+      "source": "明朝纪事.json",
+      "since": 198938203200000000,
+      "until": 199127592000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "万历援朝"
+        ],
+        "time": [
+          "1592年—1598年"
+        ],
+        "location": [
+          "朝鲜"
+        ],
+        "event": [
+          "日军入侵朝鲜，明廷出兵援助朝鲜。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D) · [明代年表](https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+          "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_dynasty"
+        ],
+        "part_of": [
+          "58867d59-41e7-5a99-9fad-633640c89719"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "15715e27-9117-5b88-9748-21ace1137538",
+      "source": "明朝纪事.json",
+      "since": 199190664000000000,
+      "until": 199190664000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "海龙囤陷落"
+        ],
+        "time": [
+          "1600年"
+        ],
+        "people": [
+          "李化龙",
+          "杨应龙"
+        ],
+        "location": [
+          "海龙囤"
+        ],
+        "event": [
+          "李化龙统筹的明军攻克海龙囤，杨应龙败亡。\n\n资料来源　[播州之役](https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9"
+        ],
+        "part_of": [
+          "58867d59-41e7-5a99-9fad-633640c89719"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "d9325426-f9e6-53a4-8450-808d72851631",
+      "source": "明朝纪事.json",
+      "since": 199695585600000000,
+      "until": 199695585600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "后金建立"
+        ],
+        "time": [
+          "1616年"
+        ],
+        "people": [
+          "努尔哈赤"
+        ],
+        "location": [
+          "赫图阿拉"
+        ],
+        "event": [
+          "努尔哈赤称汗，国号金，史称后金。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "c49465ef-1d59-590a-8a53-3aa911674632",
+      "source": "明朝纪事.json",
+      "since": 199790280000000000,
+      "until": 199790280000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "萨尔浒之战"
+        ],
+        "time": [
+          "1619年"
+        ],
+        "people": [
+          "努尔哈赤",
+          "杨镐"
+        ],
+        "location": [
+          "萨尔浒"
+        ],
+        "event": [
+          "明军分路进攻后金，努尔哈赤集中兵力先后击败多路明军。\n\n资料来源　[明朝](https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D"
+        ],
+        "related_events": [
+          "d9325426-f9e6-53a4-8450-808d72851631"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "27944d61-601c-5a6f-bdae-338e963c168d",
+      "source": "明朝纪事.json",
+      "since": 199821816000000000,
+      "until": 199821816000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "红丸案"
+        ],
+        "time": [
+          "1620年"
+        ],
+        "people": [
+          "朱常洛",
+          "李可灼"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "明光宗病中服用红丸后去世，用药和责任归属引发争论。\n\n资料来源　[明光宗](https://zh.wikipedia.org/wiki/%E6%98%8E%E5%85%89%E5%AE%97)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%85%89%E5%AE%97"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "6e8bfefd-734b-5fcc-bac4-7d1d4f331c48",
+      "source": "明朝纪事.json",
+      "since": 200042740800000000,
+      "until": 200042740800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "朱由检即位"
+        ],
+        "time": [
+          "1627年"
+        ],
+        "people": [
+          "朱由检"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "明熹宗去世，其弟信王朱由检即位，次年改元崇祯。\n\n资料来源　[崇祯帝](https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    },
+    {
+      "uuid": "b04c29af-c148-5a25-92d2-32c59054a969",
+      "source": "明朝纪事.json",
+      "since": 200579198400000000,
+      "until": 200579198400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "北京失守"
+        ],
+        "time": [
+          "1644年"
+        ],
+        "people": [
+          "李自成",
+          "朱由检"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "李自成军进入北京，崇祯帝在万岁山自缢。明宗室随后在南方继续建立政权。\n\n资料来源　[崇祯帝](https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D) · [南明](https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8E)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D",
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8E"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "event"
+        ]
+      }
+    }
+  ]
+}

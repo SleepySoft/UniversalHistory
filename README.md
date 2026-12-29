@@ -2,6 +2,8 @@
 
 A web timeline for comparing historical events across multiple threads. The Python 3.10+ service exposes REST and WebSocket endpoints and serves the Canvas workspace. See the [Chinese guide](README.zh_CN.md) for interactions and [archived desktop guide](recycled/README.md) for migration context.
 
+Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).
+
 ## Run locally
 
 From this directory in a virtual environment, replace the sample data path with your own if needed.

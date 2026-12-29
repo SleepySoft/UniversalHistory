@@ -1,0 +1,318 @@
+{
+  "format": "universal-history/v1",
+  "source": "明代人物.json",
+  "events": [
+    {
+      "uuid": "da7c6a02-b576-5cc8-814c-a9801eb95001",
+      "source": "明代人物.json",
+      "since": 190607169600000000,
+      "until": 192816244800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "朱元璋"
+        ],
+        "time": [
+          "1328年—1398年"
+        ],
+        "people": [
+          "朱元璋"
+        ],
+        "event": [
+          "明朝开国皇帝，庙号太祖。\n\n资料来源　[明太祖](https://zh.wikipedia.org/wiki/%E6%98%8E%E5%A4%AA%E7%A5%96)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%A4%AA%E7%A5%96"
+        ],
+        "related_events": [
+          "59f8db9d-265c-58dc-86ba-9149ea84a41d"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "0eaccf82-8347-5ed6-a80d-58ad8124f7ba",
+      "source": "明代人物.json",
+      "since": 192816244800000000,
+      "until": 194678078400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "于谦"
+        ],
+        "time": [
+          "1398年—1457年"
+        ],
+        "people": [
+          "于谦"
+        ],
+        "location": [
+          "钱塘"
+        ],
+        "event": [
+          "钱塘人，土木之变后主持京师防务，英宗复位后被杀。\n\n资料来源　[于謙](https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99"
+        ],
+        "related_events": [
+          "46225ee5-b80b-537f-bc1e-a0573f7c55b0",
+          "9912803f-9fdf-5551-ac38-156883c3491c"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "cb038089-ceca-5a71-8786-0f4f889f4fa8",
+      "source": "明代人物.json",
+      "since": 195403838400000000,
+      "until": 198149284800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "严嵩"
+        ],
+        "time": [
+          "1480年—1567年"
+        ],
+        "people": [
+          "严嵩"
+        ],
+        "location": [
+          "分宜"
+        ],
+        "event": [
+          "分宜人，嘉靖年间长期执掌内阁。\n\n资料来源　[严嵩](https://zh.wikipedia.org/wiki/%E4%B8%A5%E5%B5%A9)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E4%B8%A5%E5%B5%A9"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "2cc671d2-3942-5e49-b267-479411fbba1e",
+      "source": "明代人物.json",
+      "since": 196445217600000000,
+      "until": 198496440000000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "高拱"
+        ],
+        "time": [
+          "1513年—1578年"
+        ],
+        "people": [
+          "高拱"
+        ],
+        "location": [
+          "新郑"
+        ],
+        "event": [
+          "新郑人，隆庆年间入阁，万历初离职。\n\n资料来源　[高拱](https://zh.wikipedia.org/wiki/%E9%AB%98%E6%8B%B1)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%8B%B1"
+        ],
+        "related_events": [
+          "3aeeb04a-7f06-59c5-be0a-b3b06e9088cd"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "2f7d9446-b142-5c97-b2cb-ee2a4f00a5aa",
+      "source": "明代人物.json",
+      "since": 196476753600000000,
+      "until": 198780436800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "海瑞"
+        ],
+        "time": [
+          "1514年—1587年"
+        ],
+        "people": [
+          "海瑞"
+        ],
+        "location": [
+          "琼山"
+        ],
+        "event": [
+          "琼山人，任地方官时关注土地和赋役问题。\n\n资料来源　[海瑞](https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%91%9E)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%91%9E"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "123b8c69-0514-5197-a2f3-69bdfa92d7a1",
+      "source": "明代人物.json",
+      "since": 196823908800000000,
+      "until": 198622670400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "张居正"
+        ],
+        "time": [
+          "1525年—1582年"
+        ],
+        "people": [
+          "张居正"
+        ],
+        "location": [
+          "江陵"
+        ],
+        "event": [
+          "江陵人，万历初主持考核、清丈和赋役改革。\n\n资料来源　[張居正](https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B1%85%E6%AD%A3)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B1%85%E6%AD%A3"
+        ],
+        "related_events": [
+          "52103d07-48a1-54f4-ab0d-62a8081046d4"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "ba8b5f1b-d46f-5b3a-862f-2124ef89ce3c",
+      "source": "明代人物.json",
+      "since": 196918516800000000,
+      "until": 198811972800000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "戚继光"
+        ],
+        "time": [
+          "1528年—1588年"
+        ],
+        "people": [
+          "戚继光"
+        ],
+        "location": [
+          "蓟镇"
+        ],
+        "event": [
+          "参与东南沿海抗倭，后在蓟镇练兵守边。\n\n资料来源　[戚继光](https://zh.wikipedia.org/wiki/%E6%88%9A%E7%BB%A7%E5%85%89) · [倭寇](https://zh.wikipedia.org/wiki/%E5%80%AD%E5%AF%87)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%88%9A%E7%BB%A7%E5%85%89",
+          "https://zh.wikipedia.org/wiki/%E5%80%AD%E5%AF%87"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "81c8a331-3dd7-504e-a05d-795160dafe60",
+      "source": "明代人物.json",
+      "since": 197991518400000000,
+      "until": 200232129600000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "徐光启"
+        ],
+        "time": [
+          "1562年—1633年"
+        ],
+        "people": [
+          "徐光启"
+        ],
+        "location": [
+          "上海"
+        ],
+        "event": [
+          "上海人，研究农学、数学和历法，参与翻译西方数学著作。\n\n资料来源　[徐光啟](https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%89%E5%95%9F)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%89%E5%95%9F"
+        ],
+        "related_events": [
+          "9db203e7-6f45-5460-addc-aca7deb9bddd"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    },
+    {
+      "uuid": "2e62a033-a4a8-5764-ba92-3db0c04952f4",
+      "source": "明代人物.json",
+      "since": 199537819200000000,
+      "until": 200579198400000000,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "朱由检"
+        ],
+        "time": [
+          "1611年—1644年"
+        ],
+        "people": [
+          "朱由检"
+        ],
+        "event": [
+          "明思宗，年号崇祯。\n\n资料来源　[崇祯帝](https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D"
+        ],
+        "related_events": [
+          "6e8bfefd-734b-5fcc-bac4-7d1d4f331c48",
+          "b04c29af-c148-5a25-92d2-32c59054a969"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "person"
+        ]
+      }
+    }
+  ]
+}

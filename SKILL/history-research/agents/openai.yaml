@@ -1,0 +1,4 @@
+interface:
+  display_name: "历史资料递归研究"
+  short_description: "递归核查史料，区分人物、地点和事件，构建可追溯且去重的时间轴资料库"
+  default_prompt: "使用 $history-research 研究一个历史主题，生成带来源的时间轴记录。"

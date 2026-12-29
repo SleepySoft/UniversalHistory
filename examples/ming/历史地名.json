@@ -1,0 +1,131 @@
+{
+  "format": "universal-history/v1",
+  "source": "历史地名.json",
+  "events": [
+    {
+      "uuid": "79c40168-fc66-55cd-b21d-cd50eaacd981",
+      "source": "历史地名.json",
+      "since": null,
+      "until": null,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "北京"
+        ],
+        "location": [
+          "北京"
+        ],
+        "event": [
+          "明代京师。查找迁都、京师防御及明末北京失守等记录。\n\n资料来源　[北京](https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC"
+        ],
+        "related_events": [
+          "bf957160-533d-5f30-a8f9-e15ac4b0dbcb",
+          "46225ee5-b80b-537f-bc1e-a0573f7c55b0",
+          "b04c29af-c148-5a25-92d2-32c59054a969"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "place"
+        ]
+      }
+    },
+    {
+      "uuid": "22409185-c54b-557a-b7a3-8e0095d9ab52",
+      "source": "历史地名.json",
+      "since": null,
+      "until": null,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "南京"
+        ],
+        "location": [
+          "南京"
+        ],
+        "event": [
+          "明初京城，迁都后为留都。应天府与南京城的空间范围有别。\n\n资料来源　[南京](https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC) · [南京故宫](https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E6%95%85%E5%AE%AB)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC",
+          "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E6%95%85%E5%AE%AB"
+        ],
+        "related_events": [
+          "59f8db9d-265c-58dc-86ba-9149ea84a41d",
+          "8d5b32a5-794c-57ec-80e5-60402d4e4402",
+          "bf957160-533d-5f30-a8f9-e15ac4b0dbcb"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "place"
+        ]
+      }
+    },
+    {
+      "uuid": "9c5edf61-8e5f-55c1-bcd4-d49ba3899ec7",
+      "source": "历史地名.json",
+      "since": null,
+      "until": null,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "土木堡"
+        ],
+        "location": [
+          "土木堡"
+        ],
+        "event": [
+          "明军撤回京师途中的驻扎地，位于今河北怀来一带。\n\n资料来源　[土木堡之變](https://zh.wikipedia.org/wiki/%E5%9C%9F%E6%9C%A8%E5%A0%A1%E4%B9%8B%E8%AE%8A)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E5%9C%9F%E6%9C%A8%E5%A0%A1%E4%B9%8B%E8%AE%8A"
+        ],
+        "related_events": [
+          "bc29af73-187c-594d-b45b-9e64eb6191b2"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "place"
+        ]
+      }
+    },
+    {
+      "uuid": "e52e5b20-8475-579c-830d-5bf210548fb5",
+      "source": "历史地名.json",
+      "since": null,
+      "until": null,
+      "focus_label": "event",
+      "labels": {
+        "title": [
+          "海龙囤"
+        ],
+        "location": [
+          "海龙囤"
+        ],
+        "event": [
+          "播州杨氏据守的山城，万历年间播州战事的关键地点。\n\n资料来源　[播州之役](https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9)"
+        ],
+        "references": [
+          "https://zh.wikipedia.org/wiki/%E6%92%AD%E5%B7%9E%E4%B9%8B%E5%BD%B9"
+        ],
+        "related_events": [
+          "15715e27-9117-5b88-9748-21ace1137538"
+        ],
+        "review": [
+          "待复核"
+        ],
+        "kind": [
+          "place"
+        ]
+      }
+    }
+  ]
+}

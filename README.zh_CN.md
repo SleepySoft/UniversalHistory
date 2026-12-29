@@ -2,6 +2,8 @@
 
 Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使用 Canvas 绘制。桌面代码与原说明见 [recycled](recycled/README.zh_CN.md)。
 
+[明朝史试编](examples/ming/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)说明如何沿链接补查与去重。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
+
 ## 安装与运行
 
 在本目录激活虚拟环境后运行。独立使用时请将示例路径替换为自己的数据目录。
