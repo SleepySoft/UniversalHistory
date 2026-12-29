@@ -11,12 +11,17 @@ Run: ``python -m universal_history.service [file.his|file.uh.json ...]``
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
+from functools import wraps
+from pathlib import Path, PureWindowsPath
+from threading import RLock
 import uuid as uuid_module
 from typing import List, Optional
 
-from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, HTTPException, Query, Request, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import PlainTextResponse
 from pydantic import BaseModel
 
 from universal_history.adapters import (
@@ -30,7 +35,8 @@ from universal_history.adapters import (
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
 from universal_history.chrono.time_utils import parse_time_text
 from universal_history.models import Event, Workspace
-from universal_history.service.file_library import AllowedFileLibrary
+from universal_history.service.agent_entry import EntryBatch, ingest
+from universal_history.service.file_library import AllowedFileLibrary, bind_file, read_events
 
 
 # ----------------------------------------------------------------------
@@ -39,15 +45,18 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 class EventIn(BaseModel):
     """Create/update payload. uuid optional on create (server assigns)."""
+    revision: Optional[str] = None
     uuid: Optional[str] = None
     source: str
     since: Optional[int] = None  # JDN microseconds
     until: Optional[int] = None
     focus_label: str = "event"
-    labels: dict = {}
+    labels: dict[str, list[str]] = {}
 
 
 class EventOut(BaseModel):
+    abstract: str
+    revision: str
     uuid: str
     source: str
     since: Optional[int]
@@ -66,6 +75,7 @@ class IndexOut(BaseModel):
 
 
 class SourceOut(BaseModel):
+    path: Optional[str] = None
     source: str
     event_count: int
 
@@ -92,23 +102,38 @@ class BroadcastHub:
     """Fan-out of Workspace change notifications to WebSocket clients."""
 
     def __init__(self):
-        self._queues: List[asyncio.Queue] = []
+        self._queues: dict[asyncio.Queue, asyncio.AbstractEventLoop] = {}
 
     def connect(self) -> asyncio.Queue:
         q: asyncio.Queue = asyncio.Queue(maxsize=1000)
-        self._queues.append(q)
+        self._queues[q] = asyncio.get_running_loop()
         return q
 
     def disconnect(self, q: asyncio.Queue) -> None:
-        if q in self._queues:
-            self._queues.remove(q)
+        self._queues.pop(q, None)
 
     def notify(self, payload: dict) -> None:
-        for q in list(self._queues):
+        def enqueue(q: asyncio.Queue) -> None:
             try:
                 q.put_nowait(payload)
             except asyncio.QueueFull:
-                pass  # slow consumer drops rather than blocking the model
+                # A slow client must recover a snapshot instead of missing changes.
+                while not q.empty():
+                    q.get_nowait()
+                q.put_nowait({"type": "resync"})
+
+        # FastAPI runs synchronous mutations on worker threads.
+        for queue, loop in self._queues.copy().items():
+            if not loop.is_closed():
+                loop.call_soon_threadsafe(enqueue, queue)
+
+
+def _versioned(event: Event) -> dict:
+    data = event_to_dict(event)
+    raw = json.dumps(data, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    data["abstract"] = event.abstract()
+    data["revision"] = hashlib.sha256(raw).hexdigest()
+    return data
 
 
 def _index_to_dict(index) -> dict:
@@ -144,11 +169,25 @@ def _parse_label_query(text: Optional[str]) -> dict:
 def create_app(
     workspace: Optional[Workspace] = None,
     file_library: Optional[AllowedFileLibrary] = None,
+    library_dir: Optional[Path] = None,
 ) -> FastAPI:
     workspace = workspace or Workspace()
-    file_library = file_library or AllowedFileLibrary()
+    if library_dir is not None:
+        library_dir = library_dir.expanduser().resolve(strict=True)
+        if not library_dir.is_dir():
+            raise ValueError("Import destination must be a directory")
+    file_library = file_library or AllowedFileLibrary([library_dir] if library_dir else [])
     hub = BroadcastHub()
-    source_paths = {}
+    source_paths: dict[str, Path] = {}
+    lock = RLock()
+
+    def serialized(handler):
+        @wraps(handler)
+        def wrapped(*args, **kwargs):
+            with lock:
+                return handler(*args, **kwargs)
+        return wrapped
+
     fingerprints = FileFingerprints()
 
     app = FastAPI(title="UniversalHistory Agent API", version="1.0")
@@ -189,31 +228,39 @@ def create_app(
             "endpoints": [
                 "GET /api/sources",
                 "GET /api/events?source=&focus_label=&include_labels=&exclude_labels=&time_from=&time_to=",
+                "GET /api/events/{uuid}?summary=true",
                 "GET /api/events/{uuid}",
                 "GET /api/parse_time?text=",
                 "GET /api/files",
                 "POST /api/files/load",
-                "POST /api/events",
-                "DELETE /api/events/{uuid}",
+                "POST /api/files/import?name=",
+                "GET /api/agent/skill",
+                "POST /api/agent/events (append only, dry_run defaults to true)",
+                "POST /api/events?persist=true",
+                "DELETE /api/events/{uuid}?persist=true",
                 "POST /api/sources/{source}/save",
                 "WS /ws (change notifications)",
             ],
         }
 
     @app.get("/api/sources", response_model=List[SourceOut])
+    @serialized
     def list_sources():
         return [
-            {"source": s, "event_count": len(workspace.events(s))}
-            for s in workspace.sources()
+            {"source": s, "event_count": len(workspace.events(s)),
+             "path": str(source_paths[s]) if s in source_paths else None}
+            for s in dict.fromkeys([*source_paths, *workspace.sources()])
         ]
 
     @app.get("/api/events", response_model=List[IndexOut])
+    @serialized
     def list_events(source: Optional[str] = None,
                     focus_label: Optional[str] = None,
                     time_from: Optional[int] = None,
                     time_to: Optional[int] = None,
                     include_labels: Optional[str] = None,
-                    exclude_labels: Optional[str] = None):
+                    exclude_labels: Optional[str] = None,
+                    uuid: Optional[List[str]] = Query(default=None)):
         time_range = None
         if time_from is not None or time_to is not None:
             time_range = (
@@ -222,6 +269,7 @@ def create_app(
             )
         events = workspace.select(
             sources=[source] if source else None,
+            event_ids=set(uuid) if uuid is not None else None,
             focus_label=focus_label,
             include_labels=_parse_label_query(include_labels),
             include_all=True,
@@ -232,11 +280,16 @@ def create_app(
         return [_index_to_dict(e.to_index()) for e in events]
 
     @app.get("/api/events/{event_uuid}", response_model=EventOut)
-    def get_event(event_uuid: str):
+    @serialized
+    def get_event(event_uuid: str, summary: bool = False):
         event = workspace.get_by_uuid(event_uuid)
         if event is None:
             raise HTTPException(status_code=404, detail="event not found")
-        return event_to_dict(event)
+        data = _versioned(event)
+        if summary:
+            data["labels"] = {k: v for k, v in data["labels"].items()
+                              if k in {"title", "time", "people", "location", "organization", "tags"}}
+        return data
 
     @app.get("/api/parse_time")
     def parse_time(text: str):
@@ -248,8 +301,21 @@ def create_app(
             "until": until.value if until is not None else None,
         }
 
+    @app.get("/api/agent/skill", response_class=PlainTextResponse)
+    def entry_skill():
+        skill = Path(__file__).parent / "skills" / "universal-history-entry" / "SKILL.md"
+        return skill.read_text(encoding="utf-8")
+
+    @app.post("/api/agent/events")
+    @serialized
+    def append_agent_events(batch: EntryBatch, request: Request):
+        if request.headers.get("sec-fetch-site") == "cross-site":
+            raise HTTPException(403, "Use a trusted agent client")
+        return ingest(batch, workspace, source_paths, fingerprints)
+
     @app.post("/api/events", response_model=EventOut, status_code=201)
-    def upsert_event(payload: EventIn):
+    @serialized
+    def upsert_event(payload: EventIn, persist: bool = False, force: bool = False):
         if not payload.source:
             raise HTTPException(status_code=400, detail="source is required")
         event = Event(
@@ -260,23 +326,33 @@ def create_app(
             focus_label=payload.focus_label or "event",
             labels={k: list(v) for k, v in payload.labels.items()},
         )
+        existing = workspace.get_by_uuid(event.uuid)
+        if payload.revision and (not existing or _versioned(existing)["revision"] != payload.revision):
+            raise HTTPException(409, "Event changed or was removed. Your draft is preserved. Review before editing again.")
+        if existing and existing.source != event.source:
+            raise HTTPException(409, "An event cannot change its owning file")
+        if persist:
+            write_source(event.source, force, event.uuid, event)
         try:
             workspace.upsert(event)
         except ValueError as e:
             raise HTTPException(status_code=400, detail=str(e))
-        return event_to_dict(event)
+        return _versioned(event)
 
     @app.get("/api/files")
+    @serialized
     def list_files():
         files = file_library.list_files()
         loaded_ids = file_library.loaded_ids()
         return {
+            "library_dir": str(library_dir) if library_dir else None,
             "roots": [str(root) for root in file_library.roots],
             "files": [
                 {
                     "id": item.id,
                     "name": item.name,
                     "path": item.relative_path,
+                    "location": str(file_library.resolve(item.id)),
                     "format": item.file_format,
                     "size_bytes": item.size_bytes,
                     "loaded": item.id in loaded_ids,
@@ -286,6 +362,7 @@ def create_app(
         }
 
     @app.post("/api/files/load", response_model=FileLoadOut)
+    @serialized
     def load_file(payload: FileLoadIn):
         try:
             path = file_library.resolve(payload.file_id)
@@ -294,36 +371,74 @@ def create_app(
         except (OSError, ValueError) as e:
             raise HTTPException(status_code=400, detail=str(e))
 
-        try:
-            if path.suffix.lower() == ".json":
-                events = JsonFileAdapter().load_file(str(path))
-            else:
-                events = HisFileAdapter().load_file(str(path))
-        except (OSError, ValueError) as e:
-            raise HTTPException(status_code=400, detail=str(e))
+        return load_path(path, payload.file_id)
 
+    def load_path(path: Path, file_id: str):
         try:
-            workspace.load_events(events)
-        except ValueError as e:
-            raise HTTPException(status_code=400, detail=str(e))
-        file_library.mark_loaded(payload.file_id)
-        path = path.resolve()
+            events = read_events(path)
+            sources = bind_file(workspace, source_paths, path, events)
+        except FileExistsError as exc:
+            raise HTTPException(409, str(exc)) from exc
+        except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+            raise HTTPException(400, f"Invalid file: {exc}") from exc
+        file_library.mark_loaded(file_id)
         fingerprints.remember(str(path))
-        for source in {event.source for event in events}:
-            source_paths[source] = path
-        return {
-            "file_id": payload.file_id,
-            "sources": sorted({event.source for event in events}),
-            "event_count": len(events),
-        }
+        return {"file_id": file_id, "sources": sources, "event_count": len(events)}
+
+    @app.post("/api/files/import", response_model=FileLoadOut)
+    async def import_file(name: str, request: Request):
+        if request.headers.get("sec-fetch-site") == "cross-site":
+            raise HTTPException(403, "Open the workspace to import files")
+        if library_dir is None:
+            raise HTTPException(403, "No import directory configured")
+        if (not name.strip() or name != name.strip() or PureWindowsPath(name).name != name
+                or ":" in name or chr(0) in name or PureWindowsPath(name).is_reserved()
+                or Path(name).suffix.lower() not in {".json", ".his"}):
+            raise HTTPException(400, "Choose a plain .his or .json filename")
+        data = bytearray()
+        async for chunk in request.stream():
+            if len(data) + len(chunk) > 16 * 1024 * 1024:
+                raise HTTPException(413, "File exceeds 16 MiB")
+            data.extend(chunk)
+        return await asyncio.to_thread(create_copy, library_dir / name, data)
+
+    @serialized
+    def create_copy(path: Path, data: bytearray):
+        if path in source_paths.values():
+            raise HTTPException(409, "File is already open in the workspace")
+        try:
+            stream = path.open("xb")
+        except FileExistsError as exc:
+            raise HTTPException(409, "File already exists. Open it or choose another name.") from exc
+        except OSError as exc:
+            raise HTTPException(400, str(exc)) from exc
+        try:
+            with stream:
+                if not data and path.suffix.lower() == ".json":
+                    data = b'{"format":"universal-history/v1","events":[]}\n'
+                stream.write(data)
+            file_id = file_library.path_id(path)
+            return load_path(path, file_id)
+        except Exception:
+            path.unlink(missing_ok=True)
+            raise
 
     @app.delete("/api/events/{event_uuid}", status_code=204)
-    def delete_event(event_uuid: str):
+    @serialized
+    def delete_event(event_uuid: str, persist: bool = False, force: bool = False):
+        event = workspace.get_by_uuid(event_uuid)
+        if event and persist:
+            write_source(event.source, force, event_uuid)
         if workspace.remove(event_uuid) is None:
             raise HTTPException(status_code=404, detail="event not found")
 
     @app.post("/api/sources/{source:path}/save")
+    @serialized
     def save_source(source: str, payload: SourceSaveIn):
+        return write_source(source, payload.force)
+
+    def write_source(source: str, force: bool, changed: Optional[str] = None,
+                     replacement: Optional[Event] = None):
         path = source_paths.get(source)
         if path is None:
             raise HTTPException(
@@ -333,17 +448,21 @@ def create_app(
         try:
             sources = [s for s, mapped_path in source_paths.items() if mapped_path == path]
             events = [event for mapped_source in sources for event in workspace.events(mapped_source)]
-            if not payload.force and fingerprints.has_conflict(str(path)):
+            if changed is not None:
+                events = [e for e in events if e.uuid != changed]
+                if replacement:
+                    events.append(replacement)
+            if not force and fingerprints.has_conflict(str(path)):
                 raise SaveConflictError(
                     f"File changed on disk since it was loaded: {path}"
                 )
             if path.suffix.lower() == ".json":
                 JsonFileAdapter().save_file(
-                    str(path), events, force=payload.force
+                    str(path), events, force=force
                 )
             else:
                 HisFileAdapter().save_file(
-                    str(path), events, force=payload.force
+                    str(path), events, force=force
                 )
         except SaveConflictError as e:
             raise HTTPException(status_code=409, detail=str(e))
@@ -357,21 +476,40 @@ def create_app(
     # ------------------------------------------------------------------
 
     @app.websocket("/ws")
-    async def ws(ws: WebSocket):
+    async def ws(ws: WebSocket, index: bool = False):
         await ws.accept()
         queue = hub.connect()
+
+        async def send_updates():
+            while True:
+                payload = await queue.get()
+                if index and "event" in payload:
+                    event = event_from_dict(payload["event"])
+                    payload = {**payload, "event": _index_to_dict(event.to_index())}
+                await ws.send_text(json.dumps(payload, ensure_ascii=False))
+
+        async def watch_disconnect():
+            while (await ws.receive())["type"] != "websocket.disconnect":
+                pass
+
+        tasks = []
         try:
             await ws.send_text(json.dumps({
                 "type": "hello",
                 "sources": [s for s in workspace.sources()],
             }))
-            while True:
-                payload = await queue.get()
-                await ws.send_text(json.dumps(payload, ensure_ascii=False))
+            # A quiet workspace may never enqueue another update after a tab closes.
+            tasks = [asyncio.create_task(send_updates()), asyncio.create_task(watch_disconnect())]
+            done, _ = await asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)
+            for task in done:
+                task.result()
         except (WebSocketDisconnect, RuntimeError):
             pass
         finally:
             hub.disconnect(queue)
+            for task in tasks:
+                task.cancel()
+            await asyncio.gather(*tasks, return_exceptions=True)
 
     app.state.workspace = workspace
     app.state.hub = hub

@@ -6,6 +6,16 @@ from universal_history.models import Event, Workspace
 
 class TestWorkspaceSignals(unittest.TestCase):
 
+    def test_listeners_are_local_and_can_disconnect(self):
+        first, other = Workspace(), Workspace()
+        received = []
+        first.event_removed.connect(received.append)
+        other.event_removed.emit("other")
+        first.event_removed.emit("first")
+        first.event_removed.disconnect(received.append)
+        first.event_removed.emit("after")
+        self.assertEqual(received, ["first"])
+
     def test_upsert_emits_updated_for_existing(self):
         ws = Workspace()
         captured = []

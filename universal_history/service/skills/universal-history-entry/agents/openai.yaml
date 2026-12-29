@@ -1,0 +1,4 @@
+interface:
+  display_name: "UniversalHistory 历史事件录入"
+  short_description: "核对时间与文件归属，通过工作台接口批量追加历史事件并通知网页"
+  default_prompt: "使用 $universal-history-entry 将我提供的史料按时间整理，核对目标文件后录入 UniversalHistory。"

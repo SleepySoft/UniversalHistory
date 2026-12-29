@@ -18,10 +18,9 @@ from pathlib import Path
 
 from fastapi.staticfiles import StaticFiles
 
-from universal_history.adapters import HisFileAdapter, JsonFileAdapter
 from universal_history.models import Workspace
 from universal_history.service.agent_api import create_app
-from universal_history.service.file_library import AllowedFileLibrary
+from universal_history.service.file_library import AllowedFileLibrary, bind_file, read_events
 
 if getattr(sys, "frozen", False):
     # PyInstaller bundle: data files live under sys._MEIPASS (the _internal dir).
@@ -32,18 +31,10 @@ else:
 
 def build_workspace(paths: list[str]) -> tuple[Workspace, dict[str, Path]]:
     workspace = Workspace()
-    his = HisFileAdapter()
-    js = JsonFileAdapter()
     source_paths = {}
-    for p in paths:
-        if p.endswith(".json"):
-            events = js.load_file(p)
-        else:
-            events = his.load_file(p)
-        workspace.load_events(events)
-        resolved = Path(p).resolve()
-        for source in {event.source for event in events}:
-            source_paths[source] = resolved
+    for filename in paths:
+        path = Path(filename).resolve(strict=True)
+        bind_file(workspace, source_paths, path, read_events(path))
     return workspace, source_paths
 
 
@@ -59,15 +50,20 @@ def main(argv: list[str] | None = None) -> int:
         metavar="PATH",
         help="Server file or directory exposed to the web file panel",
     )
+    parser.add_argument("--library-dir", type=Path,
+                        default=Path.home() / ".universal-history" / "files",
+                        help="Directory for new files and editable imports")
     args = parser.parse_args(argv)
+    library_dir = args.library_dir.expanduser().resolve()
+    library_dir.mkdir(parents=True, exist_ok=True)
 
     workspace, source_paths = build_workspace(list(args.files))
     allowed_roots = [Path(path) for path in args.allow_root]
     allowed_roots.extend(Path(path) for path in args.files)
-    file_library = AllowedFileLibrary(allowed_roots)
+    file_library = AllowedFileLibrary([*allowed_roots, library_dir])
     for path in args.files:
         file_library.mark_loaded_path(path)
-    app = create_app(workspace, file_library=file_library)
+    app = create_app(workspace, file_library=file_library, library_dir=library_dir)
     app.state.source_paths.update(source_paths)
     for path in source_paths.values():
         app.state.file_fingerprints.remember(str(path))

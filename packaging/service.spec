@@ -5,7 +5,7 @@ Build from the UniversalHistory/ directory:
 
     pyinstaller packaging/service.spec --distpath dist --workpath build -y
 
-The bundle must ship both the translation catalogues and the static web
+The bundle must ship the static web
 frontend (service/web/), which __main__ mounts at "/".
 """
 
@@ -15,7 +15,7 @@ ROOT = Path.cwd()
 PKG = ROOT / "universal_history"
 
 datas = [
-    (str(PKG / "translations"), "universal_history/translations"),
+    (str(PKG / "service" / "skills"), "universal_history/service/skills"),
     (str(PKG / "service" / "web"), "universal_history/service/web"),
 ]
 

@@ -7,10 +7,7 @@ from __future__ import annotations
 import re
 from typing import List, Optional, Tuple
 
-from PyQt6.QtCore import QDateTime
-
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
-from universal_history.chrono.python_time_bridge import PythonTimeBridge
 from universal_history.chrono.history_time_adapter import history_record_time_text_to_jdn_list
 
 
@@ -26,7 +23,7 @@ _ISO_RE = re.compile(
 )
 
 
-def _parse_iso(text: str) -> Optional[JDNTimestamp]:
+def parse_iso(text: str) -> Optional[JDNTimestamp]:
     """Parse the standard `YYYY-MM-DD[ HH:MM[:SS]][ AD|BC]` format.
 
     Returns None when the text is not in this format (caller then falls back
@@ -64,7 +61,7 @@ def parse_time_text(text: str) -> Tuple[Optional[JDNTimestamp], Optional[JDNTime
     if not text:
         return None, None, []
 
-    iso = _parse_iso(text)
+    iso = parse_iso(text)
     if iso is not None:
         return iso, iso, [format_jdn(iso)]
 
@@ -102,21 +99,3 @@ def format_jdn(ts: Optional[JDNTimestamp]) -> str:
     if h == 0 and mn == 0 and s == 0:
         return f"{date_part} {era}"
     return f"{date_part} {h:02d}:{mn:02d}:{s:02d} {era}"
-
-
-def jdn_to_qdatetime(ts: JDNTimestamp) -> Optional[QDateTime]:
-    """Convert a JDNTimestamp to QDateTime if it falls in Python datetime range."""
-    try:
-        dt = PythonTimeBridge.to_datetime(ts)
-    except (OverflowError, ValueError):
-        return None
-    return QDateTime(dt.year, dt.month, dt.day, dt.hour, dt.minute, dt.second)
-
-
-def qdatetime_to_jdn(qdt: QDateTime) -> JDNTimestamp:
-    """Convert a QDateTime to JDNTimestamp."""
-    from datetime import timezone
-    dt = qdt.toPyDateTime()
-    if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
-    return PythonTimeBridge.from_datetime(dt)

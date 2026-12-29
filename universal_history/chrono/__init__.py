@@ -18,8 +18,6 @@ from universal_history.chrono.history_time_adapter import (
 from universal_history.chrono.time_utils import (
     parse_time_text,
     format_jdn,
-    jdn_to_qdatetime,
-    qdatetime_to_jdn,
 )
 
 __all__ = [
@@ -34,6 +32,4 @@ __all__ = [
     "history_record_time_text_to_jdn_list",
     "parse_time_text",
     "format_jdn",
-    "jdn_to_qdatetime",
-    "qdatetime_to_jdn",
 ]

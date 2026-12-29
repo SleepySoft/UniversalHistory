@@ -143,6 +143,23 @@ class TestWheelPanAndZoom(Base):
                                delta=abs(time_before) * 1e-6 + 5000)
         view.deleteLater()
 
+    def test_ctrl_wheel_stays_anchored_after_pan(self):
+        """Zoom anchoring must not use the stale layout anchor after panning."""
+        view = self._view()
+        # _set_center_time deliberately avoids re-layout for ordinary pans,
+        # which leaves anchor_time at 2000 while the view is centred later.
+        view._set_center_time(JDNTimestamp.from_year(2010))
+        pos = QPointF(400, 300)  # Current viewport centre.
+        time_before = view.time_at_screen(pos).value
+
+        with patch.object(QApplication, "keyboardModifiers",
+                          return_value=Qt.KeyboardModifier.ControlModifier):
+            QApplication.sendEvent(view, _wheel(view, pos, 120))
+
+        self.assertAlmostEqual(view.time_at_screen(pos).value, time_before,
+                               delta=5000)
+        view.deleteLater()
+
 
 class TestArrowKeyScroll(Base):
 

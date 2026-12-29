@@ -1,6 +1,6 @@
 """Allow-listed server files for the web frontend.
 
-The HTTP API never accepts a client-provided path. It only accepts an opaque
+The HTTP API accepts a plain filename for new copies, never a client path. It only accepts an opaque
 ID generated from a file that was discovered under one of the server-configured
 allow-list roots.
 """
@@ -11,6 +11,9 @@ import hashlib
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Sequence
+
+from universal_history.adapters import HisFileAdapter, JsonFileAdapter
+from universal_history.models import Event, Workspace
 
 
 SUPPORTED_SUFFIXES = {".his", ".json"}
@@ -56,7 +59,7 @@ class AllowedFileLibrary:
                     relative = resolved.relative_to(root)
                 except ValueError:
                     continue
-                file_id = hashlib.sha256(str(resolved).encode("utf-8")).hexdigest()
+                file_id = self.path_id(resolved)
                 if file_id in files:
                     continue
                 relative_path = (
@@ -82,10 +85,13 @@ class AllowedFileLibrary:
     def mark_loaded(self, file_id: str) -> None:
         self._loaded_ids.add(file_id)
 
-    def mark_loaded_path(self, path: Path | str) -> None:
+    @staticmethod
+    def path_id(path: Path | str) -> str:
         resolved = Path(path).expanduser().resolve(strict=True)
-        file_id = hashlib.sha256(str(resolved).encode("utf-8")).hexdigest()
-        self._loaded_ids.add(file_id)
+        return hashlib.sha256(str(resolved).encode("utf-8")).hexdigest()
+
+    def mark_loaded_path(self, path: Path | str) -> None:
+        self.mark_loaded(self.path_id(path))
 
     def loaded_ids(self) -> set[str]:
         return set(self._loaded_ids)
@@ -105,3 +111,44 @@ class AllowedFileLibrary:
                 continue
             candidates.append(resolved)
         return candidates
+
+
+def read_events(path: Path) -> list[Event]:
+    adapter = JsonFileAdapter() if path.suffix.lower() == ".json" else HisFileAdapter()
+    events = adapter.load_file(str(path))
+    if path.suffix.lower() == ".his" and not events and path.read_bytes().strip():
+        raise ValueError("No history records found")
+    for event in events:
+        if not event.source:
+            event.source = str(path)
+        if (not isinstance(event.source, str) or event.source in {"__filter__", "__proto__"}
+                or not isinstance(event.uuid, str) or not event.uuid
+                or any(not isinstance(tag, str) for tags in event.labels.values() for tag in tags)):
+            raise ValueError("Invalid event source, UUID or labels")
+    return events
+
+
+def bind_file(workspace: Workspace, paths: dict[str, Path], path: Path,
+              events: list[Event]) -> list[str]:
+    """Validate ownership before replacing any records, including on reload."""
+    grouped: dict[str, list[Event]] = {}
+    current_owners = {e.uuid: paths.get(e.source) for e in workspace.events()}
+    seen = set()
+    for event in events:
+        if event.uuid in seen or current_owners.get(event.uuid, path) != path:
+            raise FileExistsError(f"Event already exists in the workspace: {event.uuid}")
+        seen.add(event.uuid)
+        grouped.setdefault(event.source, []).append(event)
+    if not grouped:
+        grouped[str(path)] = []
+    for source in grouped:
+        if (source in paths and paths[source] != path) or (
+                source not in paths and source in workspace.sources()):
+            raise FileExistsError(f"Source already belongs to another file: {source}")
+    previous = [s for s, owner in paths.items() if owner == path]
+    for source in previous:
+        del paths[source]
+        workspace.remove_source(source)
+    paths.update(dict.fromkeys(grouped, path))
+    workspace.load(grouped)
+    return sorted(grouped)

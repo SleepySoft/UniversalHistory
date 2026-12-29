@@ -7,9 +7,9 @@ The new data model for UniversalHistory.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Dict, List, Optional
+from typing import Callable, Dict, Generic, List, Optional, TypeVar
 
-from PyQt6.QtCore import QObject, pyqtSignal
+
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
 
 
@@ -104,7 +104,27 @@ class EventIndex:
         return self.since is not None and self.until is not None
 
 
-class Workspace(QObject):
+_T = TypeVar("_T")
+
+
+class Signal(Generic[_T]):
+    """Synchronous, per-workspace notifications for model consumers."""
+
+    def __init__(self):
+        self._listeners: List[Callable[[_T], None]] = []
+
+    def connect(self, listener: Callable[[_T], None]) -> None:
+        self._listeners.append(listener)
+
+    def disconnect(self, listener: Callable[[_T], None]) -> None:
+        self._listeners.remove(listener)
+
+    def emit(self, value: _T) -> None:
+        for listener in tuple(self._listeners):
+            listener(value)
+
+
+class Workspace:
     """
     In-memory collection of loaded Events grouped by their source.
 
@@ -113,14 +133,12 @@ class Workspace(QObject):
     can update in real time.
     """
 
-    event_added = pyqtSignal(Event)
-    event_updated = pyqtSignal(Event)
-    event_removed = pyqtSignal(str)  # uuid
-    source_loaded = pyqtSignal(str)  # source path
-    source_removed = pyqtSignal(str)  # source path
-
-    def __init__(self, parent=None):
-        super().__init__(parent)
+    def __init__(self):
+        self.event_added = Signal[Event]()
+        self.event_updated = Signal[Event]()
+        self.event_removed = Signal[str]()
+        self.source_loaded = Signal[str]()
+        self.source_removed = Signal[str]()
         self._source_events: Dict[str, List[Event]] = {}
 
     # ------------------------------------------------------------------
@@ -211,6 +229,7 @@ class Workspace(QObject):
         exclude_labels: Optional[Dict[str, List[str]]] = None,
         exclude_any: bool = True,
         time_range: Optional[tuple] = None,
+        event_ids: Optional[set[str]] = None,
     ) -> List[Event]:
         """
         Flexible filter over the workspace.
@@ -227,6 +246,8 @@ class Workspace(QObject):
             if source_set is not None and source not in source_set:
                 continue
             for event in events:
+                if event_ids is not None and event.uuid not in event_ids:
+                    continue
                 if focus_label is not None and event.focus_label != focus_label:
                     continue
                 if include_labels and not self._match_labels(

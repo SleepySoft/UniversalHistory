@@ -620,16 +620,20 @@ class TimelineView(QWidget):
         modifiers = QApplication.keyboardModifiers()
         if modifiers == Qt.KeyboardModifier.ControlModifier:
             # Zoom centered on mouse.
-            old_scale = self.coord.scale
             factor = 1.2 if angle > 0 else 1 / 1.2
             new_scale = max(1e-15, min(self.coord.scale * factor, 1e-3))
 
-            logical_mouse = self.coord.screen_to_logical(pos)
-            mouse_time = self.coord.logical_x_to_time(logical_mouse.x())
+            # Use a time from the current screen position, then preserve its
+            # *screen* offset from the current viewport centre.  A logical
+            # coordinate is relative to ``anchor_time`` and is therefore not
+            # suitable here after the user has panned without re-layout.
+            mouse_time = self.time_at_screen(pos)
+            axis_pos = pos.y() if self.coord.is_vertical else pos.x()
+            viewport_offset = axis_pos - self.coord.half_length()
 
             self.coord.scale = new_scale
-            # Preserve: logical_mouse.x = (mouse_time - new_center) * new_scale
-            new_center_value = mouse_time.value - logical_mouse.x() / new_scale
+            # Preserve: viewport_offset = (mouse_time - new_center) * scale.
+            new_center_value = mouse_time.value - viewport_offset / new_scale
             self.coord.center_time = JDNTimestamp(int(new_center_value))
             # Zoom invalidates cached pixel-based layout: full re-arrange.
             self._arrange_threads()

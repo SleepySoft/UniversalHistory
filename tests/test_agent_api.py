@@ -66,6 +66,12 @@ class TestAgentApi(unittest.TestCase):
                             params={"time_from": lo, "time_to": hi})
         self.assertEqual([i["uuid"] for i in r.json()], ["a"])
 
+    def test_match_only_changed_ids(self):
+        self.ws_model.add(_event("c", source="rome"))
+        r = self.client.get("/api/events", params={"source": "rome", "uuid": ["a", "c"]})
+        self.assertEqual([item["uuid"] for item in r.json()], ["c"])
+        self.assertEqual(self.client.get("/api/events?uuid=missing").json(), [])
+
     def test_get_event_full(self):
         r = self.client.get("/api/events/a")
         self.assertEqual(r.status_code, 200)

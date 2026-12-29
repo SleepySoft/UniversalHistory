@@ -23,6 +23,7 @@ from universal_history.parsing import (
 from universal_history.adapters.fingerprint import FileFingerprints
 from universal_history.models.event import Event
 from universal_history.chrono.history_time_adapter import history_record_time_range
+from universal_history.chrono.time_utils import parse_iso
 
 
 # Labels that are stored as dedicated Event fields rather than generic labels.
@@ -41,7 +42,11 @@ class SaveConflictError(RuntimeError):
 
 def _history_record_to_event(record: HistoryRecord) -> Event:
     """Convert a parsed HistoryRecord into an Event."""
-    since, until = history_record_time_range(record)
+    # A single ISO date must mean the same thing on reopen as in the editor.
+    # The legacy range parser otherwise treats the hyphens as separators.
+    times = record.time()
+    iso = parse_iso(times[0].strip()) if len(times) == 1 else None
+    since, until = (iso, iso) if iso is not None else history_record_time_range(record)
 
     labels: Dict[str, List[str]] = {}
     for label in record.get_labels():

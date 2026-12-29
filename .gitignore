@@ -33,6 +33,7 @@ MANIFEST
 *.spec
 # Packaging specs under packaging/ are maintained source files, keep them.
 !packaging/*.spec
+!recycled/packaging/*.spec
 
 # Installer logs
 pip-log.txt

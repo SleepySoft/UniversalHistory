@@ -1,5 +1,7 @@
 # HOW · 事件归属与文件管理（Source Ownership）
 
+> Web 版的文件绑定、导入副本及分层读取见 [文件访问协议](../../file-access.md)。下文 Qt 实现仅供历史对照。
+
 > 本篇是**新设计规范**，落实用户裁决第 3 条：「不沿用旧版缺陷——旧版对 thread 中的记录归属和文件管理很乱，通常编辑了也不知道保存到哪，这点一定要设计改进」。
 > 旧版问题清单：`history_legacy_spec/how/13-stale-ui-analysis.md`、`how/11-editor.md`、`how/12-main-window.md`。
 
