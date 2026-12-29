@@ -75,11 +75,17 @@ function patchGeometry(changes, matches) {
   for (const band of bands) {
     if (!affected.has(band.thread)) continue;
     const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [i.event.uuid, i]));
-    for (const item of layoutBand(band, true)) {
+    const hadPoints = trackPlans.get(band.thread.source)?.hasPoints;
+    const nextItems = layoutBand(band, true);
+    if (hadPoints !== trackPlans.get(band.thread.source).hasPoints) {
+      dirty.push({anchor:0, t0:0, t1:axisLength()});
+    }
+    for (const item of nextItems) {
       const prev = old.get(item.event.uuid);
       old.delete(item.event.uuid);
       if (prev && !prev.group && !item.group && prev.track === item.track &&
           prev.t0 === item.t0 && prev.t1 === item.t1 && prev.point === item.point &&
+          prev.dot === item.dot && JSON.stringify(prev.blocks) === JSON.stringify(item.blocks) &&
           prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
           prev.event.until === item.event.until) {
         prev.event = item.event;
@@ -97,11 +103,11 @@ function patchGeometry(changes, matches) {
 }
 
 function repaintChanges(items) {
-  // A point's connector can cross other threads. Clip by time, including
+  // Clip the full cross-axis extent by time, including
   // both old and new positions, so the underlying grid is restored too.
   const length = axisLength();
   const ranges = items.map(itemBounds).map(([a,b]) => [
-    Math.max(0, Math.floor(a)), Math.min(length, Math.ceil(b))
+    Math.max(0, Math.floor(a)-12), Math.min(length, Math.ceil(b)+12)
   ]).filter(([lo, hi]) => lo < hi).sort((a, b) => a[0] - b[0]);
   if (!ranges.length) return;
   const merged = [];
@@ -137,6 +143,7 @@ function reconcileSnapshot(events, matches) {
     const prior = old.get(event.uuid);
     if (!prior || prior.source !== event.source || prior.since !== event.since ||
         prior.until !== event.until || prior.abstract !== event.abstract ||
+        JSON.stringify(prior.part_of) !== JSON.stringify(event.part_of) ||
         before.has(event.uuid) !== after.has(event.uuid) || selected?.uuid === event.uuid) {
       changes.set(event.uuid, event);
     }
@@ -189,7 +196,7 @@ async function refreshSelection(next) {
 // Local writes are already committed. Reflect them even if Live is paused.
 async function applyLocalChange(id, event) {
   const index = event && {uuid:id, source:event.source, abstract:event.abstract,
-    since:event.since, until:event.until};
+    since:event.since, until:event.until, part_of:event.labels?.part_of};
   pending.delete(id);
   const changes = new Map([[id, index]]);
   const filter = activeFilter;

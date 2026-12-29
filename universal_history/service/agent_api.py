@@ -68,6 +68,7 @@ class EventOut(BaseModel):
 
 class IndexOut(BaseModel):
     """EventIndex wire form: pointer + time range + abstract."""
+    part_of: Optional[List[str]] = None
     uuid: str
     source: str
     since: Optional[int]
@@ -144,6 +145,7 @@ def _index_to_dict(index) -> dict:
         "since": index.since.value if index.since is not None else None,
         "until": index.until.value if index.until is not None else None,
         "abstract": index.abstract,
+        **({"part_of": list(index.part_of)} if index.part_of else {}),
     }
 
 
@@ -264,7 +266,7 @@ def create_app(
             for s in dict.fromkeys([*source_paths, *workspace.sources()])
         ]
 
-    @app.get("/api/events", response_model=List[IndexOut])
+    @app.get("/api/events", response_model=List[IndexOut], response_model_exclude_unset=True)
     @serialized
     def list_events(source: Optional[str] = None,
                     focus_label: Optional[str] = None,

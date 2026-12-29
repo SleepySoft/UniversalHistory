@@ -1,7 +1,10 @@
 "use strict";
 
 const trackPlans = new Map();
-const RAIL = 20;
+const RAIL = 20, BASE = 12;
+function baseline(band) {
+  return band.thread.side === "right" ? band.start + 5 : band.start + band.bandSize - 5;
+}
 // Retain a short zoom history. Returning to the same density restores the
 // earlier track choices, even when a tighter scale forced a temporary move.
 const zoomHistory = new Map();
@@ -12,7 +15,7 @@ function layoutBand(band, changed = false) {
   const {thread, start, bandSize} = band;
   const meta = threadMeta(thread.source);
   const mode = meta.mode || "auto";
-  const count = Math.max(1, Math.floor((bandSize - RAIL + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
+  const count = Math.max(1, Math.floor((bandSize - RAIL - BASE + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
   let plan = trackPlans.get(thread.source);
   if (changed || !plan || plan.events !== thread.events || plan.count !== count ||
       plan.scale !== viewState.pxPerDay || plan.mode !== mode) {
@@ -33,10 +36,11 @@ function layoutBand(band, changed = false) {
   const items = [];
   function project(event, track, offset, width, point, group = null) {
     const anchor = timeToAxis(usToJd(event.since));
-    const t0 = point || group ? Math.round(anchor + offset) : anchor + offset;
+    const t0 = anchor + offset;
     const t1 = t0 + width;
     const height = group ? 16 : ITEM_H;
-    const shift = group ? bandSize - height - 1 : track * (ITEM_H + TRACK_GAP);
+    const inset = Math.min(BASE, Math.max(0,bandSize - ITEM_H));
+    const shift = group ? bandSize - height - 1 : inset + track * (ITEM_H + TRACK_GAP);
     const cross = thread.side === "right" ? start + shift : start + bandSize - height - shift;
     const rect = viewState.orientation === "horizontal"
       ? {x:t0, y:cross, w:width, h:height} : {x:cross, y:t0, w:height, h:width};
@@ -50,58 +54,96 @@ function layoutBand(band, changed = false) {
   for (const group of plan.groups) {
     project(group.events[0], -1, -group.width/2, group.width, false, group.events);
   }
+  const periods = new Map();
+  const obstacles = Array.from({length: count}, () => []);
+  for (const item of items) {
+    if (!item.point && !item.group) periods.set(item.event.uuid,item);
+  }
+  for (const item of items) {
+    if (!item.point) continue;
+    const parents = (item.event.part_of || []).map(id => periods.get(id)).filter(p =>
+      p && p.event.since <= item.event.since && item.event.since <= p.event.until);
+    // Multiple simultaneous parents have no privileged display position.
+    const parent = parents.length === 1 ? parents[0] : null;
+    item.linked = !!parent;
+    item.dot = parent ? parent.cross + ITEM_H/2 : baseline(band);
+    item.bare = item.t1 - item.t0 <= 10;
+    if (!item.bare) obstacles[item.track].push([item.t0,item.t1]);
+    if (parent) obstacles[parent.track].push([item.anchor-6,item.anchor+6]);
+    if (item.bare) {
+      item.x = (viewState.orientation === "horizontal" ? item.anchor : item.dot) - 5;
+      item.y = (viewState.orientation === "horizontal" ? item.dot : item.anchor) - 5;
+      item.w = item.h = 10;
+    }
+  }
+  for (const row of obstacles) row.sort((a,b) => a[0]-b[0]);
+  // A pan reprojects the whole band. Sweep disjoint periods in time order
+  // instead of scanning every caption for each duration on the same track.
+  const cursors = Array(count).fill(0);
+  for (const period of [...periods.values()].sort((a,b) => a.t0 - b.t0)) {
+    const row = obstacles[period.track];
+    let i = cursors[period.track];
+    while (i < row.length && row[i][1] <= period.t0) i++;
+    cursors[period.track] = i;
+    period.blocks = [];
+    for (; i < row.length && row[i][0] < period.t1; i++) {
+      if (row[i][1] > period.t0) period.blocks.push(row[i]);
+    }
+  }
   return items;
 }
 
 function itemColor(thread) {
   return thread.fixedColors || THREAD_COLORS[thread.colorIdx % THREAD_COLORS.length];
 }
-function paintItem(item) {
-  const {thread, t0, t1, point, group, height, event, cross, anchor} = item;
+// Keep a duration's title inside the visible portion, in the largest free
+// space when a floating caption or an explicitly linked dot occupies its row.
+function titleWindow(item, length) {
+  const lo = Math.max(0, item.t0), hi = Math.min(length, item.t1);
+  let left = lo, best = [lo, lo];
+  for (const [a,b] of item.blocks) {
+    if (b <= left || a >= hi) continue;
+    if (a - left > best[1] - best[0]) best = [left, a];
+    left = Math.max(left, b);
+  }
+  return hi - left > best[1] - best[0] ? [left, hi] : best;
+}
+
+function paintItem(item, background = false) {
+  const {thread, t0, t1, point, group, height, event, cross} = item;
+  if (point && item.bare) return;
   const horizontal = viewState.orientation === "horizontal";
-  const lo = Math.max(0, t0), hi = Math.min(axisLength(), t1);
+  const [lo, hi] = background || group || point
+    ? [Math.max(0,t0), Math.min(axisLength(),t1)] : titleWindow(item, axisLength());
   const visible = hi - lo;
   if (visible <= 0) return;
   const color = itemColor(thread)[1];
   ctx.save();
-  // Text always reads in local +x. For vertical timelines that is upwards.
   if (horizontal) ctx.translate(lo, cross);
   else { ctx.translate(cross, hi); ctx.rotate(-Math.PI/2); }
-  if (visible < 12 || t0 < 0 || t1 > axisLength()) {
-    ctx.beginPath(); ctx.rect(0, 0, visible, height); ctx.clip();
-  }
   ctx.textBaseline = "middle";
   ctx.textAlign = "center";
-  ctx.fillStyle = "#233951";
-  if (group) {
-    ctx.fillStyle = "#394e73";
-    roundRect(ctx, 0, 0, visible, height, Math.min(8, visible/2)); ctx.fill();
-    ctx.fillStyle = "#fff";
-    ctx.fillText("+" + group.length, visible/2, height/2);
-  } else if (point && t1 - t0 <= 10) {
-    const center = horizontal ? anchor - lo : hi - anchor;
-    ctx.fillStyle = "#345580";
-    ctx.translate(center, height/2); ctx.rotate(Math.PI/4);
-    ctx.fillRect(-3,-3,6,6);
-  } else {
-    const width = Math.min(t1-t0, axisLength()+24);
-    const left = horizontal ? Math.max(t0-lo,-12) : Math.max(hi-t1,-12);
-    ctx.fillStyle = point ? "#ffffff" : color;
-    roundRect(ctx, left, 1, width, height-2, Math.min(point ? 6 : 3, width/2));
+  if (background || group) {
+    ctx.fillStyle = group ? "#394e73" : color;
+    roundRect(ctx, 0, 1, visible, height-2, Math.min(group ? 7 : 3, visible/2));
     ctx.fill();
-    if (point) {
-      ctx.strokeStyle = "#627eab"; ctx.lineWidth = 1; ctx.stroke();
-      ctx.fillStyle = "#315fa9";
-      ctx.fillRect(left, 4, 3, height-8);
+    if (group && visible >= 14) {
+      ctx.fillStyle = "#fff";
+      ctx.fillText("+" + group.length, visible/2, height/2);
     }
-    if (visible >= 26) {
-      const title = event.abstract || tr("(untitled)");
-      const date = item.level === 3 && point && visible > 110 ? fmtIndexTime(event) : "";
-      const suffix = date ? "  ·  " + date : "";
-      const label = ctx.measureText(title + suffix).width < visible-12 ? title + suffix : title;
-      ctx.fillStyle = "#142d48";
-      ctx.fillText(ellipsize(label, visible-12), visible/2, height/2 + 0.5);
-    }
+  } else if (visible >= 26) {
+    const title = event.abstract || tr("(untitled)");
+    const date = item.level === 3 && point ? "  ·  " + fmtIndexTime(event) : "";
+    const width = (point ? t1-t0 : visible) - 10;
+    const label = date && ctx.measureText(title + date).width <= width
+      ? title + date : ellipsize(title, width);
+    const x = point ? (horizontal ? (t0+t1)/2-lo : hi-(t0+t1)/2) : visible/2;
+    ctx.lineJoin = "round";
+    ctx.lineWidth = point ? 3.5 : 2.5;
+    ctx.strokeStyle = point ? "#ffffffed" : color;
+    ctx.strokeText(label, x, height/2);
+    ctx.fillStyle = point ? "#153d67" : "#162f49";
+    ctx.fillText(label, x, height/2);
   }
   ctx.restore();
 }
@@ -111,26 +153,40 @@ function paintEvents(dirty) {
     const [lo, hi] = itemBounds(item);
     return hi >= 0 && lo <= axisLength() && (!dirty || dirty.some(([a,b]) => lo <= b && hi >= a));
   });
-  // Connectors sit behind the bands so they never strike through a title.
   const horizontal = viewState.orientation === "horizontal";
-  const lineTo = (t,c) => horizontal ? ctx.lineTo(t,c) : ctx.lineTo(c,t);
-  for (const item of visible) {
-    if (!item.point) continue;
-    const {thread, t0, t1, anchor, cross} = item;
-    const sign = direction(thread.side);
-    const end = cross + (sign > 0 ? 0 : ITEM_H);
-    const target = clamp(anchor, t0 + 4, t1 - 4);
-    const from = connectorEnd(thread.side);
+  const xy = (t,c) => horizontal ? [t,c] : [c,t];
+  const periods = visible.filter(i => !i.point && !i.group);
+  const points = visible.filter(i => i.point);
+  for (const item of periods) paintItem(item, true);
+  for (const {anchor, dot, t0, t1, cross, bare} of points) {
+    if (bare) continue;
+    const mid = cross + ITEM_H/2;
+    const target = clamp(anchor,t0+1,t1-1);
     ctx.beginPath();
-    if (horizontal) ctx.moveTo(anchor, from); else ctx.moveTo(from, anchor);
-    lineTo(anchor, end - sign * 4);
-    lineTo(target, end);
-    ctx.strokeStyle = "#496c9959"; ctx.lineWidth = 1; ctx.stroke();
-    ctx.fillStyle = "#345580"; ctx.beginPath();
-    ctx.arc(horizontal ? anchor : crossCenter(), horizontal ? crossCenter() : anchor, 2.8, 0, 2*Math.PI);
-    ctx.fill();
+    ctx.moveTo(...xy(anchor, dot));
+    if (anchor < t0 || anchor > t1) {
+      ctx.lineTo(...xy(anchor,mid));
+      ctx.lineTo(...xy(target,mid));
+    } else {
+      ctx.lineTo(...xy(anchor,mid - Math.sign(mid-dot)*8));
+    }
+    ctx.strokeStyle = "#53799db0";
+    ctx.lineWidth = 1.15;
+    ctx.stroke();
   }
-  for (const item of visible) if (!item.group) paintItem(item);
+  for (const item of periods) paintItem(item);
+  for (const item of points) paintItem(item);
+  const paintedDots = new Set();
+  for (const {anchor, dot, linked} of points) {
+    const key = anchor + "/" + dot;
+    if (paintedDots.has(key)) continue;
+    paintedDots.add(key);
+    ctx.beginPath();
+    ctx.arc(...xy(anchor,dot), 3.5, 0, Math.PI*2);
+    ctx.fillStyle = linked ? "#184b68" : "#336aab";
+    ctx.fill();
+    ctx.lineWidth = 1.25; ctx.strokeStyle = "#fff"; ctx.stroke();
+  }
   for (const item of visible) if (item.group) paintItem(item);
 }
 

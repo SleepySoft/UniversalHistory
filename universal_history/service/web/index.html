@@ -206,7 +206,7 @@
     <button data-action="orientation">Rotate timeline</button>
     <button id="live-toggle" aria-pressed="true" title="Pause incoming timeline updates">Live</button>
     <button id="tips" aria-pressed="true">Crosshair</button>
-    <span class="toolbar-label">Shift to compare · Alt + drag a card · Ctrl + wheel to zoom</span>
+    <span class="toolbar-label">Shift to compare · Alt + drag a label · Ctrl + wheel to zoom</span>
   </div>
   <div id="workspace">
     <div id="canvas-wrap">
@@ -458,7 +458,7 @@ function tickLayers(centerJd, pxPerDay, length) {
 }
 
 const STORAGE_KEY = "universal-history.web.workspace.v2";
-const THREAD_COLORS = [["#f0f0f0", "#b9e3d9"], ["#fde8e8", "#f2b8c6"], ["#e8f0fe", "#a8c4fa"],
+const THREAD_COLORS = [["#f1f8f7", "#bce7df"], ["#fff6f2", "#f7d4c7"], ["#f1f6ff", "#c5dafa"],
   ["#fff7e0", "#f5d98b"], ["#eef7e8", "#b5dfae"], ["#f3eefe", "#cdb7f6"]];
 let viewState = { centerJd: usToJd(211813444800000000), pxPerDay: 2, orientation: "horizontal",
   axisOffset: 50, tips: true, threadMeta: {}, filterConfig: null };
@@ -580,10 +580,6 @@ function axisGap(side) {
 function axisLabelSide() {
   return viewState.orientation === "horizontal" ? "right" : "left";
 }
-function connectorEnd(side) {
-  if (side !== axisLabelSide()) return crossCenter();
-  return crossCenter() + (side === "right" ? axisGap(side) : -axisGap(side));
-}
 function sideBudget(side) {
   const available = side === "left" ? crossCenter() : crossLength() - crossCenter();
   return Math.max(ITEM_H, available - CROSS_EDGE_MARGIN - axisGap(side));
@@ -640,6 +636,12 @@ function draw(dirty = null) {
     ctx.fillStyle = colors[0];
     if (viewState.orientation === "horizontal") { roundRect(ctx, 0, start, W, bandSize, 5); ctx.fill(); }
     else { roundRect(ctx, start, 0, bandSize, H, 5); ctx.fill(); }
+    if (trackPlans.get(thread.source)?.hasPoints) {
+      const rail = baseline({thread, start, bandSize});
+      ctx.fillStyle = "#7794b44d";
+      if (viewState.orientation === "horizontal") ctx.fillRect(0,rail-0.5,W,1);
+      else ctx.fillRect(rail-0.5,0,1,H);
+    }
     if (bandSize < ITEM_H + RAIL) continue;
     ctx.fillStyle = "#6b7280"; ctx.save();
     const labelCross = thread.side === "right" ? start + bandSize - 5 : start + 14;
@@ -690,6 +692,12 @@ function itemAt(x, y) {
   // A compact thread can place its overflow badge above the final track.
   for (const item of layoutItems) {
     if (item.group && x >= item.x && x <= item.x + item.w && y >= item.y && y <= item.y + item.h) return item;
+  }
+  const [along, across] = viewState.orientation === "horizontal" ? [x,y] : [y,x];
+  for (const item of layoutItems) {
+    if (!item.point) continue;
+    if (Math.hypot(along-item.anchor, across-item.dot) <= 5) return item;
+    if (!item.bare && x >= item.x && x <= item.x+item.w && y >= item.y && y <= item.y+item.h) return item;
   }
   for (let i = layoutItems.length - 1; i >= 0; i--) {
     const item = layoutItems[i];
@@ -1016,7 +1024,7 @@ function runAction(action) {
     tr("• Drag to pan; wheel to move time; Ctrl+Wheel to zoom"),
     tr("• Drag the axis or a divider between threads to adjust the layout"),
     tr("• Shift compares threads at the cursor. Space freezes or releases the crosshair."),
-    tr("• Alt + drag a point card to pin its position without changing the date"),
+    tr("• Alt + drag a point label to pin its position without changing the date"),
     tr("• Open a +count badge to inspect hidden events or zoom to the group"),
     tr("• View → Optimize layout repacks tracks while respecting manual pins"),
     tr("• Click an event for details; double-click to edit"),

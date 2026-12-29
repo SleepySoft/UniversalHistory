@@ -118,7 +118,7 @@ class TimelineTest(unittest.TestCase):
             });
         }""")
         self.assertEqual([v[0] for v in levels], [0, 1, 1, 2, 2, 1, 3, 0])
-        self.assertEqual([v[1] for v in levels], [9, 54, 54, 122, 122, 54, 200, 9])
+        self.assertEqual([v[1] for v in levels], [9, 88, 88, 122, 122, 88, 200, 9])
         self.assertTrue(all(v[2] for v in levels))
         page.evaluate("""() => {
             viewState.centerJd = gregorianToJd(1901, 1, 1);
@@ -165,6 +165,72 @@ class TimelineTest(unittest.TestCase):
                         a.t1 <= b.t0 || b.t1 <= a.t0))"""))
             page.keyboard.up("Control")
             self.assertTrue(page.evaluate("layoutItems.every(i => i.track === initial.get(i.event.uuid)[0])"))
+
+    def test_legacy_leaders(self):
+        from universal_history.service.file_library import read_events
+
+        depot = Path(__file__).resolve().parents[3] / "History/depot/China_CN"
+        if not depot.is_dir():
+            self.skipTest("Legacy History depot not checked out")
+        workspace = Workspace()
+        for name in ("三国时期事件", "中国朝代表", "三国时期人物"):
+            for event in read_events(depot / (name + ".his")):
+                workspace.add(event)
+        self.run_browser(create_app(workspace), self.check_legacy)
+
+    def check_legacy(self, page):
+        page.wait_for_function("allEvents.length === 175 && !needsSnapshot && !refreshTimer")
+        page.evaluate("""() => {
+            window.snapshot = () => Object.fromEntries(layoutItems.filter(i => !i.group)
+              .map(i => [i.event.uuid, [i.track, Math.round((i.t0-i.anchor)*100)/100, Math.round((i.t1-i.t0)*100)/100, i.dot]]));
+            viewState.axisOffset = 18;
+            viewState.centerJd = gregorianToJd(208, 1, 1);
+        }""")
+        for vertical in (False, True):
+            if vertical:
+                page.click("#toolbar [data-action=orientation]")
+            for scale in (0.006, 0.04, 0.14, 0.9, 0.14):
+                result = page.evaluate("""scale => {
+                    viewState.pxPerDay = scale;
+                    layout(); draw();
+                    const first = JSON.stringify(snapshot());
+                    const old = layoutItems.map(i => i.anchor);
+                    viewState.centerJd -= 91/scale;
+                    layout(); draw();
+                    const stable = first === JSON.stringify(snapshot()) &&
+                        layoutItems.every((i,k) => Math.abs(i.anchor-old[k]-91)<0.01);
+                    viewState.centerJd += 91/scale;
+                    layout(); draw();
+                    const labels = layoutItems.filter(i => i.point && !i.bare);
+                    return [stable, labels.every((i,k) => labels.slice(k+1).every(j =>
+                      i.thread !== j.thread || i.track !== j.track || i.t1 <= j.t0 || j.t1 <= i.t0)),
+                      labels.length > 0, layoutItems.reduce((n,i)=>n+(i.group?.length||1),0)];
+                }""", scale)
+                self.assertEqual(result, [True, True, scale > 0.01, 175])
+            old = page.evaluate("snapshot()")
+            parent = page.evaluate("allEvents.find(e=>e.abstract==='赤壁之战')")
+            start = JDNTimestamp.from_ymd(208, 9, 9).value
+            payload = {"source": parent["source"], "since": start, "until": start,
+                       "labels": {"title": ["probe"], "part_of": [parent["uuid"]]}}
+            url = page.url + "api/events"
+            saved = page.request.post(url, data=payload)
+            self.assertTrue(saved.ok)
+            uid = saved.json()["uuid"]
+            page.wait_for_function("id => layoutItems.some(i=>i.event.uuid===id && i.linked)", arg=uid)
+            self.assertTrue(page.evaluate("""id => {
+              const i = layoutItems.find(x => x.event.uuid===id);
+              const p = layoutItems.find(x => x.event.uuid===i.event.part_of[0]);
+              return i.dot === p.cross + ITEM_H/2 &&
+                (viewState.orientation === "horizontal" ? itemAt(i.anchor,i.dot) : itemAt(i.dot,i.anchor)) === i;
+            }""", uid))
+            current = page.evaluate("snapshot()")
+            for key, value in old.items():
+                self.assertEqual(value, current[key])
+            self.check_repaint(page, tolerance=2)
+            self.assertTrue(page.request.delete(url + "/" + uid).ok)
+            page.wait_for_function("allEvents.length===175")
+            self.assertEqual(old, page.evaluate("snapshot()"))
+            self.check_repaint(page, tolerance=2)
 
     def test_dense_group_and_manual_card(self):
         workspace = Workspace()
@@ -257,12 +323,14 @@ class TimelineTest(unittest.TestCase):
             page.wait_for_function("!needsSnapshot && !applyingChanges && !refreshTimer")
             self.assertTrue(page.evaluate("layoutItems.includes(oldItem) && bands === oldBands"))
 
-    def check_repaint(self, page):
-        self.assertTrue(page.evaluate("""() => {
-            const partial = canvas.toDataURL();
+    def check_repaint(self, page, tolerance=0):
+        # Fractional lines clipped by the dirty rectangle may differ in AA rounding.
+        self.assertTrue(page.evaluate("""tolerance => {
+            const partial = ctx.getImageData(0,0,canvas.width,canvas.height).data;
             draw();
-            return partial === canvas.toDataURL();
-        }"""))
+            const full = ctx.getImageData(0,0,canvas.width,canvas.height).data;
+            return full.every((value,i) => Math.abs(value - partial[i]) <= tolerance);
+        }""", tolerance))
 
     def test_language_switch_keeps_draft(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -472,6 +540,11 @@ class TimelineTest(unittest.TestCase):
                 page.set_default_timeout(5000)
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
+                # Repeated pixel reads can switch Chrome from GPU to CPU mid-test.
+                page.add_init_script("""const getContext=HTMLCanvasElement.prototype.getContext;
+                    HTMLCanvasElement.prototype.getContext=function(type, options) {
+                        return getContext.call(this, type, {...options, willReadFrequently:true});
+                    };""")
                 page.goto(f"http://127.0.0.1:{sock.getsockname()[1]}")
                 try:
                     check(page)

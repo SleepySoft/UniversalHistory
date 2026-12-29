@@ -43,7 +43,7 @@ Both `add` and `batch` preview the target path, dates and duplicates. Append `--
 
 ## Reading dense timelines
 
-Duration titles stay inside the visible interval. Zoom from point markers to compact and full cards. Click a count badge to browse overflow. Pan without repacking, or select **View → Optimize layout** to reclaim gaps. Alt-drag a card to pin its position without changing its date. Use Shift to compare threads and Space to freeze a tooltip.
+Duration titles stay inside the visible interval. Zoom from point markers to floating labels and dates. Click a count badge to browse overflow. Pan without repacking, or select **View → Optimize layout** to reclaim gaps. Alt-drag a label to pin its position without changing its date. Use Shift to compare threads and Space to freeze a tooltip.
 
 ## Tests and packaging
 
