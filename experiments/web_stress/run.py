@@ -124,7 +124,7 @@ def run(browser, url, size, args):
                                  {"span":span, "vertical":args.vertical, "samples":args.samples})
             record["views"].append(view)
             print(span, "visible", view["visible"], "fps / handler p95",
-                  [(view[a]["fps"], view[a]["handler"]["p95"]) for a in ("pan","zoom")], flush=True)
+                  [(view[a]["fps"], view[a]["handler"]["p95"]) for a in ("pan","zoom","uncachedZoom")], flush=True)
         if errors:
             raise RuntimeError(errors)
         return record

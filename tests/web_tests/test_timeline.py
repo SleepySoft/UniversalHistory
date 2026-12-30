@@ -386,6 +386,53 @@ class TimelineTest(unittest.TestCase):
         added.pop("new")
         self.assertEqual(added, initial)
 
+    def test_buffered_layout(self):
+        ws = Workspace()
+        events = []
+        for i in range(600):
+            date = JDNTimestamp.from_year(1600 + i)
+            events.append(Event(str(i), "Range", date, date, "event"))
+        events.append(Event("era", "Range", JDNTimestamp.from_year(1000),
+                            JDNTimestamp.from_year(2400), "event"))
+        ws.load_events(events)
+        self.run_browser(create_app(ws), self.check_buffered_layout)
+
+    def check_buffered_layout(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        for vertical in (False, True):
+            result = page.evaluate("""vertical => {
+                viewState.orientation = vertical ? "vertical" : "horizontal";
+                window.gotoYear = (year, scale=1) => {
+                    viewState.pxPerDay = scale;
+                    viewState.centerJd = gregorianToJd(year,1,1);
+                    layout(); draw();
+                    return trackPlans.get("Range");
+                };
+                const first = gotoYear(2000);
+                const small = first.pieces.length < 12 && first.slots.has("era") &&
+                    first.slots.has("400") && !first.slots.has("100");
+                viewState.centerJd += 100;
+                layout();
+                const pan = first === trackPlans.get("Range");
+                gotoYear(2000,2);
+                const cached = first === gotoYear(2000);
+                const next = gotoYear(2001);
+                const overlap = first !== next && first.index === next.index &&
+                    next.slots.get("400").track === first.slots.get("400").track;
+                const distant = gotoYear(1700);
+                return [small,pan,cached,overlap,distant.slots.has("100"),
+                    distant.slots.get("era").track === first.slots.get("era").track];
+            }""", vertical)
+            self.assertEqual(result, [True]*6)
+        page.evaluate("void gotoYear(2000)")
+        response = page.request.delete(page.url + "api/events/100")
+        self.assertTrue(response.ok)
+        page.wait_for_function("!allEvents.some(e => e.uuid === '100')")
+        self.assertTrue(page.evaluate("""() => {
+            const p = gotoYear(1700);
+            return !p.pieces.some(e => e.uuid === "100") && p.slots.has("era");
+        }"""))
+
     def test_points_periods_and_panning(self):
         workspace = Workspace()
         for name, start, end in [("Era", 1200, 2300), ("Reign", 1800, 1930),

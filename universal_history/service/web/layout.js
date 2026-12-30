@@ -102,7 +102,38 @@ const TimelineLayout = (() => {
     return {tracks:rows.map(({name,events}) => ({name, events})), assignments};
   }
 
-  function solve(events, scale, count, previous, measure, mode, pins, assignments) {
+  // Balanced interval tree in start order. Each midpoint stores the latest
+  // end in its subtree, including periods that started far before the view.
+  function indexEvents(events) {
+    const pieces = events.flatMap(fragments).filter(e => e.since != null);
+    const hasPoints = pieces.some(isPoint);
+    const sorted = pieces.slice().sort((a,b) => a.since - b.since);
+    const ends = new Float64Array(sorted.length);
+    function build(a,b) {
+      if (a >= b) return -Infinity;
+      const m = (a+b) >> 1;
+      return ends[m] = Math.max(sorted[m].until ?? sorted[m].since, build(a,m), build(m+1,b));
+    }
+    build(0,sorted.length);
+    function query(lo,hi) {
+      const found = [];
+      function visit(a,b) {
+        if (a >= b || sorted[a].since > hi) return;
+        const m = (a+b) >> 1;
+        if (ends[m] < lo) return;
+        visit(a,m);
+        const e = sorted[m];
+        if (e.since <= hi && (e.until ?? e.since) >= lo) found.push(e);
+        visit(m+1,b);
+      }
+      visit(0,sorted.length);
+      return found;
+    }
+    return {pieces, hasPoints, query};
+  }
+
+  function solve(events, scale, count, previous, measure, mode, pins, assignments,
+                 pieces = events.flatMap(fragments)) {
     const level = levelAt(scale, previous?.level);
     // Reserve half-open time intervals. Minimum paint widths and text padding
     // must never turn neighbouring periods into competing reservations.
@@ -112,8 +143,7 @@ const TimelineLayout = (() => {
     const captions = Array.from({length:count}, () => []);
     const dots = [];
     const slots = new Map(), overflow = [];
-    const origin = events.find(e => e.since != null)?.since ?? 0;
-    const pieces = events.flatMap(fragments);
+    const origin = pieces[0]?.since ?? 0;
     const dated = pieces.filter(e => e.since != null).map(event => {
       const point = isPoint(event);
       const pos = (event.since - origin) / DAY * scale;
@@ -161,6 +191,19 @@ const TimelineLayout = (() => {
       }
       const outer = mode === "periods";
       const maxWidth = [9, 88, 132, 214][pin?.expanded ? Math.max(level, 2) : level];
+      // At overview scale all automatic dots share a single collision row.
+      // Testing every track or measuring text cannot change the outcome.
+      if (maxWidth === 9 && pin?.offset == null) {
+        const start = pos - 4.5, end = pos + 4.5;
+        const i = gap(dots, start, end);
+        if (i < 0) { overflow.push({event, pos}); continue; }
+        dots.splice(i, 0, {start, end});
+        const track = preferred != null ? Math.min(count-1, Math.max(0,preferred))
+          : outer ? count-1 : mode === "auto" && count > 1 ? 1 : 0;
+        slots.set(key(event), {since:event.since, until:event.until, title:event.abstract,
+          track, width:9, offset:-4.5, point, level});
+        continue;
+      }
       const desired = Math.min(maxWidth,
         Math.max(54, Math.ceil(measure(event)) + (level === 3 ? 100 : 22)));
       const options = [...new Set([desired, Math.min(desired, 76), 9])];
@@ -170,10 +213,11 @@ const TimelineLayout = (() => {
         const start = pos + offset, end = start + width;
         const row = width <= 10 ? dots : captions[track];
         const index = gap(row, start, end);
+        if (index < 0) return;
         // Preserve existing labels. New ones may float over a bar if other rows are full.
         if (width > 10 && cost >= 0 && gap(bars[track], start, end) < 0) cost += 90;
         if (best && best.cost <= cost) return;
-        if (index >= 0) best = {start, end, width, track, offset, cost, index};
+        best = {start, end, width, track, offset, cost, index};
       }
       if (pin?.offset != null) trySlot(pinned, desired, pin.offset - desired/2, -2);
       // Reuse an established placement before trying to spend more space.
@@ -220,5 +264,5 @@ const TimelineLayout = (() => {
     }
     return {events, pieces, scale, count, level, slots, groups, mode, hasPoints:dated.some(d => d.point)};
   }
-  return {solve, arrange, isPoint, key, fragments, possible};
+  return {solve, arrange, levelAt, indexEvents, isPoint, key, fragments, possible};
 })();

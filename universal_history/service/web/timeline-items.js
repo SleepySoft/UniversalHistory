@@ -71,34 +71,71 @@ function paintBandBackground(band, count) {
     else ctx.fillRect(edge, 0, 1, length);
   }
 }
-function layoutBand(band, changed = false) {
-  const {thread, start, bandSize} = band;
+function planForBand(thread, count, changed) {
   const meta = threadMeta(thread.source);
   const mode = meta.mode || "auto";
-  const count = Math.max(1, Math.floor((bandSize - RAIL - BASE + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
   let plan = trackPlans.get(thread.source);
-  if (changed || !plan || plan.events !== thread.events || plan.count !== count ||
-      plan.orientation !== viewState.orientation || plan.scale !== viewState.pxPerDay || plan.mode !== mode) {
-    ctx.font = "12px 'Segoe UI', sans-serif";
-    const key = viewState.orientation + "/" + count + "/" + viewState.pxPerDay.toPrecision(10);
-    if (!plan || plan.mode !== mode) zoomHistory.set(thread.source, new Map());
+  const state = layoutFiles.get(thread.source);
+  const scale = viewState.pxPerDay, orientation = viewState.orientation;
+  const refresh = changed || !plan || plan.events !== thread.events ||
+    plan.assignments !== state?.assignments;
+  const index = refresh ? TimelineLayout.indexEvents(thread.events) : plan.index;
+  // Temporary and filtered threads have no sidecar. Preserve their period
+  // assignments across live edits just as the persistent layout does.
+  const local = state ? null : refresh
+    ? TimelineLayout.arrange(thread.events, plan?.local?.tracks || [], plan?.local?.assignments)
+    : plan.local;
+  const assignments = state?.assignments ?? local?.assignments;
+  const small = index.pieces.length <= 256;
+  // Include the longest floating label, manual offsets and a pan reserve.
+  const left = jdToUs(axisToTime(-256)), right = jdToUs(axisToTime(axisLength()+256));
+  const covers = p => p && p.lo <= left && p.hi >= right;
+  if (refresh || plan.count !== count || plan.orientation !== orientation ||
+      plan.scale !== scale || plan.mode !== mode || !covers(plan)) {
+    if (refresh || plan.mode !== mode) zoomHistory.set(thread.source, new Map());
     const history = zoomHistory.get(thread.source);
+    const current = plan?.mode === mode && plan.orientation === orientation ? plan : null;
+    const level = TimelineLayout.levelAt(scale, current?.level);
+    const key = [orientation, count, scale.toPrecision(10), level].join("/");
     const saved = history.get(key);
-    // A cached zoom may predate an insertion or deletion. Restore its point
-    // captions, but use the latest period assignments at this capacity.
-    const current = plan?.mode === mode && plan.orientation === viewState.orientation ? plan : null;
-    const previous = saved ? {...saved, scale:viewState.pxPerDay,
-      periodSlots:current?.count === count ? current.slots : saved.slots} : current;
-    const state = layoutFiles.get(thread.source);
-    plan = TimelineLayout.solve(thread.events, viewState.pxPerDay, count,
-      previous, e => labelLength(e.abstract || ""),
-      mode, state?.offsets ?? meta.pins ?? {}, state?.assignments);
-    plan.orientation = viewState.orientation;
+    if (covers(saved)) {
+      plan = saved;
+    } else {
+      const lo = small ? -Infinity : jdToUs(axisToTime(-512));
+      const hi = small ? Infinity : jdToUs(axisToTime(axisLength()+512));
+      const pieces = small ? index.pieces : index.query(lo,hi);
+      ctx.font = "12px 'Segoe UI', sans-serif";
+      const previous = saved || current;
+      plan = TimelineLayout.solve(thread.events, scale, count, previous,
+        e => labelLength(e.abstract || ""), mode, state?.offsets ?? meta.pins ?? {},
+        assignments, pieces);
+      const placed = pieces.filter(e => plan.slots.has(TimelineLayout.key(e)));
+      Object.assign(plan, {orientation, index, lo, hi, local, placed,
+        assignments:state?.assignments, hasPoints:index.hasPoints});
+    }
     history.delete(key);
-    history.set(key, {slots:plan.slots, count, level:plan.level});
-    if (history.size > 32) history.delete(history.keys().next().value);
+    history.set(key, plan);
+    // Budget slots separately from the much cheaper shared event references.
+    let slots = 0, references = 0;
+    for (const cached of history.values()) {
+      slots += cached.slots.size;
+      references += cached.pieces.length;
+    }
+    while (history.size > 1 && (history.size > 32 || slots > 60000 || references > 200000)) {
+      const oldest = history.keys().next().value;
+      slots -= history.get(oldest).slots.size;
+      references -= history.get(oldest).pieces.length;
+      history.delete(oldest);
+    }
     trackPlans.set(thread.source, plan);
   }
+  return plan;
+}
+
+function layoutBand(band, changed = false) {
+  const {thread, start, bandSize} = band;
+  const count = Math.max(1, Math.floor((bandSize - RAIL - BASE + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
+  const plan = planForBand(thread, count, changed);
   const items = [];
   function project(event, track, offset, width, point, group = null) {
     const anchor = timeToAxis(usToJd(event.since));
@@ -114,7 +151,7 @@ function layoutBand(band, changed = false) {
     items.push({event, thread, anchor, t0, t1, track, bandSize, point, group, cross,
       height, level:plan.level, ...rect});
   }
-  for (const event of plan.pieces) {
+  for (const event of plan.placed) {
     const slot = plan.slots.get(TimelineLayout.key(event));
     if (slot) project(event, slot.track, slot.offset, slot.width, slot.point);
   }
@@ -151,7 +188,7 @@ function layoutBand(band, changed = false) {
     }
   }
   for (const row of obstacles) row.sort((a,b) => a[0]-b[0]);
-  // A pan reprojects the whole band. Sweep disjoint periods in time order
+  // A pan reprojects the buffered window. Sweep disjoint periods in time order
   // instead of scanning every caption for each duration on the same track.
   const cursors = Array(count).fill(0);
   for (const period of [...periods.values()].sort((a,b) => a.t0 - b.t0)) {
@@ -184,7 +221,7 @@ function titleWindow(item, length) {
 }
 
 // Paint uncertainty inside the same clipped strip as an ordinary duration.
-function paintTimeBand(event, width, height, horizontal, lo, hi, color) {
+function paintTimeBand(event, width, height, horizontal, lo, hi) {
   const x = us => {
     const t = timeToAxis(usToJd(us));
     return horizontal ? t - lo : hi - t;
@@ -215,14 +252,6 @@ function paintTimeBand(event, width, height, horizontal, lo, hi, color) {
     }
     return;
   }
-  ctx.fillStyle = color;
-  ctx.fillRect(0, 1, width, height-2);
-  // Distinguish neighbours inside the bar, never by shortening the time span.
-  const start = x(event.since);
-  if (width >= 1 && start >= 0 && start <= width) {
-    ctx.fillStyle = "#21395740";
-    ctx.fillRect(horizontal ? 0 : width-1, 1, 1, height-2);
-  }
   ctx.beginPath();
   ctx.rect(0, 1, width, height-2);
   ctx.clip();
@@ -246,13 +275,26 @@ function paintTimeBand(event, width, height, horizontal, lo, hi, color) {
 
 function paintItem(item, background = false) {
   const {thread, t0, t1, point, group, height, event, cross} = item;
-  if (point && item.bare) return;
+  if ((point && item.bare) || (!group && !background && t1-t0 < 26)) return;
   const horizontal = viewState.orientation === "horizontal";
   const [lo, hi] = background || group || point
     ? [Math.max(0,t0), Math.min(axisLength(),t1)] : titleWindow(item, axisLength());
   const visible = hi - lo;
   if (visible <= 0) return;
   const color = itemColor(thread)[1];
+  // Exact spans need neither a transformed coordinate system nor a clip.
+  if (background && !event.bracket) {
+    ctx.fillStyle = color;
+    if (horizontal) ctx.fillRect(lo,cross+1,visible,height-2);
+    else ctx.fillRect(cross+1,lo,height-2,visible);
+    if (visible >= 1 && t0 >= 0) {
+      ctx.fillStyle = "#21395740";
+      if (horizontal) ctx.fillRect(lo,cross+1,1,height-2);
+      else ctx.fillRect(cross+1,lo,height-2,1);
+    }
+    if (!event.part?.end || ![event.part.start,event.part.end].some(
+        b => b.qualifier || b.precision === "window" || b.precision === "season")) return;
+  }
   ctx.save();
   ctx.textBaseline = "middle";
   ctx.textAlign = "center";
@@ -260,7 +302,7 @@ function paintItem(item, background = false) {
     // Only the geometry uses local strip coordinates.
     if (horizontal) ctx.translate(lo, cross);
     else { ctx.translate(cross, hi); ctx.rotate(-Math.PI/2); }
-    paintTimeBand(event, visible, height, horizontal, lo, hi, color);
+    paintTimeBand(event, visible, height, horizontal, lo, hi);
   } else if (group) {
     ctx.fillStyle = "#394e73";
     const radius = Math.min(7, visible/2);

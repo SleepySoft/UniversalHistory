@@ -72,15 +72,7 @@ function patchRecords(records, changes, accepts) {
 
 // Resolve only changed threads with the same planner as pan/zoom. Retain
 // unchanged item objects so editing, hover and partial repaint agree.
-function patchGeometry(changes, matches) {
-  const affected = new Set(layoutItems.filter(i =>
-    i.group ? i.group.some(e => changes.has(e.uuid)) : changes.has(i.event.uuid)
-  ).map(i => i.thread));
-  for (const thread of threads) {
-    if (thread.custom ? matches?.size : [...changes.values()].some(e => e?.source === thread.source)) {
-      affected.add(thread);
-    }
-  }
+function patchGeometry(affected) {
   const dirty = [], replacements = [];
   for (const band of bands) {
     if (!affected.has(band.thread)) continue;
@@ -172,13 +164,16 @@ function reconcileSnapshot(events, matches) {
 }
 
 function patchWorkspace(changes, matches) {
+  // A deleted or moved record may have no projected item in the current window.
+  const affected = new Set(threads.filter(t => t.events.some(e => changes.has(e.uuid)) ||
+    (t.custom ? matches?.size : [...changes.values()].some(e => e?.source === t.source))));
   patchRecords(allEvents, changes, () => true);
   if (filterEvents) patchRecords(filterEvents, changes, e => matches.has(e.uuid));
   for (const thread of threads) {
     if (!thread.custom) patchRecords(thread.events, changes, e => e.source === thread.source);
     thread.eventCount = thread.events.length;
   }
-  patchGeometry(changes, matches);
+  patchGeometry(affected);
   if (editor.classList.contains("open")) {
     if (document.activeElement.id !== "ed-record") refreshRecordList();
     if (selected && changes.has(selected.uuid)) refreshSelection(changes.get(selected.uuid));

@@ -580,6 +580,10 @@ async function reload(canApply = null) {
       custom: true, fixedColors: ["#dce6f0", "#c8d2f0"] });
   }
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || sourceKey(a.source).localeCompare(sourceKey(b.source)));
+  const active = new Set(threads.map(t => t.source));
+  for (const source of trackPlans.keys()) {
+    if (!active.has(source)) { trackPlans.delete(source); zoomHistory.delete(source); }
+  }
   layoutFiles.attach(arrangements);
   layout(); draw(); refreshEditor(); renderThreadManager();
   setStatus(tr("{sources} sources · {count} events", {sources:sources.length, count:events.length}));
@@ -831,12 +835,16 @@ function showTips(pos) {
     const time = jdToUs(axisToTime(axis));
     for (const thread of threads) {
       const hits = [];
-      for (const record of thread.events) {
-        if (record.since == null) continue;
-        const match = TimelineLayout.fragments(record).find(e => TimelineLayout.isPoint(e)
-          ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
-          : e.since <= time && time < e.until);
-        if (match) hits.push(match);
+      const index = trackPlans.get(thread.source)?.index;
+      if (!index) continue;
+      const seen = new Set();
+      for (const e of index.query(jdToUs(axisToTime(axis-4)), jdToUs(axisToTime(axis+4)))) {
+        if (seen.has(e.uuid)) continue;
+        if (TimelineLayout.isPoint(e) ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
+            : e.since <= time && time < e.until) {
+          hits.push(e);
+          seen.add(e.uuid);
+        }
       }
       if (!hits.length) continue;
       const extra = hits.length > 3 ? " +" + (hits.length-3) : "";
@@ -1352,6 +1360,8 @@ function removeThread(source) {
   if (!confirm(tr("Remove '{file}' from the view?\nEvents remain in the workspace.", {file:sourceDisplay(source)}))) return;
   threadMeta(source).visible = false;
   threads = threads.filter(thread => thread.source !== source);
+  trackPlans.delete(source);
+  zoomHistory.delete(source);
   if (source === "__filter__") { activeFilter = null; filterEvents = null; viewState.filterConfig = null; }
   managerSelection = null;
   layout(); draw(); persist(); renderThreadManager();

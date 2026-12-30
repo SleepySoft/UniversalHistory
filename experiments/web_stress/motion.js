@@ -25,12 +25,14 @@ async ({samples, span, vertical}) => {
   const result = {span, vertical, items:layoutItems.length, groups:layoutItems.filter(i=>i.group).length,
     visible:layoutItems.filter(i => i.t1>=0 && i.t0<=axisLength()).length};
   const originalLayout = layout, originalDraw = draw;
-  let layoutMs, drawMs;
+  const originalSolve = TimelineLayout.solve;
+  let layoutMs, drawMs, solves;
+  TimelineLayout.solve = (...args) => {solves++; return originalSolve(...args);};
   layout = (...args) => {const t=now(); originalLayout(...args); layoutMs += now()-t;};
   draw = (...args) => {const t=now(); originalDraw(...args); drawMs += now()-t;};
   try {
-    for (const action of ["pan","zoom"]) {
-      let replans = 0;
+    for (const action of ["pan","zoom","uncachedZoom"]) {
+      let replans = 0, solverCalls = 0;
       const handler=[], frames=[], layouts=[], paints=[];
       if (action==="pan") mouse("mousedown");
       if (resizing) throw Error("Drag hit a divider");
@@ -38,7 +40,9 @@ async ({samples, span, vertical}) => {
       await frame();
       let start=await frame();
       for (let i=0;i<samples+4;i++) {
-        layoutMs=drawMs=0;
+        layoutMs=drawMs=solves=0;
+        // Keep the index and current plan but simulate visiting new scales.
+        if (action==="uncachedZoom") for (const history of zoomHistory.values()) history.clear();
         const previous = trackPlans.get(threads[0].source);
         const t=now();
         if (action==="pan") mouse("mousemove", Math.round(65*Math.sin((i+1)*.15)));
@@ -48,16 +52,17 @@ async ({samples, span, vertical}) => {
         const sync=now()-t;
         const next=await frame();
         if (i>=4) {
+          solverCalls += solves;
           if (previous !== trackPlans.get(threads[0].source)) replans++;
           frames.push(next-start); handler.push(sync); layouts.push(layoutMs); paints.push(drawMs);
         }
         start=next;
       }
       if (action==="pan") mouse("mouseup");
-      result[action] = {replans, handler:stats(handler), frame:stats(frames), layout:stats(layouts), draw:stats(paints),
+      result[action] = {replans, solverCalls, handler:stats(handler), frame:stats(frames), layout:stats(layouts), draw:stats(paints),
         fps:+(1000*samples/frames.reduce((a,b)=>a+b,0)).toFixed(1)};
       viewState.centerJd=center; viewState.pxPerDay=scale; layout(); draw();
     }
-  } finally {layout=originalLayout; draw=originalDraw;}
+  } finally {TimelineLayout.solve=originalSolve; layout=originalLayout; draw=originalDraw;}
   return result;
 }
