@@ -1,5 +1,7 @@
 # UniversalHistory
 
+The [HistoryTimeline widget](docs/spec/how/22-history-timeline.md) runs without a backend. Open the [offline demo](universal_history/service/web/history-timeline/demo.html) to compare two independent views. The workspace handles files, editing, live subscriptions and layout persistence.
+
 A web timeline for comparing historical events across multiple threads. The Python 3.10+ service exposes REST and WebSocket endpoints and serves the Canvas workspace. See the [Chinese guide](README.zh_CN.md) for interactions and [archived desktop guide](recycled/README.md) for migration context.
 
 Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).

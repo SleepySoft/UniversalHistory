@@ -17,8 +17,7 @@
   #workspace { flex:1; display:flex; min-height:0; gap:12px; padding:12px; }
   #canvas-wrap { flex:1; position:relative; min-width:0; overflow:hidden; border:1px solid var(--line);
     border-radius:12px; background:#fff; box-shadow:var(--shadow); }
-  #canvas { width:100%; height:100%; display:block; cursor:grab; }
-  #canvas.dragging { cursor:grabbing; }
+
   #status { pointer-events:none; position:absolute; right:14px; bottom:14px; z-index:3; padding:5px 10px;
     border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.94);
     box-shadow:0 3px 10px rgba(28,45,76,.08); color:var(--muted); font-size:12px; }
@@ -145,19 +144,6 @@
     background:transparent; text-align:left; border-radius:4px; }
   #context-menu button:hover { background:var(--accent-soft); color:var(--accent); }
   #context-menu hr { margin:4px 2px; border:0; border-top:1px solid var(--line); }
-  #guides { position:absolute; inset:0; pointer-events:none; z-index:4; }
-  #guides::before, #guides::after { content:""; position:absolute; background:#315facc9; }
-  #guides::before { left:var(--x); top:0; width:1px; height:100%; }
-  #guides::after { top:var(--y); left:0; height:1px; width:100%; }
-  #tooltip { position:absolute; box-sizing:border-box; width:max-content; max-width:min(400px, 100%); max-height:100%;
-    overflow:hidden; padding:7px 10px; background:#14243af5; color:#dbe7f5; border-radius:7px;
-    font:12px/1.55 'Segoe UI',sans-serif; font-variant-numeric:tabular-nums; box-shadow:0 4px 14px #0f172a24; }
-  #tooltip > div { display:flex; justify-content:space-between; align-items:baseline; gap:14px; white-space:nowrap; }
-  #tooltip span { min-width:0; overflow:hidden; text-overflow:ellipsis; }
-  #tooltip span + span { flex-shrink:0; max-width:100%; color:#abd9ff; }
-  #tooltip.event-tip > div { flex-wrap:wrap; row-gap:0; }
-  #tooltip.event-tip span { white-space:normal; overflow-wrap:anywhere; }
-  #tooltip > div:first-child { color:white; font-size:13px; font-weight:600; }
   #toolbar button[aria-pressed=true] { color:var(--accent); background:var(--accent-soft); }
   @media (max-width:1000px) {
     #workspace { padding:8px; gap:8px; }
@@ -226,8 +212,7 @@
   </div>
   <div id="workspace">
     <div id="canvas-wrap">
-      <canvas id="canvas" tabindex="-1"></canvas>
-      <div id="guides" hidden><div id="tooltip"></div></div>
+      <div id="timeline" style="position:absolute;inset:0"></div>
       <div id="status">connecting…</div>
     </div>
     <aside id="editor">
@@ -400,147 +385,24 @@
 <div id="context-menu"></div>
 <script src="i18n.js"></script>
 <script src="zh-CN.js"></script>
-<script src="layout.js"></script>
-<script src="timeline-items.js"></script>
+<script src="history-timeline/history-timeline.js"></script>
 <script>
 "use strict";
 i18n.init();
 setStatus(tr("connecting…"));
 
-const US_PER_DAY = 86400e6;
-function jdToGregorian(jd) {
-  const z = Math.floor(jd + 0.5), f = jd + 0.5 - z;
-  const alpha = Math.floor((z - 1867216.25) / 36524.25);
-  const a = z + 1 + alpha - Math.floor(alpha / 4);
-  const b = a + 1524, c = Math.floor((b - 122.1) / 365.25);
-  const d = Math.floor(365.25 * c), e = Math.floor((b - d) / 30.6001);
-  const dayFloat = b - d - Math.floor(30.6001 * e) + f;
-  const month = e < 14 ? e - 1 : e - 13;
-  const year = month > 2 ? c - 4716 : c - 4715;
-  const day = Math.floor(dayFloat), frac = dayFloat - day;
-  const secs = Math.floor(frac * 86400 + 1e-6);
-  return { year, month, day, hour: Math.floor(secs / 3600),
-    minute: Math.floor((secs % 3600) / 60), second: secs % 60 };
-}
-function gregorianToJd(y, m, d) {
-  const a = Math.floor((14 - m) / 12), y2 = y + 4800 - a, m2 = m + 12 * a - 3;
-  return d + Math.floor((153 * m2 + 2) / 5) + 365 * y2 + Math.floor(y2 / 4) -
-    Math.floor(y2 / 100) + Math.floor(y2 / 400) - 32045;
-}
-const usToJd = us => us / US_PER_DAY;
-const jdToUs = jd => Math.round(jd * US_PER_DAY);
-
-const DAY = 1, WEEK = 7, MONTH = 30, QUARTER = 90, YEAR = 365.2425;
-const LEVELS = [
-  { name: "minute", days: 1 / 1440, step: 1 }, { name: "10min", days: 10 / 1440, step: 10 },
-  { name: "hour", days: 1 / 24, step: 1 }, { name: "6hour", days: 6 / 24, step: 6 },
-  { name: "day", days: DAY, step: 1 }, { name: "week", days: WEEK, step: 1 },
-  { name: "month", days: MONTH, step: 1 }, { name: "quarter", days: QUARTER, step: 3 },
-  { name: "year", days: YEAR, step: 1 }, { name: "2year", days: 2 * YEAR, step: 2 },
-  { name: "5year", days: 5 * YEAR, step: 5 }, { name: "10year", days: 10 * YEAR, step: 10 },
-  { name: "20year", days: 20 * YEAR, step: 20 }, { name: "50year", days: 50 * YEAR, step: 50 },
-  { name: "100year", days: 100 * YEAR, step: 100 }, { name: "200year", days: 200 * YEAR, step: 200 },
-  { name: "500year", days: 500 * YEAR, step: 500 }, { name: "1000year", days: 1000 * YEAR, step: 1000 },
-  { name: "2000year", days: 2000 * YEAR, step: 2000 }, { name: "5000year", days: 5000 * YEAR, step: 5000 }
-];
-const FADE_MIN = 50, FADE_FULL = 100, DEMOTE = 300;
-function yearMagnitude(year) {
-  let label = String(year);
-  if (year >= 10000) {
-    const units = document.documentElement.lang === "zh-CN"
-      ? [[1e8,"亿"], [1e7,"千万"], [1e4,"万"]] : [[1e9,"B"], [1e6,"M"], [1e3,"K"]];
-    // Never round two neighbouring years to the same label.
-    for (const [factor, unit] of units) {
-      if (year >= factor && (year % (factor/100) === 0 || factor <= 10000)) {
-        label = String(year / factor) + unit;
-        break;
-      }
-    }
-  }
-  return label;
-}
-function fmtYear(y) {
-  return y <= 0 ? tr("{year} BC", {year:yearMagnitude(1-y)}) : yearMagnitude(y);
-}
-function fmtDate(g) {
-  return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
-}
-function tickLabel(jd, level) {
-  const g = jdToGregorian(jd);
-  if (level.name === "month") return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}`;
-  if (level.name === "quarter") return tr("{year}-Q{quarter}", {year:fmtYear(g.year), quarter:Math.ceil(g.month/3)});
-  if (["minute", "10min", "hour", "6hour"].includes(level.name)) {
-    return `${fmtDate(g)} ${String(g.hour).padStart(2, "0")}:${String(g.minute).padStart(2, "0")}`;
-  }
-  if (["day", "week"].includes(level.name)) return fmtDate(g);
-  return fmtYear(g.year);
-}
-function snapJd(jd, level) {
-  const g = jdToGregorian(jd);
-  if (["minute", "10min"].includes(level.name)) {
-    const minute = g.minute - g.minute % level.step;
-    return gregorianToJd(g.year, g.month, g.day) + (g.hour * 60 + minute) / 1440 - 0.5;
-  }
-  if (["hour", "6hour"].includes(level.name)) {
-    const hour = g.hour - g.hour % level.step;
-    return gregorianToJd(g.year, g.month, g.day) + hour / 24 - 0.5;
-  }
-  if (["day", "week"].includes(level.name)) return Math.floor(jd + 0.5) - 0.5;
-  if (["month", "quarter"].includes(level.name)) {
-    const m = level.name === "quarter" ? Math.floor((g.month - 1) / 3) * 3 + 1 : g.month;
-    return gregorianToJd(g.year, m, 1) - 0.5;
-  }
-  // Align multi-year marks to the displayed era, keeping astronomical
-  // year zero (1 BC) for calendar calculations.
-  const yy = g.year <= 0 ? 1 - Math.ceil((1 - g.year) / level.step) * level.step
-    : Math.max(1, Math.floor(g.year / level.step) * level.step);
-  return gregorianToJd(yy, 1, 1) - 0.5;
-}
-function nextJd(jd, level) {
-  if (["minute", "10min", "hour", "6hour", "day", "week"].includes(level.name)) return jd + level.days;
-  const g = jdToGregorian(jd + 0.1);
-  if (level.name === "month") {
-    let m = g.month + 1, y = g.year;
-    if (m > 12) { m = 1; y++; }
-    return gregorianToJd(y, m, 1) - 0.5;
-  }
-  if (level.name === "quarter") {
-    let m = g.month + 3, y = g.year;
-    if (m > 12) { m -= 12; y++; }
-    return gregorianToJd(y, m, 1) - 0.5;
-  }
-  const year = g.year === 1 && level.step > 1 ? level.step : g.year + level.step;
-  return gregorianToJd(year, 1, 1) - 0.5;
-}
-function tickLayers(centerJd, pxPerDay, length) {
-  const out = [];
-  if (!(pxPerDay > 0) || !Number.isFinite(pxPerDay)) return out;
-  // Extend the 1–2–5 sequence only when an overview needs coarser ticks.
-  while (LEVELS.at(-1).days * pxPerDay <= DEMOTE) {
-    const decade = LEVELS.at(-1).step * 2;
-    for (const step of [decade, 2 * decade, 5 * decade]) {
-      LEVELS.push({name:step + "year", days:step * YEAR, step});
-    }
-  }
-  for (const level of LEVELS) {
-    const px = level.days * pxPerDay;
-    if (px < FADE_MIN) continue;
-    const alpha = px >= FADE_FULL ? 1 : (px - FADE_MIN) / (FADE_FULL - FADE_MIN);
-    const role = px < FADE_FULL ? "minor" : px > DEMOTE ? "demoted" : "major";
-    const start = centerJd - length / 2 / pxPerDay, end = centerJd + length / 2 / pxPerDay;
-    const ticks = []; let t = snapJd(start, level), guard = 0;
-    while (t < end && guard++ < 300) { if (t >= start) ticks.push(t); t = nextJd(t, level); }
-    out.push({ level, ticks, alpha, role });
-    if (px > DEMOTE) break;
-  }
-  return out;
-}
-
+const timeline = new HistoryTimeline(document.getElementById("timeline"), {
+  locale:document.documentElement.lang, translate:tr
+});
+const resize = () => timeline.resize();
+const fitToView = range => timeline.fit(range);
+const optimizeLayout = id => timeline.optimizeLayout(id);
+const toggleOrientation = () => timeline.toggleOrientation();
+const revealTime = time => timeline.revealTime(time);
+const fmtIndexTime = event => timeline.formatEventTime(event);
 const STORAGE_KEY = "universal-history.web.workspace.v2";
-const THREAD_COLORS = [["#def3ee", "#a3ded3"], ["#fce9df", "#f5c3ad"], ["#e2edfc", "#b3cff5"],
-  ["#fcf1cf", "#efd17a"], ["#e4f2da", "#a7d69b"], ["#eee6fb", "#ccb1f3"]];
-let viewState = { centerJd: usToJd(211813444800000000), pxPerDay: 2, orientation: "horizontal",
-  axisOffset: 50, tips: true, threadBackgrounds: true, trackDividers: true, threadMeta: {}, filterConfig: null };
+const prefs = {...timeline.getViewState(), threadMeta:{}, filterConfig:null};
+
 let allEvents = [];
 let threads = [];
 let workspaceSources = [];
@@ -557,20 +419,55 @@ let savedLockedValues = {};
 let managerSelection = null;
 let quickThread = null;
 let contextThread = null;
+
 try {
   const saved = localStorage.getItem(STORAGE_KEY);
-  if (saved) viewState = Object.assign(viewState, JSON.parse(saved));
+  if (saved) Object.assign(prefs,JSON.parse(saved));
+  timeline.setViewState(prefs,{silent:true});
 } catch (error) { console.warn("Could not restore view state", error); }
-function persist() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(viewState)); } catch (_) {} }
+function persist() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs)); } catch (_) {} }
 function sourceKey(source) { return source || "(empty source)"; }
 function threadMeta(source) {
-  if (!Object.hasOwn(viewState.threadMeta, sourceKey(source))) {
-    const count = Object.keys(viewState.threadMeta).length;
-    viewState.threadMeta[sourceKey(source)] = { side: count % 2 === 0 ? "right" : "left",
-      share: 0.5, colorIdx: count % THREAD_COLORS.length, order: count };
+  if (!Object.hasOwn(prefs.threadMeta, sourceKey(source))) {
+    const count = Object.keys(prefs.threadMeta).length;
+    prefs.threadMeta[sourceKey(source)] = { side: count % 2 === 0 ? "right" : "left",
+      share: 0.5, colorIdx: count % 6, order: count };
   }
-  return viewState.threadMeta[sourceKey(source)];
+  return prefs.threadMeta[sourceKey(source)];
 }
+
+
+function syncThreads() {
+  const current = new Set(timeline.getThreads().map(t => t.id));
+  timeline.setThreads(threads.map(t => {
+    const state = layoutFiles.get(t.source);
+    const install = state && !current.has(t.source);
+    return {id:t.source, title:fileLabel(t.source).split(/[\\/]/).pop(),
+      side:t.side, weight:t.share, mode:threadMeta(t.source).mode || "auto",
+      colors:t.fixedColors, colorIndex:t.colorIdx, events:t.events,
+      layout:install && (state.layout || state.tracks.length) ? {tracks:state.tracks} : undefined,
+      repairDefault:!!(install && !state.name && state.layout)};
+  }));
+}
+timeline.on("viewportChanged", view => { Object.assign(prefs, view); persist(); });
+timeline.on("threadChanged", list => {
+  for (const info of list) {
+    const t = threads.find(t => t.source === info.id);
+    if (t) t.share = threadMeta(info.id).share = info.weight;
+  }
+});
+timeline.on("eventClick", info => showEvent(info.eventId));
+timeline.on("eventDoubleClick", info => showEvent(info.eventId,true));
+timeline.on("blankDoubleClick", info => {
+  if (owners.get(info.threadId)) openEditorForNew(info.threadId,info.date);
+});
+timeline.on("groupClick", showGroup);
+const tipsButton = document.getElementById("tips");
+tipsButton.setAttribute("aria-pressed", prefs.tips);
+tipsButton.onclick = () => {
+  timeline.setViewState({tips:!prefs.tips});
+  tipsButton.setAttribute("aria-pressed", prefs.tips);
+};
 
 async function api(path, options = {}) {
   const response = await fetch(path, options);
@@ -623,7 +520,7 @@ async function reload(canApply = null) {
     return { source: item.source, eventCount: item.event_count,
       events: events.filter(e => e.source === item.source), side: meta.side, share: meta.share,
       colorIdx: meta.colorIdx, order: meta.order, custom: false };
-  }).filter(t => viewState.threadMeta[sourceKey(t.source)].visible !== false);
+  }).filter(t => prefs.threadMeta[sourceKey(t.source)].visible !== false);
   if (filterEvents) {
     const meta = threadMeta("__filter__");
     threads.push({ source: "__filter__", eventCount: filterEvents.length, events: filterEvents,
@@ -631,482 +528,38 @@ async function reload(canApply = null) {
       custom: true, fixedColors: ["#dce6f0", "#c8d2f0"] });
   }
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || sourceKey(a.source).localeCompare(sourceKey(b.source)));
-  const active = new Set(threads.map(t => t.source));
-  for (const source of trackPlans.keys()) {
-    if (!active.has(source)) { trackPlans.delete(source); zoomHistory.delete(source); }
-  }
   layoutFiles.attach(arrangements);
-  layout(); draw(); refreshEditor(); renderThreadManager();
+  syncThreads(); refreshEditor(); renderThreadManager();
   setStatus(tr("{sources} sources · {count} events", {sources:sources.length, count:events.length}));
   return true;
 }
 
-const canvas = document.getElementById("canvas");
-const ctx = canvas.getContext("2d");
-let layoutItems = [], bands = [], dividers = [];
-const crossPos = pos => viewState.orientation === "horizontal" ? pos.y : pos.x;
-const direction = side => side === "right" ? 1 : -1;
-const clamp = (v, low, high) => Math.max(low, Math.min(high, v));
-function resize() {
-  canvas.width = canvas.clientWidth * devicePixelRatio;
-  canvas.height = canvas.clientHeight * devicePixelRatio;
-  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
-  layout(); draw();
-}
-const axisLength = () => viewState.orientation === "horizontal" ? canvas.clientWidth : canvas.clientHeight;
-const crossLength = () => viewState.orientation === "horizontal" ? canvas.clientHeight : canvas.clientWidth;
-const crossCenter = () => crossLength() * (0.15 + 0.70 * viewState.axisOffset / 100);
-function timeToAxis(jd) { return axisLength() / 2 + (jd - viewState.centerJd) * viewState.pxPerDay; }
-function axisToTime(pos) { return viewState.centerJd + (pos - axisLength() / 2) / viewState.pxPerDay; }
-const ITEM_H = 22, TRACK_GAP = 4;
-const THREAD_GAP = 6, CROSS_EDGE_MARGIN = 25, AXIS_LABEL_CLEARANCE = 34;
-
-// Tick labels are drawn below a horizontal axis and to the left of a vertical
-// one.  Reserve that side of the axis so the nearest event cannot cover them.
-function axisGap(side) {
-  if (side !== axisLabelSide()) return THREAD_GAP;
-  return viewState.orientation === "vertical" ? 56 : AXIS_LABEL_CLEARANCE;
-}
-function axisLabelSide() {
-  return viewState.orientation === "horizontal" ? "right" : "left";
-}
-function sideBudget(side) {
-  const available = side === "left" ? crossCenter() : crossLength() - crossCenter();
-  return Math.max(ITEM_H, available - CROSS_EDGE_MARGIN - axisGap(side));
-}
-
-function layout() {
-  frozenTip = false;
-  guides.hidden = true;
-  layoutItems = [];
-  bands = [];
-  dividers = [{ at: crossCenter(), axis: true }];
-  const center = crossCenter();
-  for (const side of ["left", "right"]) {
-    const sideThreads = threads.filter(t => t.side === side);
-    if (!sideThreads.length) continue;
-    const budget = sideBudget(side) - THREAD_GAP * (sideThreads.length - 1);
-    const minimum = clamp(budget / sideThreads.length, ITEM_H, ITEM_H + RAIL);
-    const free = Math.max(0, budget - minimum * sideThreads.length);
-    const totalShare = sideThreads.reduce((sum, t) => sum + t.share, 0);
-    const sign = direction(side);
-    let nearEdge = center + sign * axisGap(side);
-    let previous = null;
-    for (const thread of sideThreads) {
-      const bandSize = minimum + free * thread.share / totalShare;
-      const start = side === "right" ? nearEdge : nearEdge - bandSize;
-      const band = { thread, start, bandSize };
-      bands.push(band);
-      if (previous && free > 0) {
-        dividers.push({ at: nearEdge - sign * THREAD_GAP / 2, previous, thread,
-          sign, unitsPerPixel: totalShare / free });
-      }
-      previous = thread;
-      for (const item of layoutBand(band)) layoutItems.push(item);
-      nearEdge = side === "right" ? nearEdge + bandSize + THREAD_GAP : nearEdge - bandSize - THREAD_GAP;
-    }
-  }
-}
-function roundRect(c, x, y, w, h, r) {
-  c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r);
-  c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
-}
-function ellipsize(text, maxPx) {
-  if (ctx.measureText(text).width <= maxPx) return text;
-  while (text && ctx.measureText(text + "…").width > maxPx) text = text.slice(0, -1);
-  return text + "…";
-}
-function draw(dirty = null) {
-  const W = canvas.clientWidth, H = canvas.clientHeight;
-  ctx.textAlign = "left";
-  ctx.clearRect(0, 0, W, H); ctx.fillStyle = "#f5f7fb"; ctx.fillRect(0, 0, W, H);
-  ctx.font = "12px 'Segoe UI', sans-serif"; ctx.textBaseline = "alphabetic";
-  for (const band of bands) {
-    const {thread, start, bandSize} = band;
-    const plan = trackPlans.get(thread.source);
-    paintBandBackground(band, plan?.count ?? 0);
-    if (plan?.hasPoints) {
-      const rail = baseline({thread, start, bandSize});
-      ctx.fillStyle = "#7794b44d";
-      if (viewState.orientation === "horizontal") ctx.fillRect(0,rail-0.5,W,1);
-      else ctx.fillRect(rail-0.5,0,1,H);
-    }
-    if (bandSize < ITEM_H + RAIL) continue;
-    ctx.fillStyle = "#6b7280"; ctx.save();
-    const labelCross = thread.side === "right" ? start + bandSize - 5 : start + 14;
-    if (viewState.orientation === "horizontal") ctx.fillText(fileLabel(thread.source), 8, labelCross);
-    else {
-      const label = fileLabel(thread.source).split(/[\\/]/).pop();
-      const [top, bottom] = band.nameWindow;
-      const length = Math.min(labelLength(label), bottom-top);
-      const x = thread.side === "right" ? start+bandSize-RAIL/2 : start+RAIL/2;
-      verticalLabel(label, x, top+length/2, length);
-    }
-    ctx.restore();
-  }
-  const axisPos = crossCenter();
-  ctx.strokeStyle = "#787878"; ctx.lineWidth = 2; ctx.beginPath();
-  if (viewState.orientation === "horizontal") { ctx.moveTo(0, axisPos); ctx.lineTo(W, axisPos); }
-  else { ctx.moveTo(axisPos, 0); ctx.lineTo(axisPos, H); }
-  ctx.stroke();
-  const layers = tickLayers(viewState.centerJd, viewState.pxPerDay, axisLength());
-  // Wide year labels from adjacent layers can overlap at 2/5 intervals.
-  const yearLabels = layers.find(l => l.role === "major" && l.level.days >= YEAR);
-  for (let i = layers.length - 1; i >= 0; i--) {
-    const layer = layers[i], alpha = layer.role === "demoted" ? 0.3 : layer.alpha;
-    for (const tick of layer.ticks) {
-      const pos = timeToAxis(tick); ctx.globalAlpha = alpha; ctx.strokeStyle = "#646464"; ctx.lineWidth = 1;
-      ctx.beginPath();
-      if (viewState.orientation === "horizontal") { ctx.moveTo(pos, axisPos); ctx.lineTo(pos, axisPos + (layer.role === "minor" ? 4 : 7)); }
-      else { ctx.moveTo(axisPos, pos); ctx.lineTo(axisPos + (layer.role === "minor" ? 4 : 7), pos); }
-      ctx.stroke();
-      // Minor ticks provide useful visual density but their labels overlap
-      // labels from major layers at shared dates, producing ghosted numerals.
-      if (layer.role !== "minor" && (!yearLabels || layer === yearLabels)) {
-        ctx.save(); ctx.fillStyle = "#52525b";
-        if (viewState.orientation === "horizontal") {
-          ctx.textAlign = "center"; ctx.fillText(tickLabel(tick, layer.level), pos, axisPos + 22);
-        } else {
-          const year = fmtYear(jdToGregorian(tick).year);
-          const suffix = tickLabel(tick, layer.level).slice(year.length);
-          const lines = suffix ? [year, ...suffix.slice(1).split(" ")] : [year];
-          ctx.textAlign = "right";
-          ctx.textBaseline = "middle";
-          lines.forEach((line, row) =>
-            ctx.fillText(line, axisPos-6, pos+(row-(lines.length-1)/2)*14, 46));
-        }
-        ctx.restore();
-      }
-      ctx.globalAlpha = 1;
-    }
-  }
-  ctx.fillStyle = "#91a4bc";
-  for (const divider of dividers) {
-    if (divider.axis) continue;
-    if (viewState.orientation === "horizontal") ctx.fillRect(W / 2 - 18, divider.at - 1, 36, 2);
-    else ctx.fillRect(divider.at - 1, H / 2 - 18, 2, 36);
-  }
-  paintEvents(dirty);
-}
-/* ---------- canvas interactions ------------------------------------------- */
-function canvasPosition(event) {
-  const rect = canvas.getBoundingClientRect();
-  return { x: event.clientX - rect.left, y: event.clientY - rect.top };
-}
-function itemAt(x, y) {
-  // A compact thread can place its overflow badge above the final track.
-  for (const item of layoutItems) {
-    if (item.group && x >= item.x && x <= item.x + item.w && y >= item.y && y <= item.y + item.h) return item;
-  }
-  const [along, across] = viewState.orientation === "horizontal" ? [x,y] : [y,x];
-  for (const item of layoutItems) {
-    if (!item.point) continue;
-    if (Math.hypot(along-item.anchor, across-item.dot) <= 5) return item;
-    if (!item.bare && x >= item.x && x <= item.x+item.w && y >= item.y && y <= item.y+item.h) return item;
-  }
-  for (let i = layoutItems.length - 1; i >= 0; i--) {
-    const item = layoutItems[i];
-    if (item.point || item.group) continue;
-    if (along >= item.t0 && along < item.t1 &&
-        across >= item.cross && across < item.cross + item.height) return item;
-  }
-  return null;
-}
-function threadAt(x, y) {
-  const hit = itemAt(x, y);
-  if (hit) return hit.thread;
-  const cross = crossPos({ x, y });
-  return bands.find(b => cross >= b.start && cross <= b.start + b.bandSize)?.thread ?? null;
-}
-function sideAt(x, y) {
-  const near = crossCenter();
-  return viewState.orientation === "horizontal" ? (y >= near ? "right" : "left") : (x >= near ? "right" : "left");
-}
-function clickedTimeText(x, y) {
-  const jd = axisToTime(viewState.orientation === "horizontal" ? x : y);
-  const g = jdToGregorian(jd);
-  return `${g.year <= 0 ? (1-g.year) + " BC" : g.year}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
-}
-function fmtIndexTime(index) {
-  const original = index.time_text || index.labels?.time?.[0] || "";
-  if (index.temporal) {
-    const {normalized, status} = index.temporal;
-    const value = original || normalized;
-    if (status === "partial") return value + " · " + tr("Partially resolved");
-    if (status === "choice") return value + " · " + tr("One of these dates");
-    if (status === "invalid") return tr("invalid");
-    if (status !== "resolved") return value + " · " + tr("Unresolved") + " (" + tr(status) + ")";
-    const parts = index.temporal.parts;
-    if (parts?.length === 1) {
-      const {start, end} = parts[0];
-      const bounds = end ? [start, end] : [start];
-      if (bounds.every(b => b.precision === "year" && !b.qualifier) &&
-          bounds.some(b => Number(b.text) <= -9999 || Number(b.text) >= 10000)) {
-        return bounds.map(b => fmtYear(Number(b.text))).join(" – ");
-      }
-    }
-    if (normalized && value !== normalized) return value + " → " + normalized;
-    if (!/^\d{4}\/\d{4}$/.test(value)) return value;
-  }
-  if (/^-?\d{4,6}(?:-\d{2})?(?:\/-?\d{4,6}(?:-\d{2})?)?$/.test(original))
-    return original.replace("/", " ~ ");
-  const fmt = us => {
-    const g = jdToGregorian(usToJd(us));
-    return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
+function showGroup(item) {
+  const page = document.getElementById("text-body");
+  showTextDialog(tr("{count} events · {file}", {count:item.group.length, file:fileLabel(item.threadId)}), "");
+  const zoom = document.createElement("button");
+  zoom.className = "btn btn-primary";
+  zoom.textContent = tr("Zoom to group");
+  zoom.onclick = () => {
+    const times = item.group.map(e => e.since);
+    const lo = times.reduce((a,b) => Math.min(a,b)), hi = times.reduce((a,b) => Math.max(a,b));
+    closeDialog("text-dialog");
+    if (hi > lo) timeline.setRange(lo-(hi-lo)/6, hi+(hi-lo)/6);
+    else { timeline.goTo(lo); timeline.zoom(4); }
   };
-  if (index.since == null) return tr("(no time)");
-  return index.until != null && index.until !== index.since ? `${fmt(index.since)} ~ ${fmt(index.until)}` : fmt(index.since);
-}
-const tooltip = document.getElementById("tooltip");
-const guides = document.getElementById("guides");
-const tipsButton = document.getElementById("tips");
-let dragStart = null, downPosition = null, resizing = null;
-tipsButton.setAttribute("aria-pressed", viewState.tips);
-tipsButton.onclick = () => {
-  viewState.tips = !viewState.tips;
-  tipsButton.setAttribute("aria-pressed", viewState.tips);
-  hideTips();
-  persist();
-};
-function hideTips() {
-  frozenTip = false;
-  guides.hidden = true;
-  canvas.style.cursor = "";
-}
-function dividerAt(pos) {
-  return dividers.find(d => Math.abs(d.at - crossPos(pos)) <= (d.axis ? 4 : THREAD_GAP / 2));
-}
-function tipPosition(cursor, size, limit) {
-  const after = cursor + 15;
-  return clamp(after + size <= limit ? after : cursor - size - 15, 0, limit - size);
-}
-let lastTipPosition = null, compareThreads = false, frozenTip = false, movingCard = null;
-function tipTitle(e, time) {
-  return (e.abstract || tr("(untitled)")) + (TimelineLayout.possible(e,time) ? " ?" : "");
+  page.append(zoom);
+  for (const event of item.group) {
+    const row = document.createElement("button");
+    row.className = "menu-item";
+    row.textContent = fmtIndexTime(event) + "   " + (event.abstract || tr("(untitled)"));
+    row.onclick = () => { closeDialog("text-dialog"); showEvent(event.uuid); };
+    page.append(row);
+  }
 }
 
-// Use the hovered occurrence only, without the editor's normalization preview.
-function tipTime(e) {
-  const p = e.part;
-  // Legacy bounds can turn a century into its final day. Keep the source
-  // precision and shorten only explicit year numbers in the original text.
-  if (!p && e.time_text) {
-    return e.time_text.replace(/\b[1-9]\d{4,11}(?=年|\s*(?:BC|AD)\b)/gi,
-      digits => yearMagnitude(Number(digits))).replace(/年-(?=公元|前)/g, "年 – ");
-  }
-  function label(us, bound) {
-    const g = jdToGregorian(usToJd(us));
-    if (!bound) return g.month === 1 && g.day === 1 ? fmtYear(g.year) : fmtDate(g);
-    if (bound.precision === "year") return fmtYear(Number(bound.text.replace(/[?~%]$/, "")));
-    if (bound.precision === "month") return fmtYear(g.year) + "-" + String(g.month).padStart(2,"0");
-    if (bound.precision === "day") return fmtDate(g);
-    return bound.text;
-  }
-  const from = label(e.since, p?.start);
-  if (e.bracket || TimelineLayout.isPoint(e)) return from;
-  const to = label(p?.end?.lo ?? e.until, p?.end);
-  return from + " – " + to;
-}
-
-function periodProgress(e, time, date) {
-  if (e.bracket || e.until <= e.since) return "";
-  const start = jdToGregorian(usToJd(e.since)).year;
-  const boundary = e.part?.end;
-  const end = boundary?.precision === "year" && boundary.lo === e.until
-    ? jdToGregorian(usToJd(e.until) - 1).year : jdToGregorian(usToJd(boundary?.lo ?? e.until)).year;
-  const fraction = clamp((time - e.since)/(e.until - e.since), 0, 1);
-  const percent = fraction > 0 && fraction < 0.005 ? "<1%" :
-    fraction >= 0.995 && fraction < 1 ? ">99%" : Math.round(fraction*100) + "%";
-  if (start !== end) return tr("Year {year} / {total}", {
-    year:yearMagnitude(clamp(date.year, start, end) - start + 1), total:yearMagnitude(end - start + 1)
-  }) + " · " + percent;
-  const days = Math.ceil(usToJd(e.until - e.since));
-  return days <= 1 ? percent : tr("Day {day} / {total}", {
-    day:clamp(Math.floor(usToJd(time - e.since))+1, 1, days), total:days
-  }) + " · " + percent;
-}
-
-function concurrentPeriods(event) {
-  // A floating label may be far from the point. Query its date, not the mouse.
-  const hits = new Map();
-  for (const thread of threads) {
-    const index = trackPlans.get(thread.source)?.index;
-    if (!index) continue;
-    for (const e of index.query(event.since, event.since)) {
-      if (e.uuid === event.uuid || e.bracket || !(e.until > event.since)) continue;
-      hits.set(e.uuid, e);
-    }
-  }
-  if (!hits.size) return "";
-  const parents = (event.part_of || []).map(id => hits.get(id)).filter(Boolean);
-  const items = parents.length ? parents : [...hits.values()];
-  const names = items.slice(0,2).map(e => tipTitle(e, event.since)).join(" · ");
-  const context = parents.length ? tr("Part of {names}", {names}) : tr("Concurrent {names}", {names});
-  return context + (items.length > 2 ? " +" + (items.length - 2) : "");
-}
-
-function renderTip(rows) {
-  tooltip.replaceChildren(...rows.map(values => {
-    const row = document.createElement("div");
-    for (const value of values) {
-      if (!value) continue;
-      const span = document.createElement("span");
-      span.textContent = value;
-      row.append(span);
-    }
-    return row;
-  }));
-}
-
-function showTips(pos) {
-  if (dragStart) return;
-  lastTipPosition = pos;
-  const divider = dividerAt(pos);
-  canvas.style.cursor = divider ? (viewState.orientation === "horizontal" ? "row-resize" : "col-resize")
-    : viewState.tips ? "crosshair" : "";
-  if (!viewState.tips) return;
-  const axis = viewState.orientation === "horizontal" ? pos.x : pos.y;
-  const time = jdToUs(axisToTime(axis));
-  const date = jdToGregorian(axisToTime(axis));
-  const clock = [date.hour, date.minute, date.second].map(n => String(n).padStart(2, "0")).join(":");
-  const cursor = fmtDate(date) + (viewState.pxPerDay >= 24 ? " " + clock : "");
-  const item = itemAt(pos.x, pos.y);
-  const rows = [];
-  if (compareThreads) {
-    rows.push([cursor]);
-    for (const thread of threads) {
-      const index = trackPlans.get(thread.source)?.index;
-      if (!index) continue;
-      const hits = new Map();
-      for (const e of index.query(jdToUs(axisToTime(axis-4)), jdToUs(axisToTime(axis+4)))) {
-        if (TimelineLayout.isPoint(e) ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
-            : e.since <= time && time < e.until) {
-          hits.set(e.uuid, tipTitle(e, time));
-        }
-      }
-      if (!hits.size) continue;
-      const name = fileLabel(thread.source).split(/[\\/]/).pop();
-      const titles = [...hits.values()].slice(0,3).join(" · ");
-      rows.push([name === titles ? name : name + "  ·  " + titles, hits.size > 3 ? "+" + (hits.size-3) : ""]);
-    }
-    if (rows.length === 1) rows[0].push(tr("No events here"));
-  } else if (item?.group) {
-    rows.push([cursor, tr("{count} events", {count:item.group.length})]);
-    for (const e of item.group.slice(0,2)) rows.push([tipTitle(e,e.since), tipTime(e)]);
-  } else if (item) {
-    const e = item.event;
-    const when = tipTime(e);
-    rows.push([tipTitle(e, time), when]);
-    const detail = item.point ? concurrentPeriods(e) : periodProgress(e, time, date);
-    if (cursor !== when) rows.push([item.point ? tr("Cursor {date}", {date:cursor}) : cursor, detail]);
-    else if (detail) rows.push([detail]);
-  } else {
-    rows.push([cursor, divider ? (divider.axis ? tr("Drag to move axis") : tr("Drag to resize threads")) : ""]);
-  }
-  tooltip.classList.toggle("event-tip", !!item && !compareThreads);
-  renderTip(rows);
-  guides.hidden = false;
-  guides.style.setProperty("--x", Math.floor(pos.x) + "px");
-  guides.style.setProperty("--y", Math.floor(pos.y) + "px");
-  tooltip.style.left = tipPosition(pos.x, tooltip.offsetWidth, canvas.clientWidth) + "px";
-  tooltip.style.top = tipPosition(pos.y, tooltip.offsetHeight, canvas.clientHeight) + "px";
-}
-canvas.addEventListener("mousedown", event => {
-  if (event.button !== 0) return;
-  hideTips();
-  dragStart = downPosition = canvasPosition(event);
-  const hit = event.altKey && itemAt(dragStart.x, dragStart.y);
-  movingCard = hit && !hit.group && (hit.point || layoutFiles.get(hit.thread.source)) ? hit : null;
-  resizing = movingCard ? null : dividerAt(dragStart);
-  if (resizing) {
-    canvas.style.cursor = viewState.orientation === "horizontal" ? "row-resize" : "col-resize";
-    if (!resizing.axis) {
-      resizing.initial = resizing.previous.share;
-      resizing.total = resizing.initial + resizing.thread.share;
-    }
-  } else canvas.classList.add("dragging");
-});
-window.addEventListener("mousemove", event => {
-  if (!dragStart) return;
-  const pos = canvasPosition(event);
-  if (movingCard) {
-    moveCard(movingCard, downPosition, pos);
-  } else if (resizing?.axis) {
-    viewState.axisOffset = clamp((crossPos(pos) / crossLength() - 0.15) * 100 / 0.70, 0, 100);
-  } else if (resizing) {
-    const { previous, thread, sign, initial, total, unitsPerPixel } = resizing;
-    const delta = sign * (crossPos(pos) - crossPos(downPosition));
-    previous.share = clamp(initial + delta * unitsPerPixel, 0.01, total - 0.01);
-    thread.share = total - previous.share;
-    threadMeta(previous.source).share = previous.share;
-    threadMeta(thread.source).share = thread.share;
-  } else {
-    const delta = viewState.orientation === "horizontal" ? pos.x - dragStart.x : pos.y - dragStart.y;
-    viewState.centerJd -= delta / viewState.pxPerDay;
-  }
-  dragStart = pos; layout(); draw();
-});
-function finishDrag() {
-  if (!dragStart) return;
-  if (movingCard && movingCard.dropTrack != null) {
-    layoutFiles.change(movingCard.thread, [{event:movingCard.event, track:movingCard.dropTrack}]);
-    layoutBand(bands.find(b => b.thread === movingCard.thread), true);
-    layout(); draw();
-  }
-  dragStart = resizing = movingCard = null;
-  canvas.classList.remove("dragging");
-  hideTips();
-  persist();
-}
-window.addEventListener("mouseup", finishDrag);
-window.addEventListener("blur", () => { compareThreads = false; finishDrag(); hideTips(); });
-canvas.addEventListener("wheel", event => {
-  event.preventDefault();
-  const pos = canvasPosition(event);
-  if (event.ctrlKey) {
-    const axisPosition = viewState.orientation === "horizontal" ? pos.x : pos.y;
-    const mouseJd = axisToTime(axisPosition);
-    const factor = event.deltaY < 0 ? 1.2 : 1 / 1.2;
-    viewState.pxPerDay = Math.min(1e8, Math.max(1e-11, viewState.pxPerDay * factor));
-    viewState.centerJd = mouseJd - (axisPosition - axisLength() / 2) / viewState.pxPerDay;
-  } else {
-    const delta = (event.deltaY + event.deltaX) / 120 * 0.1 * axisLength() / viewState.pxPerDay;
-    viewState.centerJd += delta;
-  }
-  layout(); draw(); persist();
-  showTips(pos);
-}, { passive: false });
-canvas.addEventListener("mousemove", event => {
-  if (!frozenTip) showTips(canvasPosition(event));
-});
-window.addEventListener("keyup", event => {
-  if (event.key === "Shift") {
-    compareThreads = false;
-    if (!guides.hidden && !frozenTip) showTips(lastTipPosition);
-  }
-});
-canvas.addEventListener("mouseleave", () => { if (!frozenTip) hideTips(); });
-canvas.addEventListener("click", event => {
-  if (downPosition) {
-    const startPosition = canvasPosition(event);
-    if (Math.hypot(startPosition.x - downPosition.x, startPosition.y - downPosition.y) > 6) return;
-  }
-  const pos = canvasPosition(event), item = itemAt(pos.x, pos.y);
-  if (item?.group) showGroup(item);
-  else if (item) showEvent(item.event.uuid);
-});
-canvas.addEventListener("dblclick", event => {
-  const pos = canvasPosition(event), item = itemAt(pos.x, pos.y);
-  if (item?.group) { showGroup(item); return; }
-  if (item) { showEvent(item.event.uuid, true); return; }
-  const thread = threadAt(pos.x, pos.y);
-  if (thread && !thread.custom && owners.get(thread.source)) openEditorForNew(thread.source, clickedTimeText(pos.x, pos.y));
-});
-canvas.addEventListener("contextmenu", event => {
-  hideTips();
-  event.preventDefault();
-  const pos = canvasPosition(event), item = itemAt(pos.x, pos.y);
-  contextThread = item ? item.thread : threadAt(pos.x, pos.y);
+timeline.on("contextMenu", info => {
+  const item = info.event || info.group ? info : null;
+  contextThread = threads.find(t => t.source === info.threadId);
   const menu = document.getElementById("context-menu");
   menu.replaceChildren();
   const addButton = (label, handler, enabled = true) => {
@@ -1117,32 +570,20 @@ canvas.addEventListener("contextmenu", event => {
   };
   if (item?.group) addButton(tr("Explore group"), () => showGroup(item));
   if (item && !item.group) {
-    const meta = threadMeta(item.thread.source);
-    const state = layoutFiles.get(item.thread.source);
-    const pinned = state ? state.assignments.get(TimelineLayout.key(item.event))?.manual
-      : Object.hasOwn(meta.pins || {}, item.event.uuid);
-    if (pinned) addButton(tr("Unpin track"), () => {
-      setPin(item, null);
-      layoutBand(bands.find(b => b.thread === item.thread), true);
-      layout(); draw();
-    });
+    if (item.pinned) addButton(tr("Unpin track"), () =>
+      timeline.pin(info.threadId,info.eventId,null,info.part));
   }
   if (item && !item.group && owners.get(item.event.source)) addButton(tr("Edit event"), () => showEvent(item.event.uuid, true));
-  if (item && !item.group && !item.thread.custom && owners.get(item.event.source)) addButton(tr("Delete event"), () => deleteEvent(item.event.uuid));
+  if (item && !item.group && !contextThread.custom && owners.get(item.event.source)) addButton(tr("Delete event"), () => deleteEvent(item.event.uuid));
   if (item) menu.append(Object.assign(document.createElement("hr")));
   addButton(tr("Manage timeline layout…"), () => openThreadManager(contextThread?.source));
   addButton(tr("Load file"), () => openFileDialog());
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
-    addButton(tr("New event"), () => openEditorForNew(contextThread.source, clickedTimeText(pos.x, pos.y)));
+    addButton(tr("New event"), () => openEditorForNew(contextThread.source, info.date));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
-    addButton(tr("Quick entry"), () => openQuickEntry(contextThread, clickedTimeText(pos.x, pos.y)));
-  if (contextThread) addButton(tr("Clear track pins"), () => {
-    layoutFiles.change(contextThread, [], true);
-    threadMeta(contextThread.source).pins = {};
-    optimizeLayout(contextThread.source);
-  }, layoutFiles.get(contextThread.source)
-    ? [...layoutFiles.get(contextThread.source).assignments.values()].some(a => a.manual)
-    : !!Object.keys(threadMeta(contextThread.source).pins || {}).length);
+    addButton(tr("Quick entry"), () => openQuickEntry(contextThread, info.date));
+  if (contextThread) addButton(tr("Clear track pins"), () =>
+    timeline.clearPins(contextThread.source), timeline.hasPins(contextThread.source));
   if (contextThread) addButton(tr("Optimize this thread"), () => optimizeLayout(contextThread.source));
   if (contextThread) addButton(tr("Change lane width…"), () => openThreadManager(contextThread.source));
   if (contextThread) addButton(tr("Switch side"), () => switchThreadSide(contextThread.source));
@@ -1152,8 +593,8 @@ canvas.addEventListener("contextmenu", event => {
   addButton(tr("Show all dates"), () => fitToView());
   addButton(tr("Toggle orientation"), toggleOrientation);
   menu.style.display = "block";
-  menu.style.left = Math.max(0, Math.min(event.clientX, innerWidth-menu.offsetWidth)) + "px";
-  menu.style.top = Math.max(0, Math.min(event.clientY, innerHeight-menu.offsetHeight)) + "px";
+  menu.style.left = Math.max(0, Math.min(info.clientX, innerWidth-menu.offsetWidth)) + "px";
+  menu.style.top = Math.max(0, Math.min(info.clientY, innerHeight-menu.offsetHeight)) + "px";
 });
 
 /* ---------- menus and dialogs ---------------------------------------------- */
@@ -1163,12 +604,11 @@ function hideMenus() {
 }
 document.querySelectorAll("[data-display]").forEach(button => {
   const key = button.dataset.display;
-  button.setAttribute("aria-pressed", viewState[key]);
+  button.setAttribute("aria-pressed", prefs[key]);
   button.onclick = () => {
-    viewState[key] = !viewState[key];
-    button.setAttribute("aria-pressed", viewState[key]);
-    draw();
-    persist();
+    prefs[key] = !prefs[key];
+    button.setAttribute("aria-pressed", prefs[key]);
+    timeline.setViewState({[key]:prefs[key]});
   };
 });
 document.querySelectorAll("[data-menu-button]").forEach(button => {
@@ -1276,17 +716,6 @@ function runAction(action) {
 window.addEventListener("keydown", event => {
   if (document.getElementById("document-dialog").classList.contains("open")) {
     if (event.key === "Escape") dismissDocument();
-    return;
-  }
-  if (event.key === "Shift") {
-    compareThreads = true;
-    if (!guides.hidden && !frozenTip) showTips(lastTipPosition);
-  }
-  if (event.code === "Space" && !guides.hidden && !event.repeat &&
-      !event.target.closest("input, textarea, select, button, [contenteditable]")) {
-    event.preventDefault();
-    frozenTip = !frozenTip;
-    if (!frozenTip) hideTips();
     return;
   }
   if (event.key === "Escape") {
@@ -1398,7 +827,7 @@ function openThreadManager(source = "") {
 }
 function renderThreadManager() {
   if (!document.getElementById("thread-dialog").classList.contains("open")) return;
-  document.getElementById("axis-offset").value = viewState.axisOffset;
+  document.getElementById("axis-offset").value = prefs.axisOffset;
   const select = document.getElementById("thread-add-source"), oldValue = select.value;
   select.replaceChildren();
   const placeholder = document.createElement("option");
@@ -1434,7 +863,8 @@ function renderThreadManager() {
   mode.value = selectedThread ? threadMeta(selectedThread.source).mode || "auto" : "auto";
   mode.onchange = () => {
     threadMeta(selectedThread.source).mode = mode.value;
-    optimizeLayout(selectedThread.source);
+    timeline.updateThread(selectedThread.source,{mode:mode.value});
+    optimizeLayout(selectedThread.source); persist();
   };
   const shareInput = document.getElementById("thread-share");
   shareInput.disabled = !selectedThread || threads.filter(t => t.side === selectedThread.side).length <= 1;
@@ -1443,14 +873,14 @@ function renderThreadManager() {
   document.getElementById("thread-add-right").disabled = !select.value;
 }
 document.getElementById("axis-offset").oninput = event => {
-  viewState.axisOffset = Number(event.target.value); layout(); draw(); persist();
+  timeline.setViewState({axisOffset:Number(event.target.value)});
 };
 document.getElementById("thread-share").onchange = event => {
   const thread = threads.find(t => t.source === managerSelection);
   if (!thread) return;
   const share = Math.max(0.01, Number(event.target.value) || 0.5);
   thread.share = share; threadMeta(thread.source).share = share;
-  layout(); draw(); persist(); renderThreadManager();
+  syncThreads(); persist(); renderThreadManager();
 };
 document.getElementById("thread-add-left").onclick = () => addThreadFromSelection("left");
 document.getElementById("thread-add-right").onclick = () => addThreadFromSelection("right");
@@ -1462,16 +892,15 @@ function addThreadFromSelection(side) {
   const existing = threads.find(t => t.source === source);
   if (existing) existing.side = side;
   else {
-    const maxOrder = Math.max(-1, ...Object.values(viewState.threadMeta).map(item => item.order ?? 0));
+    const maxOrder = Math.max(-1, ...Object.values(prefs.threadMeta).map(item => item.order ?? 0));
     meta.order = maxOrder + 1;
     const events = allEvents.filter(event => event.source === source);
     threads.push({ source, events, eventCount: events.length, side, share: meta.share,
       colorIdx: meta.colorIdx, order: meta.order, custom: false });
   }
-  layoutFiles.update(threads.find(t => t.source === source));
   managerSelection = source;
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-  layout(); draw(); persist(); renderThreadManager();
+  syncThreads(); persist(); renderThreadManager();
   setStatus(tr("{file} added on the {side} side", {file:sourceDisplay(source), side:tr(side)}));
 }
 document.getElementById("thread-up").onclick = () => moveThread(-1);
@@ -1487,25 +916,23 @@ function moveThread(delta) {
   threadMeta(thread.source).order = thread.order;
   threadMeta(swap.source).order = swap.order;
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-  layout(); draw(); persist(); renderThreadManager();
+  syncThreads(); persist(); renderThreadManager();
 }
 function switchThreadSide(source) {
   const meta = threadMeta(source);
   meta.side = meta.side === "left" ? "right" : "left";
-  meta.order = Math.max(-1, ...Object.values(viewState.threadMeta).map(item => item.order ?? 0)) + 1;
+  meta.order = Math.max(-1, ...Object.values(prefs.threadMeta).map(item => item.order ?? 0)) + 1;
   const thread = threads.find(item => item.source === source);
   if (thread) { thread.side = meta.side; thread.order = meta.order; threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0)); }
-  layout(); draw(); persist(); renderThreadManager();
+  syncThreads(); persist(); renderThreadManager();
 }
 function removeThread(source) {
   if (!confirm(tr("Remove '{file}' from the view?\nEvents remain in the workspace.", {file:sourceDisplay(source)}))) return;
   threadMeta(source).visible = false;
   threads = threads.filter(thread => thread.source !== source);
-  trackPlans.delete(source);
-  zoomHistory.delete(source);
-  if (source === "__filter__") { activeFilter = null; filterEvents = null; viewState.filterConfig = null; }
+  if (source === "__filter__") { activeFilter = null; filterEvents = null; prefs.filterConfig = null; }
   managerSelection = null;
-  layout(); draw(); persist(); renderThreadManager();
+  syncThreads(); persist(); renderThreadManager();
 }
 document.getElementById("thread-switch").onclick = () => managerSelection && switchThreadSide(managerSelection);
 document.getElementById("thread-remove").onclick = () => managerSelection && removeThread(managerSelection);
@@ -1523,7 +950,7 @@ function openFilterDialog() {
     const option = document.createElement("option"); option.value = thread.source;
     option.textContent = sourceDisplay(thread.source); select.append(option);
   }
-  const config = viewState.filterConfig;
+  const config = prefs.filterConfig;
   if (config) {
     select.value = config.source || "";
     document.getElementById("filter-focus").value = fieldName(config.focus || "");
@@ -1570,10 +997,10 @@ async function applyFilter() {
     const url = `/api/events?${query.toString()}`;
     filterEvents = await api(url);
     activeFilter = url;
-    viewState.filterConfig = config;
+    prefs.filterConfig = config;
     const meta = threadMeta("__filter__");
     meta.side = "left"; meta.visible = true;
-    meta.colorIdx = THREAD_COLORS.length;
+    meta.colorIdx = 6;
     if (!threads.some(thread => thread.source === "__filter__")) {
       threads.push({ source: "__filter__", events: filterEvents, eventCount: filterEvents.length,
         side: "left", share: meta.share, colorIdx: meta.colorIdx, order: meta.order,
@@ -1582,7 +1009,7 @@ async function applyFilter() {
     const thread = threads.find(item => item.source === "__filter__");
     thread.events = filterEvents; thread.eventCount = filterEvents.length;
     threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-    closeDialog("filter-dialog"); layout(); draw(); persist();
+    closeDialog("filter-dialog"); syncThreads(); persist();
     setStatus(tr("Filter result: {count} events", {count:filterEvents.length}));
     if (filterEvents.length) fitToView();
   } catch (error) {
@@ -2106,19 +1533,15 @@ document.getElementById("jump-form").onsubmit = async event => {
       jumpError.textContent = tr("Enter a valid date or a single period.");
       return;
     }
-    const lo = usToJd(part.start.lo), hi = usToJd((part.end || part.start).stop);
-    const period = part.end || ["window", "season"].includes(part.start.precision);
-    viewState.centerJd = ago
-      ? gregorianToJd(new Date().getFullYear() - Number(part.start.text), 1, 1) - 0.5
-      : period ? (lo + hi)/2 : lo;
-    if (!document.getElementById("jump-keep").checked) {
-      const span = period ? (hi-lo)/0.9 : part.start.precision === "year" ? 30*YEAR
-        : part.start.precision === "month" ? YEAR : 30;
-      viewState.pxPerDay = clamp(axisLength()/span, 1e-11, 1e8);
-    }
+    const lo = part.start.lo, hi = (part.end || part.start).stop;
+    const period = part.end || ["window","season"].includes(part.start.precision);
+    const center = ago ? timeline.fromYear(new Date().getFullYear() - Number(part.start.text))
+      : period ? (lo+hi)/2 : lo;
+    const spanDays = period ? (hi-lo)/86400e6/0.9 : part.start.precision === "year" ? 30*365.2425
+      : part.start.precision === "month" ? 365.2425 : 30;
+    timeline.goTo(center, document.getElementById("jump-keep").checked ? {} : {spanDays});
     closeDialog("jump-dialog");
-    layout(); draw(); persist();
-    canvas.focus();
+    timeline.focus();
   } catch (error) {
     jumpError.textContent = localError(error);
   } finally {
@@ -2126,54 +1549,6 @@ document.getElementById("jump-form").onsubmit = async event => {
   }
 };
 
-// Consider each thread independently so a small, distant thread stays visible.
-// Inspect endpoints, not durations: a long period can overlap the main window.
-function threadRange(events, main) {
-  const dates = [];
-  let lo = Infinity, hi = -Infinity;
-  for (const event of events) {
-    if (event.since == null) continue;
-    const start = usToJd(event.since), end = usToJd(event.until ?? event.since);
-    lo = Math.min(lo, start);
-    hi = Math.max(hi, end);
-    if (main) dates.push(start, end);
-  }
-  // Only exclude a sparse tail separated by at least ten central spans.
-  const limit = Math.floor(dates.length / 20);
-  if (limit) {
-    dates.sort((a,b) => a-b);
-    const last = dates.length - 1;
-    const gap = 10 * Math.max(YEAR, dates[last-limit] - dates[limit]);
-    for (let i = 1; i <= limit; i++) {
-      if (dates[i] - dates[i-1] > gap) lo = dates[i];
-      if (dates[last-i+1] - dates[last-i] > gap) hi = dates[last-i];
-    }
-  }
-  return [lo, hi];
-}
-function fitToView(range = "all") {
-  let lo = Infinity, hi = -Infinity;
-  for (const thread of threads) {
-    const [start, end] = threadRange(thread.events, range === "main");
-    lo = Math.min(lo, start);
-    hi = Math.max(hi, end);
-  }
-  if (!Number.isFinite(lo) || !Number.isFinite(hi)) return;
-  viewState.centerJd = (lo + hi) / 2;
-  viewState.pxPerDay = axisLength() * 0.9 / Math.max(hi - lo, 365);
-  layout(); draw(); persist();
-}
-function toggleOrientation() {
-  viewState.orientation = viewState.orientation === "horizontal" ? "vertical" : "horizontal";
-  layout(); draw(); persist();
-}
-function revealTime(us) {
-  if (us == null) return;
-  const jd = usToJd(us), half = axisLength() / 2 / viewState.pxPerDay;
-  if (jd < viewState.centerJd - half || jd > viewState.centerJd + half) {
-    viewState.centerJd = jd; layout(); draw(); persist();
-  }
-}
 document.addEventListener("languagechange", () => {
   hideMenus();
   refreshEditor();
@@ -2186,8 +1561,7 @@ document.addEventListener("languagechange", () => {
     for (const input of document.querySelectorAll(".label-tags")) input.placeholder = tr("tag1, tag2");
   }
   setStatus(tr("{sources} sources · {count} events", {sources:workspaceSources.length, count:allEvents.length}));
-  draw();
-  if (!guides.hidden && lastTipPosition) showTips(lastTipPosition);
+  timeline.setLocale(document.documentElement.lang);
 });
 function setStatus(text) { document.getElementById("status").textContent = text; }
 function showTextDialog(title, text) {
@@ -2204,15 +1578,13 @@ function connectWs() {
     setTimeout(connectWs, 2000);
   };
 }
-window.addEventListener("resize", resize);
 // A shared link can open at a specific era without fitting every data source.
 const initialView = new URLSearchParams(location.search);
 if (initialView.has("year")) {
   const year = Number(initialView.get("year"));
   const span = Number(initialView.get("years") || 30);
   if (Number.isInteger(year) && Math.abs(year) <= 999999 && span >= 1 && span <= 1e6) {
-    viewState.centerJd = gregorianToJd(year, 1, 1) - 0.5;
-    viewState.pxPerDay = axisLength() / (span * 365.2425);
+    timeline.goTo(timeline.fromYear(year), {spanDays:span*365.2425});
   }
 }
 resize();

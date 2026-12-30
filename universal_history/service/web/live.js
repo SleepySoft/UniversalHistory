@@ -38,7 +38,7 @@ function queueChange(change) {
   scheduleChanges();
 }
 function canRefresh() {
-  return following && !dragStart && !document.querySelector(".dialog-overlay.open");
+  return following && !timeline.isDragging() && !document.querySelector(".dialog-overlay.open");
 }
 
 // Keep label matching on the server, requesting only affected records.
@@ -68,76 +68,6 @@ function patchRecords(records, changes, accepts) {
     const next = changes.get(id);
     if (next && accepts(next)) records.push(next);
   }
-}
-
-// Resolve only changed threads with the same planner as pan/zoom. Retain
-// unchanged item objects so editing, hover and partial repaint agree.
-function patchGeometry(affected) {
-  const dirty = [], replacements = [];
-  for (const band of bands) {
-    if (!affected.has(band.thread)) continue;
-    const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [TimelineLayout.key(i.event), i]));
-    const hadPoints = trackPlans.get(band.thread.source)?.hasPoints;
-    const oldName = band.nameWindow;
-    layoutFiles.update(band.thread);
-    const nextItems = layoutBand(band, true);
-    if (oldName && (oldName[0] !== band.nameWindow[0] || oldName[1] !== band.nameWindow[1])) {
-      for (const [t0,t1] of [oldName, band.nameWindow]) dirty.push({anchor:t0, t0, t1});
-    }
-    if (hadPoints !== trackPlans.get(band.thread.source).hasPoints) {
-      dirty.push({anchor:0, t0:0, t1:axisLength()});
-    }
-    for (const item of nextItems) {
-      const prev = old.get(TimelineLayout.key(item.event));
-      old.delete(TimelineLayout.key(item.event));
-      if (prev && !prev.group && !item.group && prev.track === item.track &&
-          prev.t0 === item.t0 && prev.t1 === item.t1 && prev.point === item.point &&
-          prev.dot === item.dot && JSON.stringify(prev.blocks) === JSON.stringify(item.blocks) &&
-          JSON.stringify(prev.event.part) === JSON.stringify(item.event.part) &&
-          prev.event.time_text === item.event.time_text && prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
-          prev.event.until === item.event.until) {
-        prev.event = item.event;
-        replacements.push(prev);
-      } else {
-        if (prev) dirty.push(prev);
-        dirty.push(item);
-        replacements.push(item);
-      }
-    }
-    dirty.push(...old.values());
-  }
-  layoutItems = layoutItems.filter(i => !affected.has(i.thread)).concat(replacements);
-  repaintChanges(dirty);
-}
-
-function repaintChanges(items) {
-  // Clip the full cross-axis extent by time, including
-  // both old and new positions, so the underlying grid is restored too.
-  const length = axisLength();
-  const ranges = items.map(itemBounds).map(([a,b]) => [
-    Math.max(0, Math.floor(a)-12), Math.min(length, Math.ceil(b)+12)
-  ]).filter(([lo, hi]) => lo < hi).sort((a, b) => a[0] - b[0]);
-  if (!ranges.length) return;
-  const merged = [];
-  for (const range of ranges) {
-    const last = merged.at(-1);
-    if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
-    else merged.push(range);
-  }
-  // Single rectangular clips avoid differing anti-aliasing at shared paths.
-  // Bound draw calls on large batches by spanning the affected intervals.
-  const clips = merged.length <= 4 ? merged : [[merged[0][0], merged.at(-1)[1]]];
-  for (const [lo, hi] of clips) {
-    ctx.save();
-    try {
-      ctx.beginPath();
-      if (viewState.orientation === "horizontal") ctx.rect(lo, 0, hi - lo, crossLength());
-      else ctx.rect(0, lo, crossLength(), hi - lo);
-      ctx.clip();
-      draw([[lo, hi]]);
-    } finally { ctx.restore(); }
-  }
-  if (!guides.hidden && lastTipPosition) showTips(lastTipPosition);
 }
 
 // After a gap we need a fresh index, but unchanged sources can keep their
@@ -173,7 +103,16 @@ function patchWorkspace(changes, matches) {
     if (!thread.custom) patchRecords(thread.events, changes, e => e.source === thread.source);
     thread.eventCount = thread.events.length;
   }
-  patchGeometry(affected);
+  const batch = [];
+  for (const t of affected) {
+    const updated = [], removed = [];
+    for (const [id,record] of changes) {
+      if (record && (t.custom ? matches.has(id) : record.source === t.source)) updated.push(record);
+      else removed.push(id);
+    }
+    batch.push({threadId:t.source, updated, removed});
+  }
+  if (batch.length) timeline.applyChanges(batch);
   if (editor.classList.contains("open")) {
     if (document.activeElement.id !== "ed-record") refreshRecordList();
     if (selected && changes.has(selected.uuid)) refreshSelection(changes.get(selected.uuid));

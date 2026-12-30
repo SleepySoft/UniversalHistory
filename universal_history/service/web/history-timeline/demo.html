@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HistoryTimeline · 独立时间轴</title>
+<style>
+  * { box-sizing:border-box }
+  body { margin:auto; max-width:1350px; padding:4vw; background:#eef3f6; color:#19354a;
+    font:15px/1.65 system-ui,sans-serif }
+  h1 { font:600 28px/1.3 Georgia,serif; margin:0 }
+  header,nav { display:flex; align-items:center; gap:12px; flex-wrap:wrap }
+  header { justify-content:space-between; margin-bottom:20px }
+  p { margin:5px 0; color:#486274 }
+  main { display:grid; grid-template-columns:minmax(0,2fr) minmax(290px,1fr); gap:18px }
+  section { background:white; border:1px solid #ccdade; border-radius:12px; overflow:hidden }
+  nav { padding:12px 16px; font-weight:600 }
+  button { padding:6px 12px; font:inherit; font-size:13px; border:1px solid #bfd1d8; color:#145768;
+    background:#f6fbfc; border-radius:6px; cursor:pointer }
+  button:hover { background:#ddf3f2 }
+  .chart { height:clamp(340px,60vh,620px) }
+  output { font-size:14px; color:#145768 }
+  @media (max-width:800px) {main { grid-template-columns: minmax(0,1fr) }}
+</style>
+<header>
+  <div><h1>HistoryTimeline</h1><p>同一组史料，两个独立视口。拖动平移，按住 Ctrl 滚动缩放。</p></div>
+  <output id="selection">单击事件查看选中结果</output>
+</header>
+<main>
+  <section>
+    <nav>明清之际 <button id="reset">全景</button><button id="rotate">旋转</button>
+      <button id="change">添加事件</button></nav>
+    <div id="overview" class="chart"></div>
+  </section>
+  <section>
+    <nav>人物与事件 <button id="focus">定位 1644 年</button></nav>
+    <div id="detail" class="chart"></div>
+  </section>
+</main>
+<script src="./history-timeline.js"></script>
+<script>
+const overview = new HistoryTimeline(document.querySelector("#overview"), {locale:"zh-CN"});
+const detail = new HistoryTimeline(document.querySelector("#detail"), {locale:"zh-CN", orientation:"vertical"});
+const year = overview.fromYear;
+const transition = {id:"capital", title:"清廷迁都北京", time:{start:year(1644)}};
+const people = [
+  {id:"gu",title:"顾炎武",time:{start:year(1613),end:year(1682)}},
+  {id:"wang",title:"王夫之",time:{start:year(1619),end:year(1692)}}
+];
+overview.addThread({id:"periods",title:"朝代",side:"left"});
+overview.setEvents("periods", [
+  {id:"ming",title:"明朝",time:{start:year(1368),end:year(1644)}},
+  {id:"qing",title:"清朝",time:{start:year(1636),end:year(1912)}}, transition
+]);
+overview.addThread({id:"people",title:"人物",events:people,side:"right"});
+overview.fit("all");
+detail.addThread({id:"people",title:"人物",events:people,side:"left"});
+detail.addThread({id:"events",title:"事件",events:[transition],side:"right"});
+const focusYear = () => detail.goTo(year(1644),{spanDays:21914});
+focusYear();
+for (const t of [overview,detail]) {
+  t.on("eventClick", ({event}) => {
+    document.querySelector("#selection").textContent = "已选中 · " + event.title;
+  });
+}
+document.querySelector("#focus").onclick = focusYear;
+document.querySelector("#reset").onclick = () => overview.fit("all");
+document.querySelector("#rotate").onclick = () => overview.toggleOrientation();
+const button = document.querySelector("#change");
+let added = false;
+button.onclick = () => {
+  const extra = {id:"voyage", title:"郑和首次下西洋", time:{start:year(1405)}};
+  overview.applyChanges({threadId:"periods", ...(added ? {removed:[extra.id]} : {added:[extra]})});
+  added = !added;
+  button.textContent = added ? "移除事件" : "添加事件";
+};
+</script>
+</html>

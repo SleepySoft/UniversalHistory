@@ -19,6 +19,7 @@ from fastapi.staticfiles import StaticFiles
 from playwright.sync_api import sync_playwright
 import uvicorn
 
+from .instrument import instrument_timeline
 from universal_history.service.__main__ import _WEB_DIR
 from universal_history.service.agent_api import create_app
 
@@ -88,6 +89,7 @@ def serve(root):
 
 def run(browser, url, size, args):
     page = browser.new_page(locale="zh-CN", viewport={"width": 1440, "height": 900})
+    instrument_timeline(page, _WEB_DIR)
     page.set_default_timeout(180000)
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))

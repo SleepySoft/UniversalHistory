@@ -13,6 +13,7 @@ import uvicorn
 from fastapi.staticfiles import StaticFiles
 from playwright.sync_api import sync_playwright
 
+from experiments.web_stress.instrument import instrument_timeline
 from universal_history import Event, JDNTimestamp, Workspace
 from universal_history.service.__main__ import _WEB_DIR
 from universal_history.service.agent_api import create_app
@@ -20,6 +21,65 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_offline_widget_instances(self):
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))
+            page = browser.new_page(offline=True)
+            errors, requests = [], []
+            page.on("pageerror", lambda exc: errors.append(str(exc)))
+            page.on("request", lambda req: requests.append(req.url))
+            page.goto((_WEB_DIR / "history-timeline/demo.html").resolve().as_uri())
+            self.assertEqual(page.locator("canvas").count(), 2)
+            detail = page.evaluate("detail.getViewState()")
+            page.click("#rotate")
+            page.click("#change")
+            self.assertEqual(detail, page.evaluate("detail.getViewState()"))
+            self.assertTrue(page.evaluate("""() => {
+                const selections = [];
+                const off = overview.on("selectionChanged", e => selections.push(e?.eventId));
+                overview.selectEvent("voyage", "periods");
+                document.querySelector("#change").click();
+                off();
+                overview.selectEvent("ming");
+                overview.pin("periods", "ming", 1);
+                const data = overview.exportLayout("periods");
+                overview.clearPins("periods");
+                if (overview.hasPins("periods")) return false;
+                overview.importLayout("periods", data);
+                return overview.hasPins("periods") && selections.join(",") === "voyage,";
+            }"""))
+            page.evaluate("overview.destroy()")
+            self.assertEqual(page.locator("canvas").count(), 1)
+            page.locator("#detail canvas").hover()
+            page.mouse.wheel(0, 80)
+            page.wait_for_function("v => detail.getViewState().centerJd !== v", arg=detail["centerJd"])
+            self.assertFalse(errors)
+            self.assertTrue(all(url.startswith("file:") for url in requests))
+            browser.close()
+
+    def test_public_module_in_workspace(self):
+        def check(page):
+            page.click("#toolbar [data-action=files]")
+            self.assertTrue(page.evaluate("""async () => {
+                const mod = await import("/history-timeline/index.js");
+                const host = document.createElement("div");
+                host.style.cssText = "width:600px;height:350px";
+                document.body.append(host);
+                const t = new mod.HistoryTimeline(host);
+                const start = t.fromYear(-2069);
+                t.addThread({id:"a", events:[{id:"one", title:"Test", time:{start}}]});
+                t.goTo(start);
+                let rejected = 0;
+                try { t.pin("a","one",Infinity); } catch (e) { if (e instanceof RangeError) rejected++; }
+                try { t.importLayout("a",{version:2,tracks:[]}); } catch (e) { if (e instanceof TypeError) rejected++; }
+                const result = rejected === 2 && mod.default === mod.HistoryTimeline &&
+                    Math.abs(t.positionAt(start) - 300) < 1 && !window.viewState;
+                t.destroy();
+                return result;
+            }"""))
+
+        self.run_browser(create_app(Workspace()), check, instrument=False)
+
     def test_agent_updates_preserve_draft_filter_and_view(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = create_app(library_dir=Path(tmp))
@@ -355,7 +415,7 @@ class TimelineTest(unittest.TestCase):
                 plan.slots.get("point").width > 10 && !plan.groups.length;
         }"""))
         for mode in ("auto", "points", "periods"):
-            page.evaluate("mode => { threadMeta('Stable').mode = mode; optimizeLayout('Stable'); }", mode)
+            page.evaluate("mode => { timeline.updateThread('Stable',{mode}); optimizeLayout('Stable'); }", mode)
             initial = page.evaluate("zoomTo(10)")
             self.assertEqual(initial["first"], initial["next"])
             self.assertEqual(initial["first"], initial["near"])
@@ -503,7 +563,7 @@ class TimelineTest(unittest.TestCase):
         for vertical in (False, True):
             if vertical:
                 page.click("#toolbar [data-action=orientation]")
-            box = page.locator("#canvas").bounding_box()
+            box = page.locator(".ht-canvas").bounding_box()
             cx, cy = box["x"] + box["width"]/2, box["y"] + box["height"]/2
             page.evaluate("""() => {
                 window.initial = new Map(layoutItems.map(i => [i.event.uuid, [i.track, i.t0]]));
@@ -614,11 +674,11 @@ class TimelineTest(unittest.TestCase):
                 const c = i.cross + i.height/2;
                 return viewState.orientation === "horizontal" ? [t,c] : [c,t];
             }""")
-            box = page.locator("#canvas").bounding_box()
+            box = page.locator(".ht-canvas").bounding_box()
             page.mouse.move(box["x"] + x, box["y"] + y)
-            cells = page.locator("#tooltip span")
+            cells = page.locator(".ht-tooltip span")
             self.assertTrue(cells.evaluate_all("els => els.length > 0 && els.every(e => e.scrollWidth <= e.clientWidth)"))
-            text = page.inner_text("#tooltip")
+            text = page.inner_text(".ht-tooltip")
             self.assertIn("公元前170万年", text)
             self.assertIn("公元前21世纪", text)
             self.assertIn("169.8万年", text)
@@ -819,10 +879,10 @@ class TimelineTest(unittest.TestCase):
             showTips({x:cluster.anchor, y:cluster.cross+5});
             return tooltip.children.length;
         }"""), 3)
-        self.assertIn("events", page.inner_text("#tooltip"))
+        self.assertIn("events", page.inner_text(".ht-tooltip"))
         self.assertEqual(page.evaluate("""new Set(layoutItems.flatMap(i =>
             (i.group || [i.event]).map(e => e.uuid))).size"""), 50)
-        box = page.locator("#canvas").bounding_box()
+        box = page.locator(".ht-canvas").bounding_box()
         x, y = page.evaluate("[cluster.x + cluster.w/2, cluster.y + cluster.h/2]")
         page.mouse.click(box["x"]+x, box["y"]+y)
         page.wait_for_selector("#text-dialog.open")
@@ -841,7 +901,7 @@ class TimelineTest(unittest.TestCase):
         page.keyboard.up("Alt")
         self.assertTrue(page.evaluate("""layoutItems.some(i => i.event.uuid === card.event.uuid &&
             i.anchor === card.anchor && i.event.since === anchorTime && i.x > card.x + 50)"""))
-        self.assertTrue(page.evaluate("Object.hasOwn(threadMeta('Dense').pins, card.event.uuid)"))
+        self.assertTrue(page.evaluate("timeline.hasPins('Dense')"))
 
     def test_live_canvas(self):
         workspace = Workspace()
@@ -861,10 +921,10 @@ class TimelineTest(unittest.TestCase):
                 window.oldItem = layoutItems.find(i => i.event.uuid === "One");
                 window.oldBands = bands;
             }""")
-            box = page.locator("#canvas").bounding_box()
+            box = page.locator(".ht-canvas").bounding_box()
             x, y = page.evaluate("[oldItem.x + 5, oldItem.y + 5]")
             page.mouse.move(box["x"] + x, box["y"] + y)
-            self.assertTrue(page.is_visible("#guides"))
+            self.assertTrue(page.is_visible(".ht-guides"))
             event = page.request.get(api + "/One").json()
             event.pop("revision")
             event.pop("uuid")
@@ -874,7 +934,7 @@ class TimelineTest(unittest.TestCase):
             page.wait_for_function("layoutItems.length === 4")
             self.assertTrue(page.evaluate("layoutItems.at(-1).track !== oldItem.track"))
             self.assertTrue(page.evaluate("layoutItems.includes(oldItem) && bands === oldBands"))
-            self.assertTrue(page.is_visible("#guides"))
+            self.assertTrue(page.is_visible(".ht-guides"))
             self.check_repaint(page)
             event["uuid"] = uid
             event["since"] = JDNTimestamp.from_ymd(2000, 3, 1).value
@@ -886,7 +946,7 @@ class TimelineTest(unittest.TestCase):
             self.assertTrue(page.request.delete(api + "/" + uid).ok)
             page.wait_for_function("layoutItems.length === 3")
             self.assertTrue(page.evaluate("layoutItems.includes(oldItem) && bands === oldBands"))
-            self.assertTrue(page.is_visible("#guides"))
+            self.assertTrue(page.is_visible(".ht-guides"))
             self.check_repaint(page)
             page.mouse.move(box["x"]+31, box["y"]+32)
             page.mouse.down()
@@ -1083,11 +1143,11 @@ class TimelineTest(unittest.TestCase):
             if vertical:
                 page.click("#toolbar [data-action=orientation]")
             page.click("#toolbar [data-action=fit]")
-            box = page.locator("#canvas").bounding_box()
+            box = page.locator(".ht-canvas").bounding_box()
             x, y, w, h = (box[k] for k in ("x", "y", "width", "height"))
             for dx, dy in ((6, 6), (w-6, 6), (6, h-6), (w-6, h-6)):
                 page.mouse.move(x+dx, y+dy)
-                tip = page.locator("#tooltip").bounding_box()
+                tip = page.locator(".ht-tooltip").bounding_box()
                 self.assertIsNotNone(tip, (dx, dy))
                 self.assertTrue(x <= tip["x"] <= x+w-tip["width"])
                 self.assertTrue(y <= tip["y"] <= y+h-tip["height"])
@@ -1096,15 +1156,15 @@ class TimelineTest(unittest.TestCase):
                 return [i.x + i.w/2, i.y + i.h/2];
             }""")
             page.mouse.move(x+px, y+py)
-            text = page.inner_text("#tooltip")
-            self.assertEqual(page.locator("#tooltip > div").count(), 2)
+            text = page.inner_text(".ht-tooltip")
+            self.assertEqual(page.locator(".ht-tooltip > div").count(), 2)
             self.assertNotIn("memory only", text)
             self.assertIn("%", text)
             self.assertIn("Year 3 / 6", text)
             self.assertIn("3 BC", text)
             page.keyboard.down("Shift")
-            comparison = page.inner_text("#tooltip")
-            self.assertEqual(page.locator("#tooltip > div").count(), 4)
+            comparison = page.inner_text(".ht-tooltip")
+            self.assertEqual(page.locator(".ht-tooltip > div").count(), 4)
             for name in ("First", "Second", "Third"):
                 self.assertIn(name, comparison)
             page.keyboard.up("Shift")
@@ -1119,7 +1179,7 @@ class TimelineTest(unittest.TestCase):
                 page.mouse.move(px, py)
                 page.mouse.down()
                 page.mouse.move(px + (24 if vertical else 0), py + (0 if vertical else 24))
-                self.assertTrue(page.is_hidden("#guides"))
+                self.assertTrue(page.is_hidden(".ht-guides"))
                 page.mouse.up()
                 self.assertAlmostEqual(page.evaluate(f"dividers[{index}].at"), at+24, delta=1)
         before = page.evaluate("dividers.map(d => d.at)")
@@ -1128,9 +1188,9 @@ class TimelineTest(unittest.TestCase):
         self.assertEqual(page.evaluate("dividers.map(d => d.at)"), before)
         page.click("#tips")
         page.mouse.move(x+25, y+25)
-        self.assertTrue(page.is_hidden("#guides"))
+        self.assertTrue(page.is_hidden(".ht-guides"))
 
-    def run_browser(self, app, check, locale="en-US"):
+    def run_browser(self, app, check, locale="en-US", instrument=True):
         app.mount("/", StaticFiles(directory=str(_WEB_DIR), html=True))
         server = uvicorn.Server(uvicorn.Config(app, log_level="error"))
         with socket.socket() as sock, sync_playwright() as pw:
@@ -1152,6 +1212,8 @@ class TimelineTest(unittest.TestCase):
             try:
                 browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))
                 page = browser.new_page(locale=locale, viewport={"width": 1200, "height": 760})
+                if instrument:
+                    instrument_timeline(page, _WEB_DIR)
                 page.set_default_timeout(5000)
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))

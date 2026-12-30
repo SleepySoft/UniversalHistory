@@ -2,7 +2,7 @@
 
 ## Web 版
 
-[布局计算](../../../universal_history/service/web/layout.js) 仅使用沿时间轴的区间和轨道编号。[投影和绘制](../../../universal_history/service/web/timeline-items.js) 负责横纵转换、标题、锚点与可展开分组。[Live](../../../universal_history/service/web/live.js) 只重新计算变动线索，并裁剪新旧位置重绘范围。
+[HistoryTimeline](22-history-timeline.md) 在[控件内部](../../../universal_history/service/web/history-timeline/history-timeline.js)按轴向区间分轨，再投影到横纵画布。[Live](../../../universal_history/service/web/live.js) 将变更批量交给 applyChanges，控件只重新计算变动线索，并裁剪新旧位置重绘范围。
 
 ### 稳定性
 
