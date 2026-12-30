@@ -37,7 +37,7 @@ async function fetchRemote(url) {
 async function openLoadedFile(result) {
   for (const source of result.sources) threadMeta(source).visible = true;
   await reload();
-  fitToView();
+  fitToView("main");
   closeDialog("file-dialog");
   if (!result.event_count) openEditorForNew(result.sources[0]);
   else if (selected && result.sources.includes(selected.source) && !editorDirty) {

@@ -562,6 +562,15 @@ class TimelineTest(unittest.TestCase):
         page.set_input_files("#local-file", str(source))
         page.wait_for_selector("#file-dialog", state="hidden")
         page.wait_for_function("allEvents.some(e => e.abstract === '原始社会')")
+        def span():
+            return page.evaluate("axisLength()/viewState.pxPerDay/YEAR")
+
+        initial = span()
+        self.assertTrue(4000 < initial < 6000, initial)
+        self.assertTrue(page.evaluate("""layoutItems.some(i => i.event.abstract === "原始社会" &&
+            i.t0 < 0 && i.t1 > 0)"""))
+        page.click("#toolbar [data-action=fit]")
+        self.assertGreater(span(), 1700000)
         # Restore a previously blank overview on the same running service.
         page.reload()
         page.wait_for_function("allEvents.some(e => e.abstract === '原始社会')")
@@ -601,6 +610,12 @@ class TimelineTest(unittest.TestCase):
         self.assertEqual(page.evaluate("viewState.pxPerDay"), scale)
         self.assertTrue(page.evaluate("""tickLayers(viewState.centerJd, viewState.pxPerDay, axisLength())
             .some(l => l.role === "major" && l.ticks.length >= 2)"""))
+        page.click("#toolbar [data-action=main-period]")
+        self.assertAlmostEqual(span(), initial)
+        page.click("#toolbar [data-action=fit]")
+        page.keyboard.press("Home")
+        self.assertAlmostEqual(span(), initial)
+        self.assertEqual(page.evaluate("viewState.orientation"), "vertical")
 
     def test_legacy_leaders(self):
         from universal_history.service.file_library import read_events

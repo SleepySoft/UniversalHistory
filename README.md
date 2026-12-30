@@ -21,7 +21,7 @@ python -m pip install -e ".[test]"
 python -m universal_history --allow-root ../History/depot
 ```
 
-Open [the workspace](http://127.0.0.1:8000/), choose **Open files**, then **Fit to view**. Edits can overwrite allowed files. Use copies when experimenting. Keep the unauthenticated service on localhost.
+Open [the workspace](http://127.0.0.1:8000/), then choose **Open files**. The timeline opens on the main period. Press **Home** to return to it or choose **Show all dates** (Ctrl+0) to include distant events. Edits can overwrite allowed files. Use copies when experimenting. Keep the unauthenticated service on localhost.
 
 In vertical orientation, captions and thread filenames read top to bottom with upright characters. Tick labels keep year digits together and stack date and time components.
 

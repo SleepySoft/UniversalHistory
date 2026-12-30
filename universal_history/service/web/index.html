@@ -192,7 +192,8 @@
       <button class="menu-item" data-display="trackDividers">Track separators</button>
       <div class="menu-sep"></div>
       <button class="menu-item" data-action="optimize">Optimize layout</button>
-      <button class="menu-item" data-action="fit">Fit to View<kbd>Ctrl+0</kbd></button>
+      <button class="menu-item" data-action="main-period">Main period<kbd>Home</kbd></button>
+      <button class="menu-item" data-action="fit">Show all dates<kbd>Ctrl+0</kbd></button>
       <button class="menu-item" data-action="orientation">Toggle Orientation<kbd>Ctrl+T</kbd></button>
     </div></div>
     <div class="menu"><button data-menu-button>Help</button><div class="menu-list">
@@ -210,7 +211,8 @@
     <button data-action="filter">Filter</button>
     <button data-action="threads">Layout &amp; sources</button>
     <div class="toolbar-divider"></div>
-    <button data-action="fit">Fit to view</button>
+    <button data-action="main-period">Main period</button>
+    <button data-action="fit">Show all dates</button>
     <button data-action="orientation">Rotate timeline</button>
     <button id="live-toggle" aria-pressed="true" title="Pause incoming timeline updates">Live</button>
     <button id="tips" aria-pressed="true">Crosshair</button>
@@ -1033,7 +1035,8 @@ canvas.addEventListener("contextmenu", event => {
   if (contextThread) addButton(tr("Switch side"), () => switchThreadSide(contextThread.source));
   if (contextThread) addButton(tr("Remove this thread"), () => removeThread(contextThread.source));
   menu.append(Object.assign(document.createElement("hr")));
-  addButton(tr("Fit to view"), fitToView);
+  addButton(tr("Main period"), () => fitToView("main"));
+  addButton(tr("Show all dates"), () => fitToView());
   addButton(tr("Toggle orientation"), toggleOrientation);
   menu.style.display = "block";
   menu.style.left = Math.max(0, Math.min(event.clientX, innerWidth-menu.offsetWidth)) + "px";
@@ -1122,12 +1125,14 @@ function runAction(action) {
   else if (action === "filter") openFilterDialog();
   else if (action === "threads") openThreadManager();
   else if (action === "optimize") optimizeLayout();
+  else if (action === "main-period") fitToView("main");
   else if (action === "fit") fitToView();
   else if (action === "orientation") toggleOrientation();
   else if (action === "reload") reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));
   else if (action === "save") saveSource(activeEditorSource());
   else if (action === "help") showTextDialog(tr("Help Contents"), [
     tr("Navigation"),
+    tr("• Home shows the main period. Ctrl+0 includes all dates."),
     tr("• Drag to pan; wheel to move time; Ctrl+Wheel to zoom"),
     tr("• Drag the axis or a divider between threads to adjust the layout"),
     tr("• Shift compares threads at the cursor. Space freezes or releases the crosshair."),
@@ -1172,6 +1177,13 @@ window.addEventListener("keydown", event => {
   if (event.key === "Escape") {
     hideMenus();
     document.querySelectorAll(".dialog-overlay.open").forEach(dialog => dialog.classList.remove("open"));
+  }
+  if (event.key === "Home" && !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey &&
+      !event.target.closest("input, textarea, select, [contenteditable], #editor") &&
+      !document.querySelector(".dialog-overlay.open")) {
+    event.preventDefault();
+    runAction("main-period");
+    return;
   }
   const mod = event.ctrlKey && !event.altKey && !event.metaKey;
   if (!mod) return;
@@ -1952,12 +1964,39 @@ document.getElementById("quick-apply").onclick = async () => {
 };
 
 /* ---------- view helpers and websocket -------------------------------------------- */
-function fitToView() {
-  const times = [];
-  for (const thread of threads) for (const event of thread.events)
-    if (event.since != null) { times.push(usToJd(event.since)); times.push(usToJd(event.until ?? event.since)); }
-  if (!times.length) return;
-  const lo = Math.min(...times), hi = Math.max(...times);
+// Consider each thread independently so a small, distant thread stays visible.
+// Inspect endpoints, not durations: a long period can overlap the main window.
+function threadRange(events, main) {
+  const dates = [];
+  let lo = Infinity, hi = -Infinity;
+  for (const event of events) {
+    if (event.since == null) continue;
+    const start = usToJd(event.since), end = usToJd(event.until ?? event.since);
+    lo = Math.min(lo, start);
+    hi = Math.max(hi, end);
+    if (main) dates.push(start, end);
+  }
+  // Only exclude a sparse tail separated by at least ten central spans.
+  const limit = Math.floor(dates.length / 20);
+  if (limit) {
+    dates.sort((a,b) => a-b);
+    const last = dates.length - 1;
+    const gap = 10 * Math.max(YEAR, dates[last-limit] - dates[limit]);
+    for (let i = 1; i <= limit; i++) {
+      if (dates[i] - dates[i-1] > gap) lo = dates[i];
+      if (dates[last-i+1] - dates[last-i] > gap) hi = dates[last-i];
+    }
+  }
+  return [lo, hi];
+}
+function fitToView(range = "all") {
+  let lo = Infinity, hi = -Infinity;
+  for (const thread of threads) {
+    const [start, end] = threadRange(thread.events, range === "main");
+    lo = Math.min(lo, start);
+    hi = Math.max(hi, end);
+  }
+  if (!Number.isFinite(lo) || !Number.isFinite(hi)) return;
   viewState.centerJd = (lo + hi) / 2;
   viewState.pxPerDay = axisLength() * 0.9 / Math.max(hi - lo, 365);
   layout(); draw(); persist();
