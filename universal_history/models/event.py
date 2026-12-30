@@ -75,6 +75,7 @@ class Event:
             since=self.since,
             until=self.until,
             abstract=self.abstract(),
+            time_text=self.time_text(),
             part_of=tuple(self.labels.get("part_of", [])),
         )
 
@@ -94,6 +95,7 @@ class EventIndex:
     until: Optional[JDNTimestamp]
     abstract: str
     part_of: tuple[str, ...] = ()
+    time_text: str = ""
 
     def is_point_event(self) -> bool:
         return self.since is not None and self.until is not None and self.since == self.until

@@ -1,5 +1,6 @@
 lunar_python>=1.0
 markdown-it-py>=3,<5
 pydantic>=2
+PyYAML>=6,<7
 fastapi>=0.110
 uvicorn[standard]>=0.29

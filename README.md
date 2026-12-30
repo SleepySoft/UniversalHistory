@@ -4,7 +4,7 @@ A web timeline for comparing historical events across multiple threads. The Pyth
 
 Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).
 
-The [document and YAML proposal](docs/spec/how/19-document-yaml.md) illustrates three events in one article. It is a format example only.
+Use [standalone YAML or document annotations](docs/spec/how/19-document-yaml.md) for event collections. Import a Markdown or text file to create its YAML sidecar, or select both files together. Saving an event leaves the original text untouched.
 
 ## Run locally
 

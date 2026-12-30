@@ -61,6 +61,24 @@ def parse_time_text(text: str) -> Tuple[Optional[JDNTimestamp], Optional[JDNTime
     if not text:
         return None, None, []
 
+    # Two year/date endpoints are a range, not one legacy numeral.
+    endpoint = r"-?\d{4,6}(?:-\d{2}(?:-\d{2})?)?"
+    if re.fullmatch(fr"{endpoint}(?:/{endpoint})?", text):
+        values = []
+        for part in text.split("/"):
+            year, month, day = re.fullmatch(r"(-?\d+)(?:-(\d+)(?:-(\d+))?)?", part).groups()
+            ymd = int(year), int(month or 1), int(day or 1)
+            try:
+                stamp = JDNTimestamp.from_ymd(*ymd)
+            except (ValueError, OverflowError, IndexError):
+                return None, None, []
+            if stamp.to_gregorian()[:3] != ymd:
+                return None, None, []
+            values.append(stamp)
+        if values[0] > values[-1]:
+            return None, None, []
+        return values[0], values[-1], [format_jdn(v) for v in values]
+
     iso = parse_iso(text)
     if iso is not None:
         return iso, iso, [format_jdn(iso)]

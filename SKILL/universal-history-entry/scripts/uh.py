@@ -26,6 +26,9 @@ def options():
     commands.add_parser("sources", help="List loaded sources and their actual file paths")
     commands.add_parser("files", help="List files available to open")
     commands.add_parser("open", help="Open an unloaded file by ID").add_argument("file_id")
+    document = commands.add_parser("document", help="Read the companion document and quote locations")
+    document.add_argument("--source", required=True)
+    document.add_argument("--event-id")
     commands.add_parser("create", help="Create a new library file").add_argument("name")
     commands.add_parser("time", help="Check a date or period").add_argument("text")
     commands.add_parser("analyze", help="Send Markdown to configured AI for suggestions").add_argument("file")
@@ -89,6 +92,8 @@ def run(args):
         if not match or match["loaded"]:
             raise ValueError("Unknown or already loaded file. Check files and sources.")
         return call("files/load", data={"file_id": args.file_id})
+    if command == "document":
+        return call("document", query={"source": target(args.source), "event_id": args.event_id})
     if command == "create":
         return call("files/import", query={"name": args.name}, data=b"")
     if command == "time":

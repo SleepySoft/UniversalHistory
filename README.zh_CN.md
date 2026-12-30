@@ -4,7 +4,7 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [明朝史试编](examples/ming/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)说明如何沿链接补查与去重。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
 
-[正文与 YAML 标注方案](docs/spec/how/19-document-yaml.md)用一篇文章展示三个事件，当前为格式样例。
+[正文与 YAML 标注方案](docs/spec/how/19-document-yaml.md)已支持独立 YAML、Markdown 或 TXT 正文与同名 YAML 配对。原文和事件分别保存，一篇文章可标注多条事件。
 
 ## 安装与运行
 
@@ -21,7 +21,7 @@ python -m universal_history --allow-root ../History/depot
 
 ## 文件与归属
 
-点击 **Open files** 或按 Ctrl+O。**Local library** 可按文件名或路径搜索已授权目录。这里直接打开的文件会原地保存。**Create file** 创建空的 `.his` 或 `.json` 文件并进入第一条事件的编辑界面。
+点击 **Open files** 或按 Ctrl+O。**Local library** 可按文件名或路径搜索已授权目录。这里直接打开的文件会原地保存。**Create file** 可新建 `.his`、`.json`、`.yaml` 或 `.yml`。新建或导入 `.md`、`.txt` 时自动创建配套 YAML。设备导入可同时选原文和已有标注。
 
 **Import from device** 通过系统选择器读取设备文件。**Import URL** 支持 HTTPS 直链和 GitHub 文件页。**Browse API** 请求目录，选中一项后才下载。三种导入都在服务端创建可编辑副本，默认保存在 `~/.universal-history/files`，可用 `--library-dir PATH` 指定。单文件上限 16 MiB。设备文件会上传至当前服务，修改不会自动同步回设备原件或远端。
 

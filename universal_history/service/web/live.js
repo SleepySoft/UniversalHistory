@@ -11,6 +11,16 @@ function scheduleChanges(delay = 120) {
   refreshTimer = setTimeout(flushChanges, delay);
 }
 function queueChange(change) {
+  if (change.type === "document_updated") {
+    if (!following) {
+      needsSnapshot = true;
+      updateLiveButton();
+    } else if (selected?.source === change.source && editorTab === "content" && !editorDirty) {
+      renderDetails(selected);
+      showDocumentContent(selected);
+    }
+    return;
+  }
   if (change.type === "event_removed") {
     pending.set(change.uuid, null);
   } else if (["event_added", "event_updated"].includes(change.type) && owners.has(change.event.source)) {
@@ -86,7 +96,7 @@ function patchGeometry(changes, matches) {
       if (prev && !prev.group && !item.group && prev.track === item.track &&
           prev.t0 === item.t0 && prev.t1 === item.t1 && prev.point === item.point &&
           prev.dot === item.dot && JSON.stringify(prev.blocks) === JSON.stringify(item.blocks) &&
-          prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
+          prev.event.time_text === item.event.time_text && prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
           prev.event.until === item.event.until) {
         prev.event = item.event;
         replacements.push(prev);
@@ -142,7 +152,7 @@ function reconcileSnapshot(events, matches) {
   for (const event of events) {
     const prior = old.get(event.uuid);
     if (!prior || prior.source !== event.source || prior.since !== event.since ||
-        prior.until !== event.until || prior.abstract !== event.abstract ||
+        prior.until !== event.until || prior.time_text !== event.time_text || prior.abstract !== event.abstract ||
         JSON.stringify(prior.part_of) !== JSON.stringify(event.part_of) ||
         before.has(event.uuid) !== after.has(event.uuid) || selected?.uuid === event.uuid) {
       changes.set(event.uuid, event);
@@ -188,6 +198,7 @@ async function refreshSelection(next) {
     message.textContent = "";
     document.getElementById("ed-delete").disabled = !owners.get(event.source);
     renderDetails(event);
+    if (tab === "content") showDocumentContent(event);
     document.getElementById("editor-title").textContent = event.abstract || tr("Event");
     page.scrollTop = scroll;
   } catch (error) { setStatus(localError(error)); }
@@ -196,7 +207,7 @@ async function refreshSelection(next) {
 // Local writes are already committed. Reflect them even if Live is paused.
 async function applyLocalChange(id, event) {
   const index = event && {uuid:id, source:event.source, abstract:event.abstract,
-    since:event.since, until:event.until, part_of:event.labels?.part_of};
+    since:event.since, until:event.until, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
   pending.delete(id);
   const changes = new Map([[id, index]]);
   const filter = activeFilter;

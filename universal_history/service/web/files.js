@@ -46,7 +46,7 @@ async function openLoadedFile(result) {
   }
 }
 async function importCopy(name, data) {
-  if (!name || !/\.(his|json)$/i.test(name)) throw new Error(tr("Choose a .his or .json file."));
+  if (!name || !/\.(his|json|ya?ml|md|txt)$/i.test(name)) throw new Error(tr("Choose a YAML, Markdown, text, HIS or JSON file."));
   if (data.size > maxBytes) throw new Error(tr("File exceeds 16 MiB."));
   let result;
   try {
@@ -91,7 +91,7 @@ runFileAction(byId("fetch-list"), async () => {
   const rows = [];
   for (const file of files) {
     const link = file?.download_url || file?.url;
-    if (!link || !/\.(his|json)$/i.test(file.name)) continue;
+    if (!link || !/\.(his|json|ya?ml|md|txt)$/i.test(file.name)) continue;
     const target = remoteUrl(link, url);
     const row = document.createElement("div");
     row.className = "file-item";
@@ -116,11 +116,23 @@ runFileAction(byId("fetch-list"), async () => {
 runFileAction(byId("create-file"), () => importCopy(byId("new-name").value.trim(), new Blob()));
 byId("browse-local").onclick = () => byId("local-file").click();
 byId("local-file").onchange = async event => {
-  const file = event.target.files[0];
+  const files = [...event.target.files];
   event.target.value = "";
-  if (!file) return;
-  try { await importCopy(file.name, file); }
-  catch (error) { fileError.textContent = localError(error); }
+  if (!files.length) return;
+  try {
+    if (files.length === 1) return await importCopy(files[0].name, files[0]);
+    const body = files.find(f => /\.(md|txt)$/i.test(f.name));
+    const side = files.find(f => f.name.replace(/\.ya?ml$/i, "") === body?.name && f !== body);
+    if (files.length !== 2 || !body || !side)
+      throw new Error(tr("Select one file or a document and its matching YAML."));
+    if (body.size + side.size > maxBytes) throw new Error(tr("File exceeds 16 MiB."));
+    const decode = async file => new TextDecoder("utf-8", {fatal:true}).decode(await file.arrayBuffer());
+    const data = {text:await decode(body), yaml:await decode(side)};
+    const result = await api("/api/files/import-pair?" + new URLSearchParams({name:body.name}), {
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(data)
+    });
+    await openLoadedFile(result);
+  } catch (error) { fileError.textContent = localError(error); }
 };
 byId("local-list").onclick = refreshFiles;
 byId("file-query").oninput = event => {

@@ -61,6 +61,9 @@
   #editor.writing .record-row,#editor.writing [data-tab="details"],#editor.writing [data-tab="content"],
   #editor:not(.writing) #ed-cancel,#editor.creating #ed-cancel { display:none; }
   .source-row select { padding:6px; border:1px solid var(--line); border-radius:6px; }
+  #document-body { width:100%; min-height:45vh; padding:12px; font-size:14px; line-height:1.7; resize:vertical; }
+  .evidence-link,#open-document { white-space:normal; overflow-wrap:anywhere; text-align:left; max-width:100%; margin:4px 0; }
+  #document-status { color:var(--danger); margin-right:auto; }
   .markdown h2 { font-size:1.15em; }
   .source-row select,.record-row select { flex:1; min-width:0; }
   #editor-tabs { display:flex; border-bottom:1px solid var(--line); }
@@ -218,6 +221,7 @@
       <div class="editor-head">
         <h2 id="editor-title">Event</h2>
         <div id="owner-path"></div><div class="source-row"><select id="ed-source" aria-label="Save to file"></select></div>
+        <button id="open-document" class="btn" hidden></button>
         <div class="record-row">
           <select id="ed-record" aria-label="Record"></select>
           <button class="btn" id="ed-new">New</button>
@@ -241,6 +245,7 @@
         </div>
         <div class="field-row">
           <button class="btn" id="preview">Preview</button>
+          <button class="btn" id="analyze-document" hidden>Analyze document</button>
           <button class="btn" id="analyze">Analyze with AI</button>
         </div>
         <div id="analysis" aria-live="polite"></div>
@@ -289,9 +294,9 @@
     <div class="dialog-header"><h3>Files</h3><button class="btn" data-close="file-dialog">×</button></div>
     <div class="dialog-hint" id="library-path"></div>
     <div class="file-tools">
-      <input id="new-name" placeholder="New file name.his or .json" aria-label="New filename">
+      <input id="new-name" placeholder="File name (.yaml, .md, .txt, .his, .json)" aria-label="New filename">
       <button class="btn" id="create-file">Create file</button>
-      <input type="file" id="local-file" accept=".his,.json" hidden>
+      <input type="file" id="local-file" multiple accept=".his,.json,.yaml,.yml,.md,.txt" hidden>
       <button class="btn btn-primary" id="browse-local">Import from device</button>
     </div>
     <div class="file-tools">
@@ -342,6 +347,13 @@
     <p class="dialog-hint" id="quick-target"></p><div class="dialog-error" id="quick-error"></div>
     <div class="dialog-body"><div class="field"><label>Title</label><input id="quick-title"></div><div class="field"><label>Natural-language time</label><input id="quick-time"></div></div>
     <div class="dialog-footer"><button class="btn" data-close="quick-dialog">Cancel</button><button class="btn btn-primary" id="quick-apply">Create</button></div></div>
+</div>
+<div id="document-dialog" class="dialog-overlay" role="dialog" aria-modal="true" aria-labelledby="document-title">
+  <div class="dialog" style="width:min(840px,calc(100vw - 32px))">
+    <div class="dialog-header"><h3 id="document-title"></h3><button class="btn" id="document-close">×</button></div>
+    <div class="dialog-body"><textarea id="document-body" aria-label="Source document"></textarea></div>
+    <div class="dialog-footer"><span id="document-status"></span><button class="btn" id="document-cite">Cite selection</button><button class="btn btn-primary" id="document-save">Save document</button></div>
+  </div>
 </div>
 <div id="text-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
   <div class="dialog" style="width:min(680px,calc(100vw - 32px))"><div class="dialog-header"><h3 id="text-title"></h3><button class="btn" data-close="text-dialog">×</button></div>
@@ -466,6 +478,7 @@ let allEvents = [];
 let threads = [];
 let workspaceSources = [];
 let owners = new Map();
+const documents = new Map();
 const editor = document.getElementById("editor");
 let filterEvents = null, activeFilter = null;
 let reloadVersion = 0;
@@ -525,6 +538,8 @@ async function reload(canApply = null) {
   ]);
   if (version !== reloadVersion || (canApply && !canApply())) return false;
   if (canApply && filter !== activeFilter) return false;
+  documents.clear();
+  for (const item of sources) if (item.document) documents.set(item.source, item.document);
   if (canApply && owners.size === sources.length &&
       sources.every(item => owners.has(item.source) && owners.get(item.source) === item.path)) {
     reconcileSnapshot(events, matches);
@@ -725,6 +740,9 @@ function clickedTimeText(x, y) {
   return `${g.year <= 0 ? (1-g.year) + " BC" : g.year}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
 }
 function fmtIndexTime(index) {
+  const original = index.time_text || index.labels?.time?.[0] || "";
+  if (/^-?\d{4,6}(?:-\d{2})?(?:\/-?\d{4,6}(?:-\d{2})?)?$/.test(original))
+    return original.replace("/", " ~ ");
   const fmt = us => {
     const g = jdToGregorian(usToJd(us));
     return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
@@ -1047,6 +1065,10 @@ function runAction(action) {
   ].join("\n"));
 }
 window.addEventListener("keydown", event => {
+  if (document.getElementById("document-dialog").classList.contains("open")) {
+    if (event.key === "Escape") dismissDocument();
+    return;
+  }
   if (event.key === "Shift") {
     compareThreads = true;
     if (!guides.hidden && !frozenTip) showTips(lastTipPosition);
@@ -1146,6 +1168,7 @@ function sourceDisplay(source) {
 function activeEditorSource() { return document.getElementById("ed-source").value; }
 function showOwner() {
   const source = activeEditorSource();
+  updateDocumentButton(source);
   document.getElementById("owner-path").textContent = !source ? tr("Choose a file before saving")
     : owners.get(source) ? tr("Saves to {file}", {file:owners.get(source)}) : tr("Memory only · no file attached");
 }
@@ -1403,8 +1426,8 @@ function suggestion(section, field, value, caption) {
   };
   section.append(button);
 }
-analyzeButton.onclick = async () => {
-  const text = bodyField.value;
+analyzeButton.onclick = () => analyzeText(bodyField.value);
+async function analyzeText(text, revision = null) {
   if (!text.trim()) { analysisMessage("Enter text first."); return; }
   if (!confirm(tr("Send the Markdown body to the configured AI service for analysis?"))) return;
   const version = ++noteVersion;
@@ -1420,6 +1443,13 @@ analyzeButton.onclick = async () => {
       title.textContent = part.action;
       quote.textContent = part.quote;
       section.append(title, quote);
+      if (revision) {
+        const cite = document.createElement("button");
+        cite.className = "btn";
+        cite.textContent = tr("Cite selection");
+        cite.onclick = () => captureEvidence(part.quote, revision);
+        section.append(cite);
+      }
       if (part.time) suggestion(section, "time", part.time, part.time);
       for (const person of part.people) suggestion(section, "people", person.name, person.name + " · " + person.role);
       for (const place of part.places) suggestion(section, "location", place, place);
@@ -1499,7 +1529,7 @@ async function showEvent(uuid, edit = false, content = false) {
     selected = event;
     editor.classList.add("open"); resize();
     await loadEventIntoEditor(event, edit && !!owners.get(event.source));
-    if (content) switchTab("content");
+    if (content) { switchTab("content"); showDocumentContent(event); }
   } catch (error) { setStatus(localError(error)); }
 }
 function setEditMode(on) {
@@ -1587,6 +1617,7 @@ function syncFormFromTable() {
 }
 document.getElementById("add-label").onclick = () => addLabelRow();
 async function loadEventIntoEditor(event, editMode) {
+  evidenceRevision = null;
   resetNote();
   document.getElementById("metadata").open = false;
   loadingEditor = true;
@@ -1637,7 +1668,7 @@ function renderDetails(event) {
     if (!values.length) continue;
     const labelNode = document.createElement("div"); labelNode.className = "detail-label"; labelNode.textContent = fieldName(label);
     const valueNode = document.createElement("div"); valueNode.className = "detail-value"; valueNode.textContent = values.join("\n");
-    if (label === "title") continue;
+    if (label === "title" || (label === "evidence" && documents.has(event.source))) continue;
     const target = ["time", "people", "location", "organization", "tags"].includes(label) ? page : content;
     if (["people", "location", "organization", "tags"].includes(label)) {
       valueNode.replaceChildren();
@@ -1653,7 +1684,7 @@ function renderDetails(event) {
     target.append(labelNode, valueNode);
     if (["brief", "event"].includes(label)) renderMarkdown(valueNode, values.join("\n\n"));
   }
-  if (!content.childElementCount) content.textContent = tr("No additional content.");
+  if (!content.childElementCount && !documents.has(event.source)) content.textContent = tr("No additional content.");
 }
 function markDirty() { if (!loadingEditor) editorDirty = true; }
 document.querySelectorAll("#page-form input, #page-form textarea").forEach(input =>
@@ -1676,7 +1707,7 @@ async function collectEditorEvent() {
   if (focus === "organization" && !labels.organization?.length) throw new Error(tr("Focus is Organization but organization is empty."));
   if (focus === "event" && !(labels.title?.length || labels.brief?.length || labels.event?.length))
     throw new Error(tr("Focus is Event but title/brief/event are all empty."));
-  return { uuid: selected?.uuid, revision: selected?.revision, source, since: parsed.since, until: parsed.until,
+  return { uuid: selected?.uuid, revision: selected?.revision, document_revision: evidenceRevision, source, since: parsed.since, until: parsed.until,
     focus_label: focus, labels };
 }
 async function persistChange(path, options, source) {
@@ -1734,6 +1765,13 @@ document.getElementById("ed-record").onchange = event => {
 document.getElementById("ed-record").onblur = refreshRecordList;
 document.getElementById("ed-source").onblur = refreshEditor;
 document.getElementById("ed-source").onchange = () => {
+  if (evidenceRevision) {
+    const labels = labelTableLabels();
+    delete labels.evidence;
+    syncTable(labels);
+    evidenceRevision = null;
+  }
+  resetNote();
   showOwner();
   refreshRecordList();
 };
@@ -1854,9 +1892,10 @@ if (initialView.has("year")) {
   }
 }
 resize();
-reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));
 </script>
 <script src="files.js"></script>
+<script src="documents.js"></script>
+<script>reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));</script>
 <script src="live.js"></script>
 </body>
 </html>

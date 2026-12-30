@@ -40,7 +40,7 @@ def build_workspace(paths: list[str]) -> tuple[Workspace, dict[str, Path]]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="universal_history.service")
-    parser.add_argument("files", nargs="*", help=".his / .uh.json files to load")
+    parser.add_argument("files", nargs="*", help=".his / .json / .yaml / .yml files to load")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
     parser.add_argument(

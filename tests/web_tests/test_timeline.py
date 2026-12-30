@@ -400,6 +400,41 @@ class TimelineTest(unittest.TestCase):
         page.wait_for_selector("#ed-event")
         self.assertEqual(page.input_value("#ed-event"), text)
 
+    def test_yaml_document(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            self.run_browser(create_app(library_dir=root), lambda page: self.check_document(page, root))
+
+    def check_document(self, page, root):
+        page.click("#toolbar [data-action=files]")
+        page.fill("#new-name", "story.md")
+        page.click("#create-file")
+        page.click("#open-document")
+        page.fill("#document-body", "# Free writing\n\nA passage.")
+        page.click("#document-save")
+        page.wait_for_selector("#document-dialog", state="hidden")
+        page.click("#open-document")
+        page.locator("#document-body").evaluate("el => el.setSelectionRange(16, 26)")
+        page.click("#document-cite")
+        page.fill("#ed-title", "One")
+        page.fill("#ed-time", "1399/1402")
+        page.fill("#ed-event", "Event note")
+        page.click("#ed-apply")
+        page.wait_for_selector("#page-details h3")
+        page.click('[data-tab="content"]')
+        page.wait_for_selector("#page-content h1")
+        self.assertIn("Event note", page.inner_text("#page-content"))
+        self.assertEqual((root / "story.md").read_text(encoding="utf8"), "# Free writing\n\nA passage.")
+        self.assertIn("1399/1402", (root / "story.md.yaml").read_text(encoding="utf8"))
+        page.click("#page-content .evidence-link")
+        self.assertEqual(page.locator("#document-body").evaluate(
+            "el => el.value.slice(el.selectionStart, el.selectionEnd)"), "A passage.")
+        page.fill("#document-body", "Draft")
+        (root / "story.md").write_text("External", encoding="utf8")
+        page.click("#document-save")
+        page.wait_for_function("document.querySelector('#document-status').textContent.includes('changed')")
+        self.assertEqual(page.input_value("#document-body"), "Draft")
+
     def test_import_and_ownership(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp).resolve()

@@ -32,6 +32,13 @@ python scripts/uh.py batch --source 示例.json events.json
 - open 和 create 直接改变工作区。add 和 batch 默认预览。仅在用户要求写入且预览已核实后，在同一命令末尾加 --commit。--label 可重复。batch 的文件为下方 events 数组，使用 - 从标准输入读取。
 - 只有 HTTP 客户端时可调用下列接口。GET /api/agent/search 提供 q、source、start、end、limit、offset 参数。GET /api/agent/cli 返回脚本文本。
 
+## 独立 YAML 与配套原文
+
+- create 年表.yaml 可以创建独立事件集。create 传记.md 会同时创建空白原文和传记.md.yaml。已有配套文件请从 files 打开 YAML，使用 sources 返回的准确来源。
+- 使用 `python scripts/uh.py document --source 传记.md.yaml --event-id EVENT_UUID` 获取原文、版本与引文定位。省略 --event-id 只取文稿。通过 GET /api/events/{uuid}/documents 查看其他引用此事件的文稿。
+- 用 `python scripts/uh.py add --source 传记.md.yaml --title 燕王起兵 --time 1399 --label "evidence=燕王朱棣在北平起兵"` 预览。仅摘录实际出现的原文。多条事件可用 batch。年区间使用 1399/1402。--markdown 写入事件备注，原文独立保存。
+- 仅在用户要求修改原文时才用 PUT /api/document?source=...，提交 text 与刚刚读取的 revision，冲突时重新比较。不要把分析结果覆写到正文。
+
 ## Markdown 与分析
 
 - 用 --markdown 读取 UTF-8 文件或用 - 读取标准输入。未传 --title 时取首行，有正文时允许省略 --time。无日期记录不占用时间轴，可以通过 search --undated 找回。--field 按标签值精确匹配，同名并不说明身份一致。

@@ -13,10 +13,11 @@ from pathlib import Path
 from typing import Dict, List, Sequence
 
 from universal_history.adapters import HisFileAdapter, JsonFileAdapter
+from universal_history.adapters.yaml_adapter import YAML_SUFFIXES, load_yaml
 from universal_history.models import Event, Workspace
 
 
-SUPPORTED_SUFFIXES = {".his", ".json"}
+SUPPORTED_SUFFIXES = {".his", ".json"} | YAML_SUFFIXES
 
 
 @dataclass(frozen=True)
@@ -114,6 +115,8 @@ class AllowedFileLibrary:
 
 
 def read_events(path: Path) -> list[Event]:
+    if path.suffix.lower() in YAML_SUFFIXES:
+        return load_yaml(path)
     adapter = JsonFileAdapter() if path.suffix.lower() == ".json" else HisFileAdapter()
     events = adapter.load_file(str(path))
     if path.suffix.lower() == ".his" and not events and path.read_bytes().strip():

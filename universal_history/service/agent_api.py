@@ -32,12 +32,16 @@ from universal_history.adapters import (
     event_from_dict,
     event_to_dict,
 )
+from universal_history.adapters.append import replace_bytes
+from universal_history.adapters.yaml_adapter import (
+    MAX_BYTES, TEXT_SUFFIXES, YAML_SUFFIXES, document_path, document_view, mentions, new_yaml, yaml_bytes,
+)
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
 from universal_history.chrono.time_utils import format_jdn, parse_time_text
 from universal_history.models import Event, Workspace
 from universal_history.service.notes import router as notes_router
 from universal_history.service.agent_entry import EntryBatch, ingest
-from universal_history.service.file_library import AllowedFileLibrary, bind_file, read_events
+from universal_history.service.file_library import AllowedFileLibrary, SUPPORTED_SUFFIXES, bind_file, read_events
 
 
 # ----------------------------------------------------------------------
@@ -47,6 +51,7 @@ from universal_history.service.file_library import AllowedFileLibrary, bind_file
 class EventIn(BaseModel):
     """Create/update payload. uuid optional on create (server assigns)."""
     revision: Optional[str] = None
+    document_revision: Optional[str] = None
     uuid: Optional[str] = None
     source: str
     since: Optional[int] = None  # JDN microseconds
@@ -69,6 +74,7 @@ class EventOut(BaseModel):
 class IndexOut(BaseModel):
     """EventIndex wire form: pointer + time range + abstract."""
     part_of: Optional[List[str]] = None
+    time_text: Optional[str] = None
     uuid: str
     source: str
     since: Optional[int]
@@ -80,6 +86,7 @@ class SourceOut(BaseModel):
     path: Optional[str] = None
     source: str
     event_count: int
+    document: Optional[str] = None
 
 
 class FileLoadIn(BaseModel):
@@ -90,6 +97,11 @@ class FileLoadOut(BaseModel):
     file_id: str
     sources: List[str]
     event_count: int
+
+
+class DocumentEdit(BaseModel):
+    revision: str
+    text: str
 
 
 class SourceSaveIn(BaseModel):
@@ -145,6 +157,7 @@ def _index_to_dict(index) -> dict:
         "since": index.since.value if index.since is not None else None,
         "until": index.until.value if index.until is not None else None,
         "abstract": index.abstract,
+        **({"time_text": index.time_text} if index.time_text and len(index.time_text) <= 64 else {}),
         **({"part_of": list(index.part_of)} if index.part_of else {}),
     }
 
@@ -239,6 +252,9 @@ def create_app(
             },
             "endpoints": [
                 "GET /api/sources",
+                "GET /api/events/{uuid}/documents",
+                "GET /api/document?source=&event_id=",
+                "PUT /api/document?source= (revision, text)",
                 "GET /api/events?source=&focus_label=&include_labels=&exclude_labels=&time_from=&time_to=",
                 "GET /api/events/{uuid}?summary=true",
                 "GET /api/events/{uuid}",
@@ -246,6 +262,7 @@ def create_app(
                 "GET /api/files",
                 "POST /api/files/load",
                 "POST /api/files/import?name=",
+                "POST /api/files/import-pair?name= (text, yaml)",
                 "GET /api/agent/skill",
                 "GET /api/agent/cli",
                 "GET /api/agent/search?q=&source=&start=&end=&offset=&limit=&field=&undated=",
@@ -257,12 +274,81 @@ def create_app(
             ],
         }
 
-    @app.get("/api/sources", response_model=List[SourceOut])
+    def companion(source: str) -> Optional[Path]:
+        path = source_paths.get(source)
+        body = document_path(path) if path else None
+        if body is None or body.is_symlink() or not body.is_file():
+            return None
+        if (body.resolve() != body or path.resolve() != path or not path.is_file()
+                or not any(body.is_relative_to(root) for root in file_library.roots if root.is_dir())):
+            return None
+        return body
+
+    @app.get("/api/events/{event_uuid}/documents")
+    @serialized
+    def event_documents(event_uuid: str):
+        event = workspace.get_by_uuid(event_uuid)
+        if not event:
+            raise HTTPException(404, "event not found")
+        result = []
+        for source, path in source_paths.items():
+            body = companion(source)
+            if body is None:
+                continue
+            if source != event.source:
+                if fingerprints.has_conflict(str(path)) or event_uuid not in mentions(path):
+                    continue
+            result.append({"source": source, "name": body.name})
+        return result
+
+    @app.get("/api/document")
+    @serialized
+    def get_document(source: str, event_id: Optional[str] = None):
+        body = companion(source)
+        if body is None:
+            raise HTTPException(404, "No accessible companion document")
+        path = source_paths[source]
+        if fingerprints.has_conflict(str(path)):
+            raise HTTPException(409, "File changed on disk. Review before reloading.")
+        try:
+            if body.stat().st_size > MAX_BYTES:
+                raise HTTPException(413, "File exceeds 16 MiB")
+            return document_view(path, body.read_bytes(), event_id)
+        except (ValueError, OSError) as exc:
+            raise HTTPException(400, str(exc)) from exc
+
+    @app.put("/api/document")
+    @serialized
+    def edit_document(source: str, payload: DocumentEdit, request: Request):
+        if request.headers.get("sec-fetch-site") == "cross-site":
+            raise HTTPException(403, "Open the workspace to edit documents")
+        body = companion(source)
+        if body is None:
+            raise HTTPException(404, "No accessible companion document")
+        data = payload.text.encode("utf-8")
+        if len(data) > MAX_BYTES:
+            raise HTTPException(413, "File exceeds 16 MiB")
+        try:
+            if body.stat().st_size > MAX_BYTES:
+                raise HTTPException(413, "File exceeds 16 MiB")
+            original = body.read_bytes()
+            if hashlib.sha256(original).hexdigest() != payload.revision:
+                raise HTTPException(409, "Document changed. Your draft is preserved.")
+            replace_bytes(body, original, data)
+        except SaveConflictError as exc:
+            raise HTTPException(409, str(exc)) from exc
+        except OSError as exc:
+            raise HTTPException(400, str(exc)) from exc
+        hub.notify({"type": "document_updated", "source": source})
+        return {"revision": hashlib.sha256(data).hexdigest()}
+
+    @app.get("/api/sources", response_model=List[SourceOut], response_model_exclude_unset=True)
     @serialized
     def list_sources():
         return [
             {"source": s, "event_count": len(workspace.events(s)),
-             "path": str(source_paths[s]) if s in source_paths else None}
+             "path": str(source_paths[s]) if s in source_paths else None,
+             **({"document": body.name} if (body := companion(s)) else {})}
             for s in dict.fromkeys([*source_paths, *workspace.sources()])
         ]
 
@@ -369,6 +455,11 @@ def create_app(
     @app.post("/api/events", response_model=EventOut, status_code=201)
     @serialized
     def upsert_event(payload: EventIn, persist: bool = False, force: bool = False):
+        if payload.document_revision:
+            body = companion(payload.source)
+            if (not body or body.stat().st_size > MAX_BYTES or
+                    hashlib.sha256(body.read_bytes()).hexdigest() != payload.document_revision):
+                raise HTTPException(409, "Document changed. Your draft is preserved.")
         if not payload.source:
             raise HTTPException(status_code=400, detail="source is required")
         event = Event(
@@ -438,25 +529,46 @@ def create_app(
         fingerprints.remember(str(path))
         return {"file_id": file_id, "sources": sources, "event_count": len(events)}
 
-    @app.post("/api/files/import", response_model=FileLoadOut)
-    async def import_file(name: str, request: Request):
+    async def import_data(name: str, request: Request):
         if request.headers.get("sec-fetch-site") == "cross-site":
             raise HTTPException(403, "Open the workspace to import files")
         if library_dir is None:
             raise HTTPException(403, "No import directory configured")
         if (not name.strip() or name != name.strip() or PureWindowsPath(name).name != name
                 or ":" in name or chr(0) in name or PureWindowsPath(name).is_reserved()
-                or Path(name).suffix.lower() not in {".json", ".his"}):
-            raise HTTPException(400, "Choose a plain .his or .json filename")
+                or Path(name).suffix.lower() not in SUPPORTED_SUFFIXES | TEXT_SUFFIXES):
+            raise HTTPException(400, "Choose a supported plain filename")
         data = bytearray()
         async for chunk in request.stream():
-            if len(data) + len(chunk) > 16 * 1024 * 1024:
+            if len(data) + len(chunk) > MAX_BYTES:
                 raise HTTPException(413, "File exceeds 16 MiB")
             data.extend(chunk)
-        return await asyncio.to_thread(create_copy, library_dir / name, data)
+        return library_dir / name, data
+
+    @app.post("/api/files/import", response_model=FileLoadOut)
+    async def import_file(name: str, request: Request):
+        path, data = await import_data(name, request)
+        return await asyncio.to_thread(create_copy, path, data)
+
+    @app.post("/api/files/import-pair", response_model=FileLoadOut)
+    async def import_pair(name: str, request: Request):
+        path, data = await import_data(name, request)
+        if path.suffix.lower() not in TEXT_SUFFIXES:
+            raise HTTPException(400, "Expected Markdown or plain text")
+        try:
+            pair = json.loads(data)
+            body, annotation = pair["text"].encode(), pair["yaml"].encode()
+        except (ValueError, TypeError, KeyError, AttributeError, RecursionError) as exc:
+            raise HTTPException(400, "Expected text and YAML strings") from exc
+        return await asyncio.to_thread(create_copy, path, body, annotation)
 
     @serialized
-    def create_copy(path: Path, data: bytearray):
+    def create_copy(path: Path, data: bytes | bytearray, annotation: bytes = b""):
+        if path.suffix.lower() in TEXT_SUFFIXES:
+            try:
+                data.decode("utf-8-sig")
+            except UnicodeError as exc:
+                raise HTTPException(400, "Expected UTF-8 text") from exc
         if path in source_paths.values():
             raise HTTPException(409, "File is already open in the workspace")
         try:
@@ -469,7 +581,11 @@ def create_app(
             with stream:
                 if not data and path.suffix.lower() == ".json":
                     data = b'{"format":"universal-history/v1","events":[]}\n'
+                if not data and path.suffix.lower() in YAML_SUFFIXES:
+                    data = new_yaml()
                 stream.write(data)
+            if path.suffix.lower() in TEXT_SUFFIXES:
+                return create_copy(Path(str(path) + ".yaml"), annotation)
             file_id = file_library.path_id(path)
             return load_path(path, file_id)
         except Exception:
@@ -505,11 +621,16 @@ def create_app(
                 events = [e for e in events if e.uuid != changed]
                 if replacement:
                     events.append(replacement)
-            if not force and fingerprints.has_conflict(str(path)):
+            if path.suffix.lower() not in YAML_SUFFIXES and not force and fingerprints.has_conflict(str(path)):
                 raise SaveConflictError(
                     f"File changed on disk since it was loaded: {path}"
                 )
-            if path.suffix.lower() == ".json":
+            if path.suffix.lower() in YAML_SUFFIXES:
+                if not path.is_file() or path.resolve() != path or fingerprints.has_conflict(str(path)):
+                    raise SaveConflictError("Reload YAML before saving external changes")
+                original = path.read_bytes()
+                replace_bytes(path, original, yaml_bytes(original, path, events))
+            elif path.suffix.lower() == ".json":
                 JsonFileAdapter().save_file(
                     str(path), events, force=force
                 )

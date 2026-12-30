@@ -25,7 +25,7 @@
 }
 ```
 
-- 下载地址相对最终列表 URL 解析。支持 GitHub Contents 的 `download_url`，优先于 `url`。下载响应应为 UTF-8 的原始 .his 或 UniversalHistory JSON 文件。
+- 下载地址相对最终列表 URL 解析。支持 GitHub Contents 的 `download_url`，优先于 `url`。下载响应应为 UTF-8 的原始 .his、UniversalHistory JSON、YAML、Markdown 或纯文本文件。配对和保存规则见[正文与独立标注](spec/how/19-document-yaml.md)。
 - 可试用 `https://api.github.com/repos/SleepySoft/History/contents/depot/example`，也可直接导入 `https://github.com/SleepySoft/History/blob/master/depot/example/example.his`。两个示例引用相同的事件，请在空工作区分别测试。
 - 浏览器直接请求公开 HTTPS 地址，本地开发也允许 HTTP localhost 或 127.0.0.1。跨域服务需允许工作台来源的 CORS 请求。无认证、分页或自动同步。列表和单文件各限 16 MiB。网络请求超时 30 秒。
 
