@@ -1,5 +1,7 @@
 # Web 测试
 
+[Web 时间轴压力测试](../experiments/web_stress/README.md)覆盖旧库样本和最多 2 万条合成记录，分别测量平移、缩放、导入与实时增删。
+
 在 UniversalHistory 目录和 Python 3.10+ 虚拟环境中执行。
 
 ```bash
