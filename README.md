@@ -23,6 +23,8 @@ python -m universal_history --allow-root ../History/depot
 
 Open [the workspace](http://127.0.0.1:8000/), choose **Open files**, then **Fit to view**. Edits can overwrite allowed files. Use copies when experimenting. Keep the unauthenticated service on localhost.
 
+In vertical orientation, captions and thread filenames read top to bottom with upright characters. Tick labels keep year digits together and stack date and time components.
+
 In **View**, toggle **Thread backgrounds** and **Track separators** independently. Both default to on. Your browser remembers the settings without moving events.
 
 Drag the axis or thread dividers to resize regions. Use **Crosshair** to inspect dates, event summaries and elapsed years. Drag to pan and use Ctrl + wheel to zoom.

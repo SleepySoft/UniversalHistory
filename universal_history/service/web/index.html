@@ -596,7 +596,8 @@ const THREAD_GAP = 6, CROSS_EDGE_MARGIN = 25, AXIS_LABEL_CLEARANCE = 34;
 // Tick labels are drawn below a horizontal axis and to the left of a vertical
 // one.  Reserve that side of the axis so the nearest event cannot cover them.
 function axisGap(side) {
-  return side === axisLabelSide() ? AXIS_LABEL_CLEARANCE : THREAD_GAP;
+  if (side !== axisLabelSide()) return THREAD_GAP;
+  return viewState.orientation === "vertical" ? 56 : AXIS_LABEL_CLEARANCE;
 }
 function axisLabelSide() {
   return viewState.orientation === "horizontal" ? "right" : "left";
@@ -666,7 +667,13 @@ function draw(dirty = null) {
     ctx.fillStyle = "#6b7280"; ctx.save();
     const labelCross = thread.side === "right" ? start + bandSize - 5 : start + 14;
     if (viewState.orientation === "horizontal") ctx.fillText(fileLabel(thread.source), 8, labelCross);
-    else { ctx.translate(labelCross - 8, 10); ctx.rotate(Math.PI / 2); ctx.fillText(fileLabel(thread.source), 0, 0); }
+    else {
+      const label = fileLabel(thread.source).split(/[\\/]/).pop();
+      const [top, bottom] = band.nameWindow;
+      const length = Math.min(labelLength(label), bottom-top);
+      const x = thread.side === "right" ? start+bandSize-RAIL/2 : start+RAIL/2;
+      verticalLabel(label, x, top+length/2, length);
+    }
     ctx.restore();
   }
   const axisPos = crossCenter();
@@ -689,7 +696,15 @@ function draw(dirty = null) {
         ctx.save(); ctx.fillStyle = "#52525b";
         if (viewState.orientation === "horizontal") {
           ctx.textAlign = "center"; ctx.fillText(tickLabel(tick, layer.level), pos, axisPos + 22);
-        } else { ctx.translate(axisPos - 6, pos); ctx.rotate(-Math.PI / 2); ctx.textAlign = "center"; ctx.fillText(tickLabel(tick, layer.level), 0, 0); }
+        } else {
+          const year = fmtYear(jdToGregorian(tick).year);
+          const suffix = tickLabel(tick, layer.level).slice(year.length);
+          const lines = suffix ? [year, ...suffix.slice(1).split(" ")] : [year];
+          ctx.textAlign = "right";
+          ctx.textBaseline = "middle";
+          lines.forEach((line, row) =>
+            ctx.fillText(line, axisPos-6, pos+(row-(lines.length-1)/2)*14, 46));
+        }
         ctx.restore();
       }
       ctx.globalAlpha = 1;

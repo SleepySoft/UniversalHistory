@@ -1,5 +1,39 @@
 "use strict";
 
+// Vertical captions use upright graphemes. Keep combining marks and emoji
+// together, and substitute vertical punctuation where Unicode supplies it.
+const verticalSegmenter = Intl.Segmenter && new Intl.Segmenter(undefined, {granularity:"grapheme"});
+const verticalForms = new Map(Array.from("（）《》〈〉「」『』【】…—", (c,i) =>
+  [c, "︵︶︽︾︿﹀﹁﹂﹃﹄︻︼︙︱"[i]]));
+const verticalCache = new Map();
+const GLYPH_STEP = 14;
+function verticalGlyphs(text) {
+  if (!verticalCache.has(text)) {
+    const units = verticalSegmenter ? Array.from(verticalSegmenter.segment(text), s => s.segment) : Array.from(text);
+    const cells = units.map(unit => verticalForms.get(unit) ?? unit);
+    if (verticalCache.size >= 2048) verticalCache.delete(verticalCache.keys().next().value);
+    verticalCache.set(text, cells);
+  }
+  return verticalCache.get(text);
+}
+function labelLength(text) {
+  return viewState.orientation === "vertical"
+    ? verticalGlyphs(text).length * GLYPH_STEP : ctx.measureText(text).width;
+}
+function verticalLabel(text, x, center, available, outline = false) {
+  const cells = verticalGlyphs(text);
+  const count = Math.min(cells.length, Math.floor(available / GLYPH_STEP));
+  const top = center - (count - 1) * GLYPH_STEP / 2;
+  ctx.textBaseline = "middle";
+  ctx.textAlign = "center";
+  for (let i = 0; i < count; i++) {
+    const glyph = count > 1 && i === count - 1 && count < cells.length ? "︙" : cells[i];
+    const y = top + i * GLYPH_STEP;
+    if (outline) ctx.strokeText(glyph, x, y, ITEM_H - 2);
+    ctx.fillText(glyph, x, y, ITEM_H - 2);
+  }
+}
+
 const trackPlans = new Map();
 const RAIL = 20, BASE = 12;
 function baseline(band) {
@@ -44,16 +78,17 @@ function layoutBand(band, changed = false) {
   const count = Math.max(1, Math.floor((bandSize - RAIL - BASE + TRACK_GAP) / (ITEM_H + TRACK_GAP)));
   let plan = trackPlans.get(thread.source);
   if (changed || !plan || plan.events !== thread.events || plan.count !== count ||
-      plan.scale !== viewState.pxPerDay || plan.mode !== mode) {
+      plan.orientation !== viewState.orientation || plan.scale !== viewState.pxPerDay || plan.mode !== mode) {
     ctx.font = "12px 'Segoe UI', sans-serif";
-    const key = count + "/" + viewState.pxPerDay.toPrecision(10);
+    const key = viewState.orientation + "/" + count + "/" + viewState.pxPerDay.toPrecision(10);
     if (!plan || plan.mode !== mode) zoomHistory.set(thread.source, new Map());
     const history = zoomHistory.get(thread.source);
     const saved = history.get(key);
-    const previous = saved ? {...saved, scale:viewState.pxPerDay} : plan?.mode === mode ? plan : null;
+    const previous = saved ? {...saved, scale:viewState.pxPerDay} : plan?.mode === mode && plan.orientation === viewState.orientation ? plan : null;
     plan = TimelineLayout.solve(thread.events, viewState.pxPerDay, count,
-      previous, e => ctx.measureText(e.abstract || "").width,
+      previous, e => labelLength(e.abstract || ""),
       mode, meta.pins || {});
+    plan.orientation = viewState.orientation;
     history.delete(key);
     history.set(key, {slots:plan.slots, count, level:plan.level});
     if (history.size > 32) history.delete(history.keys().next().value);
@@ -76,8 +111,15 @@ function layoutBand(band, changed = false) {
     const slot = plan.slots.get(TimelineLayout.key(event));
     if (slot) project(event, slot.track, slot.offset, slot.width, slot.point);
   }
+  const badges = [];
   for (const group of plan.groups) {
     project(group.events[0], -1, -group.width/2, group.width, false, group.events);
+    const badge = items.at(-1);
+    badges.push([badge.t0 - 5, badge.t1 + 5]);
+  }
+  if (viewState.orientation === "vertical") {
+    const length = axisLength();
+    band.nameWindow = titleWindow({t0:10, t1:length-10, blocks:badges}, length);
   }
   const periods = new Map();
   const obstacles = Array.from({length: count}, () => []);
@@ -198,33 +240,44 @@ function paintItem(item, background = false) {
   if (visible <= 0) return;
   const color = itemColor(thread)[1];
   ctx.save();
-  if (horizontal) ctx.translate(lo, cross);
-  else { ctx.translate(cross, hi); ctx.rotate(-Math.PI/2); }
   ctx.textBaseline = "middle";
   ctx.textAlign = "center";
   if (background && !group) {
+    // Only the geometry uses local strip coordinates.
+    if (horizontal) ctx.translate(lo, cross);
+    else { ctx.translate(cross, hi); ctx.rotate(-Math.PI/2); }
     paintTimeBand(event, visible, height, horizontal, lo, hi, color);
   } else if (group) {
-    ctx.fillStyle = group ? "#394e73" : color;
-    roundRect(ctx, 0, 1, visible, height-2, Math.min(group ? 7 : 3, visible/2));
+    ctx.fillStyle = "#394e73";
+    const radius = Math.min(7, visible/2);
+    if (horizontal) roundRect(ctx, lo, cross+1, visible, height-2, radius);
+    else roundRect(ctx, cross+1, lo, height-2, visible, radius);
     ctx.fill();
-    if (group && visible >= 14) {
+    if (visible >= 14) {
       ctx.fillStyle = "#fff";
-      ctx.fillText("+" + group.length, visible/2, height/2);
+      if (horizontal) ctx.fillText("+" + group.length, (lo+hi)/2, cross+height/2);
+      else {
+        ctx.fillText("+", cross+height/2, (lo+hi)/2-6);
+        ctx.fillText(String(group.length), cross+height/2, (lo+hi)/2+6, height-3);
+      }
     }
   } else if (visible >= 26) {
     const title = event.abstract || tr("(untitled)");
     const date = item.level === 3 && point ? "  ·  " + fmtIndexTime(event) : "";
     const width = (point ? t1-t0 : visible) - 10;
-    const label = date && ctx.measureText(title + date).width <= width
-      ? title + date : ellipsize(title, width);
-    const x = point ? (horizontal ? (t0+t1)/2-lo : hi-(t0+t1)/2) : visible/2;
+    const text = date && labelLength(title + date) <= width ? title + date : title;
+    const center = point ? (t0+t1)/2 : (lo+hi)/2;
     ctx.lineJoin = "round";
     ctx.lineWidth = point ? 3.5 : 2.5;
     ctx.strokeStyle = point || event.bracket ? "#ffffffed" : color;
-    ctx.strokeText(label, x, height/2);
     ctx.fillStyle = event.bracket ? "#844609" : point ? "#153d67" : "#162f49";
-    ctx.fillText(label, x, height/2);
+    if (horizontal) {
+      const label = ellipsize(text, width);
+      ctx.strokeText(label, center, cross+height/2);
+      ctx.fillText(label, center, cross+height/2);
+    } else {
+      verticalLabel(text, cross+height/2, center, width, true);
+    }
   }
   ctx.restore();
 }

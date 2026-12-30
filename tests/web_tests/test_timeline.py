@@ -199,6 +199,44 @@ class TimelineTest(unittest.TestCase):
             self.assertEqual(page.evaluate("bands.length"), 1)
         self.assertEqual(page.evaluate("rows()"), rows)
 
+    def test_vertical_chinese_labels(self):
+        workspace = Workspace()
+        for uid, title, year, last in [("era", "东汉末年", 180, 220), ("point", "赤壁之战", 208, 208)]:
+            workspace.add(Event(uid, "魏蜀吴", JDNTimestamp.from_year(year),
+                                JDNTimestamp.from_year(last), "event", {"title": [title]}))
+        self.run_browser(create_app(workspace), self.check_vertical_labels, "zh-CN")
+
+    def check_vertical_labels(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        page.evaluate("""() => {
+            viewState.pxPerDay = .16;
+            viewState.centerJd = gregorianToJd(208, 1, 1);
+            layout(); draw();
+            window.capture = () => {
+                const calls = [], original = ctx.fillText.bind(ctx);
+                ctx.fillText = (text,x,y,...rest) => {
+                    const m = ctx.getTransform();
+                    calls.push({text,x,y,upright:!m.b && !m.c});
+                    original(text,x,y,...rest);
+                };
+                draw();
+                ctx.fillText = original;
+                return calls;
+            };
+        }""")
+        button = page.locator("#toolbar [data-action=orientation]")
+        button.click()
+        calls = page.evaluate("capture()")
+        self.assertTrue(all(c["upright"] for c in calls))
+        self.assertTrue(any(c["text"].isdigit() for c in calls))
+        for title in ("东汉末年", "赤壁之战", "魏蜀吴"):
+            letters = [c for c in calls if c["text"] in title]
+            self.assertEqual([c["text"] for c in letters], list(title))
+            self.assertEqual(len({c["x"] for c in letters}), 1)
+            self.assertTrue(all(a["y"] < b["y"] for a,b in zip(letters, letters[1:])))
+        button.click()
+        self.assertIn("赤壁之战", page.evaluate("capture().map(c => c.text)"))
+
     def test_points_periods_and_panning(self):
         workspace = Workspace()
         for name, start, end in [("Era", 1200, 2300), ("Reign", 1800, 1930),
@@ -238,14 +276,22 @@ class TimelineTest(unittest.TestCase):
                 window.initial = new Map(layoutItems.map(i => [i.event.uuid, [i.track, i.t0]]));
                 window.labels = [];
                 const original = ctx.fillText.bind(ctx);
-                ctx.fillText = (text, x, y) => {
-                    if (text === "Era") labels.push(new DOMPoint(x,y).matrixTransform(ctx.getTransform()));
-                    original(text,x,y);
+                ctx.fillText = (text, x, y, ...rest) => {
+                    if (text === "Era" || ["E","r","a"].includes(text)) {
+                        const m = ctx.getTransform();
+                        labels.push({text, x, y, upright:m.b === 0 && m.c === 0 && m.a > 0 && m.d > 0});
+                    }
+                    original(text,x,y,...rest);
                 };
                 draw();
+                ctx.fillText = original;
             }""")
-            self.assertTrue(page.evaluate("""labels.some(p => p.x >= 0 && p.x < canvas.width &&
+            self.assertTrue(page.evaluate("""labels.every(p => p.upright && p.x >= 0 && p.x < canvas.width &&
                 p.y >= 0 && p.y < canvas.height)"""))
+            self.assertEqual(page.evaluate("labels.map(p => p.text)"), list("Era") if vertical else ["Era"])
+            if vertical:
+                self.assertTrue(page.evaluate("""labels.every((p,k) => p.x === labels[0].x &&
+                    (!k || p.y > labels[k-1].y))"""))
             self.assertTrue(page.evaluate("""layoutItems.filter(i => i.event.uuid.length === 1)
                 .every(i => i.track > initial.get('Era')[0] && i.anchor === timeToAxis(usToJd(i.event.since)))"""))
             x, y = (cx-90, cy) if vertical else (cx, cy-90)
