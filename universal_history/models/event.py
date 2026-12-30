@@ -220,6 +220,7 @@ class Workspace:
         self.source_loaded = Signal[str]()
         self.source_removed = Signal[str]()
         self._source_events: Dict[str, List[Event]] = {}
+        self._by_uuid: Dict[str, Event] = {}
 
     # ------------------------------------------------------------------
     # Basic management
@@ -245,8 +246,7 @@ class Workspace:
             raise ValueError("Event source cannot be empty")
         if self.get_by_uuid(event.uuid) is not None:
             raise ValueError(f"Duplicate event uuid: {event.uuid}")
-        self._source_events.setdefault(event.source, [])
-        self._source_events[event.source].append(event)
+        self._insert(event)
         self._refresh(event.source, event.uuid)
         self.event_added.emit(event)
 
@@ -272,18 +272,18 @@ class Workspace:
         return removed
 
     def _remove_silent(self, uuid: str) -> Optional[Event]:
-        """Remove the first event with this uuid without emitting."""
-        for source, events in self._source_events.items():
-            for i, e in enumerate(events):
-                if e.uuid == uuid:
-                    removed = events.pop(i)
-                    if not events:
-                        self._source_events.pop(source, None)
-                    return removed
-        return None
+        removed = self._by_uuid.pop(uuid, None)
+        if removed is not None:
+            events = self._source_events[removed.source]
+            events.remove(removed)
+            if not events:
+                del self._source_events[removed.source]
+        return removed
 
     def remove_source(self, source: str) -> None:
         events = self._source_events.pop(source, [])
+        for e in events:
+            del self._by_uuid[e.uuid]
         for e in events:
             self.event_removed.emit(e.uuid)
         if events:
@@ -292,15 +292,13 @@ class Workspace:
     def clear(self) -> None:
         sources = list(self._source_events.keys())
         self._source_events.clear()
+        self._by_uuid.clear()
         for s in sources:
             # known-issues #1: was source_loaded (wrong semantics).
             self.source_removed.emit(s)
 
     def get_by_uuid(self, uuid: str) -> Optional[Event]:
-        for e in self.events():
-            if e.uuid == uuid:
-                return e
-        return None
+        return self._by_uuid.get(uuid)
 
     # ------------------------------------------------------------------
     # Selection / filtering
@@ -406,6 +404,10 @@ class Workspace:
     # Internal helpers
     # ------------------------------------------------------------------
 
+    def _insert(self, event: Event) -> None:
+        self._source_events.setdefault(event.source, []).append(event)
+        self._by_uuid[event.uuid] = event
+
     def _add_silent(self, event: Event) -> None:
         """Add without emitting (used by upsert/load)."""
         if not event.source:
@@ -415,5 +417,4 @@ class Workspace:
             # stored twice (known-issues #3).
             print(f"Warning: duplicate event uuid skipped: {event.uuid}")
             return
-        self._source_events.setdefault(event.source, [])
-        self._source_events[event.source].append(event)
+        self._insert(event)

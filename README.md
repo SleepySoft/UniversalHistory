@@ -35,6 +35,8 @@ Drag the axis or thread dividers to resize regions. Use **Crosshair** to inspect
 
 **New event** asks for a destination. Creating inside a thread uses its bound file. Existing events retain their owner. Select an event for metadata and open **Content** for the full text.
 
+**File sizing.** For frequent edits, aim for about 500 events per YAML file (including Markdown or text annotations). Consider splitting by topic or era near 1,000. For JSON, start with about 5,000 events per file. These are performance guidelines. The separate 16 MiB import limit still applies. Smaller files reduce save costs, but zoom performance depends on the total loaded across files. See the [benchmarks](experiments/web_stress/README.md).
+
 ## Agent entry
 
 Use the [entry skill](SKILL/universal-history-entry/SKILL.md) or fetch it from `GET /api/agent/skill`. The append-only endpoint `POST /api/agent/events` previews by default. Set `dry_run` to false to persist a verified batch of up to 100 events to one loaded source. **Live** pauses incoming view updates without stopping writes. Resume to apply buffered additions, edits and deletions by UUID. Only affected time spans are repainted. Unchanged events keep their tracks, and the viewport, crosshair and drafts stay in place. Reconnection or queue overflow triggers index reconciliation.

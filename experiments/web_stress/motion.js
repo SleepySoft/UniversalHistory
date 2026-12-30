@@ -30,6 +30,7 @@ async ({samples, span, vertical}) => {
   draw = (...args) => {const t=now(); originalDraw(...args); drawMs += now()-t;};
   try {
     for (const action of ["pan","zoom"]) {
+      let replans = 0;
       const handler=[], frames=[], layouts=[], paints=[];
       if (action==="pan") mouse("mousedown");
       if (resizing) throw Error("Drag hit a divider");
@@ -38,6 +39,7 @@ async ({samples, span, vertical}) => {
       let start=await frame();
       for (let i=0;i<samples+4;i++) {
         layoutMs=drawMs=0;
+        const previous = trackPlans.get(threads[0].source);
         const t=now();
         if (action==="pan") mouse("mousemove", Math.round(65*Math.sin((i+1)*.15)));
         else wheel(i%8<4 ? -120 : 120);
@@ -46,12 +48,13 @@ async ({samples, span, vertical}) => {
         const sync=now()-t;
         const next=await frame();
         if (i>=4) {
+          if (previous !== trackPlans.get(threads[0].source)) replans++;
           frames.push(next-start); handler.push(sync); layouts.push(layoutMs); paints.push(drawMs);
         }
         start=next;
       }
       if (action==="pan") mouse("mouseup");
-      result[action] = {handler:stats(handler), frame:stats(frames), layout:stats(layouts), draw:stats(paints),
+      result[action] = {replans, handler:stats(handler), frame:stats(frames), layout:stats(layouts), draw:stats(paints),
         fps:+(1000*samples/frames.reduce((a,b)=>a+b,0)).toFixed(1)};
       viewState.centerJd=center; viewState.pxPerDay=scale; layout(); draw();
     }

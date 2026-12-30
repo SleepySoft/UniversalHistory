@@ -31,6 +31,8 @@ python -m universal_history --allow-root ../History/depot
 
 **Import from device** 通过系统选择器读取设备文件。**Import URL** 支持 HTTPS 直链和 GitHub 文件页。**Browse API** 请求目录，选中一项后才下载。三种导入都在服务端创建可编辑副本，默认保存在 `~/.universal-history/files`，可用 `--library-dir PATH` 指定。单文件上限 16 MiB。设备文件会上传至当前服务，修改不会自动同步回设备原件或远端。
 
+**单文件规模建议**　频繁编辑的 YAML（含正文配套标注）每文件建议 500 条左右，接近 1,000 条时可按主题或年代拆分。JSON 可先按每文件 5,000 条规划。以上是响应速度建议，超过仍可使用。导入另有每文件 16 MiB 的硬上限。拆分主要减少单次保存耗时，同时打开多个文件时，缩放仍受加载总量影响。见[性能实测](experiments/web_stress/README.md)。
+
 全局 **New event** 需要明确选择保存文件。在线索内新建和快速录入使用该线索绑定的文件。已有事件锁定文件归属，编辑区显示实际路径。空文件和删除最后一条事件后的文件仍可继续录入。
 
 时间轴只加载索引。单击查看 **Details**，切换 **Content** 才加载简介、正文及附加标签，编辑也会加载完整事件。详见 [文件访问协议](docs/file-access.md)。

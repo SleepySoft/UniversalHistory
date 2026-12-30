@@ -140,10 +140,10 @@ def bind_file(workspace: Workspace, paths: dict[str, Path], path: Path,
               events: list[Event]) -> list[str]:
     """Validate ownership before replacing any records, including on reload."""
     grouped: dict[str, list[Event]] = {}
-    current_owners = {e.uuid: paths.get(e.source) for e in workspace.events()}
     seen = set()
     for event in events:
-        if event.uuid in seen or current_owners.get(event.uuid, path) != path:
+        existing = workspace.get_by_uuid(event.uuid)
+        if event.uuid in seen or (existing is not None and paths.get(existing.source) != path):
             raise FileExistsError(f"Event already exists in the workspace: {event.uuid}")
         seen.add(event.uuid)
         grouped.setdefault(event.source, []).append(event)

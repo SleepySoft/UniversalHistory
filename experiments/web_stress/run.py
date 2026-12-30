@@ -26,7 +26,7 @@ HERE = Path(__file__).resolve().parent
 DEPOT = HERE.parents[2] / "History/depot/China_CN"
 
 
-def prepare(root, size, kind, sources):
+def prepare(root, size, kind, sources, inside=None):
     if size == 0:
         for title in ("三国时期事件", "中国朝代表", "三国时期人物"):
             shutil.copyfile(DEPOT / (title + ".his"), root / (title + ".his"))
@@ -34,7 +34,13 @@ def prepare(root, size, kind, sources):
     rng = random.Random(1097)
     rows = []
     for i in range(size):
-        start = date(1800, 1, 1) + timedelta(days=rng.randrange(146097))
+        if inside is None:
+            start = date(1800, 1, 1) + timedelta(days=rng.randrange(146097))
+        elif i < inside:
+            # Stay inside even at maximum zoom, including year-long periods.
+            start = date(1997, 1, 1) + timedelta(days=rng.randrange(6 * 365))
+        else:
+            start = date(1800, 1, 1) + timedelta(days=rng.randrange(150 * 365))
         raw = start.isoformat()
         if i % 10 < 3:
             raw += "/" + (start + timedelta(days=rng.randint(7, 365))).isoformat()
@@ -98,6 +104,8 @@ def run(browser, url, size, args):
             raise ValueError(f"Unexpected fixture size {total}")
         record = {"n":total, "sources":len(catalog), "format":args.format if size else "his", "samples":args.samples,
                   "browser":browser.version, "load_ms":round(1000*(perf_counter()-start)), "views":[]}
+        if args.inside is not None:
+            record["inside"] = args.inside
         print(f"{total} loaded {record['load_ms']} ms", flush=True)
         page.goto(url + "/?year=" + ("2000" if size else "208") + "&years=20")
         page.wait_for_function("""n => allEvents.length === n && layoutItems.length &&
@@ -130,6 +138,7 @@ def main():
     parser.add_argument("--spans", nargs="+", type=int, default=[20, 440])
     parser.add_argument("--samples", type=int, default=32)
     parser.add_argument("--sources", type=int, default=1)
+    parser.add_argument("--inside", type=int, help="Place N events near 2000 and the rest before 1952")
     parser.add_argument("--vertical", action="store_true")
     parser.add_argument("--format", choices=["json", "yaml"], default="json")
     parser.add_argument("--out", type=Path, required=True)
@@ -137,12 +146,14 @@ def main():
     if (args.samples < 1 or min(args.spans) <= 0 or args.sources < 1
             or any(n and n < args.sources for n in args.sizes)):
         parser.error("Use positive samples and spans, and at least one record per source")
+    if args.inside is not None and (args.spans != [20] or not 0 < args.inside <= min(args.sizes)):
+        parser.error("--inside requires --spans 20 and a positive count within every synthetic size")
     with sync_playwright() as pw:
         browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))
         for size in args.sizes:
             with TemporaryDirectory() as tmp:
                 root = Path(tmp).resolve()
-                prepare(root, size, args.format, args.sources)
+                prepare(root, size, args.format, args.sources, args.inside)
                 with serve(root) as url:
                     result = run(browser, url, size, args)
                     with args.out.open("a", encoding="utf8") as f:
