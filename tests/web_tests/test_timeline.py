@@ -237,6 +237,55 @@ class TimelineTest(unittest.TestCase):
         button.click()
         self.assertIn("赤壁之战", page.evaluate("capture().map(c => c.text)"))
 
+    def test_period_tracks_survive_scale_and_edits(self):
+        workspace = Workspace()
+        for uid, start, stop in [("first", 1, 3), ("next", 3, 5), ("near", 6, 8),
+                                 ("overlap", 2, 7), ("point", 4, 4)]:
+            workspace.add(Event(uid, "Stable", JDNTimestamp.from_ymd(2000, 1, start),
+                                JDNTimestamp.from_ymd(2000, 1, stop), "event", {"title": [uid]}))
+        self.run_browser(create_app(workspace), self.check_stable_periods)
+
+    def check_stable_periods(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        page.evaluate("""() => {
+            window.zoomTo = scale => {
+                viewState.pxPerDay = scale;
+                layout(); draw();
+                return Object.fromEntries(layoutItems.filter(i => !i.point && !i.group)
+                    .map(i => [i.event.uuid, i.track]));
+            };
+            viewState.centerJd = gregorianToJd(2000,1,4);
+        }""")
+        # A floating point caption can share the only available track with a bar.
+        self.assertTrue(page.evaluate("""() => {
+            const pair = allEvents.filter(e => ["point","overlap"].includes(e.uuid));
+            const plan = TimelineLayout.solve(pair, 100, 1, null, () => 42, "auto", {});
+            return plan.slots.get("overlap").track === 0 && plan.slots.get("point").track === 0 &&
+                plan.slots.get("point").width > 10 && !plan.groups.length;
+        }"""))
+        for mode in ("auto", "points", "periods"):
+            page.evaluate("mode => { threadMeta('Stable').mode = mode; optimizeLayout('Stable'); }", mode)
+            initial = page.evaluate("zoomTo(10)")
+            self.assertEqual(initial["first"], initial["next"])
+            self.assertEqual(initial["first"], initial["near"])
+            self.assertNotEqual(initial["first"], initial["overlap"])
+            for scale in (.0001, .02, .5, 1, 50, .02):
+                self.assertEqual(page.evaluate("s => zoomTo(s)", scale), initial)
+        url = page.url + "api/events"
+        page.request.delete(url + "/overlap")
+        page.wait_for_function("!allEvents.some(e => e.uuid === 'overlap')")
+        initial.pop("overlap")
+        self.assertEqual(page.evaluate("zoomTo(10)"), initial)
+        response = page.request.post(url, data={"source": "Stable", "uuid": "new",
+            "labels": {"time": ["1900/2001"], "title": ["New long bar"]}})
+        self.assertEqual(response.status, 201)
+        page.wait_for_function("layoutItems.some(i => i.event.uuid === 'new')")
+        added = page.evaluate("zoomTo(10)")
+        self.assertNotEqual(added["new"], initial["first"])
+        self.assertEqual(page.evaluate("zoomTo(.02)"), added)
+        added.pop("new")
+        self.assertEqual(added, initial)
+
     def test_points_periods_and_panning(self):
         workspace = Workspace()
         for name, start, end in [("Era", 1200, 2300), ("Reign", 1800, 1930),
@@ -339,6 +388,7 @@ class TimelineTest(unittest.TestCase):
         for vertical in (False, True):
             if vertical:
                 page.click("#toolbar [data-action=orientation]")
+            period_tracks = None
             for scale in (0.006, 0.04, 0.14, 0.9, 0.14):
                 result = page.evaluate("""scale => {
                     viewState.pxPerDay = scale;
@@ -357,6 +407,12 @@ class TimelineTest(unittest.TestCase):
                       labels.length > 0, layoutItems.reduce((n,i)=>n+(i.group?.length||1),0)];
                 }""", scale)
                 self.assertEqual(result, [True, True, scale > 0.01, 175])
+                current = page.evaluate("""Object.fromEntries(layoutItems.filter(i => !i.point && !i.group)
+                    .map(i => [TimelineLayout.key(i.event), i.track]))""")
+                self.assertTrue(current)
+                if period_tracks is None:
+                    period_tracks = current
+                self.assertEqual(current, period_tracks)
             old = page.evaluate("snapshot()")
             parent = page.evaluate("allEvents.find(e=>e.abstract==='赤壁之战')")
             start = JDNTimestamp.from_ymd(208, 9, 9).value

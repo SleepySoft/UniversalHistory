@@ -74,7 +74,7 @@ python SKILL/universal-history-entry/scripts/uh.py batch --source 中国史.his 
 
 持续事件按实际起止日期绘制，标题在可见部分居中。单点的圆点标定日期，引导线连接可避让的悬浮标题。缩小时标题逐级收起，空间不足时点击 **+数量** 查看分组或放大。
 
-- **Layout & sources** 可按线索选择 Auto、Periods first 或 Points first。平移保留轨道，缩放优先复用最近布局。**View → Optimize layout** 主动整理空隙。
+- **Layout & sources** 可按线索选择 Auto、Periods first 或 Points first。持续事件按时间区间分配轨道，首尾相接可共用一轨。轨道容量不变时，缩放、平移和普通增删保留已有持续事件的轨道。单点标题可以动态避让、浮在色块上或在拥挤时简化。**View → Optimize layout** 主动整理空隙。
 - **Alt + 拖动** 调整单点标题位置，不改变日期。右键可固定或释放轨道、批量固定当前排列。固定偏好保存在浏览器，轨道容量不足时仍会避让或分组。
 - **Shift** 对照准星时间上的多条线索，**空格** 冻结或释放当前提示。
 

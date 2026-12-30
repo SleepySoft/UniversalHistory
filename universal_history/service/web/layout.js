@@ -36,21 +36,26 @@ const TimelineLayout = (() => {
 
   // Sorted, disjoint reservations. Only the two nearest edges can block
   // a proposed placement, even in a thread with thousands of events.
-  function gap(row, start, end) {
+  function gap(row, start, end, padding = GAP) {
     let lo = 0, hi = row.length;
     while (lo < hi) {
       const mid = (lo + hi) >> 1;
       if (row[mid].start < start) lo = mid + 1;
       else hi = mid;
     }
-    if (lo && row[lo-1].end + GAP > start + 1e-6) return -1;
-    if (lo < row.length && end + GAP > row[lo].start + 1e-6) return -1;
+    // Allow subpixel rounding only for screen-space labels.
+    const margin = padding ? padding - 1e-6 : 0;
+    if (lo && row[lo-1].end + margin > start) return -1;
+    if (lo < row.length && end + margin > row[lo].start) return -1;
     return lo;
   }
 
   function solve(events, scale, count, previous, measure, mode, pins) {
     const level = levelAt(scale, previous?.level);
-    const rows = Array.from({length:count}, () => []);
+    // Reserve half-open time intervals. Minimum paint widths and text padding
+    // must never turn neighbouring periods into competing reservations.
+    const periods = Array.from({length:count}, () => []);
+    const bars = Array.from({length:count}, () => []);
     // Periods, captions and bare dots have independent collision domains.
     const captions = Array.from({length:count}, () => []);
     const dots = [];
@@ -61,7 +66,7 @@ const TimelineLayout = (() => {
       const point = isPoint(event);
       const pos = (event.since - origin) / DAY * scale;
       const duration = point ? 0 : (event.until - event.since) / DAY * scale;
-      const prior = previous?.slots.get(key(event));
+      const prior = (point ? previous?.slots : previous?.periodSlots ?? previous?.slots)?.get(key(event));
       const old = prior && prior.since === event.since && prior.until === event.until ? prior : null;
       const pin = Object.hasOwn(pins, event.uuid) ? pins[event.uuid] : null;
       const pinned = pin?.track ?? null;
@@ -70,7 +75,7 @@ const TimelineLayout = (() => {
     const sameScale = previous?.scale === scale && previous.count === count;
     function priority(item) {
       if (item.pinned != null) return 0;
-      if (item.old && (sameScale || (mode === "auto" && !item.point))) return 1;
+      if (item.old && (sameScale || !item.point)) return 1;
       return item.point === (mode === "points") ? 2 : 3;
     }
     dated.sort((a,b) => Number(a.point) - Number(b.point) || priority(a) - priority(b) || Number(!!b.old) - Number(!!a.old) ||
@@ -78,41 +83,59 @@ const TimelineLayout = (() => {
 
     for (const {event, point, pos, duration, old, pinned, pin} of dated) {
       const preferred = pinned ?? old?.track;
-      const outer = mode === "points" ? !point : mode === "periods" && point;
+      if (!point) {
+        let best = null;
+        for (let track = 0; track < count; track++) {
+          const index = gap(periods[track], event.since, event.until, 0);
+          if (index < 0) continue;
+          const cost = preferred != null ? Math.abs(track - preferred)
+            : mode === "points" ? count - 1 - track : track;
+          if (!best || cost < best.cost) best = {track, index, cost};
+          if (!cost) break;
+        }
+        if (!best) { overflow.push({event, pos}); continue; }
+        const {track, index} = best;
+        periods[track].splice(index, 0, {start:event.since, end:event.until});
+        bars[track].splice(index, 0, {start:pos, end:pos + duration});
+        slots.set(key(event), {since:event.since, until:event.until, title:event.abstract, track,
+          width:Math.max(duration, 2), offset:0, point, level});
+        continue;
+      }
+      const outer = mode === "periods";
       const maxWidth = [9, 88, 132, 214][pin?.expanded ? Math.max(level, 2) : level];
-      const desired = point ? Math.min(maxWidth,
-        Math.max(54, Math.ceil(measure(event)) + (level === 3 ? 100 : 22))) : 0;
-      const options = point ? [...new Set([desired, Math.min(desired, 76), 9])] : [Math.max(duration, 2)];
+      const desired = Math.min(maxWidth,
+        Math.max(54, Math.ceil(measure(event)) + (level === 3 ? 100 : 22)));
+      const options = [...new Set([desired, Math.min(desired, 76), 9])];
       let best = null;
       function trySlot(track, width, offset, cost) {
         if (track < 0 || track >= count || (best && best.cost <= cost)) return;
         const start = pos + offset, end = start + width;
-        const row = !point ? rows[track] : width <= 10 ? dots : captions[track];
+        const row = width <= 10 ? dots : captions[track];
         const index = gap(row, start, end);
         // Preserve existing labels. New ones may float over a bar if other rows are full.
-        if (point && width > 10 && cost >= 0 && gap(rows[track], start, end) < 0) cost += 90;
+        if (width > 10 && cost >= 0 && gap(bars[track], start, end) < 0) cost += 90;
         if (best && best.cost <= cost) return;
         if (index >= 0) best = {start, end, width, track, offset, cost, index};
       }
-      if (point && pin?.offset != null) trySlot(pinned, desired, pin.offset - desired/2, -2);
+      if (pin?.offset != null) trySlot(pinned, desired, pin.offset - desired/2, -2);
       // Reuse an established placement before trying to spend more space.
       if (sameScale && old && old.title === event.abstract && !pin?.expanded && (pinned == null || pinned === old.track)) {
         trySlot(old.track, old.width, old.offset, -1);
       }
       if (!best) {
         for (const [rank,width] of options.entries()) {
-          const offsets = !point ? [0] : width === 9 ? [-4.5] :
+          const offsets = width === 9 ? [-4.5] :
             [6, -width-6, -width/2, 24, -width-24];
           for (let track = 0; track < count; track++) {
-            const order = mode === "auto" && point
+            const order = mode === "auto"
               ? (track === 0 ? 3 : track - 1)
               : outer ? count - 1 - track : track;
             const movement = preferred == null ? 0 :
               Math.abs(track - preferred) * (pinned == null ? 14 : 1000);
             for (const offset of offsets) {
-              const drift = old && point ? Math.abs(offset + width/2 - old.offset - old.width/2) : 0;
+              const drift = old ? Math.abs(offset + width/2 - old.offset - old.width/2) : 0;
               const cost = rank * 150 + movement + order * 2 +
-                (point ? (offset === 6 ? 0 : offset === -width-6 ? 3 : offset === -width/2 ? 4 : 7) + drift * 0.04 : 0);
+                (offset === 6 ? 0 : offset === -width-6 ? 3 : offset === -width/2 ? 4 : 7) + drift * 0.04;
               trySlot(track, width, offset, cost);
             }
           }
@@ -120,7 +143,7 @@ const TimelineLayout = (() => {
         }
       }
       if (!best) { overflow.push({event, pos}); continue; }
-      const row = !point ? rows[best.track] : best.width <= 10 ? dots : captions[best.track];
+      const row = best.width <= 10 ? dots : captions[best.track];
       row.splice(best.index, 0, best);
       slots.set(key(event), {since:event.since, until:event.until, title:event.abstract, track:best.track,
         width:best.width, offset:best.offset, point, level});

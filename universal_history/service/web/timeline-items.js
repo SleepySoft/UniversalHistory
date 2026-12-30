@@ -84,7 +84,11 @@ function layoutBand(band, changed = false) {
     if (!plan || plan.mode !== mode) zoomHistory.set(thread.source, new Map());
     const history = zoomHistory.get(thread.source);
     const saved = history.get(key);
-    const previous = saved ? {...saved, scale:viewState.pxPerDay} : plan?.mode === mode && plan.orientation === viewState.orientation ? plan : null;
+    // A cached zoom may predate an insertion or deletion. Restore its point
+    // captions, but use the latest period assignments at this capacity.
+    const current = plan?.mode === mode && plan.orientation === viewState.orientation ? plan : null;
+    const previous = saved ? {...saved, scale:viewState.pxPerDay,
+      periodSlots:current?.count === count ? current.slots : saved.slots} : current;
     plan = TimelineLayout.solve(thread.events, viewState.pxPerDay, count,
       previous, e => labelLength(e.abstract || ""),
       mode, meta.pins || {});
