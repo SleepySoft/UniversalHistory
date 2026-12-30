@@ -76,6 +76,7 @@
   .field input,.field textarea,.field select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
   .field textarea { min-height:78px; resize:vertical; }
   .field-row { display:flex; gap:8px; align-items:center; }
+  #time-preview { display:block; color:var(--muted); overflow-wrap:anywhere; }
   .field-row input[type=text] { flex:1; min-width:0; }
   .field-row label { white-space:nowrap; }
   .field-row input[type=checkbox] { width:auto; }
@@ -238,7 +239,7 @@
       <div id="page-content" class="editor-page"></div>
       <div id="page-form" class="editor-page">
         <div class="field"><label>Title</label><input id="ed-title" placeholder="Optional · defaults to the first line" type="text"></div>
-        <div class="field"><label>Time</label><div class="field-row"><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><label><input id="lock-time" type="checkbox">Lock</label></div></div>
+        <div class="field"><label>Time</label><div class="field-row"><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><label><input id="lock-time" type="checkbox">Lock</label></div><small id="time-preview" aria-live="polite"></small></div>
         <div class="field"><label for="ed-event">Markdown</label>
           <textarea id="ed-event" placeholder="Write or paste your source here…"></textarea>
           <div id="note-preview" class="markdown" hidden></div>
@@ -337,6 +338,7 @@
       <div class="field"><label>Include Labels (label: tags; label2: tags)</label><input id="filter-include" placeholder="tags: tag1; author: Sleepy"></div>
       <div class="field"><label>Exclude Labels (label: tags; label2: tags)</label><input id="filter-exclude" placeholder="tags: draft"></div>
       <div class="two-col"><div class="field"><label>Time From</label><input id="filter-from" placeholder="e.g. 2000"></div><div class="field"><label>Time To</label><input id="filter-to" placeholder="e.g. 2020"></div></div>
+      <label><input type="checkbox" id="filter-certain"> Only confirmed time matches</label>
     </div>
     <div class="dialog-error" id="filter-error"></div>
     <div class="dialog-footer"><button class="btn" data-close="filter-dialog">Cancel</button><button class="btn btn-primary" id="filter-apply">Apply</button></div>
@@ -741,6 +743,16 @@ function clickedTimeText(x, y) {
 }
 function fmtIndexTime(index) {
   const original = index.time_text || index.labels?.time?.[0] || "";
+  if (index.temporal) {
+    const {normalized, status} = index.temporal;
+    const value = original || normalized;
+    if (status === "partial") return value + " · " + tr("Partially resolved");
+    if (status === "choice") return value + " · " + tr("One of these dates");
+    if (status === "invalid") return tr("invalid");
+    if (status !== "resolved") return value + " · " + tr("Unresolved") + " (" + tr(status) + ")";
+    if (normalized && value !== normalized) return value + " → " + normalized;
+    if (!/^\d{4}\/\d{4}$/.test(value)) return value;
+  }
   if (/^-?\d{4,6}(?:-\d{2})?(?:\/-?\d{4,6}(?:-\d{2})?)?$/.test(original))
     return original.replace("/", " ~ ");
   const fmt = us => {
@@ -789,12 +801,17 @@ function showTips(pos) {
   if (compareThreads) {
     const time = jdToUs(axisToTime(axis));
     for (const thread of threads) {
-      const hits = thread.events.filter(e => e.since != null && (TimelineLayout.isPoint(e)
-        ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
-        : e.since <= time && time <= e.until));
+      const hits = [];
+      for (const record of thread.events) {
+        if (record.since == null) continue;
+        const match = TimelineLayout.fragments(record).find(e => TimelineLayout.isPoint(e)
+          ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
+          : e.since <= time && (e.part ? time < e.until : time <= e.until));
+        if (match) hits.push(match);
+      }
       if (!hits.length) continue;
       const extra = hits.length > 3 ? " +" + (hits.length-3) : "";
-      lines.push(fileLabel(thread.source) + " · " + hits.slice(0,3).map(e => e.abstract).join(", ") + extra);
+      lines.push(fileLabel(thread.source) + " · " + hits.slice(0,3).map(e => e.abstract + (TimelineLayout.possible(e,time) ? " ?" : "")).join(", ") + extra);
     }
     if (lines.length === 1) lines.push(tr("No events here"));
   } else if (item?.group) {
@@ -803,9 +820,17 @@ function showTips(pos) {
   } else if (item) {
     const e = item.event;
     lines.push(e.abstract || tr("(untitled)"), fmtIndexTime(e));
-    if (e.until != null && e.until !== e.since) {
+    if (e.part) {
+      const p = e.part;
+      const precision = tr(p.start.precision) + (p.end ? " → " + tr(p.end.precision) : "");
+      lines.push(precision + " · " + (TimelineLayout.possible(e, jdToUs(axisToTime(axis)))
+        ? tr("Possible match") : tr("Confirmed date")));
+      if (e.bracket) lines.push(fmtYear(jdToGregorian(usToJd(e.since)).year) + " – " +
+        fmtYear(jdToGregorian(usToJd(e.until) - 1).year));
+    }
+    if (!e.bracket && e.until != null && e.until !== e.since) {
       const start = jdToGregorian(usToJd(e.since)).year;
-      const end = jdToGregorian(usToJd(e.until)).year;
+      const end = jdToGregorian(usToJd(e.part?.end?.lo ?? e.until)).year;
       lines.push(tr("Year {year} / {total}", {year:clamp(date.year, start, end) - start + 1, total:end - start + 1}));
     }
     lines.push(sourceDisplay(e.source));
@@ -1309,6 +1334,7 @@ function openFilterDialog() {
     document.getElementById("filter-focus").value = fieldName(config.focus || "");
     document.getElementById("filter-include").value = config.includeText || "";
     document.getElementById("filter-exclude").value = config.excludeText || "";
+    document.getElementById("filter-certain").checked = !!config.certain;
     document.getElementById("filter-from").value = config.fromText || "";
     document.getElementById("filter-to").value = config.toText || "";
   }
@@ -1317,7 +1343,7 @@ function openFilterDialog() {
 async function parseFilterBound(text, useUntil = false) {
   if (!text) return null;
   const parsed = await api(`/api/parse_time?text=${encodeURIComponent(text)}`);
-  const value = useUntil && parsed.until != null ? parsed.until : parsed.since;
+  const value = useUntil ? parsed.inclusive_end_us ?? parsed.until : parsed.since;
   if (value == null) throw new Error(text);
   return value;
 }
@@ -1328,6 +1354,7 @@ async function applyFilter() {
     focus: document.getElementById("filter-focus").value.trim(),
     includeText: document.getElementById("filter-include").value,
     excludeText: document.getElementById("filter-exclude").value,
+    certain: document.getElementById("filter-certain").checked,
     fromText: document.getElementById("filter-from").value.trim(),
     toText: document.getElementById("filter-to").value.trim()
   };
@@ -1342,6 +1369,7 @@ async function applyFilter() {
     if (config.focus) query.set("focus_label", config.focus);
     if (config.includeText.trim()) query.set("include_labels", config.includeText.trim());
     if (config.excludeText.trim()) query.set("exclude_labels", config.excludeText.trim());
+    if (config.certain) query.set("certain_only", "true");
     if (lo != null) query.set("time_from", String(lo));
     if (hi != null) query.set("time_to", String(hi));
     const url = `/api/events?${query.toString()}`;
@@ -1514,7 +1542,7 @@ function refreshRecordList() {
   for (const record of records) {
     const option = document.createElement("option");
     option.value = record.uuid;
-    option.textContent = `[${record.since == null ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] ${record.abstract || tr("(untitled)")}`;
+    option.textContent = `[${record.since == null && !record.temporal ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] ${record.abstract || tr("(untitled)")}`;
     combo.append(option);
   }
   combo.value = selected?.uuid || "";
@@ -1572,7 +1600,7 @@ function labelTableLabels() {
     const label = row.querySelector(".label-name").value.trim();
     const input = row.querySelector(".label-tags");
     const tags = input.originalTags && input.value === input.originalValue ? input.originalTags
-      : ["title", "brief", "event"].includes(label) ? [input.value.trim()].filter(Boolean)
+      : ["title", "brief", "event", "time"].includes(label) ? [input.value.trim()].filter(Boolean)
       : input.value.split(",").map(tag => tag.trim()).filter(Boolean);
     if (!label || !tags.length) continue;
     if (!labels[label]) labels[label] = [];
@@ -1593,8 +1621,8 @@ function syncTableFromForm() {
     event: bodyField.value.trim() ? bodyField.value : ""
   };
   for (const [label, value] of Object.entries(formValues)) {
-    if (["title", "brief", "event"].includes(label) && labels[label]?.[0] === value) continue;
-    const values = ["time", "location", "people", "organization", "tags"].includes(label)
+    if (["title", "brief", "event", "time"].includes(label) && labels[label]?.[0] === value) continue;
+    const values = ["location", "people", "organization", "tags"].includes(label)
       ? value.split(",").map(tag => tag.trim()).filter(Boolean)
       : value ? [value] : [];
     if (values.length) labels[label] = values;
@@ -1629,6 +1657,7 @@ async function loadEventIntoEditor(event, editMode) {
   sourceSelect.disabled = !!event.uuid;
   document.getElementById("ed-uuid").value = event.uuid || "(new)";
   document.getElementById("ed-time").value = (event.labels?.time || []).join(", ");
+  previewTime(event.temporal);
   document.getElementById("ed-location").value = (event.labels?.location || []).join(", ");
   document.getElementById("ed-people").value = (event.labels?.people || []).join(", ");
   document.getElementById("ed-organization").value = (event.labels?.organization || []).join(", ");
@@ -1689,13 +1718,39 @@ function renderDetails(event) {
 function markDirty() { if (!loadingEditor) editorDirty = true; }
 document.querySelectorAll("#page-form input, #page-form textarea").forEach(input =>
   input.addEventListener("input", markDirty));
+const timeInput = document.getElementById("ed-time");
+let timeTimer, timeRequest = 0;
+function previewTime(result) {
+  clearTimeout(timeTimer);
+  timeRequest++;
+  const output = document.getElementById("time-preview");
+  output.textContent = "";
+  if (!result) return;
+  const count = result.parts.length;
+  output.textContent = result.status === "resolved"
+    ? result.normalized + (count > 1 ? " · " + tr("{count} occurrences", {count}) : "")
+    : fmtIndexTime({temporal:result, time_text:timeInput.value});
+}
+timeInput.addEventListener("input", () => {
+  previewTime(null);
+  const text = timeInput.value.trim(), token = timeRequest;
+  if (!text) return;
+  timeTimer = setTimeout(async () => {
+    try {
+      const info = await api("/api/parse_time?text=" + encodeURIComponent(text));
+      if (token === timeRequest) previewTime(info.temporal);
+    } catch {
+      // A preview is optional. Saving performs authoritative validation.
+    }
+  }, 350);
+});
 async function collectEditorEvent() {
   const source = document.getElementById("ed-source").value;
   if (!owners.get(source)) throw new Error(tr("Choose a destination file first."));
   if (editorTab === "labels") syncFormFromTable();
   const timeText = document.getElementById("ed-time").value.trim();
   const parsed = timeText ? await api("/api/parse_time?text=" + encodeURIComponent(timeText)) : {since:null, until:null};
-  if (timeText && parsed.since == null) throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
+  if (timeText && parsed.temporal?.status === "invalid") throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
   if (!document.getElementById("page-labels").classList.contains("active")) syncTableFromForm();
   const labels = labelTableLabels();
   if (!selected && !labels.title && labels.event?.length) {
@@ -1817,7 +1872,7 @@ document.getElementById("quick-apply").onclick = async () => {
     if (!title) throw new Error(tr("Title is required."));
     const timeText = document.getElementById("quick-time").value.trim();
     const parsed = await api(`/api/parse_time?text=${encodeURIComponent(timeText)}`);
-    if (parsed.since == null) throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
+    if (!timeText || parsed.temporal?.status === "invalid") throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
     const saved = await persistChange("/api/events", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ source: quickThread.source, since: parsed.since, until: parsed.until,

@@ -47,8 +47,8 @@ function layoutBand(band, changed = false) {
     items.push({event, thread, anchor, t0, t1, track, bandSize, point, group, cross,
       height, level:plan.level, ...rect});
   }
-  for (const event of thread.events) {
-    const slot = plan.slots.get(event.uuid);
+  for (const event of plan.pieces) {
+    const slot = plan.slots.get(TimelineLayout.key(event));
     if (slot) project(event, slot.track, slot.offset, slot.width, slot.point);
   }
   for (const group of plan.groups) {
@@ -57,7 +57,7 @@ function layoutBand(band, changed = false) {
   const periods = new Map();
   const obstacles = Array.from({length: count}, () => []);
   for (const item of items) {
-    if (!item.point && !item.group) periods.set(item.event.uuid,item);
+    if (!item.point && !item.group) periods.set(TimelineLayout.key(item.event),item);
   }
   for (const item of items) {
     if (!item.point) continue;
@@ -109,6 +109,60 @@ function titleWindow(item, length) {
   return hi - left > best[1] - best[0] ? [left, hi] : best;
 }
 
+// Paint uncertainty inside the same clipped strip as an ordinary duration.
+function paintTimeBand(event, width, height, horizontal, lo, hi, color) {
+  const x = us => {
+    const t = timeToAxis(usToJd(us));
+    return horizontal ? t - lo : hi - t;
+  };
+  if (event.bracket) {
+    ctx.strokeStyle = "#995816";
+    ctx.lineWidth = 1.5;
+    if (width < 9) {
+      ctx.beginPath();
+      ctx.arc(width/2, height/2, 3, 0, 2*Math.PI);
+      ctx.stroke();
+      return;
+    }
+    const y = height - 3;
+    ctx.setLineDash([4,3]);
+    ctx.beginPath();
+    ctx.moveTo(0,y); ctx.lineTo(width,y); ctx.stroke();
+    ctx.setLineDash([]);
+    for (const [edge,dir,clipped] of [[0,1,Math.min(x(event.since),x(event.until)) < -0.1],
+                                     [width,-1,Math.max(x(event.since),x(event.until)) > width+0.1]]) {
+      ctx.beginPath();
+      if (clipped) {
+        ctx.moveTo(edge+dir*4,y-3); ctx.lineTo(edge,y); ctx.lineTo(edge+dir*4,y+3);
+      } else {
+        ctx.moveTo(edge,y-6); ctx.lineTo(edge,y+2);
+      }
+      ctx.stroke();
+    }
+    return;
+  }
+  ctx.fillStyle = color;
+  roundRect(ctx, 0, 1, width, height-2, Math.min(3, width/2));
+  ctx.fill();
+  ctx.clip();
+  const p = event.part;
+  if (!p?.end) return;
+  for (const b of [p.start, p.end]) {
+    if (b.precision !== "window" && !b.qualifier && b.precision !== "season") continue;
+    const a = clamp(Math.min(x(b.lo), x(b.stop)), 0, width);
+    const z = clamp(Math.max(x(b.lo), x(b.stop)), 0, width);
+    if (a >= z) continue;
+    ctx.save();
+    ctx.beginPath(); ctx.rect(a,0,z-a,height); ctx.clip();
+    ctx.fillStyle = "#ffffff99"; ctx.fillRect(a,0,z-a,height);
+    ctx.strokeStyle = "#53678199"; ctx.beginPath();
+    for (let i=a-height; i<z; i+=6) {
+      ctx.moveTo(i,height); ctx.lineTo(i+height,0);
+    }
+    ctx.stroke(); ctx.restore();
+  }
+}
+
 function paintItem(item, background = false) {
   const {thread, t0, t1, point, group, height, event, cross} = item;
   if (point && item.bare) return;
@@ -123,7 +177,9 @@ function paintItem(item, background = false) {
   else { ctx.translate(cross, hi); ctx.rotate(-Math.PI/2); }
   ctx.textBaseline = "middle";
   ctx.textAlign = "center";
-  if (background || group) {
+  if (background && !group) {
+    paintTimeBand(event, visible, height, horizontal, lo, hi, color);
+  } else if (group) {
     ctx.fillStyle = group ? "#394e73" : color;
     roundRect(ctx, 0, 1, visible, height-2, Math.min(group ? 7 : 3, visible/2));
     ctx.fill();
@@ -140,9 +196,9 @@ function paintItem(item, background = false) {
     const x = point ? (horizontal ? (t0+t1)/2-lo : hi-(t0+t1)/2) : visible/2;
     ctx.lineJoin = "round";
     ctx.lineWidth = point ? 3.5 : 2.5;
-    ctx.strokeStyle = point ? "#ffffffed" : color;
+    ctx.strokeStyle = point || event.bracket ? "#ffffffed" : color;
     ctx.strokeText(label, x, height/2);
-    ctx.fillStyle = point ? "#153d67" : "#162f49";
+    ctx.fillStyle = event.bracket ? "#844609" : point ? "#153d67" : "#162f49";
     ctx.fillText(label, x, height/2);
   }
   ctx.restore();
@@ -158,7 +214,7 @@ function paintEvents(dirty) {
   const periods = visible.filter(i => !i.point && !i.group);
   const points = visible.filter(i => i.point);
   for (const item of periods) paintItem(item, true);
-  for (const {anchor, dot, t0, t1, cross, bare} of points) {
+  for (const {event, anchor, dot, t0, t1, cross, bare} of points) {
     if (bare) continue;
     const mid = cross + ITEM_H/2;
     const target = clamp(anchor,t0+1,t1-1);
@@ -170,22 +226,28 @@ function paintEvents(dirty) {
     } else {
       ctx.lineTo(...xy(anchor,mid - Math.sign(mid-dot)*8));
     }
+    ctx.setLineDash(event.part?.choice || event.part?.start.qualifier ? [3,2] : []);
     ctx.strokeStyle = "#53799db0";
     ctx.lineWidth = 1.15;
-    ctx.stroke();
+    ctx.stroke(); ctx.setLineDash([]);
   }
   for (const item of periods) paintItem(item);
   for (const item of points) paintItem(item);
   const paintedDots = new Set();
-  for (const {anchor, dot, linked} of points) {
+  for (const {event, anchor, dot, linked} of points) {
     const key = anchor + "/" + dot;
     if (paintedDots.has(key)) continue;
     paintedDots.add(key);
     ctx.beginPath();
     ctx.arc(...xy(anchor,dot), 3.5, 0, Math.PI*2);
-    ctx.fillStyle = linked ? "#184b68" : "#336aab";
+    const q = event.part?.start.qualifier;
+    const hollow = event.part?.choice || q === "?" || q === "%";
+    ctx.save();
+    if (q === "~" || q === "%") { ctx.shadowColor = "#336aab"; ctx.shadowBlur = 6; }
+    ctx.fillStyle = hollow ? "#fff" : linked ? "#184b68" : "#336aab";
     ctx.fill();
-    ctx.lineWidth = 1.25; ctx.strokeStyle = "#fff"; ctx.stroke();
+    ctx.lineWidth = 1.25; ctx.strokeStyle = hollow ? "#995816" : "#fff"; ctx.stroke();
+    ctx.restore();
   }
   for (const item of visible) if (item.group) paintItem(item);
 }

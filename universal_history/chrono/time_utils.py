@@ -8,7 +8,6 @@ import re
 from typing import List, Optional, Tuple
 
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
-from universal_history.chrono.history_time_adapter import history_record_time_text_to_jdn_list
 
 
 # Standard machine-friendly date/time, e.g.:
@@ -43,7 +42,9 @@ def parse_iso(text: str) -> Optional[JDNTimestamp]:
     minute = int(m.group("minute") or 0)
     second = int(m.group("second") or 0)
     try:
-        return JDNTimestamp.from_ymd_hms(year, month, day, hour, minute, second)
+        fields = year, month, day, hour, minute, second
+        stamp = JDNTimestamp.from_ymd_hms(*fields)
+        return stamp if stamp.to_gregorian()[:6] == fields else None
     except (ValueError, OverflowError):
         return None
 
@@ -52,8 +53,7 @@ def parse_time_text(text: str) -> Tuple[Optional[JDNTimestamp], Optional[JDNTime
     """
     Parse time text and return (since, until, display_strings).
 
-    Standard `YYYY-MM-DD[ HH:MM[:SS]][ AD|BC]` input is handled directly;
-    anything else falls back to the legacy natural-language parser.
+    Legacy .his imports keep their separate History parser.
     If the text contains multiple times, since = min, until = max.
     If parsing fails, returns (None, None, []).
     """
@@ -61,40 +61,14 @@ def parse_time_text(text: str) -> Tuple[Optional[JDNTimestamp], Optional[JDNTime
     if not text:
         return None, None, []
 
-    # Two year/date endpoints are a range, not one legacy numeral.
-    endpoint = r"-?\d{4,6}(?:-\d{2}(?:-\d{2})?)?"
-    if re.fullmatch(fr"{endpoint}(?:/{endpoint})?", text):
-        values = []
-        for part in text.split("/"):
-            year, month, day = re.fullmatch(r"(-?\d+)(?:-(\d+)(?:-(\d+))?)?", part).groups()
-            ymd = int(year), int(month or 1), int(day or 1)
-            try:
-                stamp = JDNTimestamp.from_ymd(*ymd)
-            except (ValueError, OverflowError, IndexError):
-                return None, None, []
-            if stamp.to_gregorian()[:3] != ymd:
-                return None, None, []
-            values.append(stamp)
-        if values[0] > values[-1]:
-            return None, None, []
-        return values[0], values[-1], [format_jdn(v) for v in values]
-
-    iso = parse_iso(text)
-    if iso is not None:
-        return iso, iso, [format_jdn(iso)]
-
-    try:
-        timestamps = history_record_time_text_to_jdn_list(text)
-    except Exception:
-        return None, None, []
-
-    if not timestamps:
-        return None, None, []
-
-    since = min(timestamps)
-    until = max(timestamps)
-    displays = [format_jdn(ts) for ts in timestamps]
-    return since, until, displays
+    # Compatibility endpoints. New queries and rendering use the individual parts.
+    from .projection import project
+    result = project(text)
+    if result.parts:
+        since, until = result.bounds()
+        return since, until, [format_jdn(JDNTimestamp(bound.lo)) for p in result.parts
+                              for bound in (p.start, p.end) if bound]
+    return None, None, []
 
 
 def format_jdn(ts: Optional[JDNTimestamp]) -> str:

@@ -1,4 +1,4 @@
-"""Small, offline temporal expression experiment. No implicit current date."""
+"""Historical calendar and dependency expressions. No implicit current date."""
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass

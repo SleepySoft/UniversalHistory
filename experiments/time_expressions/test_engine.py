@@ -9,7 +9,7 @@ from collections import Counter
 import yaml
 
 from .demo import HERE, run
-from .engine import Date, parse, solve
+from universal_history.chrono.expressions import Date, parse, solve
 
 
 class ExpressionTest(unittest.TestCase):

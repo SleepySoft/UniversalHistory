@@ -10,8 +10,10 @@ from pydantic import BaseModel, Field
 
 from universal_history.adapters import FileFingerprints, SaveConflictError
 from universal_history.adapters.append import append_events
-from universal_history.chrono.time_utils import format_jdn, parse_time_text
+from universal_history.chrono.time_utils import format_jdn
+from universal_history.chrono.projection import project
 from universal_history.models import Event, Workspace
+from universal_history.models.event import resolve_times
 
 
 class Entry(BaseModel, extra="forbid"):
@@ -35,14 +37,19 @@ def ingest(batch: EntryBatch, workspace: Workspace, paths: dict[str, Path],
         raise HTTPException(422, "Supply 1 to 100 events for one file")
     if not path.is_file() or fingerprints.has_conflict(str(path)):
         raise HTTPException(409, "File changed on disk. Review before reloading.")
-    existing = {(e.title(), e.since.value if e.since else None,
-                 e.until.value if e.until else None): e for e in workspace.events(batch.source)}
+
+    def identity(title, time):
+        value = project(time)
+        return title, value.normalized or time
+
+    existing = {identity(e.title(), e.time_text()): e for e in workspace.events(batch.source)}
     pending = []
     results = []
     for i, row in enumerate(batch.events, 1):
         title, time = row.title.strip(), row.time.strip()
-        since, until, _ = parse_time_text(time) if time else (None, None, None)
-        if not title or (time and (since is None or until is None)) or (not time and not row.labels.get("event")):
+        result = project(time)
+        since, until = result.bounds()
+        if not title or (time and result.status == "invalid") or (not time and not row.labels.get("event")):
             raise HTTPException(422, f"Event {i}: provide a title and a valid date or undated body")
         for key, values in row.labels.items():
             if (key.lower() in {"uuid", "source", "title", "time", "since", "until"}
@@ -54,7 +61,7 @@ def ingest(batch: EntryBatch, workspace: Workspace, paths: dict[str, Path],
             labels["time"] = [time]
         if path.suffix.lower() == ".his":
             labels.setdefault("event", ["end"])
-        key = title, since.value if since else None, until.value if until else None
+        key = identity(title, time)
         event = existing.get(key)
         duplicate = event is not None
         if duplicate:
@@ -62,10 +69,11 @@ def ingest(batch: EntryBatch, workspace: Workspace, paths: dict[str, Path],
                 raise HTTPException(409, f"Event {i}: same title and dates with different content")
         else:
             event = Event(str(uuid4()), batch.source, since, until, "event", labels)
+            resolve_times(workspace.events(batch.source), preview=event)
             existing[key] = event
             pending.append(event)
-        results.append({"title": title, "start": format_jdn(since), "end": format_jdn(until),
-                        "duplicate": duplicate,
+        results.append({"title": title, "start": format_jdn(event.since), "end": format_jdn(event.until),
+                        "temporal": event.temporal.wire() if event.temporal else None, "duplicate": duplicate,
                         "uuid": event.uuid if not batch.dry_run or event not in pending else None})
     if pending:
         try:

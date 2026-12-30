@@ -40,6 +40,7 @@ def options():
     search.add_argument("--source")
     search.add_argument("--undated", action="store_true")
     search.add_argument("--field", help="Match an exact label value, for example people")
+    search.add_argument("--certain-only", action="store_true", help="Exclude possible time matches")
     search.add_argument("--start", help="Inclusive lower date")
     search.add_argument("--end", help="Inclusive upper date")
     search.add_argument("--limit", type=int, default=20)
@@ -103,7 +104,7 @@ def run(args):
     if command == "search":
         return call("agent/search", query={"q": args.query, "field": args.field, "undated": args.undated, "start": args.start, "end": args.end,
                     "source": target(args.source) if args.source else None,
-                    "limit": args.limit, "offset": args.offset})
+                    "certain_only": args.certain_only, "limit": args.limit, "offset": args.offset})
 
     def read_text(path):
         raw = sys.stdin.buffer.read() if path == "-" else Path(path).read_bytes()

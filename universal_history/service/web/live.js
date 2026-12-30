@@ -84,18 +84,19 @@ function patchGeometry(changes, matches) {
   const dirty = [], replacements = [];
   for (const band of bands) {
     if (!affected.has(band.thread)) continue;
-    const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [i.event.uuid, i]));
+    const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [TimelineLayout.key(i.event), i]));
     const hadPoints = trackPlans.get(band.thread.source)?.hasPoints;
     const nextItems = layoutBand(band, true);
     if (hadPoints !== trackPlans.get(band.thread.source).hasPoints) {
       dirty.push({anchor:0, t0:0, t1:axisLength()});
     }
     for (const item of nextItems) {
-      const prev = old.get(item.event.uuid);
-      old.delete(item.event.uuid);
+      const prev = old.get(TimelineLayout.key(item.event));
+      old.delete(TimelineLayout.key(item.event));
       if (prev && !prev.group && !item.group && prev.track === item.track &&
           prev.t0 === item.t0 && prev.t1 === item.t1 && prev.point === item.point &&
           prev.dot === item.dot && JSON.stringify(prev.blocks) === JSON.stringify(item.blocks) &&
+          JSON.stringify(prev.event.part) === JSON.stringify(item.event.part) &&
           prev.event.time_text === item.event.time_text && prev.event.abstract === item.event.abstract && prev.event.since === item.event.since &&
           prev.event.until === item.event.until) {
         prev.event = item.event;
@@ -153,6 +154,7 @@ function reconcileSnapshot(events, matches) {
     const prior = old.get(event.uuid);
     if (!prior || prior.source !== event.source || prior.since !== event.since ||
         prior.until !== event.until || prior.time_text !== event.time_text || prior.abstract !== event.abstract ||
+        JSON.stringify(prior.temporal) !== JSON.stringify(event.temporal) ||
         JSON.stringify(prior.part_of) !== JSON.stringify(event.part_of) ||
         before.has(event.uuid) !== after.has(event.uuid) || selected?.uuid === event.uuid) {
       changes.set(event.uuid, event);
@@ -207,7 +209,7 @@ async function refreshSelection(next) {
 // Local writes are already committed. Reflect them even if Live is paused.
 async function applyLocalChange(id, event) {
   const index = event && {uuid:id, source:event.source, abstract:event.abstract,
-    since:event.since, until:event.until, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
+    since:event.since, until:event.until, temporal:event.temporal, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
   pending.delete(id);
   const changes = new Map([[id, index]]);
   const filter = activeFilter;

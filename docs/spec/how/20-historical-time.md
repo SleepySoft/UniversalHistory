@@ -1,6 +1,6 @@
 # HOW · 历史时间从录入到绘制
 
-[ADR-0001](../../adr/0001-historical-time.md) 已接受。以下为目标行为。当前 [YAML Adapter](19-document-yaml.md) 仍使用单值 time 等既有字段。[离线原型](../../../experiments/time_expressions/README.md)只验证了部分解析和求解，尚未接入工作台。下表不代表当前 API 支持全部语法。
+[ADR-0001](../../adr/0001-historical-time.md) 已接入网页和后端。[YAML Adapter](19-document-yaml.md) 负责持久化，[基础解析器](../../../universal_history/chrono/expressions.py)与[时间投影](../../../universal_history/chrono/projection.py)负责求解。
 
 ## 1. 如何分析输入
 
@@ -10,7 +10,7 @@
 
 ## 2. 持久化什么
 
-下表采用 ISO 8601 日期及 [EDTF](https://www.loc.gov/standards/datetime/) 扩展。标准文本按字符串保存，原文另存。扩展结构记录类型、参数和引用，具体 YAML 字段留待格式版本确定。
+下表采用 ISO 8601 日期及 [EDTF](https://www.loc.gov/standards/datetime/) 扩展。标准文本按字符串保存，原文另存。扩展结构记录类型、参数和引用，具体字段见下方实施范围。
 
 | 原始输入 | 表达 | 语义 |
 | --- | --- | --- |
@@ -43,6 +43,16 @@
 | 离散择一候选 | 分别标记候选并提示择一关系，候选之间留空 |
 
 所有图形共用原有 thread 布局。远景下过窄的候选范围折叠为空心标记。近景下长区间和括号的标题跟随可视部分，截断处提示延伸方向。准星显示原文、求解结果、精度和命中性质。
+
+## 实施范围与使用
+
+用工作台打开[合成演示文件](../../../examples/time-expressions.yaml)。筛选 1915 年可看到“手稿发现”可能命中，勾选“仅显示确定命中的时间”后它会消失。“两次考察”在两种模式下都不会出现。将“初次印刷”改为 1936 年，“增印”随之移动到 1937 年春。删除参照后，“增印”保留在浏览器记录列表中。
+
+- **入口**。编辑器的时间框、Agent 的 time 参数和 API 的 labels.time 接收同一段文本。普通文字输入预览只解析当前文本，保存时结合标签和同文件参照。正文仍通过已有的分析建议或人工选取提供片段。未识别内容保留待解，非法日期和倒置区间拒绝写入。
+- **格式**。支持年、月、日、时分、秒、最多六位小数秒、Z 和 ±HH:MM 偏移。支持上表的 EDTF 子集。多个区间用 `{1911/1912,1918/1919}`，这是项目扩展。含括号或日期的 YAML 时间建议加引号。YAML 写出时优先将规范表达写入 time，原文不同时另存 time_raw。直接改 time 后不再匹配的旧 time_raw 不参与求解。依赖上下文的表达保留在 time，避免把推算值写死。
+- **依据**。labels 下的值均为字符串列表。time_anchor 放同文件事件 ID，time_seasons 取 gregorian 时按公历 3、6、9、12 月起算四季。time_calendar 可放 `洪武三年=1370` 这样的年级对照，或 `建安七年五月廿一日庚戌=jdn:1795017` 这样的日级对照，必须同时提供 time_source 标明依据。年级对照只投影到该年，不推算农历月日。参照不唯一、历表缺失、互证冲突或循环引用时不猜日期。
+- **API**。GET /api/parse_time?text= 返回 temporal，索引、详情和 WebSocket 也携带已计算的投影。parts 中每个 start 或 end 含 lo、stop、precision、text、qualifier。end 缺省或为空时表示单点。choice 表示候选互斥。since 和 until 只作旧接口兼容，不能填补片段之间的空白。GET /api/events 与 GET /api/agent/search 指定时间范围后返回 time_match（certain 或 possible），均支持 certain_only=true。按年或月查询时结束边界覆盖整个指定单位。服务端运算使用整数微秒，浏览器仅在显示时使用近似像素位置。
+- **边界**。没有内置完整历表，不做跨文件时间依赖、无限区间推断或全量 ISO 8601 / EDTF 解析。无法转换的旧 .his 记录沿用原有读取结果。旧库 480 条时间字段中，427 条求解，53 条待解。426 条有对照答案的已解字段均符合原对照值，另一条为原对照未标注的三个公元前年份。此结果不衡量全文抽取能力。
 
 ## 验收场景
 

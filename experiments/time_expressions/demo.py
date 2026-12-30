@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-from .engine import parse, solve
+from universal_history.chrono.expressions import parse, solve
 
 HERE = Path(__file__).resolve().parent
 

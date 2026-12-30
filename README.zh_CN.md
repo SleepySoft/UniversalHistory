@@ -8,9 +8,9 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [旧库时间解析对照](experiments/time_trial/README.md)覆盖 480 条时间字段和 60 段原文，另有 18 项历法核验。试验不改变工作台解析行为。
 
-[时间表达式离线原型](experiments/time_expressions/README.md)演示缺失依据时保留原文、补充后重新求值、冲突时阻止下游误用。尚未接入工作台。
+[时间表达式离线原型](experiments/time_expressions/README.md)演示缺失依据时保留原文、补充后重新求值、冲突时阻止下游误用。原型与工作台共享基础解析器。
 
-[ADR-0001](docs/adr/0001-historical-time.md) 已采纳[历史时间设计](docs/spec/how/20-historical-time.md)，保留原文和标准表达式，按需求解为 JDN 时间对象，在现有时间轴混排。工作台集成尚待实现。
+[ADR-0001](docs/adr/0001-historical-time.md) 已采纳[历史时间设计](docs/spec/how/20-historical-time.md)，保留原文和标准表达式，按需求解为 JDN 时间对象，在现有时间轴混排。已接入网页、YAML、REST 和实时更新。可打开[时间表达示例](examples/time-expressions.yaml)试用。旧库 480 条时间字段中 427 条可求解，53 条待解。当前支持 EDTF 子集，年号依赖显式历表依据。
 
 ## 安装与运行
 

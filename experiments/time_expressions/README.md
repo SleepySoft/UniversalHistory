@@ -1,6 +1,6 @@
 # 历史时间表达式原型
 
-本目录为离线实验，不改变时间轴、编辑器、YAML Adapter 或 .his 写入行为。用 [example.yaml](example.yaml) 保存原文、稳定引用及分步补入的依据。随时可以重启进程重新求值。中间结果只在本轮复用，下一轮不沿用旧日期。
+本目录为离线回放，使用工作台共享的 [expressions.py](../../universal_history/chrono/expressions.py)。下文统计仅覆盖基础求解器。生产环境增加了时间投影和旧格式兼容，见[实施范围](../../docs/spec/how/20-historical-time.md)。用 [example.yaml](example.yaml) 保存原文、稳定引用及分步补入的依据。随时可以重启进程重新求值。中间结果只在本轮复用，下一轮不沿用旧日期。
 
 在 UniversalHistory 目录执行以下命令。可将自定义 YAML 路径作为第一个参数。
 

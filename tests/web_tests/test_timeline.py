@@ -95,6 +95,64 @@ class TimelineTest(unittest.TestCase):
         page.wait_for_function("document.querySelector('#editor-error').textContent.includes('changed')")
         self.assertEqual(page.input_value("#ed-title"), "Edited locally")
 
+    def test_time_set_in_editor(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.run_browser(create_app(library_dir=root), self.check_time_set)
+            from universal_history.adapters.yaml_adapter import load_yaml
+            rows = load_yaml(root / "times.yaml")
+            self.assertEqual(rows[0].labels["time"], ["{1911,1919}"])
+            self.assertEqual(len(rows[0].temporal.parts), 2)
+
+    def check_time_set(self, page):
+        page.click("#toolbar [data-action=files]")
+        page.fill("#new-name", "times.yaml")
+        page.click("#create-file")
+        page.fill("#ed-title", "Two visits")
+        page.fill("#ed-time", "{1911,1919}")
+        page.click("#ed-apply")
+        page.wait_for_selector("#page-details h3")
+        self.assertIn("{1911,1919}", page.inner_text("#page-details"))
+        page.wait_for_function("layoutItems.length === 2")
+
+    def test_time_fragments_live(self):
+        workspace = Workspace()
+        for uid, raw in [("window", "19XX"), ("point", "1950?"), ("range", "1900/1999"),
+                         ("both", "{1911,1919}"), ("edge", "196X/1985")]:
+            workspace.add(Event(uid, "Mixed", None, None, "event", {"title": [uid], "time": [raw]}))
+        self.run_browser(create_app(workspace), self.check_fragments)
+
+    def check_fragments(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        page.evaluate("""() => {
+            viewState.centerJd = gregorianToJd(1950, 1, 1);
+            viewState.pxPerDay = .022;
+            layout(); draw();
+            window.pieces = id => layoutItems.filter(i => i.event.uuid === id);
+            window.rows = () => layoutItems.filter(i => i.event.uuid !== 'both')
+              .map(i => [i.event.uuid, i.track]).sort();
+        }""")
+        self.assertTrue(page.evaluate("pieces('window')[0].event.bracket"))
+        self.assertEqual(page.evaluate("pieces('both').length"), 2)
+        rows = page.evaluate("rows()")
+        page.evaluate("viewState.centerJd += 1000; layout(); draw()")
+        self.assertEqual(page.evaluate("rows()"), rows)
+        center = page.evaluate("viewState.centerJd")
+        result = page.request.post(page.url + "api/events", data={
+            "source": "Mixed", "uuid": "both",
+            "labels": {"title": ["both"], "time": ["{1911/1913,1930/1932,1980/1982}"]}})
+        self.assertEqual(result.status, 201)
+        page.wait_for_function("pieces('both').length === 3 && pieces('both').every(i => !i.point)")
+        self.assertEqual(page.evaluate("rows()"), rows)
+        self.assertEqual(page.evaluate("viewState.centerJd"), center)
+        page.request.delete(page.url + "api/events/both")
+        page.wait_for_function("pieces('both').length === 0")
+        self.assertEqual(page.evaluate("rows()"), rows)
+        for scale in (.0001, .06, .8, .022):
+            page.evaluate("s => {viewState.pxPerDay=s; layout(); draw()}", scale)
+            self.assertEqual(page.evaluate("bands.length"), 1)
+        self.assertEqual(page.evaluate("rows()"), rows)
+
     def test_points_periods_and_panning(self):
         workspace = Workspace()
         for name, start, end in [("Era", 1200, 2300), ("Reign", 1800, 1930),

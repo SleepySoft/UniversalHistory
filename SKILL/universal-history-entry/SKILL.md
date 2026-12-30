@@ -28,7 +28,9 @@ python scripts/uh.py add --source 示例.json --title 事件标题 --time 2001-0
 python scripts/uh.py batch --source 示例.json events.json
 ```
 
-- search 匹配摘要和所有标签，包括正文。使用 --source 限定文件，--offset 传入 next_offset 翻页。原始时间在 time，解析日期在 start 和 end。要包含整年，结束边界可写为 220-12-31。
+- search 匹配摘要和所有标签，包括正文。使用 --source 限定文件，--offset 传入 next_offset 翻页。原始时间在 time，解析日期在 start 和 end。按年查询时结束边界包含全年。time_match 为 certain 或 possible。加 --certain-only 可排除可能命中。
+- 用 `python scripts/uh.py time "19XX"` 检查 temporal.status 和 parts。区分多次发生 `{1911,1919}`、择一候选 `[1911,1919]` 和持续区间 `1911/1919`。多个区间可写 `{1911/1912,1918/1919}`。不要用 start 和 end 填满中间空隙。
+- 相对日期用 --label "time_anchor=同文件参照事件ID"。仅在依据明确时用 --label "time_seasons=gregorian" 按公历季节计算。time 命令单独解析文本，add 预览结合参照。pending、partial、ambiguous、conflict 和 cycle 都需复核，不得当作完整确定日期。
 - open 和 create 直接改变工作区。add 和 batch 默认预览。仅在用户要求写入且预览已核实后，在同一命令末尾加 --commit。--label 可重复。batch 的文件为下方 events 数组，使用 - 从标准输入读取。
 - 只有 HTTP 客户端时可调用下列接口。GET /api/agent/search 提供 q、source、start、end、limit、offset 参数。GET /api/agent/cli 返回脚本文本。
 
@@ -79,5 +81,5 @@ python scripts/uh.py batch --source 示例.json events.json
 - 仅填有依据的内容。可省略 labels，标签值均为字符串数组。不要填充示例占位文字。保留原始日期精度与不确定性。公元前用“公元前221年”或“221 BC”。日期可用 YYYY-MM-DD。不要自己计算 JDN。
 - 核对返回的绝对路径、逐条起止日期和 duplicate。年份解析成元旦仅代表时间轴锚点。解析偏离史料时先修正或向用户说明，不把猜测当作精确日期。
 - 用户已要求录入且归属明确时，原样重发并改为 `"dry_run": false`。用户只要求预览或整理材料时停在预览。该接口只追加，成功即保存，页面自动收到变更。无需另调 save、重载文件、改动视口或操作网页。
-- 同一来源中同标题、同起止日期且字段一致的事件会跳过。409 表示磁盘或内容冲突，422 表示批次不合法。停止该批次并报告原因，禁止强制覆盖或绕过检查。若提交后网络中断，先用相同请求预览核实；仍无法确认时报告未确认状态。
+- 同一来源中同标题、同时间表达式且字段一致的事件会跳过。409 表示磁盘或内容冲突，422 表示批次不合法。停止该批次并报告原因，禁止强制覆盖或绕过检查。若提交后网络中断，先用相同请求预览核实；仍无法确认时报告未确认状态。
 - 汇报实际保存路径、新增数、重复数及未解决项。多批次要区分已成功和未提交部分。按需用返回的 UUID 回查。用户暂停 Live、隐藏线索或浏览其他年代时，新事件可能暂不在视口内。

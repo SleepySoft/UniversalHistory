@@ -37,7 +37,9 @@ from universal_history.adapters.yaml_adapter import (
     MAX_BYTES, TEXT_SUFFIXES, YAML_SUFFIXES, document_path, document_view, mentions, new_yaml, yaml_bytes,
 )
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
-from universal_history.chrono.time_utils import format_jdn, parse_time_text
+from universal_history.chrono.time_utils import format_jdn
+from universal_history.chrono.projection import project
+from universal_history.models.event import resolve_times
 from universal_history.models import Event, Workspace
 from universal_history.service.notes import router as notes_router
 from universal_history.service.agent_entry import EntryBatch, ingest
@@ -61,6 +63,7 @@ class EventIn(BaseModel):
 
 
 class EventOut(BaseModel):
+    temporal: Optional[dict] = None
     abstract: str
     revision: str
     uuid: str
@@ -75,6 +78,8 @@ class IndexOut(BaseModel):
     """EventIndex wire form: pointer + time range + abstract."""
     part_of: Optional[List[str]] = None
     time_text: Optional[str] = None
+    temporal: Optional[dict] = None
+    time_match: Optional[str] = None
     uuid: str
     source: str
     since: Optional[int]
@@ -145,6 +150,7 @@ class BroadcastHub:
 def _versioned(event: Event) -> dict:
     data = event_to_dict(event)
     raw = json.dumps(data, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    data["temporal"] = event.temporal.wire() if event.temporal else None
     data["abstract"] = event.abstract()
     data["revision"] = hashlib.sha256(raw).hexdigest()
     return data
@@ -157,6 +163,7 @@ def _index_to_dict(index) -> dict:
         "since": index.since.value if index.since is not None else None,
         "until": index.until.value if index.until is not None else None,
         "abstract": index.abstract,
+        **({"temporal": index.temporal.wire()} if index.temporal else {}),
         **({"time_text": index.time_text} if index.time_text and len(index.time_text) <= 64 else {}),
         **({"part_of": list(index.part_of)} if index.part_of else {}),
     }
@@ -217,7 +224,10 @@ def create_app(
 
     # Wire model signals to broadcasts.
     def _broadcast_event(kind: str, event: Event):
-        hub.notify({"type": kind, "event": event_to_dict(event)})
+        data = event_to_dict(event)
+        if event.temporal:
+            data["temporal"] = event.temporal.wire()
+        hub.notify({"type": kind, "event": data})
 
     workspace.event_added.connect(lambda e: _broadcast_event("event_added", e))
     workspace.event_updated.connect(lambda e: _broadcast_event("event_updated", e))
@@ -242,6 +252,12 @@ def create_app(
             "format": "universal-history/v1",
             "time": "JDN microsecond integers; astronomical year numbering "
                     "(year 0 = 1 BC); null = no time",
+            "temporal": {
+                "input": "labels.time (raw text). ISO dates, EDTF subset, historical expressions.",
+                "parts": "Half-open [lo,stop) microseconds. Each part is one occurrence unless choice=true.",
+                "query": "time_match=certain|possible. Use certain_only=true to exclude possible matches.",
+                "bounds": "since and until are compatibility anchors. Never fill gaps between parts.",
+            },
             "agent": {
                 "skill": "/api/agent/skill", "cli": "/api/agent/cli",
                 "search": "/api/agent/search", "append": "/api/agent/events",
@@ -358,6 +374,7 @@ def create_app(
                     focus_label: Optional[str] = None,
                     time_from: Optional[int] = None,
                     time_to: Optional[int] = None,
+                    certain_only: bool = False,
                     include_labels: Optional[str] = None,
                     exclude_labels: Optional[str] = None,
                     uuid: Optional[List[str]] = Query(default=None)):
@@ -377,7 +394,15 @@ def create_app(
             exclude_any=True,
             time_range=time_range,
         )
-        return [_index_to_dict(e.to_index()) for e in events]
+        items = []
+        for event in events:
+            item = _index_to_dict(event.to_index())
+            if time_range:
+                item["time_match"] = event.temporal.match(*time_range) if event.temporal else "certain"
+                if certain_only and item["time_match"] != "certain":
+                    continue
+            items.append(item)
+        return items
 
     @app.get("/api/events/{event_uuid}", response_model=EventOut)
     @serialized
@@ -393,10 +418,12 @@ def create_app(
 
     @app.get("/api/parse_time")
     def parse_time(text: str):
-        """Parse natural-language time text (server-side, same parser as the
-        desktop app) into JDN microsecond endpoints for the web frontend."""
-        since, until, _ = parse_time_text(text)
+        """Preview a time expression without guessing missing references."""
+        result = project(text)
+        since, until = result.bounds()
         return {
+            "temporal": result.wire(),
+            "inclusive_end_us": str(max(p.stop for p in result.parts) - 1) if result.parts else None,
             "since": since.value if since is not None else None,
             "until": until.value if until is not None else None,
             "start": format_jdn(since), "end": format_jdn(until),
@@ -408,13 +435,14 @@ def create_app(
     @serialized
     def agent_search(q: str = "", source: Optional[str] = None,
                      start: Optional[str] = None, end: Optional[str] = None,
-                     field: str = "", undated: bool = False,
+                     field: str = "", undated: bool = False, certain_only: bool = False,
                      offset: int = Query(0, ge=0), limit: int = Query(20, ge=1, le=100)):
         """Search titles, bodies and labels. Time bounds are inclusive and overlap periods."""
         if source is not None and source not in source_paths and source not in workspace.sources():
             raise HTTPException(404, "Unknown source. Check GET /api/sources.")
-        lo = parse_time_text(start)[0] if start is not None else None
-        hi = parse_time_text(end)[1] if end is not None else None
+        lo = project(start).bounds()[0] if start is not None else None
+        upper = project(end) if end is not None else None
+        hi = JDNTimestamp(max(p.stop for p in upper.parts) - 1) if upper and upper.parts else None
         if (start is not None and lo is None) or (end is not None and hi is None):
             raise HTTPException(422, "Invalid date. Check GET /api/parse_time.")
         if lo is not None and hi is not None and hi < lo:
@@ -422,6 +450,8 @@ def create_app(
         events = workspace.select(sources=[source] if source else None,
                                   time_range=(lo, hi) if start or end else None)
         term = q.strip().casefold()
+        if certain_only and (start or end):
+            events = [e for e in events if not e.temporal or e.temporal.match(lo, hi) == "certain"]
         if undated:
             events = [e for e in events if e.since is None]
         if field:
@@ -432,7 +462,10 @@ def create_app(
         events.sort(key=lambda e: (e.since is None, e.since.value if e.since else 0, e.uuid))
         items = [{"uuid": e.uuid, "source": e.source, "abstract": e.abstract(),
                   "time": e.labels.get("time", []), "start": format_jdn(e.since),
-                  "end": format_jdn(e.until)} for e in events[offset:offset+limit]]
+                  "end": format_jdn(e.until),
+                  "temporal": e.temporal.wire() if e.temporal else None,
+                  "time_match": (e.temporal.match(lo, hi) if e.temporal else "certain")
+                                if start or end else None} for e in events[offset:offset+limit]]
         return {"total": len(events), "offset": offset, "items": items,
                 "next_offset": offset + limit if offset + limit < len(events) else None}
 
@@ -470,6 +503,11 @@ def create_app(
             focus_label=payload.focus_label or "event",
             labels={k: list(v) for k, v in payload.labels.items()},
         )
+        if event.time_text():
+            if project(event.time_text()).status == "invalid":
+                raise HTTPException(422, "Invalid date. Check GET /api/parse_time.")
+            event.since = event.until = None
+            resolve_times(workspace.events(event.source), preview=event)
         existing = workspace.get_by_uuid(event.uuid)
         if payload.revision and (not existing or _versioned(existing)["revision"] != payload.revision):
             raise HTTPException(409, "Event changed or was removed. Your draft is preserved. Review before editing again.")
@@ -659,7 +697,10 @@ def create_app(
                 payload = await queue.get()
                 if index and "event" in payload:
                     event = event_from_dict(payload["event"])
-                    payload = {**payload, "event": _index_to_dict(event.to_index())}
+                    item = _index_to_dict(event.to_index())
+                    if "temporal" in payload["event"]:
+                        item["temporal"] = payload["event"]["temporal"]
+                    payload = {**payload, "event": item}
                 await ws.send_text(json.dumps(payload, ensure_ascii=False))
 
         async def watch_disconnect():

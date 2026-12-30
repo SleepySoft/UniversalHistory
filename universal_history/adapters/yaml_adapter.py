@@ -8,7 +8,8 @@ from uuid import NAMESPACE_URL, uuid4, uuid5
 import yaml
 
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
-from universal_history.chrono.time_utils import parse_time_text
+from universal_history.chrono.projection import project
+from universal_history.models.event import resolve_times
 from universal_history.models import Event
 
 YAML_SUFFIXES = {".yaml", ".yml"}
@@ -138,8 +139,11 @@ def _events(doc: dict, path: Path) -> list[Event]:
             raise ValueError("An event cannot be its own parent")
         since = until = None
         if "time" in row:
-            since, until, _ = parse_time_text(row["time"])
-            if since is None or until is None:
+            if "time_raw" in row:
+                original = _text(row["time_raw"])
+                if project(original).normalized == row["time"]:
+                    labels["time"] = [original]
+            if project(labels["time"][0]).status == "invalid":
                 raise ValueError(f"Invalid event time for {uid}")
         elif "jdn_us" in row:
             pair = _values(row["jdn_us"])
@@ -161,6 +165,7 @@ def _events(doc: dict, path: Path) -> list[Event]:
                 ready.append(child)
     if parents:
         raise ValueError("Circular part_of relationship")
+    resolve_times(records)
     return records
 
 
@@ -178,6 +183,11 @@ def _row(event, previous):
             if field in _SCALARS and len(values) != 1:
                 raise ValueError(f"Expected one value for {field}")
             row[field] = values[0] if field in _SCALARS else values
+    row.pop("time_raw", None)
+    if "time" in row:
+        expression = project(row["time"])
+        if expression.normalized and expression.normalized != row["time"]:
+            row["time_raw"], row["time"] = row["time"], expression.normalized
     row.pop("jdn_us", None)
     if "time" not in row and (event.since is not None or event.until is not None):
         if not event.has_time():
@@ -210,7 +220,10 @@ def yaml_bytes(original: bytes, path: Path, events: list[Event], *, append=False
     doc["events"] = [rows[key] for key in dict.fromkeys([*previous, *rows]) if key in rows]
     out = yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=100).encode()
     parsed = _events(_read(out), path)
-    if len(parsed) != len(events) or {e.uuid: e for e in parsed} != {e.uuid: e for e in events}:
+    # A changed reference may have moved dependent dates since the last snapshot.
+    def stored(e):
+        return (e.labels, e.focus_label, e.source, None if e.time_text() else (e.since, e.until))
+    if len(parsed) != len(events) or {e.uuid: stored(e) for e in parsed} != {e.uuid: stored(e) for e in events}:
         raise ValueError("YAML fields or dates would change on reload")
     return out
 

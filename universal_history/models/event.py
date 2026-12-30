@@ -11,6 +11,7 @@ from typing import Callable, Dict, Generic, List, Optional, TypeVar
 
 
 from universal_history.chrono.jdn_timestamp import JDNTimestamp
+from universal_history.chrono.projection import Projection, project
 
 
 @dataclass
@@ -31,13 +32,18 @@ class Event:
     until: Optional[JDNTimestamp]
     focus_label: str
     labels: Dict[str, List[str]] = field(default_factory=dict)
+    temporal: Projection | None = field(default=None, compare=False)
 
     def is_point_event(self) -> bool:
         """True if this event represents a single moment in time."""
+        if self.temporal:
+            return bool(self.temporal.parts) and all(not p.end for p in self.temporal.parts)
         return self.since is not None and self.until is not None and self.since == self.until
 
     def is_period_event(self) -> bool:
         """True if this event spans a non-zero duration."""
+        if self.temporal:
+            return any(p.end for p in self.temporal.parts)
         return self.since is not None and self.until is not None and self.since != self.until
 
     def has_time(self) -> bool:
@@ -75,7 +81,7 @@ class Event:
             since=self.since,
             until=self.until,
             abstract=self.abstract(),
-            time_text=self.time_text(),
+            time_text=self.time_text(), temporal=self.temporal,
             part_of=tuple(self.labels.get("part_of", [])),
         )
 
@@ -96,12 +102,17 @@ class EventIndex:
     abstract: str
     part_of: tuple[str, ...] = ()
     time_text: str = ""
+    temporal: Projection | None = None
 
     def is_point_event(self) -> bool:
+        if self.temporal:
+            return bool(self.temporal.parts) and all(not p.end for p in self.temporal.parts)
         return self.since is not None and self.until is not None and self.since == self.until
 
     def is_period_event(self) -> bool:
         """True if this event spans a non-zero duration (known-issues #4)."""
+        if self.temporal:
+            return any(p.end for p in self.temporal.parts)
         return self.since is not None and self.until is not None and self.since != self.until
 
     def has_time(self) -> bool:
@@ -126,6 +137,71 @@ class Signal(Generic[_T]):
     def emit(self, value: _T) -> None:
         for listener in tuple(self._listeners):
             listener(value)
+
+
+def resolve_times(events: List[Event], changed: str | None = None, *, preview: Event | None = None) -> List[Event]:
+    """Recompute local dependencies before publishing any change."""
+    by_id = {e.uuid: e for e in events}
+    if preview is not None:
+        by_id[preview.uuid] = preview
+    memo = {}
+    active = set()
+    updates = []
+
+    def visit(e):
+        if e.uuid in memo:
+            return memo[e.uuid]
+        if e.uuid in active:
+            return Projection("cycle")
+        if len(active) >= 80:
+            return Projection("pending")
+        raw = e.time_text()
+        ref = e.first_tag("time_anchor")
+        if not raw:
+            return None
+        active.add(e.uuid)
+        anchor = None
+        blocked = None
+        if ref:
+            base = by_id.get(ref)
+            parent = visit(base) if base else None
+            if parent and parent.status in ("cycle", "invalid", "conflict"):
+                blocked = Projection(parent.status)
+            elif parent and parent.status == "resolved" and len(parent.parts) == 1:
+                part = parent.parts[0]
+                if not part.end and not part.start.qualifier and part.start.precision != "window":
+                    anchor = JDNTimestamp(part.start.lo).year
+            elif base and not parent and base.is_point_event():
+                anchor = base.since.year
+        calendar = {}
+        source = e.first_tag("time_source")
+        for fact in e.all_tags("time_calendar"):
+            key, sep, value = fact.partition("=")
+            field = "jdn" if value.startswith("jdn:") else "year"
+            number = value.removeprefix("jdn:")
+            if source and sep and number.removeprefix("-").isdecimal() and len(number) <= 10:
+                calendar.setdefault(key, []).append({field: int(number), "source": source})
+        result = blocked or project(raw, anchor=anchor, calendar=calendar, seasons=e.first_tag("time_seasons"))
+        active.remove(e.uuid)
+        memo[e.uuid] = result
+        return result
+
+    for e in ([preview] if preview is not None else events):
+        if changed is not None and e.uuid != changed and not e.first_tag("time_anchor"):
+            continue
+        result = visit(e)
+        if not result:
+            continue
+        # Keep previously imported legacy dates when the grammar has no interpretation.
+        if (not result.parts and e.has_time() and not e.temporal and not e.first_tag("time_anchor")
+                and not e.first_tag("time_calendar") and not e.first_tag("time_seasons")):
+            continue
+        if result != e.temporal or (e.since, e.until) != result.bounds():
+            e.temporal = result
+            e.since, e.until = result.bounds()
+            if e.uuid != changed:
+                updates.append(e)
+    return updates
 
 
 class Workspace:
@@ -160,6 +236,10 @@ class Workspace:
     def indexes(self, source: Optional[str] = None) -> List[EventIndex]:
         return [e.to_index() for e in self.events(source)]
 
+    def _refresh(self, source, uid):
+        for dependent in resolve_times(self.events(source), uid):
+            self.event_updated.emit(dependent)
+
     def add(self, event: Event) -> None:
         if not event.source:
             raise ValueError("Event source cannot be empty")
@@ -167,6 +247,7 @@ class Workspace:
             raise ValueError(f"Duplicate event uuid: {event.uuid}")
         self._source_events.setdefault(event.source, [])
         self._source_events[event.source].append(event)
+        self._refresh(event.source, event.uuid)
         self.event_added.emit(event)
 
     def upsert(self, event: Event) -> None:
@@ -177,6 +258,7 @@ class Workspace:
         """
         existing = self._remove_silent(event.uuid)
         self._add_silent(event)
+        self._refresh(event.source, event.uuid)
         if existing is not None:
             self.event_updated.emit(event)
         else:
@@ -185,6 +267,7 @@ class Workspace:
     def remove(self, uuid: str) -> Optional[Event]:
         removed = self._remove_silent(uuid)
         if removed is not None:
+            self._refresh(removed.source, uuid)
             self.event_removed.emit(uuid)
         return removed
 
@@ -266,6 +349,10 @@ class Workspace:
                     lo, hi = time_range
                     if event.until is None or event.since is None:
                         continue
+                    if event.temporal:
+                        if event.temporal.match(lo, hi):
+                            results.append(event)
+                        continue
                     # Either end may be None: open-ended range.
                     if lo is not None and event.until < lo:
                         continue
@@ -305,6 +392,7 @@ class Workspace:
             self.remove_source(source)
             for event in events:
                 self._add_silent(event)
+            resolve_times(self.events(source))
             self.source_loaded.emit(source)
 
     def load_events(self, events: List[Event]) -> None:

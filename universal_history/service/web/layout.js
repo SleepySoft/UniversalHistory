@@ -6,6 +6,23 @@ const TimelineLayout = (() => {
   const DAY = 86400000000, GAP = 4, CHIP = 38;
   const isPoint = e => e.until == null || e.until === e.since;
 
+  const key = e => e.fragment ?? e.uuid;
+  function fragments(event) {
+    const parts = event.temporal?.parts;
+    if (!parts?.length) return [event];
+    return parts.map((part, i) => {
+      const bracket = !part.end && ["window", "season"].includes(part.start.precision);
+      return {...event, part, bracket,
+        fragment:parts.length > 1 ? JSON.stringify([event.uuid, i]) : event.uuid,
+        since:part.start.lo, until:part.end?.stop ?? (bracket ? part.start.stop : part.start.lo)};
+    });
+  }
+  function possible(e, time) {
+    const p = e.part;
+    return !!(p && (p.choice || p.start.qualifier || p.end?.qualifier || e.bracket ||
+      (p.end && ((p.start.precision === "window" && time < p.start.stop) ||
+                 (p.end.precision === "window" && time >= p.end.lo)))));
+  }
   function levelAt(scale, last) {
     // Enter and leave each detail level at different zoom thresholds.
     const thresholds = [0.014, 0.065, 0.65];
@@ -39,11 +56,12 @@ const TimelineLayout = (() => {
     const dots = [];
     const slots = new Map(), overflow = [];
     const origin = events.find(e => e.since != null)?.since ?? 0;
-    const dated = events.filter(e => e.since != null).map(event => {
+    const pieces = events.flatMap(fragments);
+    const dated = pieces.filter(e => e.since != null).map(event => {
       const point = isPoint(event);
       const pos = (event.since - origin) / DAY * scale;
       const duration = point ? 0 : (event.until - event.since) / DAY * scale;
-      const prior = previous?.slots.get(event.uuid);
+      const prior = previous?.slots.get(key(event));
       const old = prior && prior.since === event.since && prior.until === event.until ? prior : null;
       const pin = Object.hasOwn(pins, event.uuid) ? pins[event.uuid] : null;
       const pinned = pin?.track ?? null;
@@ -104,7 +122,7 @@ const TimelineLayout = (() => {
       if (!best) { overflow.push({event, pos}); continue; }
       const row = !point ? rows[best.track] : best.width <= 10 ? dots : captions[best.track];
       row.splice(best.index, 0, best);
-      slots.set(event.uuid, {since:event.since, until:event.until, title:event.abstract, track:best.track,
+      slots.set(key(event), {since:event.since, until:event.until, title:event.abstract, track:best.track,
         width:best.width, offset:best.offset, point, level});
     }
 
@@ -119,7 +137,7 @@ const TimelineLayout = (() => {
       }
       group.events.push(event);
     }
-    return {events, scale, count, level, slots, groups, mode, hasPoints:dated.some(d => d.point)};
+    return {events, pieces, scale, count, level, slots, groups, mode, hasPoints:dated.some(d => d.point)};
   }
-  return {solve, isPoint};
+  return {solve, isPoint, key, fragments, possible};
 })();

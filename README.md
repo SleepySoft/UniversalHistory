@@ -10,7 +10,7 @@ See the [historical date comparison](experiments/time_trial/README.md) for resul
 
 The [offline time expression prototype](experiments/time_expressions/) replays missing references, calendar checks and conflicts independently of the web app.
 
-[ADR-0001](docs/adr/0001-historical-time.md) records the accepted design for [time parsing, storage, queries and rendering](docs/spec/how/20-historical-time.md). The web integration is pending.
+[ADR-0001](docs/adr/0001-historical-time.md) records the accepted design for [time parsing, storage, queries and rendering](docs/spec/how/20-historical-time.md). The web workspace, YAML and agent API now support an EDTF subset, linked dates and disjoint occurrences. Open the [synthetic timeline](examples/time-expressions.yaml) to try them.
 
 ## Run locally
 

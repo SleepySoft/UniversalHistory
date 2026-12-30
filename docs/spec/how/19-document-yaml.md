@@ -24,7 +24,7 @@ python -m universal_history --allow-root examples/sidecar examples/sidecar/靖�
 
 ## 数据约定
 
-每条事件需要唯一字符串 id，网页和 Agent 创建时自动赋值。文件头可用 version、document_id 和 events。外部文件未提供 document_id 时按路径派生，首次写入时固定。程序新建文件直接生成 UUID。单点和持续时间分别写成 "1399" 和 "1399/1402"，也可使用 YYYY-MM、YYYY-MM-DD 和原有可解析日期。年份采用天文纪年。此处只实现明确的年月日和区间，未实现完整 EDTF。
+每条事件需要唯一字符串 id，网页和 Agent 创建时自动赋值。文件头可用 version、document_id 和 events。外部文件未提供 document_id 时按路径派生，首次写入时固定。程序新建文件直接生成 UUID。单点和持续时间分别写成 "1399" 和 "1399/1402"，也可使用 YYYY-MM、YYYY-MM-DD 和原有可解析日期。年份采用天文纪年。支持 [EDTF 子集与历史时间扩展](20-historical-time.md)。time_raw 保留与规范表达不同的原始时间文本。
 
 title、time、brief、note 是单值。people、places、organizations、tags、references、part_of 和 related_events 是字符串列表。自定义字段放在 labels 下，值为字符串列表。evidence 是引文列表，可附 prefix、suffix 消除同文歧义。时间不明确时可以省略。未给时间文本而通过 API 提交精确端点时保存为两项 jdn_us 字符串。YAML 禁用别名和重复键。
 

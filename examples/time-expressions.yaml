@@ -1,0 +1,40 @@
+version: 1
+events:
+  - id: timeline-demo-interval
+    title: 编年记录 · 持续一百年
+    time: "1900/1999"
+  - id: timeline-demo-window
+    title: 手稿发现 · 年份未详
+    time: "19XX"
+  - id: timeline-demo-visits
+    title: 两次考察
+    time: "{1911,1919}"
+    time_raw: 1911年、1919年
+  - id: timeline-demo-publication
+    title: 创刊
+    time: "1950?"
+  - id: timeline-demo-revision
+    title: 修订
+    time: "1976~"
+    time_raw: 约1976年
+  - id: timeline-demo-catalog
+    title: 馆藏整理 · 起始年份未详
+    time: "196X/1985"
+  - id: timeline-demo-resumes
+    title: 复刊 · 两段时期
+    time: "{1926/1939,1955/1965}"
+  - id: timeline-demo-choice
+    title: 迁址 · 二选一
+    time: "[1932,1946]"
+  - id: timeline-demo-anchor
+    title: 初次印刷
+    time: "1935"
+  - id: timeline-demo-relative
+    title: 增印
+    time: 次年春
+    labels:
+      time_anchor: [timeline-demo-anchor]
+      time_seasons: [gregorian]
+  - id: timeline-demo-pending
+    title: 补遗 · 待考
+    time: 某年秋
