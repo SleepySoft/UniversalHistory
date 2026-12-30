@@ -1,0 +1,35 @@
+# 独立实验输入。anchor 是本文件内绑定的稳定标识，名称仅为示意。
+records:
+  death:
+    time: 次年 6 月 28 日
+    anchor: battle
+  dual:
+    time: 次年 6 月 28 日（建安七年五月廿一日庚戌）
+    anchor: battle
+  season:
+    time: 次年春
+    anchor: dual
+  lübu:
+    time: 建安三年十二月廿四日癸酉
+  uncertain:
+    time: 1485年或1487年
+  stages:
+    time: 207年冬-208年春
+  loose:
+    time: 其后数年，天下稍定
+steps:
+  - name: 补入仓亭之战的时间
+    records:
+      battle: {time: 201年4月}
+  - name: 补入两条已核对的历表事实
+    calendar:
+      建安七年五月廿一日庚戌:
+        - {jdn: 1795017, source: "DILA · ceDate +0202-06-28"}
+      建安三年十二月廿四日癸酉:
+        - {jdn: 1793780, source: "DILA · ceDate +0199-02-07"}
+  - name: 故意把参照年改错，检查冲突
+    records:
+      battle: {time: 200年4月}
+  - name: 恢复参照年
+    records:
+      battle: {time: 201年4月}

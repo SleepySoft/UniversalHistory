@@ -8,6 +8,8 @@ Use [standalone YAML or document annotations](docs/spec/how/19-document-yaml.md)
 
 See the [historical date comparison](experiments/time_trial/README.md) for results on 480 fields and 60 excerpts.
 
+The [offline time expression prototype](experiments/time_expressions/) replays missing references, calendar checks and conflicts independently of the web app.
+
 ## Run locally
 
 From this directory in a virtual environment, replace the sample data path with your own if needed.

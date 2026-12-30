@@ -8,6 +8,8 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [旧库时间解析对照](experiments/time_trial/README.md)覆盖 480 条时间字段和 60 段原文，另有 18 项历法核验。试验不改变工作台解析行为。
 
+[时间表达式离线原型](experiments/time_expressions/README.md)演示缺失依据时保留原文、补充后重新求值、冲突时阻止下游误用。尚未接入工作台。
+
 ## 安装与运行
 
 在本目录激活虚拟环境后运行。独立使用时请将示例路径替换为自己的数据目录。
