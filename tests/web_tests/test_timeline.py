@@ -549,6 +549,48 @@ class TimelineTest(unittest.TestCase):
             page.keyboard.up("Control")
             self.assertTrue(page.evaluate("layoutItems.every(i => i.track === initial.get(i.event.uuid)[0])"))
 
+    def test_time_jump_and_large_years(self):
+        self.run_browser(create_app(Workspace()), self.check_time_jump, locale="zh-CN")
+
+    def check_time_jump(self, page):
+        page.wait_for_function("!needsSnapshot && !refreshTimer")
+        self.assertEqual(page.evaluate("[-9999,-1699999,-11999999,-99999999,0,1368].map(fmtYear)"),
+                         ["公元前1万", "公元前170万", "公元前1.2千万", "公元前1亿", "公元前1", "1368"])
+        self.assertEqual(page.evaluate("fmtYear(-12344)"), "公元前1.2345万")
+        page.click("#toolbar [data-action=jump]")
+        page.fill("#jump-time", "2023-02-30")
+        page.press("#jump-time", "Enter")
+        page.wait_for_function("jumpError.textContent.length > 0")
+        self.assertTrue(page.is_visible("#jump-dialog"))
+
+        def submit(text):
+            page.fill("#jump-time", text)
+            page.press("#jump-time", "Enter")
+            page.wait_for_selector("#jump-dialog", state="hidden")
+            return page.evaluate("jdToGregorian(viewState.centerJd)")
+
+        self.assertEqual(submit("公元前 1 亿年")["year"], -99999999)
+        page.keyboard.press("g")
+        self.assertEqual(submit("170万年前")["year"], page.evaluate("new Date().getFullYear()-1700000"))
+        page.click("#toolbar [data-action=orientation]")
+        page.keyboard.press("g")
+        self.assertEqual(submit("前221")["year"], -220)
+        self.assertAlmostEqual(page.evaluate("axisLength()/viewState.pxPerDay/YEAR"), 30)
+        page.keyboard.press("g")
+        page.check("#jump-keep")
+        date = submit("1368-01-23")
+        self.assertEqual([date["year"], date["month"], date["day"]], [1368, 1, 23])
+        self.assertAlmostEqual(page.evaluate("axisLength()/viewState.pxPerDay/YEAR"), 30)
+        page.keyboard.press("g")
+        page.uncheck("#jump-keep")
+        self.assertEqual(submit("1368/1644")["year"], 1506)
+        self.assertTrue(page.evaluate("300 < axisLength()/viewState.pxPerDay/YEAR && axisLength()/viewState.pxPerDay/YEAR < 310"))
+        page.reload()
+        self.assertEqual(page.evaluate("jdToGregorian(viewState.centerJd).year"), 1506)
+        self.assertEqual(page.evaluate("viewState.orientation"), "vertical")
+        page.select_option("#language", "en")
+        self.assertEqual(page.evaluate("fmtYear(-1699999)"), "1.7M BC")
+
     def test_dynasty_file_keeps_axis_ticks(self):
         source = Path(__file__).resolve().parents[3] / "History/depot/China_CN/中国朝代表.his"
         if not source.is_file():
@@ -590,7 +632,7 @@ class TimelineTest(unittest.TestCase):
             }""")
             self.assertGreater(ticks["years"], 1700000)
             self.assertGreaterEqual(len(set(ticks["labels"])), 3, ticks)
-            self.assertIn("公元前1000000", ticks["labels"])
+            self.assertIn("公元前100万", ticks["labels"])
             self.assertEqual(len(ticks["labels"]), len(set(ticks["labels"])))
             self.assertTrue(page.evaluate("""() => [1e-11, 1e-8, 1e-6, .0001, .01, 1].every(scale =>
                 tickLayers(viewState.centerJd, scale, axisLength()).some(layer =>

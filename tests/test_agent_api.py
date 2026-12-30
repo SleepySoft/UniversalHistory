@@ -42,6 +42,16 @@ class TestAgentApi(unittest.TestCase):
                             params={"text": "not a time ##"})
         self.assertIsNone(r.json()["since"])
 
+    def test_deep_time_preview(self):
+        for raw, year in [("公元前170万年", -1699999), ("前1.2千万", -11999999),
+                          ("公元前1亿", -99999999), ("100M BC", -99999999),
+                          ("公元前100000000年", -99999999), ("4.6B BC", -4599999999)]:
+            with self.subTest(raw=raw):
+                preview = self.client.get("/api/parse_time", params={"text": raw}).json()
+                self.assertEqual(preview["since"], JDNTimestamp.from_year(year).value)
+        for text in ("前0.00001万年", "1亿年前", "公元前2万 AD"):
+            self.assertIsNone(self.client.get("/api/parse_time", params={"text": text}).json()["since"])
+
     def test_sources(self):
         r = self.client.get("/api/sources")
         self.assertEqual(r.status_code, 200)

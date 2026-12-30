@@ -129,12 +129,33 @@ def _bound(raw, anchor, calendar, seasons):
             lo += int(fraction.ljust(6, "0"))
         unit = 10**(6-len(fraction)) if fraction else 1000000 if sec else 60000000
         return Bound(lo, lo + unit, "fraction" if fraction else "second" if sec else "minute", text.replace(" ", "T"))
+    # Expand explicit deep-time units with integer arithmetic. Do not round
+    # fractional years or reinterpret bare eight-digit calendar dates.
+    scaled = re.fullmatch(
+        r"(公元前|前|公元)?(\d{1,12})(?:\.(\d{1,9}))? *(万|千万|亿|[KMB])年?(?: *(BC|AD))?",
+        text, re.I)
+    if scaled:
+        era, whole, fraction, unit, suffix = scaled.groups()
+        if era and suffix:
+            raise ValueError
+        factor = {"万": 10**4, "千万": 10**7, "亿": 10**8, "K": 10**3,
+                  "M": 10**6, "B": 10**9}[unit.upper()]
+        fraction = fraction or ""
+        year, remainder = divmod(int(whole + fraction) * factor, 10**len(fraction))
+        if remainder or not 0 < year < 10**12:
+            raise ValueError
+        before = era in ("前", "公元前") or (suffix or "").upper() == "BC"
+        return date_bound(Date(1 - year if before else year))
     if m := re.fullmatch(r"(BC|AD) *(\d+)", text, re.I):
         text = m[2] + m[1]
     if re.fullmatch(r"(公元前|公元|前)\d+", text):
         text += "年"
     if m := re.fullmatch(r"(\d+) *(BC|AD)", text, re.I):
         text = ("前" if m[2].upper() == "BC" else "") + m[1] + "年"
+    if m := re.fullmatch(r"(公元前|前|公元)?([1-9]\d{7,11})年", text):
+        return date_bound(Date(1 - int(m[2]) if m[1] in ("前", "公元前") else int(m[2])))
+    if re.fullmatch(r"-\d{7,12}", text):
+        return date_bound(Date(int(text)))
     if re.fullmatch(r"(?:公元前|公元|前)?[〇零一二三四五六七八九十百千万\d]{1,12}年[〇零一二三四五六七八九十\d月日春夏秋冬]{0,10}", text):
         text = text_cn_num_to_arab(text)
     if re.fullmatch(r"-?\d{1,3}", text):

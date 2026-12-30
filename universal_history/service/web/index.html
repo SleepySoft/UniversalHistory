@@ -192,6 +192,7 @@
       <button class="menu-item" data-display="trackDividers">Track separators</button>
       <div class="menu-sep"></div>
       <button class="menu-item" data-action="optimize">Optimize layout</button>
+      <button class="menu-item" data-action="jump">Go to date<kbd>G</kbd></button>
       <button class="menu-item" data-action="main-period">Main period<kbd>Home</kbd></button>
       <button class="menu-item" data-action="fit">Show all dates<kbd>Ctrl+0</kbd></button>
       <button class="menu-item" data-action="orientation">Toggle Orientation<kbd>Ctrl+T</kbd></button>
@@ -211,6 +212,7 @@
     <button data-action="filter">Filter</button>
     <button data-action="threads">Layout &amp; sources</button>
     <div class="toolbar-divider"></div>
+    <button data-action="jump">Go to date</button>
     <button data-action="main-period">Main period</button>
     <button data-action="fit">Show all dates</button>
     <button data-action="orientation">Rotate timeline</button>
@@ -220,7 +222,7 @@
   </div>
   <div id="workspace">
     <div id="canvas-wrap">
-      <canvas id="canvas"></canvas>
+      <canvas id="canvas" tabindex="-1"></canvas>
       <div id="guides" hidden><div id="tooltip"></div></div>
       <div id="status">connecting…</div>
     </div>
@@ -360,6 +362,20 @@
     <div class="dialog-footer"><button class="btn" data-close="filter-dialog">Cancel</button><button class="btn btn-primary" id="filter-apply">Apply</button></div>
   </div>
 </div>
+<div id="jump-dialog" class="dialog-overlay" role="dialog" aria-modal="true" aria-labelledby="jump-heading">
+  <form class="dialog" id="jump-form" style="width:min(440px,calc(100vw - 32px))">
+    <div class="dialog-header"><h3 id="jump-heading">Go to date</h3><button type="button" class="btn" data-close="jump-dialog">×</button></div>
+    <div class="dialog-body">
+      <div class="field"><label for="jump-time">Year, date or period</label>
+        <input id="jump-time" required maxlength="512" autocomplete="off" placeholder="221 BC, 1368-01-23, 1368/1644, 1.7M BC">
+      </div>
+      <label class="field-row"><input type="checkbox" id="jump-keep">Keep current zoom</label>
+    </div>
+    <div class="dialog-error" id="jump-error" role="alert"></div>
+    <div class="dialog-footer"><button type="button" class="btn" data-close="jump-dialog">Cancel</button>
+      <button type="submit" class="btn btn-primary">Go</button></div>
+  </form>
+</div>
 <div id="quick-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
   <div class="dialog" style="width:min(520px,calc(100vw - 32px))"><div class="dialog-header"><h3>Quick Entry</h3><button class="btn" data-close="quick-dialog">×</button></div>
     <p class="dialog-hint" id="quick-target"></p><div class="dialog-error" id="quick-error"></div>
@@ -424,7 +440,22 @@ const LEVELS = [
   { name: "2000year", days: 2000 * YEAR, step: 2000 }, { name: "5000year", days: 5000 * YEAR, step: 5000 }
 ];
 const FADE_MIN = 50, FADE_FULL = 100, DEMOTE = 300;
-function fmtYear(y) { return y <= 0 ? tr("{year} BC", {year:1-y}) : String(y); }
+function fmtYear(y) {
+  const year = y <= 0 ? 1-y : y;
+  let label = String(year);
+  if (year >= 10000) {
+    const units = document.documentElement.lang === "zh-CN"
+      ? [[1e8,"亿"], [1e7,"千万"], [1e4,"万"]] : [[1e9,"B"], [1e6,"M"], [1e3,"K"]];
+    // Never round two neighbouring years to the same label.
+    for (const [factor, unit] of units) {
+      if (year >= factor && (year % (factor/100) === 0 || factor <= 10000)) {
+        label = String(year / factor) + unit;
+        break;
+      }
+    }
+  }
+  return y <= 0 ? tr("{year} BC", {year:label}) : label;
+}
 function fmtDate(g) {
   return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
 }
@@ -799,6 +830,15 @@ function fmtIndexTime(index) {
     if (status === "choice") return value + " · " + tr("One of these dates");
     if (status === "invalid") return tr("invalid");
     if (status !== "resolved") return value + " · " + tr("Unresolved") + " (" + tr(status) + ")";
+    const parts = index.temporal.parts;
+    if (parts?.length === 1) {
+      const {start, end} = parts[0];
+      const bounds = end ? [start, end] : [start];
+      if (bounds.every(b => b.precision === "year" && !b.qualifier) &&
+          bounds.some(b => Number(b.text) <= -9999 || Number(b.text) >= 10000)) {
+        return bounds.map(b => fmtYear(Number(b.text))).join(" – ");
+      }
+    }
     if (normalized && value !== normalized) return value + " → " + normalized;
     if (!/^\d{4}\/\d{4}$/.test(value)) return value;
   }
@@ -1125,6 +1165,7 @@ function runAction(action) {
   else if (action === "filter") openFilterDialog();
   else if (action === "threads") openThreadManager();
   else if (action === "optimize") optimizeLayout();
+  else if (action === "jump") openJump();
   else if (action === "main-period") fitToView("main");
   else if (action === "fit") fitToView();
   else if (action === "orientation") toggleOrientation();
@@ -1132,6 +1173,7 @@ function runAction(action) {
   else if (action === "save") saveSource(activeEditorSource());
   else if (action === "help") showTextDialog(tr("Help Contents"), [
     tr("Navigation"),
+    tr("• Press G to go to a year, date or period."),
     tr("• Home shows the main period. Ctrl+0 includes all dates."),
     tr("• Drag to pan; wheel to move time; Ctrl+Wheel to zoom"),
     tr("• Drag the axis or a divider between threads to adjust the layout"),
@@ -1178,11 +1220,11 @@ window.addEventListener("keydown", event => {
     hideMenus();
     document.querySelectorAll(".dialog-overlay.open").forEach(dialog => dialog.classList.remove("open"));
   }
-  if (event.key === "Home" && !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey &&
+  if ((event.key === "Home" || event.key === "g") && !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey &&
       !event.target.closest("input, textarea, select, [contenteditable], #editor") &&
       !document.querySelector(".dialog-overlay.open")) {
     event.preventDefault();
-    runAction("main-period");
+    runAction(event.key === "Home" ? "main-period" : "jump");
     return;
   }
   const mod = event.ctrlKey && !event.altKey && !event.metaKey;
@@ -1964,6 +2006,53 @@ document.getElementById("quick-apply").onclick = async () => {
 };
 
 /* ---------- view helpers and websocket -------------------------------------------- */
+const jumpInput = document.getElementById("jump-time");
+const jumpError = document.getElementById("jump-error");
+function openJump() {
+  jumpError.textContent = "";
+  openDialog("jump-dialog");
+  jumpInput.focus();
+  jumpInput.select();
+}
+document.getElementById("jump-form").onsubmit = async event => {
+  event.preventDefault();
+  const dialog = document.getElementById("jump-dialog");
+  const input = jumpInput.value.trim();
+  const button = event.target.querySelector("[type=submit]");
+  if (button.disabled) return;
+  button.disabled = true;
+  jumpError.textContent = "";
+  try {
+    // Relative navigation uses the current year only here, never in stored records.
+    const ago = input.match(/^(\d+(?:\.\d+)?\s*(?:万|千万|亿|[KMB])?)\s*(?:年前|years ago)$/i);
+    const text = ago ? ago[1].trim() + "年" : input.replace(/^(公元前|公元|前)\s+/, "$1");
+    const info = await api("/api/parse_time?text=" + encodeURIComponent(text));
+    if (!dialog.classList.contains("open") || jumpInput.value.trim() !== input) return;
+    const part = info.temporal.parts[0];
+    if (info.temporal.status !== "resolved" || info.temporal.parts.length !== 1 || !part) {
+      jumpError.textContent = tr("Enter a valid date or a single period.");
+      return;
+    }
+    const lo = usToJd(part.start.lo), hi = usToJd((part.end || part.start).stop);
+    const period = part.end || ["window", "season"].includes(part.start.precision);
+    viewState.centerJd = ago
+      ? gregorianToJd(new Date().getFullYear() - Number(part.start.text), 1, 1) - 0.5
+      : period ? (lo + hi)/2 : lo;
+    if (!document.getElementById("jump-keep").checked) {
+      const span = period ? (hi-lo)/0.9 : part.start.precision === "year" ? 30*YEAR
+        : part.start.precision === "month" ? YEAR : 30;
+      viewState.pxPerDay = clamp(axisLength()/span, 1e-11, 1e8);
+    }
+    closeDialog("jump-dialog");
+    layout(); draw(); persist();
+    canvas.focus();
+  } catch (error) {
+    jumpError.textContent = localError(error);
+  } finally {
+    button.disabled = false;
+  }
+};
+
 // Consider each thread independently so a small, distant thread stays visible.
 // Inspect endpoints, not durations: a long period can overlap the main window.
 function threadRange(events, main) {
