@@ -736,11 +736,9 @@ function itemAt(x, y) {
   }
   for (let i = layoutItems.length - 1; i >= 0; i--) {
     const item = layoutItems[i];
-    const pad = item.point ? 0 : 2;
-    const dx = viewState.orientation === "horizontal" ? pad : 0;
-    const dy = viewState.orientation === "horizontal" ? 0 : pad;
-    if (x >= item.x - dx && x <= item.x + item.w + dx &&
-        y >= item.y - dy && y <= item.y + item.h + dy) return item;
+    if (item.point || item.group) continue;
+    if (along >= item.t0 && along < item.t1 &&
+        across >= item.cross && across < item.cross + item.height) return item;
   }
   return null;
 }
@@ -824,7 +822,7 @@ function showTips(pos) {
         if (record.since == null) continue;
         const match = TimelineLayout.fragments(record).find(e => TimelineLayout.isPoint(e)
           ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
-          : e.since <= time && (e.part ? time < e.until : time <= e.until));
+          : e.since <= time && time < e.until);
         if (match) hits.push(match);
       }
       if (!hits.length) continue;

@@ -98,7 +98,7 @@ const TimelineLayout = (() => {
         periods[track].splice(index, 0, {start:event.since, end:event.until});
         bars[track].splice(index, 0, {start:pos, end:pos + duration});
         slots.set(key(event), {since:event.since, until:event.until, title:event.abstract, track,
-          width:Math.max(duration, 2), offset:0, point, level});
+          width:duration, offset:0, point, level});
         continue;
       }
       const outer = mode === "periods";

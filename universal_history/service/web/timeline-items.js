@@ -102,7 +102,9 @@ function layoutBand(band, changed = false) {
   function project(event, track, offset, width, point, group = null) {
     const anchor = timeToAxis(usToJd(event.since));
     const t0 = anchor + offset;
-    const t1 = t0 + width;
+    // Project both ends identically so adjacent intervals share the exact edge.
+    const t1 = point || group ? t0 + width : timeToAxis(usToJd(event.until));
+    width = t1 - t0;
     const height = group ? 16 : ITEM_H;
     const shift = group ? bandSize - height - 1 : trackInset(band, track);
     const cross = thread.side === "right" ? start + shift : start + bandSize - height - shift;
@@ -213,8 +215,15 @@ function paintTimeBand(event, width, height, horizontal, lo, hi, color) {
     return;
   }
   ctx.fillStyle = color;
-  roundRect(ctx, 0, 1, width, height-2, Math.min(3, width/2));
-  ctx.fill();
+  ctx.fillRect(0, 1, width, height-2);
+  // Distinguish neighbours inside the bar, never by shortening the time span.
+  const start = x(event.since);
+  if (width >= 1 && start >= 0 && start <= width) {
+    ctx.fillStyle = "#21395740";
+    ctx.fillRect(horizontal ? 0 : width-1, 1, 1, height-2);
+  }
+  ctx.beginPath();
+  ctx.rect(0, 1, width, height-2);
   ctx.clip();
   const p = event.part;
   if (!p?.end) return;

@@ -271,6 +271,15 @@ class TimelineTest(unittest.TestCase):
             self.assertNotEqual(initial["first"], initial["overlap"])
             for scale in (.0001, .02, .5, 1, 50, .02):
                 self.assertEqual(page.evaluate("s => zoomTo(s)", scale), initial)
+                self.assertTrue(page.evaluate("""() => {
+                    const find = id => layoutItems.find(i => i.event.uuid === id);
+                    const a = find("first"), b = find("next"), c = find("near");
+                    // Hit the bar edge away from the floating point caption.
+                    const y = a.cross + 2;
+                    return a.t1 === b.t0 && Math.abs(a.w - 2 * viewState.pxPerDay) < 1e-7 &&
+                        itemAt(a.t1, y)?.event.uuid === "next" &&
+                        !itemAt((b.t1 + c.t0)/2, y);
+                }"""))
         url = page.url + "api/events"
         page.request.delete(url + "/overlap")
         page.wait_for_function("!allEvents.some(e => e.uuid === 'overlap')")
