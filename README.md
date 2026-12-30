@@ -10,6 +10,8 @@ See the [historical date comparison](experiments/time_trial/README.md) for resul
 
 The [offline time expression prototype](experiments/time_expressions/) replays missing references, calendar checks and conflicts independently of the web app.
 
+[ADR-0001](docs/adr/0001-historical-time.md) records the accepted design for [time parsing, storage, queries and rendering](docs/spec/how/20-historical-time.md). The web integration is pending.
+
 ## Run locally
 
 From this directory in a virtual environment, replace the sample data path with your own if needed.

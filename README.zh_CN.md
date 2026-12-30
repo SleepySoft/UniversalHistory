@@ -10,6 +10,8 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [时间表达式离线原型](experiments/time_expressions/README.md)演示缺失依据时保留原文、补充后重新求值、冲突时阻止下游误用。尚未接入工作台。
 
+[ADR-0001](docs/adr/0001-historical-time.md) 已采纳[历史时间设计](docs/spec/how/20-historical-time.md)，保留原文和标准表达式，按需求解为 JDN 时间对象，在现有时间轴混排。工作台集成尚待实现。
+
 ## 安装与运行
 
 在本目录激活虚拟环境后运行。独立使用时请将示例路径替换为自己的数据目录。
