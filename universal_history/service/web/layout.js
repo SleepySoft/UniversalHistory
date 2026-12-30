@@ -17,6 +17,30 @@ const TimelineLayout = (() => {
         since:part.start.lo, until:part.end?.stop ?? (bracket ? part.start.stop : part.start.lo)};
     });
   }
+  // A source date covers its entire precision unit for search. When two
+  // definite periods name the same boundary, share that edge on the canvas.
+  // Resolve before windowing so zoom and pan cannot change a period's end.
+  function displayPieces(events) {
+    const pieces = events.flatMap(fragments).filter(e => e.since != null);
+    const starts = new Map();
+    function definite(bound) {
+      return !bound.qualifier && !["window","season"].includes(bound.precision);
+    }
+    for (const e of pieces) {
+      const p = e.part;
+      if (!p?.end || p.choice || !definite(p.start)) continue;
+      let units = starts.get(e.since);
+      if (!units) starts.set(e.since, units = new Set());
+      units.add(p.start.precision);
+    }
+    for (const e of pieces) {
+      const p = e.part;
+      if (!p?.end || p.choice || !definite(p.end) || p.end.lo <= e.since) continue;
+      if (starts.get(p.end.lo)?.has(p.end.precision)) e.until = p.end.lo;
+    }
+    return pieces;
+  }
+
   function possible(e, time) {
     const p = e.part;
     return !!(p && (p.choice || p.start.qualifier || p.end?.qualifier || e.bracket ||
@@ -52,7 +76,7 @@ const TimelineLayout = (() => {
 
   // Persistent tracks have no viewport limit. Only manually placed points
   // belong here. Automatic captions remain a screen-space decision.
-  function arrange(events, tracks, previous, reset = false) {
+  function arrange(events, tracks, previous, reset = false, repairDefault = false) {
     const known = new Map();
     const rows = tracks.map((track, index) => {
       for (const value of track.events) {
@@ -62,41 +86,72 @@ const TimelineLayout = (() => {
       return {name:track.name || "", events:[], spans:[]};
     });
     const entries = [];
-    for (const record of events) {
-      if (record.since == null) continue;
-      fragments(record).forEach((event, part) => {
-        const ref = JSON.stringify([event.uuid, part]);
-        const member = known.get(ref);
-        if (isPoint(event) && !member?.manual) return;
-        const old = previous?.get(key(event));
-        const changed = old && (old.since !== event.since || old.until !== event.until);
-        const track = reset && !member?.manual ? undefined : member?.track;
-        const rank = track == null ? 3 : changed ? 2 : member.manual ? 0 : 1;
-        entries.push({event, part, track, rank, manual:!!member?.manual});
-      });
+    const starts = new Map(), ends = new Map();
+    for (const event of displayPieces(events)) {
+      const part = event.partIndex ?? 0;
+      const member = known.get(JSON.stringify([event.uuid, part]));
+      if (isPoint(event) && !member?.manual) continue;
+      const old = previous?.get(key(event));
+      const changed = old && (old.since !== event.since || old.until !== event.until);
+      const track = reset && !member?.manual ? undefined : member?.track;
+      const rank = track == null ? 3 : member.manual ? 0 : changed ? 2 : 1;
+      const entry = {event, part, track, rank, manual:!!member?.manual};
+      entries.push(entry);
+      if (isPoint(event) || event.bracket || event.until <= event.since) continue;
+      // Do not invent a successor at a fork.
+      starts.set(event.since, starts.has(event.since) ? null : entry);
+      ends.set(event.until, ends.has(event.until) ? null : entry);
     }
-    entries.sort((a,b) => a.rank-b.rank ||
-      (b.event.until-b.event.since) - (a.event.until-a.event.since) || a.event.since-b.event.since);
+
+    // Reserve unambiguous chains together. A long earlier period can block
+    // track zero for just the first member, even when all later ones fit.
+    for (const [time, left] of ends) {
+      const right = starts.get(time);
+      if (!left || !right) continue;
+      left.after = right;
+      right.before = left;
+      const automatic = !left.manual && !right.manual;
+      const splitDefault = repairDefault && left.track != null && right.track != null &&
+        left.event.part?.end?.lo === time && !rows[left.track].name && !rows[right.track].name;
+      if (automatic && ((left.track == null && right.track == null) || splitDefault)) {
+        left.next = right;
+        right.joined = true;
+      }
+    }
+    const blocks = entries.filter(e => !e.joined);
+    for (const block of blocks) {
+      let last = block;
+      while (last.next) last = last.next;
+      block.last = last;
+      block.length = last.event.until - block.event.since;
+    }
+    blocks.sort((a,b) => a.rank-b.rank || b.length-a.length || a.event.since-b.event.since);
     const assignments = new Map();
-    for (const {event, part, track, manual} of entries) {
-      const point = isPoint(event);
-      let i = track ?? 0;
+    for (const first of blocks) {
+      const point = isPoint(first.event);
+      const last = first.last;
+      let i = first.track ?? first.before?.track ?? last.after?.track ?? 0;
       function reserve(index) {
         if (!rows[index]) rows[index] = {name:"", events:[], spans:[]};
         if (point) return true;
         const spans = rows[index].spans;
-        const pos = gap(spans, event.since, event.until, 0);
+        const start = first.event.since, end = last.event.until;
+        const pos = gap(spans, start, end, 0);
         if (pos < 0) return false;
-        spans.splice(pos, 0, {start:event.since, end:event.until});
+        spans.splice(pos, 0, {start, end});
         return true;
       }
       if (!reserve(i)) {
         i = 0;
         while (!reserve(i)) i++;
       }
-      const id = event.uuid;
-      rows[i].events.push(part || manual ? {id, part, manual} : id);
-      assignments.set(key(event), {track:i, manual, since:event.since, until:event.until});
+      for (let entry = first; entry; entry = entry.next) {
+        const {event, part, manual} = entry;
+        const id = event.uuid;
+        entry.track = i;
+        rows[i].events.push(part || manual ? {id, part, manual} : id);
+        assignments.set(key(event), {track:i, manual, since:event.since, until:event.until});
+      }
     }
     if (reset) while (rows.length && !rows.at(-1).events.length && !rows.at(-1).name) rows.pop();
     return {tracks:rows.map(({name,events}) => ({name, events})), assignments};
@@ -105,7 +160,7 @@ const TimelineLayout = (() => {
   // Balanced interval tree in start order. Each midpoint stores the latest
   // end in its subtree, including periods that started far before the view.
   function indexEvents(events) {
-    const pieces = events.flatMap(fragments).filter(e => e.since != null);
+    const pieces = displayPieces(events);
     const hasPoints = pieces.some(isPoint);
     const sorted = pieces.slice().sort((a,b) => a.since - b.since);
     const ends = new Float64Array(sorted.length);
@@ -133,7 +188,7 @@ const TimelineLayout = (() => {
   }
 
   function solve(events, scale, count, previous, measure, mode, pins, assignments,
-                 pieces = events.flatMap(fragments)) {
+                 pieces = displayPieces(events)) {
     const level = levelAt(scale, previous?.level);
     // Reserve half-open time intervals. Minimum paint widths and text padding
     // must never turn neighbouring periods into competing reservations.

@@ -911,7 +911,9 @@ function tipTime(e) {
 function periodProgress(e, time, date) {
   if (e.bracket || e.until <= e.since) return "";
   const start = jdToGregorian(usToJd(e.since)).year;
-  const end = jdToGregorian(usToJd(e.part?.end?.lo ?? e.until)).year;
+  const boundary = e.part?.end;
+  const end = boundary?.precision === "year" && boundary.lo === e.until
+    ? jdToGregorian(usToJd(e.until) - 1).year : jdToGregorian(usToJd(boundary?.lo ?? e.until)).year;
   const fraction = clamp((time - e.since)/(e.until - e.since), 0, 1);
   const percent = fraction > 0 && fraction < 0.005 ? "<1%" :
     fraction >= 0.995 && fraction < 1 ? ">99%" : Math.round(fraction*100) + "%";

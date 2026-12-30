@@ -624,9 +624,50 @@ class TimelineTest(unittest.TestCase):
             self.assertIn("169.8万年", text)
             self.assertNotIn("100%", text)
 
+        def check_chain():
+            chain = page.evaluate("""() => {
+                const chain = ["黄帝时期","夏朝","商朝","西周"].map(title =>
+                    layoutItems.find(i => i.event.abstract === title));
+                return chain.map((i,n) => [i.track, !n || chain[n-1].t1 === i.t0,
+                    !n || chain[n-1].event.until === i.event.since]);
+            }""")
+            self.assertEqual(chain, [[chain[0][0], True, True]] * 4)
+
         initial = span()
         self.assertTrue(4000 < initial < 6000, initial)
+        check_chain()
         check_prehistory()
+        # Simulate the old default cache with the four dynasties split.
+        page.wait_for_function("!layoutFiles.get(threads[0].source).busy")
+        page.evaluate("""async () => {
+            const source = threads[0].source;
+            const ids = ["黄帝时期","夏朝","商朝","西周"].map(title =>
+                allEvents.find(e => e.abstract === title).uuid);
+            const s = layoutFiles.get(source);
+            const tracks = s.tracks.map(t => ({events:t.events.filter(id => !ids.includes(id))}));
+            ids.forEach((id,n) => tracks[[1,2,0,1][n]].events.push(id));
+            await api("/api/layout?" + new URLSearchParams({source,revision:s.revision}), {
+                method:"PUT",headers:{"Content-Type":"application/json"},
+                body:JSON.stringify({version:1,tracks})
+            });
+        }""")
+        page.reload()
+        page.wait_for_function("layoutItems.some(i => i.event.abstract === '夏朝')")
+        check_chain()
+        self.assertTrue(page.evaluate("""() => {
+            const find = name => layoutItems.find(i => i.event.abstract === name);
+            const xia = find("夏朝"), shang = find("商朝");
+            const ancient = find("黄帝时期"), pre = find("原始社会");
+            const events = allEvents.filter(e => ["夏朝","商朝"].includes(e.abstract));
+            const tracks = [{events:[{id:xia.event.uuid,manual:true}]},{events:[shang.event.uuid]}];
+            const pinned = TimelineLayout.arrange(events, tracks, null, false, true);
+            const added = TimelineLayout.arrange(events, [{events:[]},{events:[xia.event.uuid]}], null);
+            return pinned.assignments.get(xia.event.uuid).track === 0 &&
+                pinned.assignments.get(shang.event.uuid).track === 1 &&
+                added.assignments.get(shang.event.uuid).track === 1 &&
+                pre.track !== ancient.track && pre.t1 > ancient.t0 &&
+                itemAt(shang.t0, shang.cross+2) === shang;
+        }"""))
         self.assertTrue(page.evaluate("""layoutItems.some(i => i.event.abstract === "原始社会" &&
             i.t0 < 0 && i.t1 > 0)"""))
         page.click("#toolbar [data-action=fit]")
@@ -638,6 +679,7 @@ class TimelineTest(unittest.TestCase):
             if orientation == "vertical":
                 page.click("#toolbar [data-action=orientation]")
                 page.evaluate("fitToView()")
+            check_chain()
             check_prehistory()
             ticks = page.evaluate("""() => {
                 const labels = [];

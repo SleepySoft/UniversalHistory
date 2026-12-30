@@ -65,7 +65,8 @@ const layoutFiles = (() => {
   function update(thread, reset = false) {
     const s = states.get(thread.source);
     if (!s) return;
-    const next = TimelineLayout.arrange(thread.events, s.tracks, s.assignments, reset);
+    const repairDefault = !s.name && !s.assignments && !!s.layout;
+    const next = TimelineLayout.arrange(thread.events, s.tracks, s.assignments, reset, repairDefault);
     s.assignments = next.assignments;
     const sig = signature(next.tracks);
     if (sig === s.signature) return;
