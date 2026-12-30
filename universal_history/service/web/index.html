@@ -451,7 +451,10 @@ function snapJd(jd, level) {
     const m = level.name === "quarter" ? Math.floor((g.month - 1) / 3) * 3 + 1 : g.month;
     return gregorianToJd(g.year, m, 1) - 0.5;
   }
-  const yy = g.year - (g.year % level.step + level.step) % level.step;
+  // Align multi-year marks to the displayed era, keeping astronomical
+  // year zero (1 BC) for calendar calculations.
+  const yy = g.year <= 0 ? 1 - Math.ceil((1 - g.year) / level.step) * level.step
+    : Math.max(1, Math.floor(g.year / level.step) * level.step);
   return gregorianToJd(yy, 1, 1) - 0.5;
 }
 function nextJd(jd, level) {
@@ -467,10 +470,19 @@ function nextJd(jd, level) {
     if (m > 12) { m -= 12; y++; }
     return gregorianToJd(y, m, 1) - 0.5;
   }
-  return gregorianToJd(g.year + level.step, 1, 1) - 0.5;
+  const year = g.year === 1 && level.step > 1 ? level.step : g.year + level.step;
+  return gregorianToJd(year, 1, 1) - 0.5;
 }
 function tickLayers(centerJd, pxPerDay, length) {
   const out = [];
+  if (!(pxPerDay > 0) || !Number.isFinite(pxPerDay)) return out;
+  // Extend the 1–2–5 sequence only when an overview needs coarser ticks.
+  while (LEVELS.at(-1).days * pxPerDay <= DEMOTE) {
+    const decade = LEVELS.at(-1).step * 2;
+    for (const step of [decade, 2 * decade, 5 * decade]) {
+      LEVELS.push({name:step + "year", days:step * YEAR, step});
+    }
+  }
   for (const level of LEVELS) {
     const px = level.days * pxPerDay;
     if (px < FADE_MIN) continue;
@@ -699,6 +711,8 @@ function draw(dirty = null) {
   else { ctx.moveTo(axisPos, 0); ctx.lineTo(axisPos, H); }
   ctx.stroke();
   const layers = tickLayers(viewState.centerJd, viewState.pxPerDay, axisLength());
+  // Wide year labels from adjacent layers can overlap at 2/5 intervals.
+  const yearLabels = layers.find(l => l.role === "major" && l.level.days >= YEAR);
   for (let i = layers.length - 1; i >= 0; i--) {
     const layer = layers[i], alpha = layer.role === "demoted" ? 0.3 : layer.alpha;
     for (const tick of layer.ticks) {
@@ -709,7 +723,7 @@ function draw(dirty = null) {
       ctx.stroke();
       // Minor ticks provide useful visual density but their labels overlap
       // labels from major layers at shared dates, producing ghosted numerals.
-      if (layer.role !== "minor") {
+      if (layer.role !== "minor" && (!yearLabels || layer === yearLabels)) {
         ctx.save(); ctx.fillStyle = "#52525b";
         if (viewState.orientation === "horizontal") {
           ctx.textAlign = "center"; ctx.fillText(tickLabel(tick, layer.level), pos, axisPos + 22);

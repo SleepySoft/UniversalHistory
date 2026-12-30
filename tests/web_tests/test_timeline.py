@@ -549,6 +549,59 @@ class TimelineTest(unittest.TestCase):
             page.keyboard.up("Control")
             self.assertTrue(page.evaluate("layoutItems.every(i => i.track === initial.get(i.event.uuid)[0])"))
 
+    def test_dynasty_file_keeps_axis_ticks(self):
+        source = Path(__file__).resolve().parents[3] / "History/depot/China_CN/中国朝代表.his"
+        if not source.is_file():
+            self.skipTest("Legacy History depot not checked out")
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_browser(create_app(library_dir=Path(tmp)),
+                             lambda page: self.check_dynasty_ticks(page, source), locale="zh-CN")
+
+    def check_dynasty_ticks(self, page, source):
+        page.click("#toolbar [data-action=files]")
+        page.set_input_files("#local-file", str(source))
+        page.wait_for_selector("#file-dialog", state="hidden")
+        page.wait_for_function("allEvents.some(e => e.abstract === '原始社会')")
+        # Restore a previously blank overview on the same running service.
+        page.reload()
+        page.wait_for_function("allEvents.some(e => e.abstract === '原始社会')")
+        for orientation in ("horizontal", "vertical"):
+            if orientation == "vertical":
+                page.click("#toolbar [data-action=orientation]")
+                page.evaluate("fitToView()")
+            ticks = page.evaluate("""() => {
+                const labels = [];
+                const original = ctx.fillText;
+                ctx.fillText = function(text, ...args) {
+                    if (this.fillStyle === "#52525b" && this.globalAlpha === 1) labels.push(text);
+                    original.call(this, text, ...args);
+                };
+                try { draw(); } finally { ctx.fillText = original; }
+                return {years:axisLength()/viewState.pxPerDay/YEAR, labels};
+            }""")
+            self.assertGreater(ticks["years"], 1700000)
+            self.assertGreaterEqual(len(set(ticks["labels"])), 3, ticks)
+            self.assertIn("公元前1000000", ticks["labels"])
+            self.assertEqual(len(ticks["labels"]), len(set(ticks["labels"])))
+            self.assertTrue(page.evaluate("""() => [1e-11, 1e-8, 1e-6, .0001, .01, 1].every(scale =>
+                tickLayers(viewState.centerJd, scale, axisLength()).some(layer =>
+                    layer.role !== "minor" && layer.ticks.length >= 2))"""))
+        page.evaluate("""() => {
+            const rect = canvas.getBoundingClientRect();
+            for (let i = 0; i < 12; i++) canvas.dispatchEvent(new WheelEvent("wheel", {
+                clientX:rect.x + rect.width/2, clientY:rect.y + rect.height/2,
+                deltaY:-120, ctrlKey:true, cancelable:true
+            }));
+        }""")
+        scale = page.evaluate("viewState.pxPerDay")
+        self.assertAlmostEqual(page.evaluate("axisLength()/viewState.pxPerDay/YEAR"),
+                               ticks["years"] / 1.2**12)
+        page.reload()
+        page.wait_for_function("allEvents.some(e => e.abstract === '原始社会')")
+        self.assertEqual(page.evaluate("viewState.pxPerDay"), scale)
+        self.assertTrue(page.evaluate("""tickLayers(viewState.centerJd, viewState.pxPerDay, axisLength())
+            .some(l => l.role === "major" && l.ticks.length >= 2)"""))
+
     def test_legacy_leaders(self):
         from universal_history.service.file_library import read_events
 
