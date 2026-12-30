@@ -607,8 +607,26 @@ class TimelineTest(unittest.TestCase):
         def span():
             return page.evaluate("axisLength()/viewState.pxPerDay/YEAR")
 
+        def check_prehistory():
+            x, y = page.evaluate("""() => {
+                const i = layoutItems.find(i => i.event.abstract === "原始社会");
+                const t = (Math.max(i.t0,0) + Math.min(i.t1,axisLength()))/2;
+                const c = i.cross + i.height/2;
+                return viewState.orientation === "horizontal" ? [t,c] : [c,t];
+            }""")
+            box = page.locator("#canvas").bounding_box()
+            page.mouse.move(box["x"] + x, box["y"] + y)
+            cells = page.locator("#tooltip span")
+            self.assertTrue(cells.evaluate_all("els => els.length > 0 && els.every(e => e.scrollWidth <= e.clientWidth)"))
+            text = page.inner_text("#tooltip")
+            self.assertIn("公元前170万年", text)
+            self.assertIn("公元前21世纪", text)
+            self.assertIn("169.8万年", text)
+            self.assertNotIn("100%", text)
+
         initial = span()
         self.assertTrue(4000 < initial < 6000, initial)
+        check_prehistory()
         self.assertTrue(page.evaluate("""layoutItems.some(i => i.event.abstract === "原始社会" &&
             i.t0 < 0 && i.t1 > 0)"""))
         page.click("#toolbar [data-action=fit]")
@@ -620,6 +638,7 @@ class TimelineTest(unittest.TestCase):
             if orientation == "vertical":
                 page.click("#toolbar [data-action=orientation]")
                 page.evaluate("fitToView()")
+            check_prehistory()
             ticks = page.evaluate("""() => {
                 const labels = [];
                 const original = ctx.fillText;

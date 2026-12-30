@@ -154,7 +154,9 @@
     font:12px/1.55 'Segoe UI',sans-serif; font-variant-numeric:tabular-nums; box-shadow:0 4px 14px #0f172a24; }
   #tooltip > div { display:flex; justify-content:space-between; align-items:baseline; gap:14px; white-space:nowrap; }
   #tooltip span { min-width:0; overflow:hidden; text-overflow:ellipsis; }
-  #tooltip span + span { flex-shrink:0; max-width:70%; color:#abd9ff; }
+  #tooltip span + span { flex-shrink:0; max-width:100%; color:#abd9ff; }
+  #tooltip.event-tip > div { flex-wrap:wrap; row-gap:0; }
+  #tooltip.event-tip span { white-space:normal; overflow-wrap:anywhere; }
   #tooltip > div:first-child { color:white; font-size:13px; font-weight:600; }
   #toolbar button[aria-pressed=true] { color:var(--accent); background:var(--accent-soft); }
   @media (max-width:1000px) {
@@ -442,8 +444,7 @@ const LEVELS = [
   { name: "2000year", days: 2000 * YEAR, step: 2000 }, { name: "5000year", days: 5000 * YEAR, step: 5000 }
 ];
 const FADE_MIN = 50, FADE_FULL = 100, DEMOTE = 300;
-function fmtYear(y) {
-  const year = y <= 0 ? 1-y : y;
+function yearMagnitude(year) {
   let label = String(year);
   if (year >= 10000) {
     const units = document.documentElement.lang === "zh-CN"
@@ -456,7 +457,10 @@ function fmtYear(y) {
       }
     }
   }
-  return y <= 0 ? tr("{year} BC", {year:label}) : label;
+  return label;
+}
+function fmtYear(y) {
+  return y <= 0 ? tr("{year} BC", {year:yearMagnitude(1-y)}) : yearMagnitude(y);
 }
 function fmtDate(g) {
   return `${fmtYear(g.year)}-${String(g.month).padStart(2, "0")}-${String(g.day).padStart(2, "0")}`;
@@ -884,7 +888,12 @@ function tipTitle(e, time) {
 // Use the hovered occurrence only, without the editor's normalization preview.
 function tipTime(e) {
   const p = e.part;
-  if (!p && e.time_text && e.time_text.length <= 30 && !/\d{5}/.test(e.time_text)) return e.time_text;
+  // Legacy bounds can turn a century into its final day. Keep the source
+  // precision and shorten only explicit year numbers in the original text.
+  if (!p && e.time_text) {
+    return e.time_text.replace(/\b[1-9]\d{4,11}(?=年|\s*(?:BC|AD)\b)/gi,
+      digits => yearMagnitude(Number(digits))).replace(/年-(?=公元|前)/g, "年 – ");
+  }
   function label(us, bound) {
     const g = jdToGregorian(usToJd(us));
     if (!bound) return g.month === 1 && g.day === 1 ? fmtYear(g.year) : fmtDate(g);
@@ -904,10 +913,10 @@ function periodProgress(e, time, date) {
   const start = jdToGregorian(usToJd(e.since)).year;
   const end = jdToGregorian(usToJd(e.part?.end?.lo ?? e.until)).year;
   const fraction = clamp((time - e.since)/(e.until - e.since), 0, 1);
-  const percent = Math.round(fraction*100) + "%";
-  if (end - start >= 10000) return percent;
+  const percent = fraction > 0 && fraction < 0.005 ? "<1%" :
+    fraction >= 0.995 && fraction < 1 ? ">99%" : Math.round(fraction*100) + "%";
   if (start !== end) return tr("Year {year} / {total}", {
-    year:clamp(date.year, start, end) - start + 1, total:end - start + 1
+    year:yearMagnitude(clamp(date.year, start, end) - start + 1), total:yearMagnitude(end - start + 1)
   }) + " · " + percent;
   const days = Math.ceil(usToJd(e.until - e.since));
   return days <= 1 ? percent : tr("Day {day} / {total}", {
@@ -992,6 +1001,7 @@ function showTips(pos) {
   } else {
     rows.push([cursor, divider ? (divider.axis ? tr("Drag to move axis") : tr("Drag to resize threads")) : ""]);
   }
+  tooltip.classList.toggle("event-tip", !!item && !compareThreads);
   renderTip(rows);
   guides.hidden = false;
   guides.style.setProperty("--x", Math.floor(pos.x) + "px");
