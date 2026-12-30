@@ -11,6 +11,32 @@ const zoomHistory = new Map();
 function itemBounds(item) {
   return [Math.min(item.anchor, item.t0) - 6, Math.max(item.anchor, item.t1) + 6];
 }
+// Measure from the axis on either side. Painting and event placement share
+// the same origin, including when a resized band can barely fit one track.
+function trackInset(band, track) {
+  return Math.min(BASE, Math.max(0, band.bandSize - ITEM_H)) + track * (ITEM_H + TRACK_GAP);
+}
+function paintBandBackground(band, count) {
+  const {thread, start, bandSize} = band;
+  const horizontal = viewState.orientation === "horizontal";
+  const length = axisLength();
+  if (viewState.threadBackgrounds) {
+    ctx.fillStyle = itemColor(thread)[0];
+    if (horizontal) roundRect(ctx, 0, start, length, bandSize, 5);
+    else roundRect(ctx, start, 0, bandSize, length, 5);
+    ctx.fill();
+  }
+  if (!viewState.trackDividers || count < 2) return;
+  const forward = thread.side === "right";
+  const origin = forward ? start : start + bandSize;
+  ctx.fillStyle = "#344d692b";
+  for (let track = 1; track < count; track++) {
+    const distance = trackInset(band, track) - TRACK_GAP / 2;
+    const edge = Math.floor(origin + (forward ? distance : -distance));
+    if (horizontal) ctx.fillRect(0, edge, length, 1);
+    else ctx.fillRect(edge, 0, 1, length);
+  }
+}
 function layoutBand(band, changed = false) {
   const {thread, start, bandSize} = band;
   const meta = threadMeta(thread.source);
@@ -39,8 +65,7 @@ function layoutBand(band, changed = false) {
     const t0 = anchor + offset;
     const t1 = t0 + width;
     const height = group ? 16 : ITEM_H;
-    const inset = Math.min(BASE, Math.max(0,bandSize - ITEM_H));
-    const shift = group ? bandSize - height - 1 : inset + track * (ITEM_H + TRACK_GAP);
+    const shift = group ? bandSize - height - 1 : trackInset(band, track);
     const cross = thread.side === "right" ? start + shift : start + bandSize - height - shift;
     const rect = viewState.orientation === "horizontal"
       ? {x:t0, y:cross, w:width, h:height} : {x:cross, y:t0, w:height, h:width};

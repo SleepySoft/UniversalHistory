@@ -95,6 +95,52 @@ class TimelineTest(unittest.TestCase):
         page.wait_for_function("document.querySelector('#editor-error').textContent.includes('changed')")
         self.assertEqual(page.input_value("#ed-title"), "Edited locally")
 
+    def test_band_display_options(self):
+        workspace = Workspace()
+        for name in ("First", "Second"):
+            workspace.add(Event(name, name, JDNTimestamp.from_year(2000),
+                                JDNTimestamp.from_year(2000), "event", {"title": [name]}))
+        self.run_browser(create_app(workspace), self.check_band_display)
+
+    def check_band_display(self, page):
+        ready = "bands.length === 2 && !needsSnapshot && !refreshTimer"
+        page.wait_for_function(ready)
+        for vertical in (False, True):
+            if vertical:
+                page.click("#toolbar [data-action=orientation]")
+            page.evaluate("""() => {
+                window.beforeToggle = layoutItems;
+                window.swatches = () => bands.map(b => {
+                    const near = b.thread.side === 'right' ? b.start : b.start + b.bandSize;
+                    const edge = Math.floor(near + direction(b.thread.side) * (BASE + ITEM_H + TRACK_GAP/2));
+                    const pixel = pos => Array.from(ctx.getImageData(...(
+                        viewState.orientation === 'horizontal' ? [12,pos] : [pos,12]), 1,1).data);
+                    return [pixel(edge), pixel(edge + 2)];
+                });
+            }""")
+            original = page.evaluate("swatches()")
+            self.assertNotEqual(original[0][1], original[1][1])
+            self.assertTrue(all(line != bg for line, bg in original))
+            page.get_by_text("View", exact=True).first.click()
+            backgrounds = page.locator("[data-display=threadBackgrounds]")
+            separators = page.locator("[data-display=trackDividers]")
+            backgrounds.click()
+            plain = page.evaluate("swatches()")
+            self.assertEqual(plain[0], plain[1])
+            self.assertNotEqual(*plain[0])
+            separators.click()
+            self.assertTrue(all(a == b for a, b in page.evaluate("swatches()")))
+            backgrounds.click()
+            self.assertEqual(page.evaluate("swatches()"), [[bg, bg] for _, bg in original])
+            self.assertTrue(page.evaluate("beforeToggle === layoutItems"))
+            if not vertical:
+                separators.click()
+                page.get_by_text("View", exact=True).first.click()
+        page.reload()
+        page.wait_for_function(ready)
+        self.assertEqual(backgrounds.get_attribute("aria-pressed"), "true")
+        self.assertEqual(separators.get_attribute("aria-pressed"), "false")
+
     def test_time_set_in_editor(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

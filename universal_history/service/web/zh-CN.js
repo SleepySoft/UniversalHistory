@@ -64,6 +64,8 @@ i18n.register("zh-CN", "简体中文", {
   "Rotate timeline": "旋转时间轴",
   "Live": "实时更新",
   "Drag to move axis": "拖动轴线调整位置",
+  "Thread backgrounds": "线索背景色",
+  "Track separators": "轨道分隔线",
   "Drag to resize threads": "拖动调整线索宽度",
   "Crosshair": "十字准星",
   "Shift to compare · Alt + drag a label · Ctrl + wheel to zoom": "按住 Shift 对比 · Alt 拖动标题 · Ctrl 加滚轮缩放",

@@ -40,6 +40,7 @@
   .menu-item { display:flex; width:100%; justify-content:space-between; gap:20px; border:0;
     background:transparent; text-align:left; padding:7px 9px; border-radius:4px; }
   .menu-item:hover { background:var(--accent-soft); color:var(--accent); }
+  .menu-item[aria-pressed=true]::after { content:"✓"; color:var(--accent); font-weight:700; }
   .menu-item kbd { color:var(--muted); font:11px/1.3 "Segoe UI",sans-serif; }
   .menu-sep { height:1px; margin:4px 2px; background:var(--line); }
   #toolbar { display:flex; gap:7px; align-items:center; min-height:46px; padding:7px 16px; background:var(--panel-soft);
@@ -186,6 +187,9 @@
     <div class="menu"><button data-menu-button>View</button><div class="menu-list">
       <button class="menu-item" data-action="filter">Filter…<kbd>Ctrl+L</kbd></button>
       <button class="menu-item" data-action="threads">Timeline Layout &amp; Sources…<kbd>Ctrl+M</kbd></button>
+      <div class="menu-sep"></div>
+      <button class="menu-item" data-display="threadBackgrounds">Thread backgrounds</button>
+      <button class="menu-item" data-display="trackDividers">Track separators</button>
       <div class="menu-sep"></div>
       <button class="menu-item" data-action="optimize">Optimize layout</button>
       <button class="menu-item" data-action="fit">Fit to View<kbd>Ctrl+0</kbd></button>
@@ -472,10 +476,10 @@ function tickLayers(centerJd, pxPerDay, length) {
 }
 
 const STORAGE_KEY = "universal-history.web.workspace.v2";
-const THREAD_COLORS = [["#f1f8f7", "#bce7df"], ["#fff6f2", "#f7d4c7"], ["#f1f6ff", "#c5dafa"],
-  ["#fff7e0", "#f5d98b"], ["#eef7e8", "#b5dfae"], ["#f3eefe", "#cdb7f6"]];
+const THREAD_COLORS = [["#def3ee", "#a3ded3"], ["#fce9df", "#f5c3ad"], ["#e2edfc", "#b3cff5"],
+  ["#fcf1cf", "#efd17a"], ["#e4f2da", "#a7d69b"], ["#eee6fb", "#ccb1f3"]];
 let viewState = { centerJd: usToJd(211813444800000000), pxPerDay: 2, orientation: "horizontal",
-  axisOffset: 50, tips: true, threadMeta: {}, filterConfig: null };
+  axisOffset: 50, tips: true, threadBackgrounds: true, trackDividers: true, threadMeta: {}, filterConfig: null };
 let allEvents = [];
 let threads = [];
 let workspaceSources = [];
@@ -648,12 +652,11 @@ function draw(dirty = null) {
   ctx.textAlign = "left";
   ctx.clearRect(0, 0, W, H); ctx.fillStyle = "#f5f7fb"; ctx.fillRect(0, 0, W, H);
   ctx.font = "12px 'Segoe UI', sans-serif"; ctx.textBaseline = "alphabetic";
-  for (const { thread, start, bandSize } of bands) {
-    const colors = thread.fixedColors || THREAD_COLORS[thread.colorIdx % THREAD_COLORS.length];
-    ctx.fillStyle = colors[0];
-    if (viewState.orientation === "horizontal") { roundRect(ctx, 0, start, W, bandSize, 5); ctx.fill(); }
-    else { roundRect(ctx, start, 0, bandSize, H, 5); ctx.fill(); }
-    if (trackPlans.get(thread.source)?.hasPoints) {
+  for (const band of bands) {
+    const {thread, start, bandSize} = band;
+    const plan = trackPlans.get(thread.source);
+    paintBandBackground(band, plan?.count ?? 0);
+    if (plan?.hasPoints) {
       const rail = baseline({thread, start, bandSize});
       ctx.fillStyle = "#7794b44d";
       if (viewState.orientation === "horizontal") ctx.fillRect(0,rail-0.5,W,1);
@@ -991,6 +994,16 @@ function hideMenus() {
   document.querySelectorAll(".menu.open").forEach(menu => menu.classList.remove("open"));
   document.getElementById("context-menu").style.display = "none";
 }
+document.querySelectorAll("[data-display]").forEach(button => {
+  const key = button.dataset.display;
+  button.setAttribute("aria-pressed", viewState[key]);
+  button.onclick = () => {
+    viewState[key] = !viewState[key];
+    button.setAttribute("aria-pressed", viewState[key]);
+    draw();
+    persist();
+  };
+});
 document.querySelectorAll("[data-menu-button]").forEach(button => {
   button.onclick = event => {
     event.stopPropagation();
