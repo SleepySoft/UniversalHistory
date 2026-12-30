@@ -723,6 +723,16 @@ class TimelineTest(unittest.TestCase):
               return i.dot === p.cross + ITEM_H/2 &&
                 (viewState.orientation === "horizontal" ? itemAt(i.anchor,i.dot) : itemAt(i.dot,i.anchor)) === i;
             }""", uid))
+            tip = page.evaluate("""id => {
+                const i = layoutItems.find(x => x.event.uuid === id);
+                showTips(viewState.orientation === "horizontal"
+                    ? {x:i.anchor,y:i.dot} : {x:i.dot,y:i.anchor});
+                return [...tooltip.children].map(row => row.innerText);
+            }""", uid)
+            self.assertEqual(len(tip), 2)
+            self.assertIn("probe", tip[0])
+            self.assertIn("Part of 赤壁之战", tip[1])
+            self.assertNotIn(".his", "".join(tip))
             current = page.evaluate("snapshot()")
             for key, value in old.items():
                 self.assertEqual(value, current[key])
@@ -744,6 +754,11 @@ class TimelineTest(unittest.TestCase):
         page.click("#toolbar [data-action=fit]")
         page.evaluate("window.cluster = layoutItems.find(i => i.group)")
         self.assertTrue(page.evaluate("cluster.group.length > 1"))
+        self.assertEqual(page.evaluate("""() => {
+            showTips({x:cluster.anchor, y:cluster.cross+5});
+            return tooltip.children.length;
+        }"""), 3)
+        self.assertIn("events", page.inner_text("#tooltip"))
         self.assertEqual(page.evaluate("""new Set(layoutItems.flatMap(i =>
             (i.group || [i.event]).map(e => e.uuid))).size"""), 50)
         box = page.locator("#canvas").bounding_box()
@@ -1021,10 +1036,14 @@ class TimelineTest(unittest.TestCase):
             }""")
             page.mouse.move(x+px, y+py)
             text = page.inner_text("#tooltip")
+            self.assertEqual(page.locator("#tooltip > div").count(), 2)
+            self.assertNotIn("memory only", text)
+            self.assertIn("%", text)
             self.assertIn("Year 3 / 6", text)
             self.assertIn("3 BC", text)
             page.keyboard.down("Shift")
             comparison = page.inner_text("#tooltip")
+            self.assertEqual(page.locator("#tooltip > div").count(), 4)
             for name in ("First", "Second", "Third"):
                 self.assertIn(name, comparison)
             page.keyboard.up("Shift")

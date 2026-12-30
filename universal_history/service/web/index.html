@@ -149,11 +149,13 @@
   #guides::before, #guides::after { content:""; position:absolute; background:#315facc9; }
   #guides::before { left:var(--x); top:0; width:1px; height:100%; }
   #guides::after { top:var(--y); left:0; height:1px; width:100%; }
-  #tooltip { position:absolute; box-sizing:border-box; max-width:min(360px, 100%); max-height:100%;
-    overflow:hidden; overflow-wrap:anywhere; padding:10px 13px; background:#14243aee;
-    color:#f8fafc; border-radius:9px; font:13px/1.5 'Segoe UI',sans-serif;
-    box-shadow:0 5px 18px #0f172a24; white-space:pre-line; font-variant-numeric:tabular-nums; }
-  #tooltip::first-line { color:#a5dbff; font-weight:650; }
+  #tooltip { position:absolute; box-sizing:border-box; width:max-content; max-width:min(400px, 100%); max-height:100%;
+    overflow:hidden; padding:7px 10px; background:#14243af5; color:#dbe7f5; border-radius:7px;
+    font:12px/1.55 'Segoe UI',sans-serif; font-variant-numeric:tabular-nums; box-shadow:0 4px 14px #0f172a24; }
+  #tooltip > div { display:flex; justify-content:space-between; align-items:baseline; gap:14px; white-space:nowrap; }
+  #tooltip span { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+  #tooltip span + span { flex-shrink:0; max-width:70%; color:#abd9ff; }
+  #tooltip > div:first-child { color:white; font-size:13px; font-weight:600; }
   #toolbar button[aria-pressed=true] { color:var(--accent); background:var(--accent-soft); }
   @media (max-width:1000px) {
     #workspace { padding:8px; gap:8px; }
@@ -875,6 +877,76 @@ function tipPosition(cursor, size, limit) {
   return clamp(after + size <= limit ? after : cursor - size - 15, 0, limit - size);
 }
 let lastTipPosition = null, compareThreads = false, frozenTip = false, movingCard = null;
+function tipTitle(e, time) {
+  return (e.abstract || tr("(untitled)")) + (TimelineLayout.possible(e,time) ? " ?" : "");
+}
+
+// Use the hovered occurrence only, without the editor's normalization preview.
+function tipTime(e) {
+  const p = e.part;
+  if (!p && e.time_text && e.time_text.length <= 30 && !/\d{5}/.test(e.time_text)) return e.time_text;
+  function label(us, bound) {
+    const g = jdToGregorian(usToJd(us));
+    if (!bound) return g.month === 1 && g.day === 1 ? fmtYear(g.year) : fmtDate(g);
+    if (bound.precision === "year") return fmtYear(Number(bound.text.replace(/[?~%]$/, "")));
+    if (bound.precision === "month") return fmtYear(g.year) + "-" + String(g.month).padStart(2,"0");
+    if (bound.precision === "day") return fmtDate(g);
+    return bound.text;
+  }
+  const from = label(e.since, p?.start);
+  if (e.bracket || TimelineLayout.isPoint(e)) return from;
+  const to = label(p?.end?.lo ?? e.until, p?.end);
+  return from + " – " + to;
+}
+
+function periodProgress(e, time, date) {
+  if (e.bracket || e.until <= e.since) return "";
+  const start = jdToGregorian(usToJd(e.since)).year;
+  const end = jdToGregorian(usToJd(e.part?.end?.lo ?? e.until)).year;
+  const fraction = clamp((time - e.since)/(e.until - e.since), 0, 1);
+  const percent = Math.round(fraction*100) + "%";
+  if (end - start >= 10000) return percent;
+  if (start !== end) return tr("Year {year} / {total}", {
+    year:clamp(date.year, start, end) - start + 1, total:end - start + 1
+  }) + " · " + percent;
+  const days = Math.ceil(usToJd(e.until - e.since));
+  return days <= 1 ? percent : tr("Day {day} / {total}", {
+    day:clamp(Math.floor(usToJd(time - e.since))+1, 1, days), total:days
+  }) + " · " + percent;
+}
+
+function concurrentPeriods(event) {
+  // A floating label may be far from the point. Query its date, not the mouse.
+  const hits = new Map();
+  for (const thread of threads) {
+    const index = trackPlans.get(thread.source)?.index;
+    if (!index) continue;
+    for (const e of index.query(event.since, event.since)) {
+      if (e.uuid === event.uuid || e.bracket || !(e.until > event.since)) continue;
+      hits.set(e.uuid, e);
+    }
+  }
+  if (!hits.size) return "";
+  const parents = (event.part_of || []).map(id => hits.get(id)).filter(Boolean);
+  const items = parents.length ? parents : [...hits.values()];
+  const names = items.slice(0,2).map(e => tipTitle(e, event.since)).join(" · ");
+  const context = parents.length ? tr("Part of {names}", {names}) : tr("Concurrent {names}", {names});
+  return context + (items.length > 2 ? " +" + (items.length - 2) : "");
+}
+
+function renderTip(rows) {
+  tooltip.replaceChildren(...rows.map(values => {
+    const row = document.createElement("div");
+    for (const value of values) {
+      if (!value) continue;
+      const span = document.createElement("span");
+      span.textContent = value;
+      row.append(span);
+    }
+    return row;
+  }));
+}
+
 function showTips(pos) {
   if (dragStart) return;
   lastTipPosition = pos;
@@ -883,58 +955,47 @@ function showTips(pos) {
     : viewState.tips ? "crosshair" : "";
   if (!viewState.tips) return;
   const axis = viewState.orientation === "horizontal" ? pos.x : pos.y;
+  const time = jdToUs(axisToTime(axis));
   const date = jdToGregorian(axisToTime(axis));
   const clock = [date.hour, date.minute, date.second].map(n => String(n).padStart(2, "0")).join(":");
-  const lines = [fmtDate(date) + (viewState.pxPerDay >= 24 ? "  " + clock : "")];
+  const cursor = fmtDate(date) + (viewState.pxPerDay >= 24 ? " " + clock : "");
   const item = itemAt(pos.x, pos.y);
+  const rows = [];
   if (compareThreads) {
-    const time = jdToUs(axisToTime(axis));
+    rows.push([cursor]);
     for (const thread of threads) {
-      const hits = [];
       const index = trackPlans.get(thread.source)?.index;
       if (!index) continue;
-      const seen = new Set();
+      const hits = new Map();
       for (const e of index.query(jdToUs(axisToTime(axis-4)), jdToUs(axisToTime(axis+4)))) {
-        if (seen.has(e.uuid)) continue;
         if (TimelineLayout.isPoint(e) ? Math.abs(timeToAxis(usToJd(e.since)) - axis) <= 3
             : e.since <= time && time < e.until) {
-          hits.push(e);
-          seen.add(e.uuid);
+          hits.set(e.uuid, tipTitle(e, time));
         }
       }
-      if (!hits.length) continue;
-      const extra = hits.length > 3 ? " +" + (hits.length-3) : "";
-      lines.push(fileLabel(thread.source) + " · " + hits.slice(0,3).map(e => e.abstract + (TimelineLayout.possible(e,time) ? " ?" : "")).join(", ") + extra);
+      if (!hits.size) continue;
+      const name = fileLabel(thread.source).split(/[\\/]/).pop();
+      const titles = [...hits.values()].slice(0,3).join(" · ");
+      rows.push([name === titles ? name : name + "  ·  " + titles, hits.size > 3 ? "+" + (hits.size-3) : ""]);
     }
-    if (lines.length === 1) lines.push(tr("No events here"));
+    if (rows.length === 1) rows[0].push(tr("No events here"));
   } else if (item?.group) {
-    lines.push(tr("{count} events · click to explore", {count:item.group.length}));
-    for (const event of item.group.slice(0,5)) lines.push(fmtIndexTime(event) + "  " + event.abstract);
+    rows.push([cursor, tr("{count} events", {count:item.group.length})]);
+    for (const e of item.group.slice(0,2)) rows.push([tipTitle(e,e.since), tipTime(e)]);
   } else if (item) {
     const e = item.event;
-    lines.push(e.abstract || tr("(untitled)"), fmtIndexTime(e));
-    if (e.part) {
-      const p = e.part;
-      const precision = tr(p.start.precision) + (p.end ? " → " + tr(p.end.precision) : "");
-      lines.push(precision + " · " + (TimelineLayout.possible(e, jdToUs(axisToTime(axis)))
-        ? tr("Possible match") : tr("Confirmed date")));
-      if (e.bracket) lines.push(fmtYear(jdToGregorian(usToJd(e.since)).year) + " – " +
-        fmtYear(jdToGregorian(usToJd(e.until) - 1).year));
-    }
-    if (!e.bracket && e.until != null && e.until !== e.since) {
-      const start = jdToGregorian(usToJd(e.since)).year;
-      const end = jdToGregorian(usToJd(e.part?.end?.lo ?? e.until)).year;
-      lines.push(tr("Year {year} / {total}", {year:clamp(date.year, start, end) - start + 1, total:end - start + 1}));
-    }
-    lines.push(sourceDisplay(e.source));
-  } else if (divider) {
-    lines.push(divider.axis ? tr("Drag to move axis") : tr("Drag to resize threads"));
+    const when = tipTime(e);
+    rows.push([tipTitle(e, time), when]);
+    const detail = item.point ? concurrentPeriods(e) : periodProgress(e, time, date);
+    if (cursor !== when) rows.push([item.point ? tr("Cursor {date}", {date:cursor}) : cursor, detail]);
+    else if (detail) rows.push([detail]);
+  } else {
+    rows.push([cursor, divider ? (divider.axis ? tr("Drag to move axis") : tr("Drag to resize threads")) : ""]);
   }
-  tooltip.textContent = lines.join("\n");
+  renderTip(rows);
   guides.hidden = false;
   guides.style.setProperty("--x", Math.floor(pos.x) + "px");
   guides.style.setProperty("--y", Math.floor(pos.y) + "px");
-  tooltip.style.left = "0px";
   tooltip.style.left = tipPosition(pos.x, tooltip.offsetWidth, canvas.clientWidth) + "px";
   tooltip.style.top = tipPosition(pos.y, tooltip.offsetHeight, canvas.clientHeight) + "px";
 }
