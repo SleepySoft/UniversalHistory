@@ -6,6 +6,8 @@ Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/
 
 Use [standalone YAML or document annotations](docs/spec/how/19-document-yaml.md) for event collections. Import a Markdown or text file to create its YAML sidecar, or select both files together. Saving an event leaves the original text untouched.
 
+See the [historical date comparison](experiments/time_trial/README.md) for results on 480 fields and 60 excerpts.
+
 ## Run locally
 
 From this directory in a virtual environment, replace the sample data path with your own if needed.
