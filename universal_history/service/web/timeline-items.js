@@ -20,10 +20,19 @@ function labelLength(text) {
   return viewState.orientation === "vertical"
     ? verticalGlyphs(text).length * GLYPH_STEP : ctx.measureText(text).width;
 }
-function verticalLabel(text, x, center, available, outline = false) {
+function pointCaption(event, level, available, before = false) {
+  const title = event.abstract || tr("(untitled)");
+  if (level !== 3) return title;
+  const date = fmtIndexTime(event);
+  const full = before ? date + "  ·  " + title : title + "  ·  " + date;
+  return labelLength(full) <= available ? full : title;
+}
+function verticalLabel(text, x, center, available, outline = false, align = "center") {
   const cells = verticalGlyphs(text);
   const count = Math.min(cells.length, Math.floor(available / GLYPH_STEP));
-  const top = center - (count - 1) * GLYPH_STEP / 2;
+  const slack = available - count * GLYPH_STEP;
+  const inset = align === "left" ? 0 : align === "right" ? slack : slack/2;
+  const top = center - available/2 + inset + GLYPH_STEP/2;
   ctx.textBaseline = "middle";
   ctx.textAlign = "center";
   for (let i = 0; i < count; i++) {
@@ -107,7 +116,8 @@ function planForBand(thread, count, changed) {
       ctx.font = "12px 'Segoe UI', sans-serif";
       const previous = saved || current;
       plan = TimelineLayout.solve(thread.events, scale, count, previous,
-        e => labelLength(e.abstract || ""), mode, state?.offsets ?? meta.pins ?? {},
+        (e, detail, width) => labelLength(pointCaption(e, detail, width)),
+        mode, state?.offsets ?? meta.pins ?? {},
         assignments, pieces);
       const placed = pieces.filter(e => plan.slots.has(TimelineLayout.key(e)));
       Object.assign(plan, {orientation, index, lo, hi, local, placed,
@@ -318,10 +328,11 @@ function paintItem(item, background = false) {
       }
     }
   } else if (visible >= 26) {
-    const title = event.abstract || tr("(untitled)");
-    const date = item.level === 3 && point ? "  ·  " + fmtIndexTime(event) : "";
     const width = (point ? t1-t0 : visible) - 10;
-    const text = date && labelLength(title + date) <= width ? title + date : title;
+    // Keep the title next to its leader. Extra detail grows away from it.
+    const align = !point ? "center" : t0 >= item.anchor ? "left" : t1 <= item.anchor ? "right" : "center";
+    const text = point ? pointCaption(event, item.level, width, align === "right")
+      : event.abstract || tr("(untitled)");
     const center = point ? (t0+t1)/2 : (lo+hi)/2;
     ctx.lineJoin = "round";
     ctx.lineWidth = point ? 3.5 : 2.5;
@@ -329,10 +340,12 @@ function paintItem(item, background = false) {
     ctx.fillStyle = event.bracket ? "#844609" : point ? "#153d67" : "#162f49";
     if (horizontal) {
       const label = ellipsize(text, width);
-      ctx.strokeText(label, center, cross+height/2);
-      ctx.fillText(label, center, cross+height/2);
+      ctx.textAlign = align;
+      const x = align === "left" ? t0 + 5 : align === "right" ? t1 - 5 : center;
+      ctx.strokeText(label, x, cross+height/2);
+      ctx.fillText(label, x, cross+height/2);
     } else {
-      verticalLabel(text, cross+height/2, center, width, true);
+      verticalLabel(text, cross+height/2, center, width, true, align);
     }
   }
   ctx.restore();

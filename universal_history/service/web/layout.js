@@ -205,7 +205,7 @@ const TimelineLayout = (() => {
         continue;
       }
       const desired = Math.min(maxWidth,
-        Math.max(54, Math.ceil(measure(event)) + (level === 3 ? 100 : 22)));
+        Math.max(54, Math.ceil(measure(event, level, maxWidth - 10)) + 22));
       const options = [...new Set([desired, Math.min(desired, 76), 9])];
       let best = null;
       function trySlot(track, width, offset, cost) {

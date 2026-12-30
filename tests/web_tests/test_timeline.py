@@ -386,6 +386,43 @@ class TimelineTest(unittest.TestCase):
         added.pop("new")
         self.assertEqual(added, initial)
 
+    def test_point_caption_distance_across_zoom_levels(self):
+        ws = Workspace()
+        date = JDNTimestamp.from_year(2000)
+        ws.add(Event("p", "Point", date, date, "event", {"title": ["甲"]}))
+        self.run_browser(create_app(ws), self.check_caption_distance)
+
+    def check_caption_distance(self, page):
+        page.wait_for_function("bands.length === 1 && !refreshTimer")
+        for vertical in (False, True):
+            distances = page.evaluate("""vertical => {
+                viewState.orientation = vertical ? "vertical" : "horizontal";
+                viewState.centerJd = usToJd(allEvents[0].since);
+                // Exercise an unrenderable date as well as one that fits.
+                allEvents[0].time_text = vertical ? "2000" : "very long date ".repeat(8);
+                trackPlans.delete("Point");
+                return [.1, .64, .66, 1, .5, .1].map(scale => {
+                    viewState.pxPerDay = scale;
+                    layout();
+                    const item = layoutItems.find(i => i.event.uuid === "p");
+                    const original = ctx.fillText;
+                    let distance;
+                    ctx.fillText = function(text, x, y, ...args) {
+                        if (text.startsWith("甲")) {
+                            const w = this.measureText(text).width;
+                            const left = x - (this.textAlign === "center" ? w/2 :
+                                this.textAlign === "right" ? w : 0);
+                            distance = (vertical ? y : left) - item.anchor;
+                        }
+                        original.call(this, text, x, y, ...args);
+                    };
+                    try { draw(); } finally { ctx.fillText = original; }
+                    return distance;
+                });
+            }""", vertical)
+            self.assertTrue(all(d is not None and 0 < d < 22 for d in distances), distances)
+            self.assertLess(max(distances) - min(distances), 0.1, distances)
+
     def test_buffered_layout(self):
         ws = Workspace()
         events = []
@@ -456,7 +493,7 @@ class TimelineTest(unittest.TestCase):
             });
         }""")
         self.assertEqual([v[0] for v in levels], [0, 1, 1, 2, 2, 1, 3, 0])
-        self.assertEqual([v[1] for v in levels], [9, 88, 88, 122, 122, 88, 200, 9])
+        self.assertEqual([v[1] for v in levels], [9, 88, 88, 122, 122, 88, 122, 9])
         self.assertTrue(all(v[2] for v in levels))
         page.evaluate("""() => {
             viewState.centerJd = gregorianToJd(1901, 1, 1);
