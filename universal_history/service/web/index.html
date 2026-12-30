@@ -325,6 +325,16 @@
         <div><label class="list-title">Add loaded source</label><div class="control-row"><select id="thread-add-source" style="flex:1"></select><button class="btn" id="thread-add-left">Add Left</button><button class="btn" id="thread-add-right">Add Right</button></div></div>
       </div>
       <div class="two-col"><div><p class="list-title">Left Threads</p><div id="left-threads"></div></div><div><p class="list-title">Right Threads</p><div id="right-threads"></div></div></div>
+      <div id="layout-files" class="field" style="margin-top:14px" hidden>
+        <label for="layout-choice">Track layout for selected thread</label>
+        <div class="control-row">
+          <select id="layout-choice" style="flex:1"></select>
+          <button class="btn" id="layout-load">Load layout</button>
+          <button class="btn" id="layout-copy">Save layout as…</button>
+          <button class="btn" id="layout-save">Save changes</button>
+        </div>
+        <small id="layout-info" aria-live="polite"></small>
+      </div>
       <div class="field" style="margin-top:14px"><label>Relative weight (same side)</label><input id="thread-share" type="number" min="0.01" step="any"></div>
       <div class="field"><label>Placement priority</label><select id="thread-mode"><option value="auto">Auto · stable tracks</option><option value="periods">Periods first</option><option value="points">Points first</option></select></div>
       <div class="control-row"><button class="btn" id="thread-up">Move Up</button><button class="btn" id="thread-down">Move Down</button><button class="btn" id="thread-switch">Switch Side</button><button class="btn btn-danger" id="thread-remove">Remove</button></div>
@@ -551,6 +561,8 @@ async function reload(canApply = null) {
     reconcileSnapshot(events, matches);
     return true;
   }
+  const arrangements = await layoutFiles.fetchMissing(sources);
+  if (version !== reloadVersion || (canApply && !canApply())) return false;
   if (filter && filter === activeFilter) filterEvents = matches;
   allEvents = events;
   owners = new Map(sources.map(item => [item.source, item.path]));
@@ -568,6 +580,7 @@ async function reload(canApply = null) {
       custom: true, fixedColors: ["#dce6f0", "#c8d2f0"] });
   }
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || sourceKey(a.source).localeCompare(sourceKey(b.source)));
+  layoutFiles.attach(arrangements);
   layout(); draw(); refreshEditor(); renderThreadManager();
   setStatus(tr("{sources} sources · {count} events", {sources:sources.length, count:events.length}));
   return true;
@@ -866,7 +879,7 @@ canvas.addEventListener("mousedown", event => {
   hideTips();
   dragStart = downPosition = canvasPosition(event);
   const hit = event.altKey && itemAt(dragStart.x, dragStart.y);
-  movingCard = hit?.point ? hit : null;
+  movingCard = hit && !hit.group && (hit.point || layoutFiles.get(hit.thread.source)) ? hit : null;
   resizing = movingCard ? null : dividerAt(dragStart);
   if (resizing) {
     canvas.style.cursor = viewState.orientation === "horizontal" ? "row-resize" : "col-resize";
@@ -898,6 +911,11 @@ window.addEventListener("mousemove", event => {
 });
 function finishDrag() {
   if (!dragStart) return;
+  if (movingCard && movingCard.dropTrack != null) {
+    layoutFiles.change(movingCard.thread, [{event:movingCard.event, track:movingCard.dropTrack}]);
+    layoutBand(bands.find(b => b.thread === movingCard.thread), true);
+    layout(); draw();
+  }
   dragStart = resizing = movingCard = null;
   canvas.classList.remove("dragging");
   hideTips();
@@ -963,9 +981,11 @@ canvas.addEventListener("contextmenu", event => {
   if (item?.group) addButton(tr("Explore group"), () => showGroup(item));
   if (item && !item.group) {
     const meta = threadMeta(item.thread.source);
-    const pinned = Object.hasOwn(meta.pins || {}, item.event.uuid);
-    addButton(pinned ? tr("Unpin track") : tr("Pin to this track"), () => {
-      setPin(item, pinned ? null : {track:item.track, expanded:item.point});
+    const state = layoutFiles.get(item.thread.source);
+    const pinned = state ? state.assignments.get(TimelineLayout.key(item.event))?.manual
+      : Object.hasOwn(meta.pins || {}, item.event.uuid);
+    if (pinned) addButton(tr("Unpin track"), () => {
+      setPin(item, null);
       layoutBand(bands.find(b => b.thread === item.thread), true);
       layout(); draw();
     });
@@ -979,17 +999,13 @@ canvas.addEventListener("contextmenu", event => {
     addButton(tr("New event"), () => openEditorForNew(contextThread.source, clickedTimeText(pos.x, pos.y)));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
     addButton(tr("Quick entry"), () => openQuickEntry(contextThread, clickedTimeText(pos.x, pos.y)));
-  if (contextThread) addButton(tr("Pin current tracks"), () => {
-    const meta = threadMeta(contextThread.source);
-    const pinned = layoutItems.filter(i => i.thread === contextThread && !i.group).map(i =>
-      [i.event.uuid, {track:i.track, offset:i.point ? (i.t0+i.t1)/2-i.anchor : null}]);
-    meta.pins = {...Object.fromEntries(pinned), ...meta.pins};
-    persist();
-  });
   if (contextThread) addButton(tr("Clear track pins"), () => {
+    layoutFiles.change(contextThread, [], true);
     threadMeta(contextThread.source).pins = {};
     optimizeLayout(contextThread.source);
-  }, !!Object.keys(threadMeta(contextThread.source).pins || {}).length);
+  }, layoutFiles.get(contextThread.source)
+    ? [...layoutFiles.get(contextThread.source).assignments.values()].some(a => a.manual)
+    : !!Object.keys(threadMeta(contextThread.source).pins || {}).length);
   if (contextThread) addButton(tr("Optimize this thread"), () => optimizeLayout(contextThread.source));
   if (contextThread) addButton(tr("Change lane width…"), () => openThreadManager(contextThread.source));
   if (contextThread) addButton(tr("Switch side"), () => switchThreadSide(contextThread.source));
@@ -1093,7 +1109,7 @@ function runAction(action) {
     tr("• Drag to pan; wheel to move time; Ctrl+Wheel to zoom"),
     tr("• Drag the axis or a divider between threads to adjust the layout"),
     tr("• Shift compares threads at the cursor. Space freezes or releases the crosshair."),
-    tr("• Alt + drag a point label to pin its position without changing the date"),
+    tr("• Alt + drag a bar or point label to change its track without changing the date"),
     tr("• Open a +count badge to inspect hidden events or zoom to the group"),
     tr("• View → Optimize layout repacks tracks while respecting manual pins"),
     tr("• Click an event for details; double-click to edit"),
@@ -1263,6 +1279,7 @@ function renderThreadManager() {
   if (!left.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No left threads"); left.append(empty); }
   if (!right.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No right threads"); right.append(empty); }
   const selectedThread = threads.find(t => t.source === managerSelection);
+  layoutFiles.render();
   const mode = document.getElementById("thread-mode");
   mode.disabled = !selectedThread;
   mode.value = selectedThread ? threadMeta(selectedThread.source).mode || "auto" : "auto";
@@ -1302,6 +1319,7 @@ function addThreadFromSelection(side) {
     threads.push({ source, events, eventCount: events.length, side, share: meta.share,
       colorIdx: meta.colorIdx, order: meta.order, custom: false });
   }
+  layoutFiles.update(threads.find(t => t.source === source));
   managerSelection = source;
   threads.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   layout(); draw(); persist(); renderThreadManager();
@@ -1974,6 +1992,7 @@ if (initialView.has("year")) {
 }
 resize();
 </script>
+<script src="layout-files.js"></script>
 <script src="files.js"></script>
 <script src="documents.js"></script>
 <script>reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));</script>

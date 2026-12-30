@@ -57,7 +57,7 @@ Both `add` and `batch` preview the target path, dates and duplicates. Append `--
 
 ## Reading dense timelines
 
-Durations reserve tracks by time overlap. Adjacent periods can share a track and meet at a common edge. Bars have no minimum width. A click on the shared edge selects the later interval. At fixed capacity, zooming and adding or deleting events preserve existing bars’ tracks. Point captions can move or float over bars. Duration titles stay inside the visible interval. Zoom from point markers to floating labels and dates. Click a count badge to browse overflow. Pan without repacking, or select **View → Optimize layout** to reclaim gaps. Alt-drag a label to pin its position without changing its date. Use Shift to compare threads and Space to freeze a tooltip.
+Durations reserve tracks by time overlap. Adjacent periods can share a track and meet at a common edge. Bars have no minimum width. A click on the shared edge selects the later interval. At fixed capacity, zooming and adding or deleting events preserve existing bars’ tracks. Point captions can move or float over bars. Duration titles stay inside the visible interval. Zoom from point markers to floating labels and dates. Click a count badge to browse overflow. Pan without repacking, or select **View → Optimize layout** to reclaim gaps. Alt-drag a bar or point caption to move it to another track. The default [layout file](docs/spec/how/21-layout-files.md) saves automatically beside the event file. In **Layout & sources**, select a thread and use **Save layout as…** before making an alternative arrangement. Named layouts require explicit saves and loads. Use Shift to compare threads and Space to freeze a tooltip.
 
 ## Tests and packaging
 

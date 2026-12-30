@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Dict, List, Sequence
 
 from universal_history.adapters import HisFileAdapter, JsonFileAdapter
+from universal_history.adapters.layout_adapter import SUFFIX as LAYOUT_SUFFIX
 from universal_history.adapters.yaml_adapter import YAML_SUFFIXES, load_yaml
 from universal_history.models import Event, Workspace
 
@@ -36,7 +37,7 @@ class AllowedFileLibrary:
         self._roots: List[Path] = []
         for raw_root in roots:
             root = Path(raw_root).expanduser().resolve(strict=True)
-            if root.is_file() and root.suffix.lower() not in SUPPORTED_SUFFIXES:
+            if root.is_file() and (root.suffix.lower() not in SUPPORTED_SUFFIXES or root.name.lower().endswith(LAYOUT_SUFFIX)):
                 raise ValueError(f"Unsupported allowed file: {root}")
             if not root.is_file() and not root.is_dir():
                 raise ValueError(f"Allowed path is not a file or directory: {root}")
@@ -56,6 +57,8 @@ class AllowedFileLibrary:
             candidates = [root] if root.is_file() else self._scan_directory(root)
             for candidate in candidates:
                 resolved = candidate.resolve(strict=True)
+                if resolved.name.lower().endswith(LAYOUT_SUFFIX):
+                    continue
                 try:
                     relative = resolved.relative_to(root)
                 except ValueError:
@@ -115,6 +118,8 @@ class AllowedFileLibrary:
 
 
 def read_events(path: Path) -> list[Event]:
+    if path.name.lower().endswith(LAYOUT_SUFFIX):
+        raise ValueError("A layout is not an event file")
     if path.suffix.lower() in YAML_SUFFIXES:
         return load_yaml(path)
     adapter = JsonFileAdapter() if path.suffix.lower() == ".json" else HisFileAdapter()

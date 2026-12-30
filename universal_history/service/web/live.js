@@ -87,6 +87,7 @@ function patchGeometry(changes, matches) {
     const old = new Map(layoutItems.filter(i => i.thread === band.thread).map(i => [TimelineLayout.key(i.event), i]));
     const hadPoints = trackPlans.get(band.thread.source)?.hasPoints;
     const oldName = band.nameWindow;
+    layoutFiles.update(band.thread);
     const nextItems = layoutBand(band, true);
     if (oldName && (oldName[0] !== band.nameWindow[0] || oldName[1] !== band.nameWindow[1])) {
       for (const [t0,t1] of [oldName, band.nameWindow]) dirty.push({anchor:t0, t0, t1});

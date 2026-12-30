@@ -25,6 +25,10 @@ _SCALARS = {"title", "brief", "note", "time"}
 class _Loader(yaml.SafeLoader):
     """Reject duplicate keys, aliases and deeply nested input before construction."""
 
+    def __init__(self, stream):
+        super().__init__(stream)
+        self.descend_stack = []
+
     def compose_node(self, parent, index):
         if self.check_event(yaml.AliasEvent) or len(self.descend_stack) > 48:
             raise ValueError("Unsupported YAML alias or nesting depth")
@@ -71,7 +75,6 @@ def _read(raw: bytes) -> dict:
         loader = _Loader(raw.decode("utf-8-sig") if raw.strip() else "events: []")
     except yaml.YAMLError as exc:
         raise ValueError("Invalid YAML") from exc
-    loader.descend_stack = []
     try:
         doc = loader.get_single_data()
     except (yaml.YAMLError, TypeError, OverflowError) as exc:

@@ -33,6 +33,9 @@ from universal_history.adapters import (
     event_to_dict,
 )
 from universal_history.adapters.append import replace_bytes
+from universal_history.adapters.layout_adapter import (
+    Arrangement, SUFFIX as LAYOUT_SUFFIX, layout_names, layout_path, read_layout, write_layout,
+)
 from universal_history.adapters.yaml_adapter import (
     MAX_BYTES, TEXT_SUFFIXES, YAML_SUFFIXES, document_path, document_view, mentions, new_yaml, yaml_bytes,
 )
@@ -416,6 +419,38 @@ def create_app(
                               if k in {"title", "time", "people", "location", "organization", "tags"}}
         return data
 
+    def layout_owner(source: str) -> Path:
+        owner = source_paths.get(source)
+        if owner is None:
+            raise HTTPException(404, "No writable file attached")
+        return owner
+
+    @app.get("/api/layout")
+    @serialized
+    def get_layout(source: str, name: str = ""):
+        owner = layout_owner(source)
+        try:
+            path = layout_path(owner, source, name)
+            data, revision, _ = read_layout(path)
+            return {"name": name, "file": path.name, "revision": revision,
+                    "layout": data, "names": layout_names(owner, source)}
+        except (OSError, ValueError) as exc:
+            raise HTTPException(422, "Cannot read layout file") from exc
+
+    @app.put("/api/layout")
+    @serialized
+    def save_layout(source: str, payload: Arrangement, request: Request,
+                    name: str = "", revision: str = ""):
+        if request.headers.get("sec-fetch-site") == "cross-site":
+            raise HTTPException(403, "Open the workspace to save layouts")
+        try:
+            path = layout_path(layout_owner(source), source, name)
+            return {"revision": write_layout(path, payload, revision), "file": path.name}
+        except SaveConflictError as exc:
+            raise HTTPException(409, "Layout changed on disk") from exc
+        except (ValueError, OSError) as exc:
+            raise HTTPException(422, "Cannot save layout file") from exc
+
     @app.get("/api/parse_time")
     def parse_time(text: str):
         """Preview a time expression without guessing missing references."""
@@ -573,6 +608,7 @@ def create_app(
         if library_dir is None:
             raise HTTPException(403, "No import directory configured")
         if (not name.strip() or name != name.strip() or PureWindowsPath(name).name != name
+                or name.lower().endswith(LAYOUT_SUFFIX)
                 or ":" in name or chr(0) in name or PureWindowsPath(name).is_reserved()
                 or Path(name).suffix.lower() not in SUPPORTED_SUFFIXES | TEXT_SUFFIXES):
             raise HTTPException(400, "Choose a supported plain filename")

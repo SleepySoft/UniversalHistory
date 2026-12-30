@@ -12,7 +12,7 @@ const TimelineLayout = (() => {
     if (!parts?.length) return [event];
     return parts.map((part, i) => {
       const bracket = !part.end && ["window", "season"].includes(part.start.precision);
-      return {...event, part, bracket,
+      return {...event, part, partIndex:i, bracket,
         fragment:parts.length > 1 ? JSON.stringify([event.uuid, i]) : event.uuid,
         since:part.start.lo, until:part.end?.stop ?? (bracket ? part.start.stop : part.start.lo)};
     });
@@ -50,7 +50,59 @@ const TimelineLayout = (() => {
     return lo;
   }
 
-  function solve(events, scale, count, previous, measure, mode, pins) {
+  // Persistent tracks have no viewport limit. Only manually placed points
+  // belong here. Automatic captions remain a screen-space decision.
+  function arrange(events, tracks, previous, reset = false) {
+    const known = new Map();
+    const rows = tracks.map((track, index) => {
+      for (const value of track.events) {
+        const member = typeof value === "string" ? {id:value} : value;
+        known.set(JSON.stringify([member.id, member.part || 0]), {track:index, manual:!!member.manual});
+      }
+      return {name:track.name || "", events:[], spans:[]};
+    });
+    const entries = [];
+    for (const record of events) {
+      if (record.since == null) continue;
+      fragments(record).forEach((event, part) => {
+        const ref = JSON.stringify([event.uuid, part]);
+        const member = known.get(ref);
+        if (isPoint(event) && !member?.manual) return;
+        const old = previous?.get(key(event));
+        const changed = old && (old.since !== event.since || old.until !== event.until);
+        const track = reset && !member?.manual ? undefined : member?.track;
+        const rank = track == null ? 3 : changed ? 2 : member.manual ? 0 : 1;
+        entries.push({event, part, track, rank, manual:!!member?.manual});
+      });
+    }
+    entries.sort((a,b) => a.rank-b.rank ||
+      (b.event.until-b.event.since) - (a.event.until-a.event.since) || a.event.since-b.event.since);
+    const assignments = new Map();
+    for (const {event, part, track, manual} of entries) {
+      const point = isPoint(event);
+      let i = track ?? 0;
+      function reserve(index) {
+        if (!rows[index]) rows[index] = {name:"", events:[], spans:[]};
+        if (point) return true;
+        const spans = rows[index].spans;
+        const pos = gap(spans, event.since, event.until, 0);
+        if (pos < 0) return false;
+        spans.splice(pos, 0, {start:event.since, end:event.until});
+        return true;
+      }
+      if (!reserve(i)) {
+        i = 0;
+        while (!reserve(i)) i++;
+      }
+      const id = event.uuid;
+      rows[i].events.push(part || manual ? {id, part, manual} : id);
+      assignments.set(key(event), {track:i, manual, since:event.since, until:event.until});
+    }
+    if (reset) while (rows.length && !rows.at(-1).events.length && !rows.at(-1).name) rows.pop();
+    return {tracks:rows.map(({name,events}) => ({name, events})), assignments};
+  }
+
+  function solve(events, scale, count, previous, measure, mode, pins, assignments) {
     const level = levelAt(scale, previous?.level);
     // Reserve half-open time intervals. Minimum paint widths and text padding
     // must never turn neighbouring periods into competing reservations.
@@ -68,9 +120,10 @@ const TimelineLayout = (() => {
       const duration = point ? 0 : (event.until - event.since) / DAY * scale;
       const prior = (point ? previous?.slots : previous?.periodSlots ?? previous?.slots)?.get(key(event));
       const old = prior && prior.since === event.since && prior.until === event.until ? prior : null;
+      const saved = assignments?.get(key(event));
       const pin = Object.hasOwn(pins, event.uuid) ? pins[event.uuid] : null;
-      const pinned = pin?.track ?? null;
-      return {event, point, pos, duration, old, pinned, pin};
+      const pinned = pin?.track ?? (saved?.manual ? saved.track : null);
+      return {event, point, pos, duration, old, pinned, pin, saved};
     });
     const sameScale = previous?.scale === scale && previous.count === count;
     function priority(item) {
@@ -81,17 +134,22 @@ const TimelineLayout = (() => {
     dated.sort((a,b) => Number(a.point) - Number(b.point) || priority(a) - priority(b) || Number(!!b.old) - Number(!!a.old) ||
       b.duration - a.duration || a.pos - b.pos);
 
-    for (const {event, point, pos, duration, old, pinned, pin} of dated) {
+    for (const {event, point, pos, duration, old, pinned, pin, saved} of dated) {
       const preferred = pinned ?? old?.track;
       if (!point) {
         let best = null;
-        for (let track = 0; track < count; track++) {
+        const fixed = saved && mode === "points" ? count - 1 - saved.track : saved?.track;
+        if (fixed != null && (fixed < 0 || fixed >= count)) {
+          overflow.push({event, pos});
+          continue;
+        }
+        for (let track = fixed ?? 0; track < count; track++) {
           const index = gap(periods[track], event.since, event.until, 0);
           if (index < 0) continue;
           const cost = preferred != null ? Math.abs(track - preferred)
             : mode === "points" ? count - 1 - track : track;
           if (!best || cost < best.cost) best = {track, index, cost};
-          if (!cost) break;
+          if (fixed != null || !cost) break;
         }
         if (!best) { overflow.push({event, pos}); continue; }
         const {track, index} = best;
@@ -162,5 +220,5 @@ const TimelineLayout = (() => {
     }
     return {events, pieces, scale, count, level, slots, groups, mode, hasPoints:dated.some(d => d.point)};
   }
-  return {solve, isPoint, key, fragments, possible};
+  return {solve, arrange, isPoint, key, fragments, possible};
 })();

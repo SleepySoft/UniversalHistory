@@ -95,6 +95,97 @@ class TimelineTest(unittest.TestCase):
         page.wait_for_function("document.querySelector('#editor-error').textContent.includes('changed')")
         self.assertEqual(page.input_value("#ed-title"), "Edited locally")
 
+    def test_layout_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            app = create_app(library_dir=root)
+            self.run_browser(app, lambda page: self.check_layout_files(page, root))
+
+    def check_layout_files(self, page, root):
+        raw = b"events: [{id: a, title: A, time: '1900/1990'}, {id: b, title: B, time: '1910/1920'}]"
+        response = page.request.post(page.url + "api/files/import?name=periods.yaml", data=raw)
+        source = response.json()["sources"][0]
+        path = root / "periods.yaml.layout.yaml"
+        ready = "threads.length === 1 && !!layoutFiles.get(threads[0].source)?.revision && !layoutFiles.get(threads[0].source).busy"
+        page.wait_for_function(ready)
+        page.click("#toolbar [data-action=fit]")
+        first = path.read_bytes()
+        def track():
+            return page.evaluate("layoutItems.find(i => i.event.uuid === 'a').track")
+
+        def move(count):
+            x, y = page.evaluate("""() => {
+                const i = layoutItems.find(i => i.event.uuid === "a");
+                const r = canvas.getBoundingClientRect();
+                return [r.left + i.x+i.w/2, r.top+i.y+i.h/2];
+            }""")
+            page.mouse.move(x, y)
+            page.keyboard.down("Alt")
+            page.mouse.down()
+            page.mouse.move(x, y+26*count, steps=3)
+            page.mouse.up()
+            page.keyboard.up("Alt")
+
+        self.assertEqual(track(), 0)
+        move(2)
+        page.wait_for_function(ready)
+        self.assertEqual(track(), 2)
+        default = path.read_bytes()
+        self.assertNotEqual(first, default)
+        page.reload()
+        page.wait_for_function(ready)
+        self.assertEqual(track(), 2)
+        page.click("#toolbar [data-action=orientation]")
+        page.click("#toolbar [data-action=orientation]")
+        self.assertEqual(path.read_bytes(), default)
+        page.click("#toolbar [data-action=threads]")
+        page.once("dialog", lambda d: d.accept("alternate"))
+        page.click("#layout-copy")
+        page.wait_for_function("document.querySelector('#layout-choice').value === 'alternate'")
+        alternate = root / "periods.yaml@alternate.layout.yaml"
+        self.assertEqual(alternate.read_bytes(), default)
+        page.click("#thread-dialog .dialog-footer button")
+        move(1)
+        self.assertEqual(track(), 3)
+        self.assertEqual(alternate.read_bytes(), default)
+        page.click("#toolbar [data-action=threads]")
+        page.click("#layout-save")
+        page.wait_for_function(ready)
+        self.assertNotEqual(alternate.read_bytes(), default)
+        self.assertEqual(path.read_bytes(), default)
+        for name, expected in [("",2), ("alternate",3), ("",2)]:
+            page.select_option("#layout-choice", name)
+            page.click("#layout-load")
+            page.wait_for_function("n => layoutItems.find(i=>i.event.uuid==='a').track===n", arg=expected)
+        page.click("#thread-dialog .dialog-footer button")
+        self.assertEqual((root / "periods.yaml").read_bytes(), raw)
+        url = page.url + "api/events"
+        added = page.request.post(url + "?persist=true", data={"uuid":"c", "source":source,
+            "labels":{"title":["C"], "time":["1880/1995"]}})
+        self.assertTrue(added.ok)
+        page.wait_for_function("layoutItems.some(i => i.event.uuid === 'c')")
+        page.wait_for_function(ready)
+        self.assertEqual(track(), 2)
+        self.assertIn(b"- c", path.read_bytes())
+        self.assertTrue(page.request.delete(url + "/c?persist=true").ok)
+        page.wait_for_function("!layoutItems.some(i => i.event.uuid === 'c')")
+        page.wait_for_function(ready)
+        self.assertNotIn(b"- c", path.read_bytes())
+        self.assertEqual(track(), 2)
+        # A hand-edited file must survive a stale write, and reloading it must
+        # change only the layout, even if the YAML was formatted by hand.
+        manual = b"version: 1\ntracks: [{name: primary, events: [a]}, {events: [b]}]\n"
+        path.write_bytes(manual)
+        move(1)
+        page.wait_for_function("!!layoutFiles.get(threads[0].source).error")
+        self.assertEqual(path.read_bytes(), manual)
+        page.click("#toolbar [data-action=threads]")
+        page.once("dialog", lambda d: d.accept())
+        page.click("#layout-load")
+        page.wait_for_function("layoutItems.find(i=>i.event.uuid==='a').track===0")
+        self.assertEqual(path.read_bytes(), manual)
+        self.assertEqual(page.evaluate("layoutFiles.get(threads[0].source).tracks[0].name"), "primary")
+
     def test_band_display_options(self):
         workspace = Workspace()
         for name in ("First", "Second"):

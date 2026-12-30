@@ -89,9 +89,10 @@ function layoutBand(band, changed = false) {
     const current = plan?.mode === mode && plan.orientation === viewState.orientation ? plan : null;
     const previous = saved ? {...saved, scale:viewState.pxPerDay,
       periodSlots:current?.count === count ? current.slots : saved.slots} : current;
+    const state = layoutFiles.get(thread.source);
     plan = TimelineLayout.solve(thread.events, viewState.pxPerDay, count,
       previous, e => labelLength(e.abstract || ""),
-      mode, meta.pins || {});
+      mode, state?.offsets ?? meta.pins ?? {}, state?.assignments);
     plan.orientation = viewState.orientation;
     history.delete(key);
     history.set(key, {slots:plan.slots, count, level:plan.level});
@@ -366,12 +367,22 @@ function showGroup(item) {
   }
 }
 function optimizeLayout(source) {
+  for (const thread of threads) {
+    if (!source || thread.source === source) layoutFiles.update(thread, true);
+  }
   if (source) { trackPlans.delete(source); zoomHistory.delete(source); }
   else { trackPlans.clear(); zoomHistory.clear(); }
   layout(); draw(); persist();
 }
 
 function setPin(item, pin, save = true) {
+  const s = layoutFiles.get(item.thread.source);
+  if (s) {
+    if (pin && item.point) s.offsets[item.event.uuid] = pin;
+    else delete s.offsets[item.event.uuid];
+    layoutFiles.change(item.thread, [{event:item.event, track:pin?.track}]);
+    return;
+  }
   const meta = threadMeta(item.thread.source);
   meta.pins ??= {};
   if (pin) Object.defineProperty(meta.pins, item.event.uuid, {
@@ -388,6 +399,14 @@ function moveCard(item, start, pos) {
   const step = (crossPos(pos) - crossPos(start)) * direction(item.thread.side);
   const track = clamp(item.track + Math.round(step / (ITEM_H + TRACK_GAP)), 0, count - 1);
   const offset = clamp((item.t0 + item.t1)/2 - item.anchor + along, -125, 125);
-  setPin(item, {track, offset, expanded:true}, false);
+  const s = layoutFiles.get(item.thread.source);
+  if (s) {
+    item.dropTrack = track;
+    if (item.point) s.offsets[item.event.uuid] = {track, offset, expanded:true};
+    else {
+      const target = threadMeta(item.thread.source).mode === "points" ? count-1-track : track;
+      s.assignments.set(TimelineLayout.key(item.event), {track:target, manual:true});
+    }
+  } else setPin(item, {track, offset, expanded:true}, false);
   layoutBand(band, true);
 }

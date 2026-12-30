@@ -64,6 +64,7 @@ spec/
 | [15-timeline-centric-editing.md](how/15-timeline-centric-editing.md) | **新设计**：时间轴为中心的交互（T1-T5） |
 | [16-agent-api.md](how/16-agent-api.md) | **新设计**：Agent API（REST/WS）与 Web 前端契约（F10/F11） |
 | [20-historical-time.md](how/20-historical-time.md) | 历史时间解析、存储、求解与同轴绘制（[ADR-0001](../adr/0001-historical-time.md)） |
+| [21-layout-files.md](how/21-layout-files.md) | 默认布局和手动保存的多套轨道布局 |
 | [98-known-issues.md](how/98-known-issues.md) | 总结：已知缺陷与 TODO |
 | [99-acceptance.md](how/99-acceptance.md) | 总结：验收清单 |
 
