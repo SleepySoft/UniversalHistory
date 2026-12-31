@@ -1,0 +1,1138 @@
+version: 1
+document_id: 74bea3f3-5f2a-52a6-bf77-1709b267508b
+events:
+- id: 6e5bb450-f41b-5396-9f3a-28e6b82d5a57
+  title: 西汉
+  brief: 从刘邦称帝计，另有从前206年受封汉王起算的口径。郡县和诸侯国并存，削藩与边疆经营改变中央财政。
+  time: -0201/0009
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 14fc12cf-a93d-507a-82ab-a4d1a4c6802b
+  - 4084c2c7-384b-5e84-9755-f3ab3021a6c7
+  - 450e3f33-37c4-51bb-ab2a-74e590b26937
+  time_raw: 公元前202年—公元9年
+  labels:
+    kind:
+    - event
+    code:
+    - D01
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 12b9606c-ca4d-54d5-8795-9c82ed0fda39
+  title: 新朝
+  brief: 王莽推行币制和土地改革，在灾荒与起义中覆亡。更始等政权争夺天下，东汉并未立刻统一。
+  time: 0009/0023
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 450e3f33-37c4-51bb-ab2a-74e590b26937
+  - d21f144e-1be6-42c4-be18-c1fdde66a9a1
+  time_raw: 9年—23年
+  labels:
+    kind:
+    - event
+    code:
+    - D02
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0cc6e7fe-53b0-58bf-a2e8-d49f76d20a95
+  title: 十六国时期
+  brief: 以成汉、汉赵兴起至北魏统一北方为常用范围。名称是后来的概括，同一时期还有更多政权。
+  time: 0304/0439
+  places:
+  - 长安
+  - 邺
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 0ccaa6f9-cf57-5421-8d75-48cf54694f04
+  - 0f289d1c-c03f-54cd-af1f-777bda61bf3c
+  - 69c3d298-5158-58db-870d-aa26750da112
+  time_raw: 304年—439年
+  labels:
+    kind:
+    - event
+    code:
+    - D03
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 618769e6-f3af-589b-b96a-3c5b6faadc59
+  title: 前秦
+  brief: 氐族苻氏建立政权，一度统一北方。淝水败后联盟瓦解，多个政权相继复起。
+  time: 0351/0394
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 0f289d1c-c03f-54cd-af1f-777bda61bf3c
+  time_raw: 351年—394年
+  labels:
+    kind:
+    - event
+    code:
+    - D04
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 84ce5ee7-25aa-535d-b350-953c042611d3
+  title: 北魏
+  brief: 拓跋氏重建代国后改称魏。统一北方、推行均田、迁都洛阳与六镇动乱先后改变统治基础。
+  time: 0386/0534
+  places:
+  - 平城
+  - 洛阳
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 69c3d298-5158-58db-870d-aa26750da112
+  - d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
+  - b8460e99-0ebe-55e9-962f-c93679379148
+  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  time_raw: 386年—534年
+  labels:
+    kind:
+    - event
+    code:
+    - D09
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8882a58f-3417-55c9-9dd2-315009ca15b7
+  title: 刘宋
+  brief: 南朝第一个王朝，与北魏隔淮河等地攻守。刘裕北伐的成果有些在建国前已失去。
+  time: 0420/0479
+  places:
+  - 建康
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 2bc138ff-b00d-57de-9f8c-9a480a12252a
+  - 69c3d298-5158-58db-870d-aa26750da112
+  time_raw: 420年—479年
+  labels:
+    kind:
+    - event
+    code:
+    - D05
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 24103002-50f1-518c-9e26-6baf35605410
+  title: 南齐
+  brief: 萧道成代宋，皇室内争和地方军镇冲突不断。与北方推行均田制并时。
+  time: 0479/0502
+  places:
+  - 建康
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
+  time_raw: 479年—502年
+  labels:
+    kind:
+    - event
+    code:
+    - D06
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 688103b1-5680-5af1-9638-110aacf2dcb3
+  title: 梁
+  brief: 梁武帝长期在位，侯景之乱重创建康，皇室争位使江陵也陷入战争。此处为南朝梁，不含西梁。
+  time: 0502/0557
+  places:
+  - 建康
+  - 江陵
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  time_raw: 502年—557年
+  labels:
+    kind:
+    - event
+    code:
+    - D07
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6ff65ad4-5d66-5581-a350-09f14aca2d0c
+  title: 东魏
+  brief: 高欢拥立孝静帝，迁都邺。东部人口和农业资源成为高氏与关中对峙的基础。
+  time: 0534/0550
+  places:
+  - 邺
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  time_raw: 534年—550年
+  labels:
+    kind:
+    - event
+    code:
+    - D10
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 531258cf-411f-5701-bf31-bf5b27a1ce2a
+  title: 西魏
+  brief: 宇文泰掌权，整合关陇军事集团。西魏与东魏同时自居北魏继承者。
+  time: 0535/0557
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  time_raw: 535年—557年
+  labels:
+    kind:
+    - event
+    code:
+    - D11
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: abb2cdee-e96b-54fe-a88e-7b14819ba5bc
+  title: 北齐
+  brief: 高洋代东魏，控制河北与山东等地。北周东进后攻占邺城。
+  time: 0550/0577
+  places:
+  - 邺
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 2b86d20f-6445-54c8-8530-586b780708a5
+  time_raw: 550年—577年
+  labels:
+    kind:
+    - event
+    code:
+    - D12
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: ea7f46f2-7239-57ba-85b6-65d472eb2618
+  title: 陈
+  brief: 陈霸先代梁，政权主要依托长江中下游。隋军渡江攻入建康，南北长期分立告一段落。
+  time: 0557/0589
+  places:
+  - 建康
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
+  time_raw: 557年—589年
+  labels:
+    kind:
+    - event
+    code:
+    - D08
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 05b23ec7-7e34-5c52-834e-4a9399b11507
+  title: 北周
+  brief: 宇文氏代西魏，灭北齐后统一北方。杨坚掌权后取代北周。
+  time: 0557/0581
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 2b86d20f-6445-54c8-8530-586b780708a5
+  - 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
+  time_raw: 557年—581年
+  labels:
+    kind:
+    - event
+    code:
+    - D13
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8093e0a3-c2ea-5051-8e91-6be5d533dde5
+  title: 吐蕃
+  brief: 取雅砻王统扩张到帝国瓦解的概略范围，早期断代有异说。和亲、争夺河西与会盟交替发生。
+  time: 7世纪/0842
+  places:
+  - 逻些
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://ro.china-embassy.gov.cn/chn/ljzg/zgxz/xzjj/200402/t20040213_2908105.htm
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 9a5485ee-1d0a-561a-bf1a-2cd30125ccf8
+  - be425ae5-2a27-5046-9c1b-a8e1e53cf73c
+  time_raw: 7世纪—842年
+  labels:
+    kind:
+    - event
+    code:
+    - D14
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d4dca01a-5985-50c9-a5c4-2c3ec9b40653
+  title: 武周
+  brief: 武则天称帝，国号改周，神龙政变后唐复国。通常也把这段时间纳入广义唐史。
+  time: 0690/0705
+  places:
+  - 洛阳
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - ee096a33-30d8-50c6-b8cc-1b8e97c889e3
+  time_raw: 690年—705年
+  labels:
+    kind:
+    - event
+    code:
+    - D15
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d2f9ae33-34ce-5356-a182-f90660539725
+  title: 南吴（杨吴）
+  brief: 从杨行密受封吴王计。江淮军镇在唐亡前已成割据势力，后来徐氏掌权，南唐取代杨吴。
+  time: 0902/0937
+  places:
+  - 扬州
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 140d8195-9fba-5795-bd3f-116d492c7fc8
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  time_raw: 902年—937年
+  labels:
+    kind:
+    - event
+    code:
+    - D32
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1ed1d1c1-1e78-5397-a9f4-837f47648b35
+  title: 后梁
+  brief: 朱温代唐，黄河中下游与河东集团争夺。南方多个政权早已各自经营。
+  time: 0907/0923
+  places:
+  - 开封
+  - 洛阳
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  time_raw: 907年—923年
+  labels:
+    kind:
+    - event
+    code:
+    - D16
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 930d2f32-0d88-5fa2-8403-1b91d28b1843
+  title: 吴越
+  brief: 从钱镠受封吴越王计。海塘建设和海上贸易支撑两浙，钱俶纳土归宋。
+  time: 0907/0978
+  places:
+  - 杭州
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 907年—978年
+  labels:
+    kind:
+    - event
+    code:
+    - D21
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 871e0287-6e47-54b6-9ccb-63a8fc00b644
+  title: 前蜀
+  brief: 王建在四川称帝，盆地农业和山地交通支持独立。后唐军队入蜀，前蜀灭亡。
+  time: 0907/0925
+  places:
+  - 成都
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 8f3fc78f-e6a4-5a0f-970d-6c21e170cff9
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  time_raw: 907年—925年
+  labels:
+    kind:
+    - event
+    code:
+    - D33
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: ca163c27-922a-522c-8d0b-cd0b3fa161ca
+  title: 马楚
+  brief: 从马殷受封楚王计，湖南的茶叶贸易连接周边政权。马氏内争后南唐军入长沙，湖南此后仍有地方势力。
+  time: 0907/0951
+  places:
+  - 长沙
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 140d8195-9fba-5795-bd3f-116d492c7fc8
+  - 2534fb27-fc2f-59c9-83ea-a3ad5f98aeef
+  time_raw: 907年—951年
+  labels:
+    kind:
+    - event
+    code:
+    - D35
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: dd99edff-6a42-568b-8efb-813cc2244a14
+  title: 闽国
+  brief: 从王审知封闽王计。福建港口联系海外，王氏内争后南唐夺取建州，泉漳等地仍由地方势力控制。
+  time: 0909/0945
+  places:
+  - 福州
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 930d2f32-0d88-5fa2-8403-1b91d28b1843
+  - 140d8195-9fba-5795-bd3f-116d492c7fc8
+  time_raw: 909年—945年
+  labels:
+    kind:
+    - event
+    code:
+    - D36
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7047c071-ba38-5f18-a517-bd8687689686
+  title: 辽（契丹）
+  brief: 从耶律阿保机称帝计，契丹与辽的国号曾经变更。多京制度联系草原、农区和不同族群。
+  time: 0916/1125
+  places:
+  - 上京
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
+  time_raw: 916年—1125年
+  labels:
+    kind:
+    - event
+    code:
+    - D24
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e44459d5-27b4-5a73-9a0f-9fe0d934399a
+  title: 南汉
+  brief: 刘氏据岭南称帝，初号大越，次年改汉。广州的海上交通联系东南亚，宋军南下后政权覆亡。
+  time: 0917/0971
+  places:
+  - 广州
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  - 930d2f32-0d88-5fa2-8403-1b91d28b1843
+  time_raw: 917年—971年
+  labels:
+    kind:
+    - event
+    code:
+    - D37
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8f3fc78f-e6a4-5a0f-970d-6c21e170cff9
+  title: 后唐
+  brief: 李存勖灭后梁，以唐为国号。后唐的军镇体系与契丹的兴起相互影响。
+  time: 0923/0936
+  places:
+  - 洛阳
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  time_raw: 923年—936年
+  labels:
+    kind:
+    - event
+    code:
+    - D17
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 2534fb27-fc2f-59c9-83ea-a3ad5f98aeef
+  title: 荆南（南平）
+  brief: 从高季兴封南平王至高继冲降宋计。江陵居长江与南北交通要冲，小政权在多个强邻之间维持往来。
+  time: 0924/0963
+  places:
+  - 江陵
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - ca163c27-922a-522c-8d0b-cd0b3fa161ca
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 924年—963年
+  labels:
+    kind:
+    - event
+    code:
+    - D38
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 3068c2ed-1633-52aa-a7ab-5ab82c71cd16
+  title: 后蜀
+  brief: 孟知祥在成都称帝，后蜀承接了前蜀的部分文化事业。北宋初年出兵取蜀。
+  time: 0934/0965
+  places:
+  - 成都
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 871e0287-6e47-54b6-9ccb-63a8fc00b644
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 934年—965年
+  labels:
+    kind:
+    - event
+    code:
+    - D34
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9805912c-4f66-518e-be03-18ea14319cd4
+  title: 后晋
+  brief: 石敬瑭借契丹力量建国，燕云十六州转归契丹，改变此后中原北部的防御条件。
+  time: 0936/0947
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  time_raw: 936年—947年
+  labels:
+    kind:
+    - event
+    code:
+    - D18
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 140d8195-9fba-5795-bd3f-116d492c7fc8
+  title: 南唐
+  brief: 江淮分立政权，后周南征后失去江北，宋军攻占金陵。与北宋并存十五年。
+  time: 0937/0975
+  places:
+  - 金陵
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 937年—975年
+  labels:
+    kind:
+    - event
+    code:
+    - D22
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 84c5e861-bad4-56db-8578-4b2a42fe3eeb
+  title: 大理国
+  brief: 段氏建立西南政权，中间一度由高氏取代。蒙古军攻入大理后，当地段氏仍参与地方治理。
+  time: 0937/1253
+  places:
+  - 大理
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 5ddf64f3-0b02-5bb2-b945-040265aa803b
+  - 73ac374e-d898-523e-8f79-c8591809b6db
+  time_raw: 937年—1253年
+  labels:
+    kind:
+    - event
+    code:
+    - D29
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b898e577-5203-5de4-993a-dffcf166b34e
+  title: 后汉
+  brief: 契丹灭后晋后北撤，刘知远建立后汉。后周取代后汉时，刘氏又在太原建立北汉。
+  time: 0947/0951
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  time_raw: 947年—951年
+  labels:
+    kind:
+    - event
+    code:
+    - D19
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 591aac23-bd6b-5bee-8895-703a4cc74a46
+  title: 后周
+  brief: 郭威建国，柴荣整军并夺取南唐江北地区。宋初的统一战争沿用了后周积累的条件。
+  time: 0951/0960
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 951年—960年
+  labels:
+    kind:
+    - event
+    code:
+    - D20
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: a9e9f31f-75ff-5322-af4d-1f52c40228ed
+  title: 北汉
+  brief: 依靠辽的支持抵抗后周和宋。太原降宋后，宋辽仍争夺燕云地区。
+  time: 0951/0979
+  places:
+  - 太原
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  time_raw: 951年—979年
+  labels:
+    kind:
+    - event
+    code:
+    - D23
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 08fe3c31-d554-58c3-af88-31d01543779b
+  title: 北宋
+  brief: 从后周接手军政资源后逐步并吞南方诸国和北汉。宋辽夏长期并立，金军攻破开封。
+  time: 0960/1127
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  - 43a3f55d-1e3e-52f3-a3fc-6f0c3df6b782
+  - 9a7a8d78-8fea-500b-a3c2-2bb3dfcb050d
+  - 7345c12c-2554-5dd1-9e1e-41c30244644c
+  time_raw: 960年—1127年
+  labels:
+    kind:
+    - event
+    code:
+    - D25
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: fcebbdfb-e2d2-5255-974d-8a141b10df1b
+  title: 西夏
+  brief: 从元昊称帝计。党项政权连接河西与黄河灌区，在宋辽金之间战和贸易，最后亡于蒙古。
+  time: 1038/1227
+  places:
+  - 兴庆府
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 0f5395d2-1cd6-5489-8f37-bc9d37a7d310
+  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
+  time_raw: 1038年—1227年
+  labels:
+    kind:
+    - event
+    code:
+    - D26
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 065e4b76-2171-57ee-a23b-1dfa3a7c9450
+  title: 金朝
+  brief: 女真完颜氏灭辽和北宋后，统治重心逐渐南移，受蒙古和南宋夹攻而亡。
+  time: 1115/1234
+  places:
+  - 会宁府
+  - 中都
+  - 开封
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
+  - 7345c12c-2554-5dd1-9e1e-41c30244644c
+  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
+  time_raw: 1115年—1234年
+  labels:
+    kind:
+    - event
+    code:
+    - D27
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 37a57230-7746-5fbf-9325-4dd0b34f6de0
+  title: 南宋
+  brief: 赵构在应天府即位，后以临安为行在。临安于1276年失守，残余朝廷延续到崖山之战。
+  time: 1127/1279
+  places:
+  - 临安
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 7345c12c-2554-5dd1-9e1e-41c30244644c
+  - 73ac374e-d898-523e-8f79-c8591809b6db
+  time_raw: 1127年—1279年
+  labels:
+    kind:
+    - event
+    code:
+    - D28
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e92e4e21-0751-5486-9915-0dc7c98c83c4
+  title: 蒙古帝国兴起至建元
+  brief: 从成吉思汗建立大蒙古国至忽必烈定大元国号。这里截取的是中国史分期，其他汗国另有各自的历史。
+  time: 1206/1271
+  places:
+  - 蒙古高原
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 5ddf64f3-0b02-5bb2-b945-040265aa803b
+  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
+  - 73ac374e-d898-523e-8f79-c8591809b6db
+  time_raw: 1206年—1271年
+  labels:
+    kind:
+    - event
+    code:
+    - D30
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b6ff67cc-7d7a-59fd-93c7-097fb0f76ca2
+  title: 南明
+  brief: 明宗室在多地相继建立朝廷，彼此也有争夺。取永历帝遇害为止，郑氏在台湾的统治另有时限。
+  time: 1644/1662
+  places:
+  - 南京
+  - 福州
+  - 昆明
+  tags:
+  - 主要
+  - 政权
+  - 分期
+  references:
+  - https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&ver=4
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - b04c29af-c148-5a25-92d2-32c59054a969
+  time_raw: 1644年—1662年
+  labels:
+    kind:
+    - event
+    code:
+    - D31
+    topic:
+    - 政权
+    importance:
+    - 主要
+    review:
+    - 待复核

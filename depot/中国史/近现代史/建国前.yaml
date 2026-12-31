@@ -1,0 +1,1750 @@
+version: 1
+document_id: 3b8dba8f-2ca6-5521-ab6f-944de5501dad
+events:
+- id: 9c63e0df-9c10-5630-9cbb-2500db9a0f4c
+  title: 清廷开征厘金筹措军饷
+  brief: 太平军占据长江沿线，田赋与漕运受阻。地方在商品流通处设卡征税，军队有了财源，商人却要承担多次过卡的成本。
+  time: '1853'
+  places:
+  - 扬州
+  tags:
+  - 次主要
+  - 财政
+  - 商贸
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  - e58adc6c-70b6-5a1e-9d98-2652e780fcbd
+  time_raw: 1853年
+  labels:
+    kind:
+    - event
+    code:
+    - R01
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0edb211b-8dff-5814-827a-3ab3d056c4fa
+  title: 上海设外籍税务司参与征税
+  brief: 上海战乱打断原有征税，地方官与英美法领事议定新办法。海关逐渐成为稳定税源，税收管理权却受到外力制约。
+  time: '1854'
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 财政
+  - 主权
+  references:
+  - https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html
+  - https://zh.wikipedia.org/wiki/中国近代史
+  related_events:
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  - 9c63e0df-9c10-5630-9cbb-2500db9a0f4c
+  time_raw: 1854年
+  labels:
+    kind:
+    - event
+    code:
+    - R02
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e06e3bdd-340f-5099-8e99-981bbd371b00
+  title: 清廷召回留美幼童
+  brief: 学生在海外如何受管束、学什么，引起争论。计划提前终止，归国学生中仍有人进入铁路、矿业和外交部门。
+  time: '1881'
+  people:
+  - 容闳
+  places:
+  - 美国
+  - 上海
+  tags:
+  - 次主要
+  - 教育
+  - 技术
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  - c57d2fae-4b19-5587-a864-8ed033b7049e
+  - 842b3782-4ceb-54ce-a489-e923a3e4fb6d
+  time_raw: 1881年
+  labels:
+    person_ids:
+    - 6c72f0e4-3bf2-5505-a921-f45da13524b7
+    kind:
+    - event
+    code:
+    - R03
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 127a94e0-a3d1-54af-8fde-6386b41d3544
+  title: 京师大学堂创办
+  brief: 变法受挫后大学堂仍得保留。旧有的读书做官之路逐渐改变，谁来定课程、谁付学费、毕业能做什么成为新问题。
+  time: '1898'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 教育
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  - 2f6ecdbd-b728-5dc0-b824-10d1f380ad1c
+  - 8e66e205-ac1c-5a8c-8820-a9785e00e47c
+  time_raw: 1898年
+  labels:
+    kind:
+    - event
+    code:
+    - R04
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6b463d64-5501-59bf-9b08-6598e15ffacf
+  title: 抵制美货运动
+  brief: 反对美国排斥华工的消息经商会、报刊和侨民网络传播。商人、学生和消费者尝试用购买选择影响外交，利益并不总是一致。
+  time: '1905'
+  places:
+  - 上海
+  - 广州
+  - 美国
+  tags:
+  - 次主要
+  - 社会
+  - 外交
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 7d69f768-73f5-5874-99c8-eee147ba8c41
+  time_raw: 1905年
+  labels:
+    kind:
+    - event
+    code:
+    - R05
+    topic:
+    - 社会
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 842b3782-4ceb-54ce-a489-e923a3e4fb6d
+  title: 京张铁路通车
+  brief: 中国工程人员主持修筑越过关沟的铁路。技术能力已有积累，但更大路网仍涉及资本、债权与监管权的争论。
+  time: '1909'
+  people:
+  - 詹天佑
+  places:
+  - 北京
+  - 张家口
+  tags:
+  - 次主要
+  - 交通
+  - 技术
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  - 4a993082-a680-5060-b6ae-3cf8d10d8fce
+  time_raw: 1909年
+  labels:
+    kind:
+    - event
+    code:
+    - R06
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c6b6fb2e-5d13-59ad-b3b7-6d56c7e18f07
+  title: 临时约法公布与袁世凯就任
+  brief: 南北妥协使政权交接成为可能。临时约法尝试用议会和内阁约束总统，军队与财政的实际控制却没有随法条转移。
+  time: 1912-03
+  people:
+  - 孙中山
+  - 袁世凯
+  places:
+  - 南京
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 8a60690c-db02-5187-8229-385435e2c2ed
+  - 8d8555e8-d049-5118-9972-da59e270eade
+  - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  time_raw: 1912年3月
+  labels:
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    kind:
+    - event
+    code:
+    - R07
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9b81d609-8a80-5fbf-a75d-d2c61e39e49e
+  title: 宋教仁遇刺与二次革命失败
+  brief: 宋教仁主张以议会多数组织内阁，遇刺引发严重政治危机。南方起兵失败后，总统权力扩大，议会政治受挫。
+  time: '1913'
+  people:
+  - 宋教仁
+  - 袁世凯
+  - 孙中山
+  places:
+  - 上海
+  - 南京
+  tags:
+  - 次主要
+  - 治理
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - c6b6fb2e-5d13-59ad-b3b7-6d56c7e18f07
+  time_raw: 1913年
+  labels:
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+    kind:
+    - event
+    code:
+    - R08
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c62f2cd9-2372-535c-8126-bebd0e0619ec
+  title: 日本提出二十一条要求
+  brief: 日本借欧洲大战向中国施压，袁政府接受部分要求。列强在华权益和山东问题激起持续抗议。
+  time: '1915'
+  people:
+  - 袁世凯
+  places:
+  - 北京
+  - 山东
+  tags:
+  - 主要
+  - 主权
+  - 外交
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中国近代史
+  related_events:
+  - 0edb211b-8dff-5814-827a-3ab3d056c4fa
+  time_raw: 1915年
+  labels:
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    kind:
+    - event
+    code:
+    - R09
+    topic:
+    - 主权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d3ebe2c1-07fa-520a-b955-552797bfa20c
+  title: 袁世凯称帝与护国战争
+  brief: 云南起兵反对恢复帝制，袁世凯撤销帝制后病逝。总统职位仍在，军队和税源却进一步分散到各地实力派手中。
+  time: 1915/1916
+  people:
+  - 袁世凯
+  - 蔡锷
+  places:
+  - 北京
+  - 云南
+  tags:
+  - 次主要
+  - 治理
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 9b81d609-8a80-5fbf-a75d-d2c61e39e49e
+  time_raw: 1915年—1916年
+  labels:
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    kind:
+    - event
+    code:
+    - R10
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  title: 《青年杂志》创刊与新文化运动兴起
+  brief: 后来更名《新青年》的刊物把家庭伦理、白话文、科学与政治放在一起讨论。学生和读者开始追问，改了国体为何日常生活仍难改变。
+  time: '1915'
+  people:
+  - 陈独秀
+  - 胡适
+  - 鲁迅
+  places:
+  - 上海
+  - 北京
+  tags:
+  - 次主要
+  - 教育
+  - 社会
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 127a94e0-a3d1-54af-8fde-6386b41d3544
+  time_raw: 1915年
+  labels:
+    kind:
+    - event
+    code:
+    - R11
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2be58495-060f-54cb-a348-0b763b68b040
+  title: 华工赴欧洲承担战时劳务
+  brief: 英法为弥补劳力短缺在华招工，许多人来自山东。他们在前线后方搬运、修路和清理战场，承担疾病与伤亡风险。
+  time: 1916/1918
+  places:
+  - 山东
+  - 法国
+  tags:
+  - 次主要
+  - 劳动
+  - 外交
+  references:
+  - https://encyclopedia.1914-1918-online.net/article/labour-china/?format=pdf#page=2
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - c62f2cd9-2372-535c-8126-bebd0e0619ec
+  time_raw: 1916年—1918年
+  labels:
+    kind:
+    - event
+    code:
+    - R12
+    topic:
+    - 劳动
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  title: 五四运动由北京学生抗议扩至多地
+  brief: 巴黎和会处理德国在山东的权益引发抗议。上海工人罢工、商人罢市使压力扩大，中国代表没有在凡尔赛和约上签字。
+  time: '1919-05-04'
+  places:
+  - 北京
+  - 上海
+  - 山东
+  tags:
+  - 主要
+  - 社会
+  - 主权
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - c62f2cd9-2372-535c-8126-bebd0e0619ec
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  - 2be58495-060f-54cb-a348-0b763b68b040
+  time_raw: 1919年5月4日
+  labels:
+    kind:
+    - event
+    code:
+    - R13
+    topic:
+    - 社会
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  title: 中国共产党第一次全国代表大会
+  brief: 各地早期组织派代表开会，把分散的读书会、宣传和工人组织工作联结起来，确立建立全国性政党的方向。
+  time: 1921-07
+  people:
+  - 毛泽东
+  - 董必武
+  places:
+  - 上海
+  - 嘉兴
+  tags:
+  - 主要
+  - 治理
+  - 劳动
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  time_raw: 1921年7月
+  labels:
+    kind:
+    - event
+    code:
+    - R14
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8c37c692-d5c2-5159-896f-93e6e719023b
+  title: 京汉铁路工人大罢工遭镇压
+  brief: 工人要求组织工会，军警以武力镇压。铁路工人的联合显示出运输节点的力量，也暴露单独对抗军阀的危险。
+  time: 1923-02
+  people:
+  - 林祥谦
+  - 施洋
+  places:
+  - 郑州
+  - 江岸
+  tags:
+  - 次主要
+  - 劳动
+  - 社会
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  time_raw: 1923年2月
+  labels:
+    kind:
+    - event
+    code:
+    - R15
+    topic:
+    - 劳动
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  title: 国民党一大与黄埔军校开办
+  brief: 国民党改组，共产党员以个人身份加入。军校把军官训练和政治动员结合，广州政权由此逐渐拥有可供北伐的骨干。
+  time: '1924'
+  people:
+  - 孙中山
+  - 蒋介石
+  places:
+  - 广州
+  tags:
+  - 主要
+  - 治理
+  - 军事
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  - 8c37c692-d5c2-5159-896f-93e6e719023b
+  time_raw: 1924年
+  labels:
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+    kind:
+    - event
+    code:
+    - R16
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 3ab3a9a1-73ab-5600-9b43-5873d5a4b505
+  title: 五卅运动与省港大罢工
+  brief: 租界巡捕向示威者开枪，抗议扩至多地。罢工者需要筹粮、住宿和家属救济，持续动员取决于组织这种日常供给的能力。
+  time: '1925'
+  places:
+  - 上海
+  - 广州
+  - 香港
+  tags:
+  - 次主要
+  - 劳动
+  - 主权
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  time_raw: 1925年
+  labels:
+    kind:
+    - event
+    code:
+    - R17
+    topic:
+    - 劳动
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  title: 北伐与东北易帜
+  brief: 国民革命军北上，沿途工农组织参与接应。东北易帜后南京政府取得名义上的全国统一，各地军政资源仍未完全整合。
+  time: 1926/1928
+  people:
+  - 蒋介石
+  - 张学良
+  places:
+  - 广州
+  - 武汉
+  - 南京
+  - 沈阳
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  - 3ab3a9a1-73ab-5600-9b43-5873d5a4b505
+  time_raw: 1926年—1928年
+  labels:
+    kind:
+    - event
+    code:
+    - R18
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  title: 南昌起义、秋收起义与井冈山会师
+  brief: 起义部队在城市难以立足，一部分转入山地。武装力量能否生存，逐渐与乡村土地关系、地方组织和粮食供给结合。
+  time: 1927/1928
+  people:
+  - 周恩来
+  - 朱德
+  - 毛泽东
+  places:
+  - 南昌
+  - 井冈山
+  tags:
+  - 主要
+  - 战争
+  - 土地
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - 0c370372-7ca6-53b9-a713-0202fdeacbae
+  time_raw: 1927年—1928年
+  labels:
+    kind:
+    - event
+    code:
+    - R20
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0c370372-7ca6-53b9-a713-0202fdeacbae
+  title: 上海清共与国共合作破裂
+  brief: 上海工人纠察队被解除武装，共产党员和工会成员遭捕杀。七月武汉方面也与中共决裂，两党由合作走向武装对抗。
+  time: '1927-04-12'
+  people:
+  - 蒋介石
+  - 汪精卫
+  places:
+  - 上海
+  - 武汉
+  tags:
+  - 主要
+  - 治理
+  - 劳动
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 3ab3a9a1-73ab-5600-9b43-5873d5a4b505
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  time_raw: 1927年4月12日
+  labels:
+    kind:
+    - event
+    code:
+    - R19
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: cb8f2ea9-82e8-5ccf-991f-8482e40721a2
+  title: 南京政府推动关税自主谈判
+  brief: 政府陆续与多国订立关税条约，逐步取得自行制定税率的权利。关税有助中央筹款，外债担保等约束仍在。
+  time: '1928'
+  places:
+  - 南京
+  - 上海
+  tags:
+  - 次主要
+  - 财政
+  - 主权
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - 0edb211b-8dff-5814-827a-3ab3d056c4fa
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  time_raw: 1928年
+  labels:
+    kind:
+    - event
+    code:
+    - R21
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f22b8540-5288-509e-afe2-885d9e8cf226
+  title: 九一八事变与东北沦陷
+  brief: 日本关东军以柳条湖铁路爆炸为借口发动进攻，随后占领东北主要城市。地方抵抗、难民迁移和国内要求抗日的压力同时上升。
+  time: '1931-09-18'
+  places:
+  - 沈阳
+  - 东北
+  tags:
+  - 主要
+  - 主权
+  - 战争
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  time_raw: 1931年9月18日
+  labels:
+    kind:
+    - event
+    code:
+    - R22
+    topic:
+    - 主权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6896e42a-bfd8-50c6-b4c6-54caf13758ad
+  title: 中华苏维埃共和国临时中央政府成立
+  brief: 革命根据地尝试以政权组织土地分配、财政与征兵。贫苦农民得到土地的机会增加，战争动员与阶级划分也深入村庄。
+  time: 1931-11
+  people:
+  - 毛泽东
+  places:
+  - 瑞金
+  tags:
+  - 次主要
+  - 土地
+  - 治理
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  time_raw: 1931年11月
+  labels:
+    kind:
+    - event
+    code:
+    - R23
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b5269bc7-e8fe-5407-9ed9-452fb9ab9eaa
+  title: 一二八淞沪抗战
+  brief: 日军进攻上海，十九路军等部抵抗。闸北一带居民逃难，商务印书馆等被毁。五月双方签订停战协定。
+  time: 1932-01/1932-05
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 战争
+  - 城市
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  time_raw: 1932年1月—1932年5月
+  labels:
+    kind:
+    - event
+    code:
+    - R24
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 96995c04-c121-52a5-aec8-2760fa1b5eed
+  title: 日本扶植伪满洲国
+  brief: 日本关东军以溥仪为执政建立傀儡政权。占领逐步深入行政、学校和工矿，东北民众的抗日活动转入长期斗争。
+  time: 1932-03
+  people:
+  - 溥仪
+  places:
+  - 长春
+  tags:
+  - 次主要
+  - 战争
+  - 占领
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - b5269bc7-e8fe-5407-9ed9-452fb9ab9eaa
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1932年3月
+  labels:
+    person_ids:
+    - 4f0086a5-4660-5420-8d63-2e4b84f746d1
+    kind:
+    - event
+    code:
+    - R53
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d3660005-abfa-5894-8202-b84cb923f383
+  title: 红军长征
+  brief: 第五次反围剿失败后中央红军撤离，其他主力也相继转移。重大伤亡和补给困难中，领导重组，革命重心转向西北。
+  time: 1934-10/1936-10
+  people:
+  - 毛泽东
+  - 朱德
+  - 周恩来
+  places:
+  - 瑞金
+  - 遵义
+  - 陕北
+  - 会宁
+  tags:
+  - 主要
+  - 战争
+  - 迁徙
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - 6896e42a-bfd8-50c6-b4c6-54caf13758ad
+  time_raw: 1934年10月—1936年10月
+  labels:
+    kind:
+    - event
+    code:
+    - R25
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8723b1f4-dfc2-5d17-8bf0-a4cb667d46f5
+  title: 遵义会议调整军事领导
+  brief: 连续作战失利迫使中共中央检讨军事指挥。会议改变领导分工，此后指挥体系仍经历多次调整。
+  time: 1935-01
+  people:
+  - 毛泽东
+  - 周恩来
+  - 张闻天
+  places:
+  - 遵义
+  tags:
+  - 次主要
+  - 治理
+  - 军事
+  part_of:
+  - d3660005-abfa-5894-8202-b84cb923f383
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  time_raw: 1935年1月
+  labels:
+    kind:
+    - event
+    code:
+    - R26
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: fd9a5c28-c7a5-5c40-a5c9-4b9e861dbf67
+  title: 国民政府实行法币改革
+  brief: 银价变化与白银外流冲击信用，政府集中白银、改用法币。统一货币方便跨地区结算，也把货币信用系在财政纪律上。
+  time: 1935-11
+  places:
+  - 南京
+  - 上海
+  tags:
+  - 次主要
+  - 金融
+  - 民生
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - cb8f2ea9-82e8-5ccf-991f-8482e40721a2
+  time_raw: 1935年11月
+  labels:
+    kind:
+    - event
+    code:
+    - R27
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 35bf9ef7-f4b4-5c73-9ba1-cf05e1b23c8f
+  title: 一二九学生运动
+  brief: 华北危机加深，学生走上街头反对华北特殊化，要求停止内战。宣传和请愿把校园、城市与乡村联系起来。
+  time: '1935-12-09'
+  places:
+  - 北平
+  tags:
+  - 次主要
+  - 教育
+  - 主权
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  time_raw: 1935年12月9日
+  labels:
+    kind:
+    - event
+    code:
+    - R28
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  title: 西安事变和平解决
+  brief: 张学良、杨虎城扣留蒋介石要求停止内战。各方通过谈判避免更大规模冲突，国共再度合作出现政治空间。
+  time: 1936-12
+  people:
+  - 张学良
+  - 杨虎城
+  - 蒋介石
+  - 周恩来
+  places:
+  - 西安
+  tags:
+  - 主要
+  - 战争
+  - 外交
+  references:
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - d3660005-abfa-5894-8202-b84cb923f383
+  - 35bf9ef7-f4b4-5c73-9ba1-cf05e1b23c8f
+  time_raw: 1936年12月
+  labels:
+    kind:
+    - event
+    code:
+    - R29
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  title: 全面抗战
+  brief: 卢沟桥事变后战事扩至全国。正面战场、敌后根据地、沦陷区抵抗和后方生产同时展开，军民在极不均衡的条件下维持长期抗战。
+  time: 1937-07/1945-09
+  places:
+  - 北平
+  - 南京
+  - 武汉
+  - 重庆
+  - 延安
+  tags:
+  - 主要
+  - 战争
+  - 主权
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  time_raw: 1937年7月—1945年9月
+  labels:
+    kind:
+    - event
+    code:
+    - R30
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 422dba17-d193-5962-b697-f69e2fdd7e24
+  title: 卢沟桥事变
+  brief: 日军在北平西南演习后以士兵失踪为由要求进城搜查，遭拒后双方交火。局部谈判未能阻止增兵，战火从平津扩展到更多地区。
+  time: '1937-07-07'
+  places:
+  - 宛平
+  - 卢沟桥
+  tags:
+  - 主要
+  - 战争
+  - 华北
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/16094555.html
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  time_raw: 1937年7月7日
+  labels:
+    kind:
+    - event
+    code:
+    - R54
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  title: 淞沪会战与沿海工厂内迁
+  brief: 上海激战期间，部分工厂拆运机器，工人和技术人员沿江向内地转移。设备可以拆走，工人家庭、原料和供电却很难一起搬迁。
+  time: 1937-08/1937-11
+  places:
+  - 上海
+  - 武汉
+  - 重庆
+  tags:
+  - 次主要
+  - 战争
+  - 产业
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  time_raw: 1937年8月—1937年11月
+  labels:
+    kind:
+    - event
+    code:
+    - R31
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 416ea6cb-ac36-5d16-8d49-72200ad61825
+  title: 南京大屠杀
+  brief: 日军攻陷南京后大规模杀害平民和被俘、放下武器的军人，实施强奸和抢掠。幸存者证言与安全区记录让受害者经历得以追索。
+  time: 1937-12
+  places:
+  - 南京
+  tags:
+  - 主要
+  - 战争
+  - 平民
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.19371213.com.cn/information/news/202304/t20230417_3889778.html
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  time_raw: 1937年12月
+  labels:
+    kind:
+    - event
+    code:
+    - R32
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8c7b252a-9a11-560a-82d9-1fe840c2c62e
+  title: 云南民众抢修滇缅公路
+  brief: 沿海通道面临封锁，云南各族民众在峡谷中开山筑路。公路通车后，车辆、燃料、修理和驾驶人员又成为新的瓶颈，南洋华侨机工随后回国支援。
+  time: 1937-12/1938-08
+  places:
+  - 昆明
+  - 畹町
+  tags:
+  - 次主要
+  - 交通
+  - 战争
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.ynxc.gov.cn/html/2025/shekedongtai_0815/3029039.html
+  - https://www.sky.yn.gov.cn/UpLoadFiles/File/zx/%E7%BD%91%E7%AB%99%E6%8E%A8%E8%8D%9020210218/%E5%8D%97%E4%BA%9A%E4%B8%9C%E5%8D%97%E4%BA%9A%E7%A0%94%E7%A9%B62020%E5%B9%B4%E7%AC%AC4%E6%9C%9F/%E3%80%90%E8%B0%A2%E6%9C%AC%E4%B9%A6%20%E6%99%AE%E9%87%91%E5%B1%B1%E3%80%91%E6%BB%87%E7%BC%85%E5%85%AC%E8%B7%AF%E4%B8%8E%E5%8D%97%E4%BE%A8%E6%9C%BA%E5%B7%A5%E7%A0%94%E7%A9%B6%E7%9A%84%E5%87%A0%E4%B8%AA%E9%97%AE%E9%A2%98.pdf#page=3
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - adca7b62-33e9-5d7c-b000-5c5a1fa83968
+  - 5010418a-9ad0-5a5d-9003-a569970dd972
+  time_raw: 1937年12月—1938年8月
+  labels:
+    kind:
+    - event
+    code:
+    - R55
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e98f01fd-a9a7-530d-a9e8-11ce3b7f4e3e
+  title: 西南联大在昆明办学
+  brief: 北大、清华、南开辗转内迁。师生在空袭、物价上涨与校舍不足中维持教学和研究，为战后保留了人才与学术联系。
+  time: 1938/1946
+  people:
+  - 梅贻琦
+  places:
+  - 昆明
+  - 长沙
+  tags:
+  - 次主要
+  - 教育
+  - 迁徙
+  references:
+  - https://xsg.tsinghua.edu.cn/info/1003/3035.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  time_raw: 1938年—1946年
+  labels:
+    kind:
+    - event
+    code:
+    - R34
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7441a3b1-df1a-551c-bef3-04716b7d8ac7
+  title: 宜昌抢运和安置战区难童
+  brief: 东部战区的儿童沿长江向西转移。宜昌要在船位紧缺和空袭危险中接收、照料和转运孩子。迁校史之外，还有大量失学和与家人失散的经历。
+  time: '1938'
+  places:
+  - 宜昌
+  - 重庆
+  tags:
+  - 次主要
+  - 救济
+  - 儿童
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://daj.yichang.gov.cn/content-62300-974915-1.html
+  related_events:
+  - adca7b62-33e9-5d7c-b000-5c5a1fa83968
+  - e98f01fd-a9a7-530d-a9e8-11ce3b7f4e3e
+  time_raw: 1938年
+  labels:
+    kind:
+    - event
+    code:
+    - R57
+    topic:
+    - 救济
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 577a8d61-750e-51d7-ae8c-dbc4e6a1e17f
+  title: 台儿庄战役
+  brief: 中国军队在徐州会战中以阵地防守和侧翼反击重创进攻的日军。局部胜利鼓舞士气，仍未能阻止日军继续向内地推进。
+  time: 1938-03/1938-04
+  people:
+  - 李宗仁
+  places:
+  - 台儿庄
+  tags:
+  - 次主要
+  - 战争
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  time_raw: 1938年3月—1938年4月
+  labels:
+    kind:
+    - event
+    code:
+    - R33
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 30b02828-d03e-5712-b77e-789294f37661
+  title: 花园口决堤与黄泛区灾难
+  brief: 国民政府为迟滞日军而掘开黄河堤防。洪水迫使大量居民逃离，耕地、交通和疾病环境长期改变。直到战后黄河才重归故道。
+  time: 1938-06/1947
+  places:
+  - 郑州
+  - 河南
+  - 安徽
+  - 江苏
+  tags:
+  - 主要
+  - 民生
+  - 战争
+  references:
+  - https://disasterhistory.org/yellow-river-flood-1938-47
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  time_raw: 1938年6月—1947年
+  labels:
+    kind:
+    - event
+    code:
+    - R35
+    topic:
+    - 民生
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: adca7b62-33e9-5d7c-b000-5c5a1fa83968
+  title: 武汉会战与战时重心西移
+  brief: 日军占领武汉，中国政府仍在重庆继续作战。沿海交通受阻后，后方工厂、滇缅公路和内河运输对维持抵抗更重要。
+  time: 1938-06/1938-10
+  places:
+  - 武汉
+  - 重庆
+  tags:
+  - 次主要
+  - 战争
+  - 迁徙
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1becbb7-300c-4ded-9310-f4444788b998.pkg/pdf.pdf#page=140
+  related_events:
+  - 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  - 577a8d61-750e-51d7-ae8c-dbc4e6a1e17f
+  time_raw: 1938年6月—1938年10月
+  labels:
+    kind:
+    - event
+    code:
+    - R36
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 422399d5-7758-5165-9db4-bf7ad6e12a03
+  title: 百团大战与华北敌后战场
+  brief: 八路军集中破袭交通线和据点，削弱部分日军运输能力。敌后根据地随后面对更严厉的扫荡与封锁，村庄承担军需和避难压力。
+  time: '1940'
+  people:
+  - 彭德怀
+  places:
+  - 华北
+  - 山西
+  - 河北
+  tags:
+  - 次主要
+  - 战争
+  - 交通
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  time_raw: 1940年
+  labels:
+    kind:
+    - event
+    code:
+    - R37
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: dfebbfe6-53e5-59d5-b818-08c6e6cbe106
+  title: 皖南事变
+  brief: 新四军军部及所属部队在转移中遭国民党军围攻，损失惨重。共同抗日的局面仍维持，双方的互信却进一步破裂。
+  time: '1941'
+  people:
+  - 叶挺
+  - 项英
+  places:
+  - 安徽
+  tags:
+  - 次主要
+  - 战争
+  - 治理
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://yz.chsi.com.cn/kyzx/politics/201910/20191023/1837238257.html
+  related_events:
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  - 422399d5-7758-5165-9db4-bf7ad6e12a03
+  time_raw: 1941年
+  labels:
+    kind:
+    - event
+    code:
+    - R38
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 87731904-799d-536a-bb39-961ceb0ad143
+  title: 河南饥荒
+  brief: 旱灾、虫害与战时征粮、交通阻断交织。不同控制区救济能力悬殊，许多家庭先卖牲畜、土地，再离乡求生。灾情估计受人口流动和登记缺失影响。
+  time: 1942/1943
+  places:
+  - 河南
+  tags:
+  - 次主要
+  - 民生
+  - 土地
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/quantitative-description-of-the-henan-famine-of-1942/36663986B38CE1D33C0A0638BA2653CA
+  related_events:
+  - 30b02828-d03e-5712-b77e-789294f37661
+  time_raw: 1942年—1943年
+  labels:
+    kind:
+    - event
+    code:
+    - R39
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5010418a-9ad0-5a5d-9003-a569970dd972
+  title: 中国远征军入缅与滇西缅北反攻
+  brief: 首次入缅作战失利，滇缅公路被截断，部队撤退中遭遇饥饿和疾病。盟军依靠空运维持部分补给，经整训和反攻，战争末期重新打通陆路。
+  time: 1942/1945
+  places:
+  - 缅甸
+  - 腾冲
+  - 松山
+  tags:
+  - 主要
+  - 战争
+  - 交通
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://www.saac.gov.cn/zt/2014-09/15/content_67041.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 8c7b252a-9a11-560a-82d9-1fe840c2c62e
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1942年—1945年
+  labels:
+    kind:
+    - event
+    code:
+    - R56
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 61c822ea-0a1e-582c-8308-ccdff37bf220
+  title: 中美中英订立新约废除在华治外法权
+  brief: 战争同盟关系推动改订条约，英美放弃在华治外法权等特权。百年来争取司法自主的努力取得进展，占领区仍待收复。
+  time: '1943'
+  places:
+  - 重庆
+  - 华盛顿
+  tags:
+  - 次主要
+  - 主权
+  - 外交
+  part_of:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中国近代史
+  related_events:
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  - cb8f2ea9-82e8-5ccf-991f-8482e40721a2
+  time_raw: 1943年
+  labels:
+    kind:
+    - event
+    code:
+    - R40
+    topic:
+    - 主权
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0ff1dfc6-3732-5822-afef-d10f46780793
+  title: 重庆谈判与双十协定
+  brief: 双方同意和平建国等原则，却没有解决军队整编与解放区政权归属。谈判桌外，部队仍在争夺铁路和城市。
+  time: 1945-08/1945-10
+  people:
+  - 毛泽东
+  - 蒋介石
+  - 周恩来
+  places:
+  - 重庆
+  tags:
+  - 次主要
+  - 治理
+  - 外交
+  references:
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - dfebbfe6-53e5-59d5-b818-08c6e6cbe106
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1945年8月—1945年10月
+  labels:
+    kind:
+    - event
+    code:
+    - R43
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  title: 日本签署投降书与中国战区受降
+  brief: 日本宣布投降后，盟军和中国战区先后举行签字仪式。战事结束留下受降权限、难民返乡、工厂复员与如何组建战后政府等难题。
+  time: 1945-09
+  places:
+  - 东京
+  - 南京
+  tags:
+  - 主要
+  - 战争
+  - 外交
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  time_raw: 1945年9月
+  labels:
+    kind:
+    - event
+    code:
+    - R41
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 46585350-d401-58cc-961b-f3348d1c2607
+  title: 台湾结束日本殖民统治与战后接收
+  brief: 日本战败后，中华民国政府在台湾接收行政与军事机构。新旧制度、物资调配和官民关系摩擦很快显现。
+  time: 1945-10
+  places:
+  - 台北
+  - 台湾
+  tags:
+  - 次主要
+  - 治理
+  - 主权
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1945年10月
+  labels:
+    kind:
+    - event
+    code:
+    - R42
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a0c35fa7-2d46-557f-9cd5-5d49231c4992
+  title: 政治协商会议在重庆召开
+  brief: 国共两党、民主党派和社会人士商议政府改组与制宪。协议执行缺少互信和共同约束，军事冲突很快压过政治协商。
+  time: 1946-01
+  places:
+  - 重庆
+  tags:
+  - 次主要
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - 0ff1dfc6-3732-5822-afef-d10f46780793
+  time_raw: 1946年1月
+  labels:
+    kind:
+    - event
+    code:
+    - R44
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  title: 全面内战与大陆政权更替
+  brief: 全面战事重启。国民政府起初占有较多城市和装备，中共凭借根据地动员、土地政策及战场上的兵力集中逐步改变力量对比。此后仍有战事。
+  time: 1946-06/1949-10
+  places:
+  - 东北
+  - 华北
+  - 南京
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  references:
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 0ff1dfc6-3732-5822-afef-d10f46780793
+  - a0c35fa7-2d46-557f-9cd5-5d49231c4992
+  time_raw: 1946年6月—1949年10月
+  labels:
+    kind:
+    - event
+    code:
+    - R45
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7bfb4402-dccb-58ff-83e7-b6d01c365564
+  title: 《中国土地法大纲》公布
+  brief: 解放区推进土地再分配，农民获得土地的预期与参军、支前相互影响。部分地区发生扩大打击面等偏差，随后开展纠偏。
+  time: '1947'
+  places:
+  - 华北
+  - 陕北
+  tags:
+  - 次主要
+  - 土地
+  - 治理
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  related_events:
+  - 6896e42a-bfd8-50c6-b4c6-54caf13758ad
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  time_raw: 1947年
+  labels:
+    kind:
+    - event
+    code:
+    - R47
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 45a86ea1-e944-5c5a-965a-e6dacbc61b8f
+  title: 台湾二二八事件与镇压
+  brief: 查缉私烟引发冲突，长期累积的经济与治理不满演为全岛抗议。军队抵台后实施镇压，死伤、失踪和长期噤声改变许多家庭的生活。
+  time: 1947-02/1947-03
+  places:
+  - 台北
+  - 台湾
+  tags:
+  - 次主要
+  - 社会
+  - 治理
+  references:
+  - https://art.archives.gov.tw/tw/art/1761.html
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 46585350-d401-58cc-961b-f3348d1c2607
+  time_raw: 1947年2月—1947年3月
+  labels:
+    kind:
+    - event
+    code:
+    - R46
+    topic:
+    - 社会
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7a10b03e-799d-5c49-9ef2-6651d85cf1ab
+  title: 金圆券改革与恶性通货膨胀
+  brief: 战争赤字靠增发货币弥补。强制兑换金银外汇和限价不能消除赤字，工资、储蓄迅速贬值，城市家庭对政府货币失去信心。
+  time: 1948-08
+  places:
+  - 上海
+  - 南京
+  tags:
+  - 次主要
+  - 金融
+  - 民生
+  references:
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  related_events:
+  - fd9a5c28-c7a5-5c40-a5c9-4b9e861dbf67
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  time_raw: 1948年8月
+  labels:
+    kind:
+    - event
+    code:
+    - R48
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  title: 辽沈、淮海、平津三大战役
+  brief: 解放军夺取东北并在华东和华北歼灭或改编国民党军主力。粮食、担架、车辆和运输人员的组织能力同战场指挥一样影响战局。
+  time: 1948-09/1949-01
+  people:
+  - 林彪
+  - 粟裕
+  - 刘伯承
+  - 邓小平
+  places:
+  - 东北
+  - 徐州
+  - 北平
+  tags:
+  - 主要
+  - 战争
+  - 民生
+  part_of:
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  related_events:
+  - 7bfb4402-dccb-58ff-83e7-b6d01c365564
+  time_raw: 1948年9月—1949年1月
+  labels:
+    kind:
+    - event
+    code:
+    - R49
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: dd7ac74f-58b5-5cd7-a27d-5a5cb047be55
+  title: 中国人民银行成立并发行人民币
+  brief: 各解放区原有不同货币，跨区采购与结算困难。人民币开始统一流通，为接管城市、稳定物价准备了工具。
+  time: 1948-12
+  places:
+  - 石家庄
+  tags:
+  - 次主要
+  - 金融
+  - 治理
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 7a10b03e-799d-5c49-9ef2-6651d85cf1ab
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  time_raw: 1948年12月
+  labels:
+    kind:
+    - event
+    code:
+    - R50
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  title: 渡江战役与南京政权终结
+  brief: 和平谈判未能达成协议，解放军渡江并占领南京，随后接管上海。管理大城市、恢复供电和保障粮食成为迫切任务。
+  time: 1949-04
+  places:
+  - 南京
+  - 上海
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  part_of:
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  related_events:
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  time_raw: 1949年4月
+  labels:
+    kind:
+    - event
+    code:
+    - R51
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  title: 新政协召开并通过共同纲领
+  brief: 政协第一届全体会议商定国名、首都和政权组织，制定起临时宪法作用的共同纲领，提出恢复生产和多种经济成分并存的安排。
+  time: 1949-09
+  people:
+  - 毛泽东
+  - 周恩来
+  places:
+  - 北平
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - a0c35fa7-2d46-557f-9cd5-5d49231c4992
+  - 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  time_raw: 1949年9月
+  labels:
+    kind:
+    - event
+    code:
+    - R52
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核

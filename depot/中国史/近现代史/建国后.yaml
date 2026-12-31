@@ -1,0 +1,2263 @@
+version: 1
+document_id: 769bde8c-0c4c-5a0d-84e6-fd304cc64efd
+events:
+- id: 387363bd-a862-5876-8e23-371f21f20199
+  title: 调运米棉与统一财经稳定物价
+  brief: 政府集中调度粮食、棉纱与财政收支，在市场投放实物并约束货币发行。能用同一货币买到生活必需品，是城市复工和恢复工资信用的前提。
+  time: 1949/1950
+  people:
+  - 陈云
+  places:
+  - 上海
+  - 北京
+  tags:
+  - 主要
+  - 金融
+  - 民生
+  references:
+  - https://www.saac.gov.cn/daj/yaow/201506/3b92dadd72574eb890169a9d71fdb366.shtml
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://yndx.gov.cn/html/210507/14467.html
+  related_events:
+  - 7a10b03e-799d-5c49-9ef2-6651d85cf1ab
+  - dd7ac74f-58b5-5cd7-a27d-5a5cb047be55
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1949年—1950年
+  labels:
+    kind:
+    - event
+    code:
+    - N03
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1e4972ac-7af8-5af0-8941-62543710db3e
+  title: 中华人民共和国成立
+  brief: 新政府接手的是经历长期战争、交通损毁和通货膨胀的大陆。首都举行开国典礼时，多地仍在交战，财政、粮食和政令能否统一尚待检验。
+  time: '1949-10-01'
+  people:
+  - 毛泽东
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  related_events:
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  time_raw: 1949年10月1日
+  labels:
+    kind:
+    - event
+    code:
+    - N01
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: cc419520-7246-568e-8575-33c837ce6dbf
+  title: 中华民国政府迁往台北
+  brief: 随政府迁移的有军人、公务人员和家属。大陆与台湾形成长期分治，亲属通信、探亲与财产处置都受到阻隔。
+  time: 1949-12
+  places:
+  - 成都
+  - 台北
+  - 台湾
+  tags:
+  - 主要
+  - 治理
+  - 迁徙
+  references:
+  - https://history.state.gov/milestones/1945-1952/chinese-rev
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  related_events:
+  - 46585350-d401-58cc-961b-f3348d1c2607
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1949年12月
+  labels:
+    kind:
+    - event
+    code:
+    - N02
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9a734c53-2a2c-5f72-aaa4-241db06d5436
+  title: 镇压反革命运动
+  brief: 政府以巩固政权、清剿武装和打击破坏为目标展开运动。大规模逮捕和处决中也出现错捕错杀，政治身份的影响延伸到家庭。
+  time: 1950/1953
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 治理
+  - 法律
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1950年—1953年
+  labels:
+    kind:
+    - event
+    code:
+    - N07
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 685a125b-191b-503a-a601-540497711dd2
+  title: 中苏签订友好同盟互助条约
+  brief: 苏联提供贷款和技术援助，后来帮助建设一批工业项目。安全与工业建设由此相连，过度依靠单一外部来源的风险也逐渐显现。
+  time: 1950-02
+  people:
+  - 周恩来
+  places:
+  - 莫斯科
+  tags:
+  - 次主要
+  - 外交
+  - 产业
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1950年2月
+  labels:
+    kind:
+    - event
+    code:
+    - N04
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 79ca8c0b-2211-5a2f-b1db-9ebc9f0642b7
+  title: 婚姻法公布施行
+  brief: 法律规定婚姻自由、一夫一妻和男女平等。女性获得离婚与反对包办婚姻的法律依据，能否实际行使还受家庭财产、习俗和基层执行影响。
+  time: 1950-05
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 家庭
+  - 法律
+  references:
+  - https://www.audit.gov.cn/n7/n34/n58/c109663/content.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  time_raw: 1950年5月
+  labels:
+    kind:
+    - event
+    code:
+    - N05
+    topic:
+    - 家庭
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7ff5758e-e330-54a5-8823-054cc4e5b1f3
+  title: 新区土地改革
+  brief: 土地改革法颁布后，新区重新分配土地和生产资料。许多农户第一次取得田地。划分阶级和群众斗争也造成暴力、伤亡和持久的家庭创伤。
+  time: 1950-06/1952
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 土地
+  - 民生
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  related_events:
+  - 7bfb4402-dccb-58ff-83e7-b6d01c365564
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1950年6月—1952年
+  labels:
+    kind:
+    - event
+    code:
+    - N06
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6462cdf7-8b64-50c0-ac99-be2b0c3c8ebd
+  title: 三反五反运动
+  brief: 反贪污、反浪费、反官僚主义扩展到整顿私营工商业。政商关系受到重塑，运动式审查也给被调查者及家庭造成压力。
+  time: 1951/1952
+  places:
+  - 北京
+  - 上海
+  tags:
+  - 次主要
+  - 治理
+  - 产业
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://yndx.gov.cn/html/210507/14467.html
+  related_events:
+  - 387363bd-a862-5876-8e23-371f21f20199
+  time_raw: 1951年—1952年
+  labels:
+    kind:
+    - event
+    code:
+    - N08
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f94c7a19-a2a7-580e-9f07-d9b7714ddf5b
+  title: 高等学校院系调整
+  brief: 高校按工业建设需要重组专业和院校，加强工程技术人才培养。专门化加快培养速度，一些学校的综合学科联系也被拆散。
+  time: '1952'
+  places:
+  - 北京
+  - 上海
+  tags:
+  - 次主要
+  - 教育
+  - 产业
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - e98f01fd-a9a7-530d-a9e8-11ce3b7f4e3e
+  - 685a125b-191b-503a-a601-540497711dd2
+  time_raw: 1952年
+  labels:
+    kind:
+    - event
+    code:
+    - N09
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 88bd995e-0cb8-5011-a114-57a079d035ff
+  title: 第一个五年计划
+  brief: 资金、设备和工程师稀缺，国家把投资集中到钢铁、机械、电力等部门。城市新增岗位和工业能力，农业、消费品与住房建设则面对资源竞争。
+  time: 1953/1957
+  places:
+  - 鞍山
+  - 长春
+  - 武汉
+  tags:
+  - 主要
+  - 产业
+  - 财政
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  related_events:
+  - 685a125b-191b-503a-a601-540497711dd2
+  - f94c7a19-a2a7-580e-9f07-d9b7714ddf5b
+  time_raw: 1953年—1957年
+  labels:
+    kind:
+    - event
+    code:
+    - N10
+    topic:
+    - 产业
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7d0d136f-7694-5e6c-821d-5aff4f66be2a
+  title: 实行粮食统购统销
+  brief: 工业城市需要稳定口粮，国家统一收购和供应粮食。城市配给有了保障，收购任务定得是否符合实际产量，直接关系农户能留下多少粮食。
+  time: '1953'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 粮食
+  - 城乡
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://yndx.gov.cn/html/210507/14467.html
+  related_events:
+  - 7ff5758e-e330-54a5-8823-054cc4e5b1f3
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  time_raw: 1953年
+  labels:
+    kind:
+    - event
+    code:
+    - N11
+    topic:
+    - 粮食
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b61e7c43-c401-5182-895b-67c428eb0987
+  title: 长江流域大洪水与防汛
+  brief: 持续强降雨威胁城市与沿岸农村。筑堤、分洪保护了重要城市，也使蓄洪区居民承担迁移和农田被淹的损失。
+  time: '1954'
+  places:
+  - 武汉
+  - 长江流域
+  tags:
+  - 次主要
+  - 灾害
+  - 民生
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 30b02828-d03e-5712-b77e-789294f37661
+  time_raw: 1954年
+  labels:
+    kind:
+    - event
+    code:
+    - N12
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 77e6b964-c9c8-5c96-8426-81eee06f0308
+  title: 第一届全国人大通过宪法
+  brief: 宪法规定国家机构及公民权利，人民代表大会制度正式运转。此后历次政治运动也检验了这些制度能否约束权力。
+  time: 1954-09
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  - 法律
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1954年9月
+  labels:
+    kind:
+    - event
+    code:
+    - N13
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e702f7cd-bea3-54a6-b3b9-4742c9eabacb
+  title: 农业合作化加速与公私合营扩展
+  brief: 个体农户陆续加入合作社，私营工商业大批实行公私合营。国家更易集中资源，农户经营和企业决策方式也在短期内剧变。
+  time: 1955/1956
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 土地
+  - 产业
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  related_events:
+  - 7ff5758e-e330-54a5-8823-054cc4e5b1f3
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  time_raw: 1955年—1956年
+  labels:
+    kind:
+    - event
+    code:
+    - N14
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e51421e4-0b97-5d36-8502-cc8ba4dc2191
+  title: 第一汽车制造厂生产解放牌汽车
+  brief: 整车生产要求钢材、机床、零件、技术工人同时到位。一辆卡车下线，背后是成套设备引进和国内配套企业的逐步建立。
+  time: '1956'
+  places:
+  - 长春
+  tags:
+  - 次主要
+  - 产业
+  - 技术
+  part_of:
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  time_raw: 1956年
+  labels:
+    kind:
+    - event
+    code:
+    - N15
+    topic:
+    - 产业
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 421f00ea-b156-5005-a01c-575338ef2fb6
+  title: 整风转入反右派运动
+  brief: 鼓励提意见之后，许多批评者被划为右派、失去岗位或被迫劳动。惩罚扩大使干部和知识分子在此后更难公开报告坏消息。
+  time: '1957'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 治理
+  - 教育
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 77e6b964-c9c8-5c96-8426-81eee06f0308
+  time_raw: 1957年
+  labels:
+    kind:
+    - event
+    code:
+    - N16
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e85d6751-9ec1-58de-9eef-57704aca04a3
+  title: 户口登记条例公布
+  brief: 迁入城市受到更严格的审批，户口逐渐同粮食供应、就业和公共服务紧密连接。城乡家庭由此面对不同的生活保障和流动机会。
+  time: 1958-01
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 城乡
+  - 人口
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 7d0d136f-7694-5e6c-821d-5aff4f66be2a
+  time_raw: 1958年1月
+  labels:
+    kind:
+    - event
+    code:
+    - N17
+    topic:
+    - 城乡
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  title: 大跃进与人民公社化运动兴起
+  brief: 赶超目标推动高指标、大炼钢铁和公社化。农业劳动力被大量调动，虚报产量和过度征购使真实收成与账面数字脱节。
+  time: '1958'
+  people:
+  - 毛泽东
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 粮食
+  - 产业
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - e702f7cd-bea3-54a6-b3b9-4742c9eabacb
+  - 421f00ea-b156-5005-a01c-575338ef2fb6
+  time_raw: 1958年
+  labels:
+    kind:
+    - event
+    code:
+    - N18
+    topic:
+    - 粮食
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 52bca0b8-b765-5714-91f2-afb2cef146fa
+  title: 大饥荒与人口损失
+  brief: 产量下降时，征购和分配未能及时随地方缺粮程度调整。浮夸、信息阻塞与迁徙限制加深农村饥饿，造成大规模非正常死亡。各地受灾程度与估算口径有别。
+  time: 1959/1961
+  places:
+  - 河南
+  - 安徽
+  - 四川
+  tags:
+  - 主要
+  - 粮食
+  - 民生
+  references:
+  - https://www.nber.org/papers/w16361
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 7d0d136f-7694-5e6c-821d-5aff4f66be2a
+  - 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  time_raw: 1959年—1961年
+  labels:
+    kind:
+    - event
+    code:
+    - N19
+    topic:
+    - 粮食
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  title: 庐山会议由纠偏转向反右倾
+  brief: 彭德怀等提出大跃进中的问题，会议转向批判。基层干部据实反映困难的政治风险升高，进一步纠正偏差受阻。
+  time: 1959-07/1959-08
+  people:
+  - 彭德怀
+  - 毛泽东
+  places:
+  - 庐山
+  tags:
+  - 次主要
+  - 治理
+  - 粮食
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  - 52bca0b8-b765-5714-91f2-afb2cef146fa
+  time_raw: 1959年7月—1959年8月
+  labels:
+    kind:
+    - event
+    code:
+    - N20
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 54ae0384-d3c7-5017-b07a-84eb016f7b43
+  title: 苏联撤走在华专家
+  brief: 两国分歧扩大，一批合作项目失去技术支持。中国需要重排工程进度、培训本国技术人员，外援中断与国内经济困难相叠加。
+  time: '1960'
+  places:
+  - 北京
+  - 莫斯科
+  tags:
+  - 次主要
+  - 外交
+  - 产业
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 685a125b-191b-503a-a601-540497711dd2
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  time_raw: 1960年
+  labels:
+    kind:
+    - event
+    code:
+    - N21
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f2d6ca29-b0c1-5c35-88d1-cfcc120259eb
+  title: 经济调整与农村核算单位下放
+  brief: 压缩部分基本建设、进口粮食、恢复自留地和集市，逐步以生产队为基本核算单位。把分配同较小集体的产出挂钩，是恢复生产的一条途径。
+  time: 1961/1965
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 粮食
+  - 民生
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 52bca0b8-b765-5714-91f2-afb2cef146fa
+  - 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  time_raw: 1961年—1965年
+  labels:
+    kind:
+    - event
+    code:
+    - N22
+    topic:
+    - 粮食
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 06999a9a-d453-5f4a-b8c4-03ae73f95c2b
+  title: 三线建设与工厂向内地布局
+  brief: 出于备战考虑，大量工厂、科研单位和家庭迁往内陆。西部形成新的工业城市，分散选址和交通不便也提高成本，后来需要调整改造。
+  time: 1964/1980
+  places:
+  - 四川
+  - 贵州
+  - 陕西
+  - 攀枝花
+  tags:
+  - 主要
+  - 产业
+  - 安全
+  references:
+  - https://sdaj.hunan.gov.cn/dacy/lysl/201601/t20160128_2912691.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 438da92f-8ba2-5ecc-bdca-b75b9e28a8ba
+  - 54ae0384-d3c7-5017-b07a-84eb016f7b43
+  time_raw: 1964年—1980年
+  labels:
+    kind:
+    - event
+    code:
+    - N23
+    topic:
+    - 产业
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4550819c-e687-5807-85e9-c686958f2fd0
+  title: 中国第一颗原子弹爆炸成功
+  brief: 在核威胁与外援收缩的背景下，中国集中科研、工业资源建立核威慑能力。试验场环境和周边居民经历也值得另行追踪。
+  time: '1964-10-16'
+  places:
+  - 罗布泊
+  tags:
+  - 次主要
+  - 安全
+  - 科技
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 54ae0384-d3c7-5017-b07a-84eb016f7b43
+  time_raw: 1964年10月16日
+  labels:
+    kind:
+    - event
+    code:
+    - N24
+    topic:
+    - 安全
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7a40790d-129f-5855-9653-323efb4df31d
+  title: 文化大革命
+  brief: 以阶级斗争为中心的政治动员冲击党政机关、学校与工厂。批斗、迫害和武斗造成大量伤亡，许多人失去受教育、工作和正常家庭生活的机会。
+  time: 1966/1976
+  people:
+  - 毛泽东
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 治理
+  - 社会
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 421f00ea-b156-5005-a01c-575338ef2fb6
+  - 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  time_raw: 1966年—1976年
+  labels:
+    kind:
+    - event
+    code:
+    - N25
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 86ebd2c4-c13a-5579-9bd9-eefd0c3f55fd
+  title: 知识青年大规模上山下乡
+  brief: 城市毕业生就业和升学渠道受阻，大批青年到农村、农场劳动。接收地要安排口粮和住房，青年返城、婚姻与教育问题延续多年。
+  time: '1968'
+  places:
+  - 上海
+  - 黑龙江
+  - 云南
+  tags:
+  - 次主要
+  - 教育
+  - 劳动
+  part_of:
+  - 7a40790d-129f-5855-9653-323efb4df31d
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  related_events:
+  - e85d6751-9ec1-58de-9eef-57704aca04a3
+  time_raw: 1968年
+  labels:
+    kind:
+    - event
+    code:
+    - N26
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: dcdee4c3-20f6-5ba8-b794-7e6d7b99e582
+  title: 赤脚医生经验在全国推广
+  brief: 基层卫生员经短期培训承担防疫、接生和常见病处理。就近就医缓解缺医少药，但培训、药物和集体筹资的地区差距很大。
+  time: '1968'
+  places:
+  - 上海
+  - 农村
+  tags:
+  - 次主要
+  - 医疗
+  - 城乡
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - e85d6751-9ec1-58de-9eef-57704aca04a3
+  time_raw: 1968年
+  labels:
+    kind:
+    - event
+    code:
+    - N27
+    topic:
+    - 医疗
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 954bed2c-efad-54a4-ac73-1ff2aa3155e8
+  title: 联合国大会通过第2758号决议
+  brief: 大会恢复中华人民共和国在联合国的一切权利，承认其政府代表为中国在联合国的唯一合法代表。此后中国更深入参与多边事务。
+  time: '1971-10-25'
+  places:
+  - 纽约
+  tags:
+  - 主要
+  - 外交
+  references:
+  - https://digitallibrary.un.org/record/654350?ln=zh_CN
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1971年10月25日
+  labels:
+    kind:
+    - event
+    code:
+    - N28
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  title: 尼克松访华与上海公报
+  brief: 中美在安全和国际格局变化下恢复高层往来。双方在台湾问题上保留不同表述，先推进人员与经贸交流，建交仍需谈判。
+  time: 1972-02
+  people:
+  - 毛泽东
+  - 周恩来
+  - 尼克松
+  places:
+  - 北京
+  - 上海
+  tags:
+  - 主要
+  - 外交
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  related_events:
+  - 954bed2c-efad-54a4-ac73-1ff2aa3155e8
+  time_raw: 1972年2月
+  labels:
+    kind:
+    - event
+    code:
+    - N29
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  title: 中日邦交正常化
+  brief: 联合声明结束两国间不正常状态。贸易、技术引进与人员往来扩展，战时记忆和领土争议并没有随建交消失。
+  time: 1972-09
+  people:
+  - 周恩来
+  - 田中角荣
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 外交
+  - 产业
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  time_raw: 1972年9月
+  labels:
+    kind:
+    - event
+    code:
+    - N30
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ca592d5c-8eca-5738-b061-66d1ac6bc3f4
+  title: 河南板桥、石漫滩等水库溃坝
+  brief: 极端降雨下多座水库相继溃坝，洪水冲毁村庄和铁路，造成严重伤亡。考察防洪能力既要看工程设计，也要看通信中断后下游居民能否及时获警和撤离。
+  time: 1975-08
+  places:
+  - 驻马店
+  - 河南
+  tags:
+  - 次主要
+  - 灾害
+  - 水利
+  references:
+  - https://public.zhengdong.gov.cn/02Z/1083085.jhtml
+  related_events:
+  - b61e7c43-c401-5182-895b-67c428eb0987
+  - 144b2be7-30b4-5097-ac98-668131325dce
+  - 30b02828-d03e-5712-b77e-789294f37661
+  time_raw: 1975年8月
+  labels:
+    kind:
+    - event
+    code:
+    - N77
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 78066a61-164f-522a-b7b8-0edf1c19ad8c
+  title: 唐山大地震
+  brief: 房屋、医院和道路同时遭到破坏，幸存者自救与外来救援交织。恢复住房、产业和孤儿照护是一项比抢险长得多的工作。
+  time: '1976-07-28'
+  places:
+  - 唐山
+  - 天津
+  tags:
+  - 次主要
+  - 灾害
+  - 民生
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - b61e7c43-c401-5182-895b-67c428eb0987
+  time_raw: 1976年7月28日
+  labels:
+    kind:
+    - event
+    code:
+    - N31
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 75f743bf-b027-5835-8e12-7794f51da95d
+  title: 四人帮被捕与文革结束
+  brief: 毛泽东去世后领导层重组，四人帮被捕。恢复行政秩序、处理冤假错案和确定新的经济方向仍需数年。
+  time: 1976-10
+  people:
+  - 华国锋
+  - 叶剑英
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 7a40790d-129f-5855-9653-323efb4df31d
+  time_raw: 1976年10月
+  labels:
+    kind:
+    - event
+    code:
+    - N32
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d72c5304-6a1d-5e16-894b-736c03aacb8c
+  title: 恢复统一高考
+  brief: 不同年龄、职业的考生同时走进考场，一批长期离开学校的人重获升学机会。农村学校条件与家庭能否支持备考，仍影响谁能受益。
+  time: 1977-12
+  people:
+  - 邓小平
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 教育
+  - 流动
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 86ebd2c4-c13a-5579-9bd9-eefd0c3f55fd
+  - 75f743bf-b027-5835-8e12-7794f51da95d
+  time_raw: 1977年12月
+  labels:
+    kind:
+    - event
+    code:
+    - N33
+    topic:
+    - 教育
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d9059e8f-42ee-5228-954c-21448bf1af60
+  title: 家庭联产承包责任制推广
+  brief: 为解决出工与报酬脱节等问题，多地尝试包产、包干到户。土地仍属集体，家庭获得更多经营决策与剩余收益，收购价格调整也推动增产。
+  time: 1978/1984
+  places:
+  - 小岗村
+  - 安徽
+  - 四川
+  tags:
+  - 主要
+  - 土地
+  - 粮食
+  references:
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 7ff5758e-e330-54a5-8823-054cc4e5b1f3
+  - e702f7cd-bea3-54a6-b3b9-4742c9eabacb
+  - f2d6ca29-b0c1-5c35-88d1-cfcc120259eb
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  time_raw: 1978年—1984年
+  labels:
+    kind:
+    - event
+    code:
+    - N35
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  title: 中共十一届三中全会
+  brief: 工作重点转向现代化建设，重新评价一批历史问题。农村试验、地方放权与对外引进随后扩展，改革路径仍在摸索。
+  time: 1978-12
+  people:
+  - 邓小平
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  - 经济
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 75f743bf-b027-5835-8e12-7794f51da95d
+  - d72c5304-6a1d-5e16-894b-736c03aacb8c
+  time_raw: 1978年12月
+  labels:
+    kind:
+    - event
+    code:
+    - N34
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  title: 中美正式建交
+  brief: 两国建立外交关系。美国与台湾保持非官方关系，军售问题继续引发摩擦。留学、投资和技术交流有了更大空间。
+  time: '1979-01-01'
+  places:
+  - 北京
+  - 华盛顿
+  tags:
+  - 主要
+  - 外交
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1979年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - N36
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e9933e95-03b6-5e83-8986-322672a46a38
+  title: 深圳等四地设经济特区
+  brief: 沿海城市试行投资和用工新规则，连接港澳及海外订单。外来工得到现金收入，不一定同步取得当地住房、入学与社保待遇。
+  time: '1980'
+  places:
+  - 深圳
+  - 珠海
+  - 汕头
+  - 厦门
+  tags:
+  - 主要
+  - 产业
+  - 开放
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  - e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  time_raw: 1980年
+  labels:
+    kind:
+    - event
+    code:
+    - N37
+    topic:
+    - 产业
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8c9126c0-446a-571a-af99-9ecf28899b61
+  title: 提倡一对夫妇只生育一个孩子的公开信发表
+  brief: 人口政策趋严，地区、城乡与群体间存在例外。生育选择受到行政约束，一些家庭遭遇强制执行，独生子女一代日后承担集中的照护压力。
+  time: '1980'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 人口
+  - 家庭
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - e85d6751-9ec1-58de-9eef-57704aca04a3
+  time_raw: 1980年
+  labels:
+    kind:
+    - event
+    code:
+    - N38
+    topic:
+    - 人口
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 1da52692-f9f4-549b-8edd-cbca752334c2
+  title: 通过建国以来党的若干历史问题决议
+  brief: 中共中央正式否定文化大革命，并评价大跃进、反右扩大化等错误。平反、复职和家庭团聚改变了许多人的具体生活。
+  time: 1981-06
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 治理
+  - 社会
+  references:
+  - https://yndx.gov.cn/html/210507/14467.html
+  related_events:
+  - 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  - 7a40790d-129f-5855-9653-323efb4df31d
+  - 75f743bf-b027-5835-8e12-7794f51da95d
+  time_raw: 1981年6月
+  labels:
+    kind:
+    - event
+    code:
+    - N39
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d5f69586-566d-5587-88b4-269fcbed748a
+  title: 现行宪法通过
+  brief: 恢复和重建国家制度的过程中，宪法重新规定国家机关、公民权利与义务。条文如何通过立法和执行落地，是另一层历史问题。
+  time: 1982-12
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 法律
+  - 治理
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 77e6b964-c9c8-5c96-8426-81eee06f0308
+  - 1da52692-f9f4-549b-8edd-cbca752334c2
+  time_raw: 1982年12月
+  labels:
+    kind:
+    - event
+    code:
+    - N40
+    topic:
+    - 法律
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: ce84b022-41e2-5280-9015-6ec16480f55d
+  title: 城市经济体制改革决定与沿海开放扩大
+  brief: 企业获得更多经营自主权，沿海开放城市扩展。乡镇企业吸纳转出农业的劳动力，计划与市场并存也留下价格差和寻租机会。
+  time: '1984'
+  places:
+  - 北京
+  - 上海
+  - 天津
+  - 广州
+  tags:
+  - 次主要
+  - 产业
+  - 城乡
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  - e9933e95-03b6-5e83-8986-322672a46a38
+  time_raw: 1984年
+  labels:
+    kind:
+    - event
+    code:
+    - N41
+    topic:
+    - 产业
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b0c11a7f-d67b-5765-810a-06b72d3df3d6
+  title: 义务教育法通过
+  brief: 九年义务教育有了法律依据。贫困县怎样筹办学经费、留住教师，山村孩子上学要走多远，决定了普及的实际步伐。
+  time: '1986'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 教育
+  - 城乡
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - d72c5304-6a1d-5e16-894b-736c03aacb8c
+  - d5f69586-566d-5587-88b4-269fcbed748a
+  time_raw: 1986年
+  labels:
+    kind:
+    - event
+    code:
+    - N42
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5aaef891-9f7f-5d9a-8da4-d051fb5bcce8
+  title: 台湾开放居民赴大陆探亲
+  brief: 长期分离的家庭有机会团聚。探亲逐渐带动通信、投资与人员往来，两岸政治分歧仍然存在。
+  time: '1987'
+  places:
+  - 台湾
+  - 福建
+  tags:
+  - 次主要
+  - 家庭
+  - 两岸
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1987年
+  labels:
+    kind:
+    - event
+    code:
+    - N43
+    topic:
+    - 家庭
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 79d8f252-6672-56fc-9a94-f94fd851cef0
+  title: 价格改革预期与抢购风潮
+  brief: 物价上涨和价格放开预期引发挤兑、抢购，固定工资家庭担心积蓄缩水。政府转向治理整顿，改革的速度和成本分担成为尖锐问题。
+  time: '1988'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 金融
+  - 民生
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - ce84b022-41e2-5280-9015-6ec16480f55d
+  time_raw: 1988年
+  labels:
+    kind:
+    - event
+    code:
+    - N44
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  title: 北京等地抗议与六月武力镇压
+  brief: 悼念胡耀邦的活动扩展为要求反腐、对话与政治改革的示威。北京戒严后，军队在六月三日至四日进城并开枪，造成大量平民伤亡，也有军人死亡。确切人数仍有争议。
+  time: 1989-04/1989-06
+  people:
+  - 胡耀邦
+  - 赵紫阳
+  - 李鹏
+  places:
+  - 北京
+  - 上海
+  tags:
+  - 主要
+  - 社会
+  - 治理
+  references:
+  - https://nsarchive.gwu.edu/news/china/2019-06-04/tiananmen-massacre-30th-anniversary-china-declassified
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 79d8f252-6672-56fc-9a94-f94fd851cef0
+  time_raw: 1989年4月—1989年6月
+  labels:
+    kind:
+    - event
+    code:
+    - N45
+    topic:
+    - 社会
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: db994c14-8b79-5302-b1cd-393480db41fd
+  title: 浦东开发开放启动
+  brief: 上海利用既有港口、人才和工业基础建设新区。跨江交通、土地开发和金融市场改变了城市空间，也带来搬迁与安置问题。
+  time: '1990'
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 产业
+  - 城市
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - e9933e95-03b6-5e83-8986-322672a46a38
+  - ce84b022-41e2-5280-9015-6ec16480f55d
+  time_raw: 1990年
+  labels:
+    kind:
+    - event
+    code:
+    - N46
+    topic:
+    - 产业
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  title: 南方谈话与社会主义市场经济目标确立
+  brief: 改革方向争论和外部环境变化后，南方谈话推动加快开放。中共十四大将建立社会主义市场经济体制定为目标，投资和人员流动加速。
+  time: '1992'
+  people:
+  - 邓小平
+  places:
+  - 深圳
+  - 珠海
+  - 上海
+  tags:
+  - 主要
+  - 经济
+  - 治理
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 79d8f252-6672-56fc-9a94-f94fd851cef0
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  - db994c14-8b79-5302-b1cd-393480db41fd
+  time_raw: 1992年
+  labels:
+    kind:
+    - event
+    code:
+    - N47
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9e347d0e-17b3-5f88-95f7-4ca451eac5b2
+  title: 分税制改革实施
+  brief: 中央和地方重新划分税种、收入与征管职责，中央财政能力增强。地方仍要承担教育、医疗、基建等支出，转移支付和地方收入来源更重要。
+  time: '1994'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 财政
+  - 治理
+  references:
+  - https://fgk.mof.gov.cn/ui/src/views/law_html/79254.html
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  time_raw: 1994年
+  labels:
+    kind:
+    - event
+    code:
+    - N48
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 21a6c19f-c90e-5760-aba3-2f9320be8f51
+  title: 国家八七扶贫攻坚计划
+  brief: 以重点贫困县为抓手，集中改善温饱和生产条件。按县投放资金有利于修路和供水，却可能漏掉非贫困县的困难家庭。后来识别单位进一步下沉到村和户。
+  time: 1994/2000
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 扶贫
+  - 农村
+  references:
+  - https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/ywzt_675099/wzzt_675579/2296_675789/200207/t20020705_7961983.shtml
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  - 1153117e-d746-5e3d-8392-6b39b22974d9
+  - a6b681e3-4c62-550a-bba2-320fd1a90957
+  time_raw: 1994年—2000年
+  labels:
+    kind:
+    - event
+    code:
+    - N78
+    topic:
+    - 扶贫
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ca9473e1-b036-528e-8566-46f7d19721bf
+  title: 香港回归与特别行政区成立
+  brief: 英国结束对香港的管治，香港特别行政区成立，实行一国两制。两地经济联系加深，法律制度和社会经验仍有差异。
+  time: '1997-07-01'
+  places:
+  - 香港
+  tags:
+  - 主要
+  - 主权
+  - 治理
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  - e9933e95-03b6-5e83-8986-322672a46a38
+  time_raw: 1997年7月1日
+  labels:
+    kind:
+    - event
+    code:
+    - N49
+    topic:
+    - 主权
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: ce446857-1273-52ee-bb84-736e5ce472a4
+  title: 国企下岗职工保障与再就业政策出台
+  brief: 企业改制与减员让许多工人失去稳定岗位。再就业服务中心提供基本生活费和培训，但年龄、技能与当地产业决定新工作能否接上。
+  time: '1998'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 劳动
+  - 民生
+  references:
+  - https://rsj.sh.gov.cn/tgwyxzfgwj_17255/20200617/t0035_1388257.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  - ce84b022-41e2-5280-9015-6ec16480f55d
+  - 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  time_raw: 1998年
+  labels:
+    kind:
+    - event
+    code:
+    - N50
+    topic:
+    - 劳动
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d062e202-60ea-588e-b6e0-c537ac0361aa
+  title: 城镇住房分配转向货币化
+  brief: 政策要求逐步停止住房实物分配。住房从主要依靠单位安排转向购买、租赁和保障房并存，家庭储蓄、按揭与城市土地市场联系得更紧。
+  time: '1998'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 住房
+  - 家庭
+  references:
+  - https://zjdy.zjdafw.gov.cn/zjzb/ZJZB-1998-23-12.pdf#page=1
+  related_events:
+  - 9e347d0e-17b3-5f88-95f7-4ca451eac5b2
+  - ce446857-1273-52ee-bb84-736e5ce472a4
+  time_raw: 1998年
+  labels:
+    kind:
+    - event
+    code:
+    - N51
+    topic:
+    - 住房
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 144b2be7-30b4-5097-ac98-668131325dce
+  title: 长江松花江等流域特大洪水
+  brief: 军民抢险保护城市和干堤，许多农村家庭转移。灾后退田还湖、移民建镇使人们重新衡量围垦收益与蓄洪空间。
+  time: 1998-06/1998-08
+  places:
+  - 长江流域
+  - 黑龙江
+  tags:
+  - 次主要
+  - 灾害
+  - 环境
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - b61e7c43-c401-5182-895b-67c428eb0987
+  time_raw: 1998年6月—1998年8月
+  labels:
+    kind:
+    - event
+    code:
+    - N52
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c7e9db38-528f-54f0-9df4-c347a73489e6
+  title: 澳门回归与特别行政区成立
+  brief: 葡萄牙结束对澳门的管治，澳门特别行政区成立。与香港并读，可以比较同一制度框架下不同规模城市的产业选择。
+  time: '1999-12-20'
+  places:
+  - 澳门
+  tags:
+  - 次主要
+  - 主权
+  - 治理
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - ca9473e1-b036-528e-8566-46f7d19721bf
+  time_raw: 1999年12月20日
+  labels:
+    kind:
+    - event
+    code:
+    - N53
+    topic:
+    - 主权
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  title: 中国加入世界贸易组织
+  brief: 降低贸易壁垒并按承诺调整国内规则，企业更深地进入全球供应链。出口工厂扩大招工，受进口竞争冲击的行业则要转产和安置职工。
+  time: '2001-12-11'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 产业
+  - 开放
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - e9933e95-03b6-5e83-8986-322672a46a38
+  - 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  time_raw: 2001年12月11日
+  labels:
+    kind:
+    - event
+    code:
+    - N54
+    topic:
+    - 产业
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d2540170-40ad-5425-9175-1f65b3bdbca1
+  title: 非典疫情与公共卫生体系重建
+  brief: 疫情暴露跨地区监测、信息公开和医院防护的短板。此后传染病网络直报和应急机制加快建设，及时报告也需要基层有能力、有意愿上报。
+  time: '2003'
+  places:
+  - 广东
+  - 北京
+  - 香港
+  tags:
+  - 次主要
+  - 医疗
+  - 治理
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - dcdee4c3-20f6-5ba8-b794-7e6d7b99e582
+  time_raw: 2003年
+  labels:
+    kind:
+    - event
+    code:
+    - N55
+    topic:
+    - 医疗
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: bd2431f6-4408-57a0-a714-0e27387e5a72
+  title: 新型农村合作医疗开始试点
+  brief: 原有集体筹资基础变化后，农户自付医疗费负担突出。政府补助和个人缴费共同筹资，先从大病风险入手，报销范围随后逐步扩大。
+  time: '2003'
+  places:
+  - 农村
+  tags:
+  - 次主要
+  - 医疗
+  - 城乡
+  references:
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - dcdee4c3-20f6-5ba8-b794-7e6d7b99e582
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  time_raw: 2003年
+  labels:
+    kind:
+    - event
+    code:
+    - N56
+    topic:
+    - 医疗
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 91109d22-3206-5843-8356-64d1c8ec5e74
+  title: 废止农业税条例
+  brief: 农业税退出，农民与基层政府的直接税费关系改变。农村学校、道路和公共服务更依赖上级转移支付，基层财力仍是关键。
+  time: '2006-01-01'
+  places:
+  - 农村
+  tags:
+  - 主要
+  - 土地
+  - 财政
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - 2dd120d1-3243-5b88-9b03-1b516469ed3c
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  - 9e347d0e-17b3-5f88-95f7-4ca451eac5b2
+  time_raw: 2006年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - N57
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6aa8abde-2f47-5f4e-80a5-52cf817271c9
+  title: 京津城际铁路开通
+  brief: 高铁进入城市间日常出行，后来路网把更多地区纳入数小时交通圈。客流密度、融资成本和站点位置影响不同城市得到的收益。
+  time: '2008'
+  places:
+  - 北京
+  - 天津
+  tags:
+  - 次主要
+  - 交通
+  - 产业
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 842b3782-4ceb-54ce-a489-e923a3e4fb6d
+  - e51421e4-0b97-5d36-8502-cc8ba4dc2191
+  time_raw: 2008年
+  labels:
+    kind:
+    - event
+    code:
+    - N59
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d1b95782-ef36-58ee-babb-63ef719f8974
+  title: 汶川地震与跨省对口援建
+  brief: 山地道路中断使救援艰难。灾后各地对口援建住房、学校和医院，重建还要面对失亲、残障照护、就业与建筑安全问题。
+  time: '2008-05-12'
+  places:
+  - 汶川
+  - 四川
+  tags:
+  - 次主要
+  - 灾害
+  - 民生
+  references:
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 78066a61-164f-522a-b7b8-0edf1c19ad8c
+  time_raw: 2008年5月12日
+  labels:
+    kind:
+    - event
+    code:
+    - N58
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ff551d77-2e68-53a3-ae81-62d51391cdea
+  title: 国际金融危机下扩大内需
+  brief: 出口订单骤减威胁工厂和就业，政策通过投资与信贷支撑需求。基础设施建设加快，也留下地方债务和部分行业产能利用不足的问题。
+  time: 2008-11
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 经济
+  - 财政
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - 9e347d0e-17b3-5f88-95f7-4ca451eac5b2
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  - 6aa8abde-2f47-5f4e-80a5-52cf817271c9
+  time_raw: 2008年11月
+  labels:
+    kind:
+    - event
+    code:
+    - N60
+    topic:
+    - 经济
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 779820a4-7538-5db3-a8d2-72eec2f394c2
+  title: 两岸直接三通基本实现
+  brief: 海运直航、空运直航和直接通邮缩短了往来时间。探亲者和企业不必再为许多行程绕道第三地，经济往来与政治分歧继续并存。
+  time: '2008-12-15'
+  places:
+  - 上海
+  - 台北
+  tags:
+  - 次主要
+  - 贸易
+  - 流动
+  references:
+  - https://www.forestry.gov.cn/c/www/dszl/12864.jhtml
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 5aaef891-9f7f-5d9a-8da4-d051fb5bcce8
+  - b6f57f88-7d9e-50ef-9992-a318c1f00974
+  - 572d2855-7830-5b15-910e-b09355b20dd9
+  time_raw: 2008年12月15日
+  labels:
+    kind:
+    - event
+    code:
+    - N73
+    topic:
+    - 贸易
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: fa2c1a4c-0227-5af2-b164-f59accd61d35
+  title: 中央政治局通过八项规定
+  brief: 调查研究、公务接待和出访等有了具体约束。此后查处违反规定问题成为常态，党内纪律检查与国家监察的关系也逐渐调整。
+  time: 2012-12
+  people:
+  - 习近平
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 治理
+  - 反腐
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  - 191384fe-c3fc-5a6d-8d5d-c38ba547a5ba
+  time_raw: 2012年12月
+  labels:
+    kind:
+    - event
+    code:
+    - N69
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 1153117e-d746-5e3d-8392-6b39b22974d9
+  title: 提出精准扶贫与进村识别贫困户
+  brief: 同村家庭可能分别因病、因残、缺地或缺工作陷入贫困。政策强调识别到户，随后建立档案。谁被纳入、如何防止返贫成为执行难题。
+  time: '2013'
+  places:
+  - 十八洞村
+  - 湖南
+  tags:
+  - 次主要
+  - 民生
+  - 城乡
+  references:
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  - https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903716.html
+  related_events:
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  - bd2431f6-4408-57a0-a714-0e27387e5a72
+  - 91109d22-3206-5843-8356-64d1c8ec5e74
+  time_raw: 2013年
+  labels:
+    kind:
+    - event
+    code:
+    - N61
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 8c908a41-495a-5e8b-b6c9-55355bb4d310
+  title: 提出共建一带一路倡议
+  brief: 陆上的经济带和海上的丝绸之路先后提出。跨国交通建设有望降低运输成本，项目收益能否负担债务、当地社区如何参与，需要逐项考察。
+  time: 2013-09/2013-10
+  people:
+  - 习近平
+  places:
+  - 哈萨克斯坦
+  - 印度尼西亚
+  tags:
+  - 次主要
+  - 贸易
+  - 外交
+  references:
+  - https://www.cac.gov.cn/2017-04/12/c_1120792636.htm
+  - https://blogs.worldbank.org/en/eastasiapacific/china-one-belt-one-road-initiative-what-we-know-thus-far
+  related_events:
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  - adfa22aa-bb47-5b5e-8765-dea73e8e3434
+  time_raw: 2013年9月—2013年10月
+  labels:
+    kind:
+    - event
+    code:
+    - N70
+    topic:
+    - 贸易
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6b0dfc2c-96ab-5b04-b3c1-a9b5f2f600e4
+  title: 国务院部署户籍制度改革
+  brief: 不同规模城市实行差别化落户政策，推进居住证制度。劳动者进城就业后，子女入学、住房和社保接续仍取决于当地公共服务安排。
+  time: 2014-07
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 流动
+  - 教育
+  references:
+  - https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/201612/t20161213_291795.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - e85d6751-9ec1-58de-9eef-57704aca04a3
+  - b0c11a7f-d67b-5765-810a-06b72d3df3d6
+  - d062e202-60ea-588e-b6e0-c537ac0361aa
+  time_raw: 2014年7月
+  labels:
+    kind:
+    - event
+    code:
+    - N75
+    topic:
+    - 流动
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d7b4ffd9-8db5-5beb-8964-a244facf9231
+  title: 全面二孩政策落地
+  brief: 生育政策由限制一孩转向允许普遍生育两个孩子。放开数量限制后，住房、托育、女性就业与养育成本仍影响家庭选择。
+  time: 2015/2016
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 人口
+  - 家庭
+  references:
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 8c9126c0-446a-571a-af99-9ecf28899b61
+  time_raw: 2015年—2016年
+  labels:
+    kind:
+    - event
+    code:
+    - N62
+    topic:
+    - 人口
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 191384fe-c3fc-5a6d-8d5d-c38ba547a5ba
+  title: 全国人大通过宪法修正案
+  brief: 修宪确立监察委员会的宪法地位，删除国家主席、副主席连续任职不得超过两届的规定。国家主席、党的总书记和军委主席分属不同职务。
+  time: '2018-03-11'
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://www.mofcom.gov.cn/qmcyzd/zyjs/zywj/art/2018/art_595d3506258749d4b67c7b7475068654.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - d5f69586-566d-5587-88b4-269fcbed748a
+  - fa2c1a4c-0227-5af2-b164-f59accd61d35
+  time_raw: 2018年3月11日
+  labels:
+    kind:
+    - event
+    code:
+    - N71
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 58c1146b-6c36-51f6-be78-267379bc535c
+  title: 中美相互加征关税
+  brief: 美国对首批中国商品加征关税，中国采取反制。进口商、出口工厂和工人分别面对采购涨价、订单转移和就业调整，全球分工的风险显现。
+  time: 2018-07
+  places:
+  - 中国
+  - 美国
+  tags:
+  - 次主要
+  - 贸易
+  - 产业
+  references:
+  - https://www.mofcom.gov.cn/zwjg/jmxw/md/art/2019/art_87935db219334669a873b57cada956a8.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  - 8c908a41-495a-5e8b-b6c9-55355bb4d310
+  time_raw: 2018年7月
+  labels:
+    kind:
+    - event
+    code:
+    - N74
+    topic:
+    - 贸易
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 3d7146f6-aa16-50ed-9797-54c151c4d3e0
+  title: 香港修例风波与撤回修例草案
+  brief: 逃犯条例修订引发大规模游行，诉求扩展至警务问责等问题，街头出现暴力冲突。十月政府正式撤回草案，抗议并未就此结束。
+  time: 2019-06/2019-10
+  places:
+  - 香港
+  tags:
+  - 次主要
+  - 社会
+  - 香港
+  references:
+  - https://www.info.gov.hk/gia/general/201910/23/P2019102300537p.htm
+  - https://www.mod.gov.cn/gfbw/qwfb/4867400.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - ca9473e1-b036-528e-8566-46f7d19721bf
+  - f53e18a6-e15c-5fdc-89c9-0c9fe25b68b2
+  time_raw: 2019年6月—2019年10月
+  labels:
+    kind:
+    - event
+    code:
+    - N76
+    topic:
+    - 社会
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a6b681e3-4c62-550a-bba2-320fd1a90957
+  title: 按现行标准完成农村脱贫目标
+  brief: 按中国当时的农村贫困标准，建档立卡贫困人口实现脱贫。收入越过门槛并不保证能抵御疾病、失业或灾害，工作重点随后转到防止返贫。
+  time: '2020'
+  places:
+  - 农村
+  tags:
+  - 主要
+  - 民生
+  - 城乡
+  references:
+  - https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903716.html
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf
+  related_events:
+  - 1153117e-d746-5e3d-8392-6b39b22974d9
+  time_raw: 2020年
+  labels:
+    kind:
+    - event
+    code:
+    - N63
+    topic:
+    - 民生
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f53e18a6-e15c-5fdc-89c9-0c9fe25b68b2
+  title: 香港国安法通过并在港实施
+  brief: 全国人大常委会制定法律并列入基本法附件三。中央强调维护国家安全，批评者关注言论和结社空间收缩。具体影响需结合案件和社团活动考察。
+  time: '2020-06-30'
+  places:
+  - 香港
+  - 北京
+  tags:
+  - 次主要
+  - 治理
+  - 香港
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/4867400.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - ca9473e1-b036-528e-8566-46f7d19721bf
+  - 3d7146f6-aa16-50ed-9797-54c151c4d3e0
+  time_raw: 2020年6月30日
+  labels:
+    kind:
+    - event
+    code:
+    - N72
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ce2c3899-3ae0-5779-b434-167aa725f765
+  title: 三孩政策与配套支持措施出台
+  brief: 政策进一步放宽生育限制，并提出发展托育等支持办法。人口政策的目标转变后，家庭和用人单位如何分担照护成本仍待解决。
+  time: '2021'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 人口
+  - 家庭
+  references:
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - d7b4ffd9-8db5-5beb-8964-a244facf9231
+  time_raw: 2021年
+  labels:
+    kind:
+    - event
+    code:
+    - N64
+    topic:
+    - 人口
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0356f1f3-7c81-5850-b079-02fb84885763
+  title: 新冠病毒感染转为乙类乙管
+  brief: 防控安排改变，工作重心转到医疗救治和重点人群保护。感染高峰期间，基层医疗资源、老人照护和药品供应承受集中压力。
+  time: '2023-01-08'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 医疗
+  - 社会
+  references:
+  - https://www.ndcpa.gov.cn/jbkzzx/c100081/common/content/content_1715174894301736960.html
+  related_events:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  - d2540170-40ad-5425-9175-1f65b3bdbca1
+  time_raw: 2023年1月8日
+  labels:
+    kind:
+    - event
+    code:
+    - N65
+    topic:
+    - 医疗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 01e5b238-16eb-5fb8-9c53-c78340f99c7e
+  title: 渐进式延迟法定退休年龄获通过并启动
+  brief: 全国人大常委会通过决定，自2025年起分步实施。养老保障、岗位供给与家庭照料彼此牵连，体力劳动者和办公室职员面对的条件不同。
+  time: 2024-09/2025-01
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 劳动
+  - 人口
+  references:
+  - https://www.spp.gov.cn/tt/202409/t20240913_666042.shtml
+  related_events:
+  - ce446857-1273-52ee-bb84-736e5ce472a4
+  - ce2c3899-3ae0-5779-b434-167aa725f765
+  time_raw: 2024年9月—2025年1月
+  labels:
+    kind:
+    - event
+    code:
+    - N66
+    topic:
+    - 劳动
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 47d21a2a-c700-5009-a0a6-1a445408f9cb
+  title: 六十岁及以上人口占比达到23%
+  brief: 国家统计局公布年末六十岁及以上人口为32338万人，占23.0%。按公报大陆统计口径，接近每四人中一人，养老、医疗与劳动供给需一并考虑。
+  time: '2025'
+  places:
+  - 中国大陆
+  tags:
+  - 次主要
+  - 人口
+  - 民生
+  references:
+  - https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+  related_events:
+  - 8c9126c0-446a-571a-af99-9ecf28899b61
+  - 01e5b238-16eb-5fb8-9c53-c78340f99c7e
+  time_raw: 2025年
+  labels:
+    kind:
+    - event
+    code:
+    - N67
+    topic:
+    - 人口
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c74c29ff-9bd3-5856-b9e5-38ef49899124
+  title: 全国人大批准十五五规划纲要
+  brief: 新一轮五年规划进入实施阶段。与一五计划对读，可以追问产业升级、就业和养老怎样分配资源。这里记录批准这一行动，成效要等后续数据检验。
+  time: '2026-03-12'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 治理
+  - 经济
+  references:
+  - https://www.ln.gov.cn/web/qmzx/2026qglh/hydt/2026031310030648625/index.shtml
+  related_events:
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  - a6b681e3-4c62-550a-bba2-320fd1a90957
+  - 47d21a2a-c700-5009-a0a6-1a445408f9cb
+  time_raw: 2026年3月12日
+  labels:
+    kind:
+    - event
+    code:
+    - N68
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核

@@ -1,0 +1,1757 @@
+version: 1
+document_id: ef4d4641-0390-52aa-bc66-2cb684ad5014
+events:
+- id: f458fffc-20d1-552f-981c-f8855d4fe370
+  title: 金门战役（古宁头战役）
+  brief: 解放军渡海进攻金门，登陆部队后援中断，国民党军守住岛屿。厦门和金门相距很近，却从此分处海峡两岸不同的治理体系。
+  time: 1949-10-25/1949-10-27
+  places:
+  - 金门
+  tags:
+  - 主要
+  - 交战
+  - 台海
+  references:
+  - https://art.archives.gov.tw/tw/art/2062.html
+  - https://zh.wikipedia.org/wiki/中華民國大陸時期
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1949年10月25日—1949年10月27日
+  labels:
+    kind:
+    - event
+    code:
+    - W01
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 24873a21-34d1-5307-9828-f57b951ca9c5
+  title: 上海二六轰炸
+  brief: 国民党空军轰炸上海，电厂等设施受重创，居民伤亡，工厂停电。恢复供电、抢救伤员和组织防空成为刚接管城市的政府必须同时处理的难题。
+  time: '1950-02-06'
+  places:
+  - 上海
+  - 杨树浦
+  tags:
+  - 次主要
+  - 交战
+  - 内战延续
+  references:
+  - https://www.shobserver.cn/wx/detail.do?id=402
+  related_events:
+  - 387363bd-a862-5876-8e23-371f21f20199
+  - f458fffc-20d1-552f-981c-f8855d4fe370
+  time_raw: 1950年2月6日
+  labels:
+    kind:
+    - event
+    code:
+    - W56
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f8da30d2-07e5-5e95-bd9b-219d9b5c66e5
+  title: 海南岛战役
+  brief: 解放军分批渡海，与岛上琼崖纵队会合，国民党军撤离。对照金门，两次渡海在当地接应、海上运输和准备时间上有很大差别。
+  time: 1950-03/1950-05
+  places:
+  - 海南
+  - 雷州半岛
+  tags:
+  - 主要
+  - 交战
+  - 内战延续
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4839572.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  - https://zh.wikipedia.org/wiki/中華人民共和國歷史年表
+  related_events:
+  - f458fffc-20d1-552f-981c-f8855d4fe370
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1950年3月—1950年5月
+  labels:
+    kind:
+    - event
+    code:
+    - W02
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6fc56a7d-2559-58ad-bb64-d4e816278166
+  title: 贵州瓮安、余庆、湄潭剿匪作战
+  brief: 西南城市易手后，一些县乡仍有武装活动。贵州军区部队在三县实施合围。这是西南剿匪的一个地方样本，地方武装的构成及平民经历仍需县志和口述材料核对。
+  time: 1950-06-21/1950-07-10
+  places:
+  - 瓮安
+  - 余庆
+  - 湄潭
+  tags:
+  - 次主要
+  - 内部武装冲突
+  - 西南
+  references:
+  - https://drc.xizang.gov.cn/gfdy/gfdy_zzzl/202409/t20240903_434451.html
+  related_events:
+  - 7ff5758e-e330-54a5-8823-054cc4e5b1f3
+  - 9a734c53-2a2c-5f72-aaa4-241db06d5436
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  time_raw: 1950年6月21日—1950年7月10日
+  labels:
+    kind:
+    - event
+    code:
+    - W57
+    topic:
+    - 内部武装冲突
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6468cb87-f50d-5a80-b20f-cbc2705f7a19
+  title: 美国宣布第七舰队介入台湾海峡
+  brief: 朝鲜人民军越过三八线南攻两天后，杜鲁门宣布派舰队阻止对台湾的进攻，也要求台湾方面停止对大陆的海空行动。内战与冷战在海峡交织。
+  time: '1950-06-27'
+  places:
+  - 台湾海峡
+  tags:
+  - 次主要
+  - 军事危机
+  - 台海
+  references:
+  - https://history.state.gov//historicaldocuments/frus1952-54v14p1/d75
+  - https://history.state.gov/milestones/1953-1960/taiwan-strait-crises
+  related_events:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  - f458fffc-20d1-552f-981c-f8855d4fe370
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1950年6月27日
+  labels:
+    kind:
+    - event
+    code:
+    - W03
+    topic:
+    - 军事危机
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 93d4e305-6c85-5eca-8b21-280e352a42b4
+  title: 昌都战役
+  brief: 解放军进攻昌都，藏军战败。西藏地方政府随后在新的军事形势下派代表进京。战场变化与次年协议的签订分列。
+  time: 1950-10
+  places:
+  - 昌都
+  tags:
+  - 次主要
+  - 内部武装冲突
+  - 西藏
+  references:
+  - https://drc.xizang.gov.cn/gfdy/gfdy_zzzl/202606/t20260611_544961.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 3cf8b5d5-3546-5178-90cc-305a78a45b2e
+  time_raw: 1950年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W04
+    topic:
+    - 内部武装冲突
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 220a57d4-26b5-59cf-b02b-c167694829f6
+  title: 抗美援朝战争中的志愿军作战
+  brief: 仁川登陆后，以美军为主的联合国军越过三八线北进。中国人民志愿军十月入朝，战线数度南北移动，后转入阵地战。伤亡、严寒和运输困难把压力传到后方医院、铁路和家庭。
+  time: 1950-10/1953-07
+  people:
+  - 彭德怀
+  - 毛泽东
+  places:
+  - 鸭绿江
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 交战
+  - 朝鲜半岛
+  part_of:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  references:
+  - https://history.state.gov/historicaldocuments/frus1950v07/d665
+  - https://www.xinhuanet.com/2021-06/28/c_1127603399.htm
+  - https://digitallibrary.un.org/record/548753/files/S_3079-EN.pdf#page=2
+  related_events:
+  - 64762222-2546-4325-9075-e9c30cc0be31
+  - de22abc7-a2f0-4c1e-9327-c8b799433f25
+  - 7650536b-60ed-4862-a667-305991775354
+  - 685a125b-191b-503a-a601-540497711dd2
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  time_raw: 1950年10月—1953年7月
+  labels:
+    kind:
+    - event
+    code:
+    - W05
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 3cf8b5d5-3546-5178-90cc-305a78a45b2e
+  title: 中央与西藏地方政府代表签订十七条协议
+  brief: 协议涉及解放军进藏、地方制度及改革安排。签署时的军事压力、代表授权和后来履行情况存在不同叙述，需与地方材料对读。
+  time: '1951-05-23'
+  places:
+  - 北京
+  - 西藏
+  tags:
+  - 次主要
+  - 协议
+  - 西藏
+  references:
+  - https://drc.xizang.gov.cn/gfdy/gfdy_zzzl/202606/t20260611_544961.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 93d4e305-6c85-5eca-8b21-280e352a42b4
+  - 9c309979-77e1-584e-ac60-4b6dafea7374
+  time_raw: 1951年5月23日
+  labels:
+    kind:
+    - event
+    code:
+    - W07
+    topic:
+    - 协议
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e681c71f-8c61-5027-a39d-8354353d5981
+  title: 朝鲜停战谈判与板门店签字
+  brief: 谈判与战斗并行，军事分界线和战俘遣返是难题。朝中方面与联合国军方面签署停战协定，设立非军事区。韩国没有签字，和平条约问题仍悬而未决。
+  time: 1951-07/1953-07-27
+  places:
+  - 开城
+  - 板门店
+  tags:
+  - 主要
+  - 停战
+  - 朝鲜半岛
+  part_of:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  references:
+  - https://digitallibrary.un.org/record/548753/files/S_3079-EN.pdf#page=2
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - 7650536b-60ed-4862-a667-305991775354
+  - cacc6c67-cc09-531a-8221-4751d2224a17
+  time_raw: 1951年7月—1953年7月27日
+  labels:
+    kind:
+    - event
+    code:
+    - W06
+    topic:
+    - 停战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 19433ee7-a728-58a2-bc4c-8c4527de92c9
+  title: 第一次台海危机
+  brief: 炮击金门和沿海岛屿争夺升级。美国与台湾方面签订共同防御条约，沿海岛屿是否在防卫范围内仍有不确定性。危机缓和后，两岸继续分治。
+  time: 1954-09/1955-05
+  places:
+  - 金门
+  - 马祖
+  - 大陈岛
+  tags:
+  - 主要
+  - 军事危机
+  - 台海
+  references:
+  - https://history.state.gov/milestones/1953-1960/taiwan-strait-crises
+  - https://www.zjzzgz.gov.cn/art/2011/4/22/art_1413013_14828117.html
+  related_events:
+  - f458fffc-20d1-552f-981c-f8855d4fe370
+  - 6468cb87-f50d-5a80-b20f-cbc2705f7a19
+  - 17bd1976-44c2-5346-be8f-00e04ec797a8
+  - cd349fd3-1210-5956-b47a-e1afbce31ae5
+  - 77e6b964-c9c8-5c96-8426-81eee06f0308
+  time_raw: 1954年9月—1955年5月
+  labels:
+    kind:
+    - event
+    code:
+    - W08
+    topic:
+    - 军事危机
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 17bd1976-44c2-5346-be8f-00e04ec797a8
+  title: 一江山岛战役
+  brief: 解放军攻占国民党军驻守的一江山岛，大陈岛的防御形势随之改变。此次实际登陆作战与随后大规模撤离分开记载。
+  time: '1955-01-18'
+  places:
+  - 一江山岛
+  tags:
+  - 次主要
+  - 交战
+  - 台海
+  part_of:
+  - 19433ee7-a728-58a2-bc4c-8c4527de92c9
+  references:
+  - https://www.zjzzgz.gov.cn/art/2011/4/22/art_1413013_14828117.html
+  - https://js.bkzx.cn/items?catId=12211
+  related_events:
+  - cd349fd3-1210-5956-b47a-e1afbce31ae5
+  time_raw: 1955年1月18日
+  labels:
+    kind:
+    - event
+    code:
+    - W09
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: cd349fd3-1210-5956-b47a-e1afbce31ae5
+  title: 大陈岛军民撤往台湾
+  brief: 在美军掩护下，国民党军撤出大陈，众多居民随迁台湾。岛屿易手之后，安置、就业与家庭分离仍持续多年。
+  time: 1955-02
+  places:
+  - 大陈岛
+  - 台湾
+  tags:
+  - 次主要
+  - 撤离
+  - 台海
+  part_of:
+  - 19433ee7-a728-58a2-bc4c-8c4527de92c9
+  references:
+  - https://www.zjzzgz.gov.cn/art/2011/4/22/art_1413013_14828117.html
+  - https://history.state.gov/milestones/1953-1960/taiwan-strait-crises
+  related_events:
+  - 17bd1976-44c2-5346-be8f-00e04ec797a8
+  time_raw: 1955年2月
+  labels:
+    kind:
+    - event
+    code:
+    - W10
+    topic:
+    - 撤离
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f8185317-ea18-533b-8b08-d1dfdd7891fd
+  title: 第二次台海危机与金门密集炮战
+  brief: 解放军密集炮击金门，美军为台湾方面补给船只护航。十月炮击方式改变，居民仍需依赖坑道和防空设施。密集作战与此后间歇炮击分期。
+  time: 1958-08-23/1958-10
+  places:
+  - 金门
+  - 厦门
+  tags:
+  - 主要
+  - 交战
+  - 台海
+  references:
+  - https://history.state.gov/milestones/1953-1960/taiwan-strait-crises
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 19433ee7-a728-58a2-bc4c-8c4527de92c9
+  - b6f57f88-7d9e-50ef-9992-a318c1f00974
+  - 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  time_raw: 1958年8月23日—1958年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W11
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: cacc6c67-cc09-531a-8221-4751d2224a17
+  title: 中国人民志愿军完成撤离朝鲜
+  brief: 停战后志愿军仍有部队留驻，参与重建并分批回国。最后一批撤离与停战相隔五年，家属等待团聚的时间也各不相同。
+  time: 1958-10
+  places:
+  - 朝鲜半岛
+  - 安东
+  tags:
+  - 次主要
+  - 撤军
+  - 朝鲜半岛
+  references:
+  - https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html?state=123
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - e681c71f-8c61-5027-a39d-8354353d5981
+  time_raw: 1958年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W12
+    topic:
+    - 撤军
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b6f57f88-7d9e-50ef-9992-a318c1f00974
+  title: 金门间歇炮击与停止炮击
+  brief: 密集炮战后出现单日炮击、双日停火等安排，后来也使用宣传弹。中美建交当天大陆宣布停止炮击。军事降温先于普通家庭恢复探亲。
+  time: 1958-10/1979-01-01
+  places:
+  - 金门
+  - 厦门
+  tags:
+  - 次主要
+  - 交战
+  - 台海
+  references:
+  - https://archives.shqp.gov.cn/archives/dasd/20180710/213805.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - f8185317-ea18-533b-8b08-d1dfdd7891fd
+  - e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  - 5aaef891-9f7f-5d9a-8da4-d051fb5bcce8
+  time_raw: 1958年10月—1979年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - W20
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9c309979-77e1-584e-ac60-4b6dafea7374
+  title: 拉萨武装冲突与达赖喇嘛离藏
+  brief: 拉萨集会后发生武装冲突，解放军控制局势，达赖喇嘛赴印度，西藏地方政府被解散。中国官方称平叛，流亡群体多称起义。此后出现持续的跨境流亡。
+  time: 1959-03
+  people:
+  - 十四世达赖喇嘛
+  places:
+  - 拉萨
+  - 印度
+  tags:
+  - 次主要
+  - 内部武装冲突
+  - 西藏
+  references:
+  - https://drc.xizang.gov.cn/gfdy/gfdy_zzzl/202606/t20260611_544961.html
+  - https://www.pbs.org/wgbh/pages/frontline/shows/tibet/etc/cron.html
+  - https://zh.wikipedia.org/wiki/中华人民共和国历史
+  related_events:
+  - 3cf8b5d5-3546-5178-90cc-305a78a45b2e
+  - 9525b57b-a29c-5c61-8ad0-a785eb099f8a
+  time_raw: 1959年3月
+  labels:
+    kind:
+    - event
+    code:
+    - W13
+    topic:
+    - 内部武装冲突
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9f4b00a8-8576-5d70-88ec-bf088198c252
+  title: 中缅边境清剿国民党残部
+  brief: 退入缅北的国民党部队长期活动，牵涉缅甸主权和边民安全。中缅军队协同作战，部分人员撤往台湾，另有部队转入泰缅边区。
+  time: 1960/1961
+  places:
+  - 云南
+  - 缅甸
+  tags:
+  - 次主要
+  - 交战
+  - 边境
+  references:
+  - https://history.state.gov/historicaldocuments/frus1961-63v23/d42
+  - https://js.bkzx.cn/items?catId=12211
+  related_events:
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1960年—1961年
+  labels:
+    kind:
+    - event
+    code:
+    - W14
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f40df4f5-4b50-541a-a0bb-dc8579e40c7c
+  title: 中国首期派队赴老挝筑路
+  brief: 老挝内战和外部干预延续，中国派工程人员修路。山区运输、疾病与空袭风险影响工期和人员安全。两次派遣中间有间隔。
+  time: 1962-02/1963-03
+  places:
+  - 老挝
+  tags:
+  - 次主要
+  - 境外支援
+  - 老挝
+  references:
+  - https://luangprabang.china-consulate.gov.cn/chn/zlgxw/202412/t20241219_11503280.htm
+  related_events:
+  - 3eed6d8d-0575-5c81-90b8-6ead3cbead06
+  - 2759d3a9-cd83-504a-b3c4-ea005e9fe7fb
+  time_raw: 1962年2月—1963年3月
+  labels:
+    kind:
+    - event
+    code:
+    - W16
+    topic:
+    - 境外支援
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9525b57b-a29c-5c61-8ad0-a785eb099f8a
+  title: 中印边境战争
+  brief: 边界主张重叠，设哨与巡逻摩擦加剧。解放军在东西两段进攻，印军失利。中方宣布单方面停火并在东段后撤，西段仍控制阿克赛钦。边界没有因此划定。
+  time: 1962-10/1962-11
+  places:
+  - 阿克赛钦
+  - 喜马拉雅山东段
+  tags:
+  - 主要
+  - 交战
+  - 中印边境
+  references:
+  - https://indianexpress.com/article/explained/explained-history/1962-india-china-war-lessons-military-preparedness-lac-10929404/
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  - https://www.gov.cn/gongbao/shuju/1963/gwyb196303.pdf#page=11
+  related_events:
+  - 9c309979-77e1-584e-ac60-4b6dafea7374
+  - 0acc47ec-8b69-5967-9a9a-33dbc7541801
+  - a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  - f2d6ca29-b0c1-5c35-88d1-cfcc120259eb
+  time_raw: 1962年10月—1962年11月
+  labels:
+    kind:
+    - event
+    code:
+    - W15
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 3eed6d8d-0575-5c81-90b8-6ead3cbead06
+  title: 援越抗美与中国部队赴越支援
+  brief: 美国扩大对越南北方的轰炸后，中国派防空、工程和铁道等部队赴越，部分直接对空作战，后期还参与扫雷。运输线上的越南居民和支援人员共同承受空袭。
+  time: 1965/1973
+  places:
+  - 越南北部
+  tags:
+  - 主要
+  - 境外支援
+  - 防空作战
+  references:
+  - https://js.bkzx.cn/items?catId=12211
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - f40df4f5-4b50-541a-a0bb-dc8579e40c7c
+  - 2759d3a9-cd83-504a-b3c4-ea005e9fe7fb
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  - 06999a9a-d453-5f4a-b8c4-03ae73f95c2b
+  time_raw: 1965年—1973年
+  labels:
+    kind:
+    - event
+    code:
+    - W18
+    topic:
+    - 境外支援
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 11dff89b-aed4-5a2b-b9de-97ce71a38718
+  title: 八六海战与崇武以东海战
+  brief: 两岸海军八月和十一月分别在东山岛附近及崇武以东海域交战，台湾方面损失多艘舰艇。两场海战之间并无连续数月的战斗。
+  time: 1965-08/1965-11
+  places:
+  - 东山岛
+  - 崇武
+  tags:
+  - 次主要
+  - 交战
+  - 台海
+  references:
+  - https://js.bkzx.cn/items?catId=12211
+  - https://www.mod.gov.cn/gfbw/gfjy_index/15967996_3.html
+  related_events:
+  - f8185317-ea18-533b-8b08-d1dfdd7891fd
+  - b6f57f88-7d9e-50ef-9992-a318c1f00974
+  time_raw: 1965年8月—1965年11月
+  labels:
+    kind:
+    - event
+    code:
+    - W17
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0acc47ec-8b69-5967-9a9a-33dbc7541801
+  title: 乃堆拉与卓拉山口冲突
+  brief: 中印军队在当时的锡金与西藏交界地带两度交火，双方均有伤亡。理解这段边界时需注意，锡金直到1975年才成为印度的邦。
+  time: 1967-09/1967-10
+  places:
+  - 乃堆拉
+  - 卓拉
+  tags:
+  - 次主要
+  - 交战
+  - 中印边境
+  references:
+  - https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo147233/pdf/GOVPUB-D-PURL-gpo147233.pdf#page=305
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  related_events:
+  - 9525b57b-a29c-5c61-8ad0-a785eb099f8a
+  - f95ba599-8d08-5362-a8bf-d48509032665
+  time_raw: 1967年9月—1967年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W19
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2759d3a9-cd83-504a-b3c4-ea005e9fe7fb
+  title: 中国再次派队赴老挝筑路和防空
+  brief: 工程、警卫、防空和后勤人员分批进入老挝北部。除战斗损失外，疾病和施工事故也造成伤亡，墓地和公路留下了这段跨境经历。
+  time: 1968-09/1978-05
+  places:
+  - 老挝
+  tags:
+  - 次主要
+  - 境外支援
+  - 老挝
+  references:
+  - https://luangprabang.china-consulate.gov.cn/chn/zlgxw/202412/t20241219_11503280.htm
+  related_events:
+  - f40df4f5-4b50-541a-a0bb-dc8579e40c7c
+  - 3eed6d8d-0575-5c81-90b8-6ead3cbead06
+  time_raw: 1968年9月—1978年5月
+  labels:
+    kind:
+    - event
+    code:
+    - W21
+    topic:
+    - 境外支援
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f37f608e-312f-58f5-b4d8-d2196b173740
+  title: 珍宝岛武装冲突
+  brief: 中苏关系恶化后，双方在争议江岛多次交火，出现人员和装备损失。边境增兵和战争风险影响到内地疏散、防空和工业布局。
+  time: 1969-03
+  places:
+  - 珍宝岛
+  - 乌苏里江
+  tags:
+  - 主要
+  - 交战
+  - 中苏边境
+  references:
+  - https://www.fmprc.gov.cn/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950078.shtml
+  - https://history.state.gov/historicaldocuments/frus1969-76v34/d59
+  related_events:
+  - 54ae0384-d3c7-5017-b07a-84eb016f7b43
+  - 06999a9a-d453-5f4a-b8c4-03ae73f95c2b
+  - c0fdf030-4549-520d-909b-87dec1e7b4bb
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  time_raw: 1969年3月
+  labels:
+    kind:
+    - event
+    code:
+    - W22
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c0fdf030-4549-520d-909b-87dec1e7b4bb
+  title: 铁列克提武装冲突
+  brief: 中苏西段边境也发生严重交火，中方巡逻人员遭受重大伤亡。与东段珍宝岛相隔数千公里，两线紧张增加了误判风险。
+  time: '1969-08-13'
+  places:
+  - 新疆
+  - 铁列克提
+  tags:
+  - 次主要
+  - 交战
+  - 中苏边境
+  references:
+  - https://www.fmprc.gov.cn/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950078.shtml
+  - https://history.state.gov/historicaldocuments/frus1969-76v34/d59
+  related_events:
+  - f37f608e-312f-58f5-b4d8-d2196b173740
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  time_raw: 1969年8月13日
+  labels:
+    kind:
+    - event
+    code:
+    - W23
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  title: 中苏总理在北京机场会谈
+  brief: 两国总理讨论维持边界现状和避免武装冲突，随后恢复边界谈判。降低眼前战争危险、恢复正常关系和确定边界各用了不同的时间。
+  time: '1969-09-11'
+  people:
+  - 周恩来
+  - 柯西金
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 谈判
+  - 中苏边境
+  references:
+  - https://www.fmprc.gov.cn/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950078.shtml
+  - https://history.state.gov/historicaldocuments/frus1969-76v34/d59
+  related_events:
+  - f37f608e-312f-58f5-b4d8-d2196b173740
+  - c0fdf030-4549-520d-909b-87dec1e7b4bb
+  - 522e546b-4eb7-5841-abc2-bb745ee9fadd
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  time_raw: 1969年9月11日
+  labels:
+    kind:
+    - event
+    code:
+    - W24
+    topic:
+    - 谈判
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0e1b955e-9ce1-5d46-9e2d-e5404ea4c94b
+  title: 西沙海战
+  brief: 中国与南越海军在西沙交战，中方随后控制整个西沙群岛。交战方是当时的越南共和国，越南统一后仍主张对西沙拥有主权。
+  time: 1974-01
+  places:
+  - 西沙群岛
+  tags:
+  - 主要
+  - 交战
+  - 南海
+  references:
+  - https://www.mod.gov.cn/gfbw/wzll/hj/4802832.html
+  - https://www.cfr.org/articles/chinas-maritime-disputes
+  related_events:
+  - da86c2a0-af35-5b35-8f24-ec3c93f24740
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  time_raw: 1974年1月
+  labels:
+    kind:
+    - event
+    code:
+    - W25
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  title: 中越边境战争（对越自卫反击战）
+  brief: 中苏对立、越苏结盟、越南出兵柬埔寨、华侨难民与边境纠纷交织。中国军队越境进攻越南北部后撤回。两国军民伤亡，越北城镇受破坏，越军仍驻柬埔寨，边境战斗延续。
+  time: 1979-02-17/1979-03-16
+  places:
+  - 广西
+  - 云南
+  - 谅山
+  - 高平
+  - 老街
+  tags:
+  - 主要
+  - 交战
+  - 中越边境
+  references:
+  - https://www.cambridge.org/core/books/abs/chinas-use-of-military-force/halfhearted-coercive-diplomacy-chinas-1979-attack-on-vietnam/74618D5C2C913CCD6525A934A4B4DAB2
+  - https://www.fmprc.gov.cn/web//gjhdq_676201/gj_676203/yz_676205/1206_677292/sbgx_677296/
+  - https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11737369.html
+  related_events:
+  - 3eed6d8d-0575-5c81-90b8-6ead3cbead06
+  - 30b438c0-44a1-5887-afa5-5d2d390a0994
+  - 89451ddb-7526-577a-b7fd-b18a1996b70a
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  - e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  time_raw: 1979年2月17日—1979年3月16日
+  labels:
+    kind:
+    - event
+    code:
+    - W26
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 30b438c0-44a1-5887-afa5-5d2d390a0994
+  title: 扣林山与法卡山战斗
+  brief: 中越双方继续争夺边境高地。云南、广西先后发生战斗，边境驻军、民兵和支前群众仍面对炮火与地雷威胁。
+  time: 1981-04/1981-05
+  places:
+  - 云南
+  - 广西
+  - 扣林山
+  - 法卡山
+  tags:
+  - 次主要
+  - 交战
+  - 中越边境
+  references:
+  - https://www.gov.cn/gongbao/shuju/1981/gwyb198109.pdf#page=30
+  - https://www.cqzx.gov.cn/web/article/1437105645582352384/web/content_1437105645582352384.html
+  related_events:
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  - 89451ddb-7526-577a-b7fd-b18a1996b70a
+  time_raw: 1981年4月—1981年5月
+  labels:
+    kind:
+    - event
+    code:
+    - W27
+    topic:
+    - 交战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 89451ddb-7526-577a-b7fd-b18a1996b70a
+  title: 老山、者阴山作战与边境轮战
+  brief: 中方攻占两处高地后，攻防和炮战持续，部队轮换参战。前线救护、运输和疏散长期占用地方资源。此处取主要轮战期，未把最后换防等同于全部边境恢复安全。
+  time: 1984-04/1989
+  places:
+  - 麻栗坡
+  - 老山
+  - 者阴山
+  tags:
+  - 主要
+  - 交战
+  - 中越边境
+  references:
+  - https://www.ynmalipo.jcy.gov.cn/lswz/201904/t20190425_2551401.shtml
+  - https://www.ynmalipo.jcy.gov.cn/lswz/201904/t20190425_2551567.shtml
+  - https://www.ynmalipo.jcy.gov.cn/lswz/201904/t20190425_2551579.shtml
+  related_events:
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  - 30b438c0-44a1-5887-afa5-5d2d390a0994
+  - 18f940ef-159e-5184-8145-d3d8de3df1bd
+  - 01eaacb2-773e-5d97-9eba-80c75bf41da5
+  time_raw: 1984年4月—1989年
+  labels:
+    kind:
+    - event
+    code:
+    - W28
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f95ba599-8d08-5362-a8bf-d48509032665
+  title: 中印东段桑多洛河谷对峙
+  brief: 双方对东段山谷驻守发生争执并增兵。外交接触抑制了升级。这里标记军事紧张的高峰，部分阵地脱离接触要到更晚。
+  time: 1986/1987
+  places:
+  - 桑多洛河谷
+  tags:
+  - 次主要
+  - 军事危机
+  - 中印边境
+  references:
+  - https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo147233/pdf/GOVPUB-D-PURL-gpo147233.pdf#page=305
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  related_events:
+  - 0acc47ec-8b69-5967-9a9a-33dbc7541801
+  - a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  time_raw: 1986年—1987年
+  labels:
+    kind:
+    - event
+    code:
+    - W30
+    topic:
+    - 军事危机
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: da86c2a0-af35-5b35-8f24-ec3c93f24740
+  title: 南沙赤瓜礁海战
+  brief: 中越双方在南沙争夺礁盘时交火，越方舰船和人员损失严重，中方控制赤瓜礁。先开火责任等细节存在不同说法，海上争议延续到两国关系正常化以后。
+  time: '1988-03-14'
+  places:
+  - 南沙群岛
+  - 赤瓜礁
+  tags:
+  - 主要
+  - 交战
+  - 南海
+  references:
+  - https://www.cfr.org/articles/chinas-maritime-disputes
+  - https://il.china-embassy.gov.cn/chn/xzt/diyi111/201605/t20160518_2368241.htm
+  related_events:
+  - 0e1b955e-9ce1-5d46-9e2d-e5404ea4c94b
+  - 18f940ef-159e-5184-8145-d3d8de3df1bd
+  - 6a271aa4-7101-5783-9991-e4d999525ad1
+  time_raw: 1988年3月14日
+  labels:
+    kind:
+    - event
+    code:
+    - W31
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 839ac98c-c131-53d4-8ef5-a0795450404f
+  title: 中苏关系正常化
+  brief: 戈尔巴乔夫访华，两国领导人确认关系正常化。共同边界仍需协商，苏联解体后由中国与俄罗斯等邻国分别完成后续工作。
+  time: 1989-05
+  people:
+  - 邓小平
+  - 戈尔巴乔夫
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 外交缓和
+  - 中苏边境
+  references:
+  - https://www.mfa.gov.cn/web/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950013.shtml
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  - 522e546b-4eb7-5841-abc2-bb745ee9fadd
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  time_raw: 1989年5月
+  labels:
+    kind:
+    - event
+    code:
+    - W54
+    topic:
+    - 外交缓和
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 18f940ef-159e-5184-8145-d3d8de3df1bd
+  title: 中越宣布两国关系正常化
+  brief: 柬埔寨问题的政治解决取得进展，中越领导人会谈并宣布关系正常化。口岸往来与边贸恢复，陆地界线和海上争议仍需分别处理。
+  time: 1991-11
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 外交缓和
+  - 中越边境
+  references:
+  - https://www.fmprc.gov.cn/web//gjhdq_676201/gj_676203/yz_676205/1206_677292/sbgx_677296/
+  related_events:
+  - 89451ddb-7526-577a-b7fd-b18a1996b70a
+  - da86c2a0-af35-5b35-8f24-ec3c93f24740
+  - 3a7d0a0f-06ef-54b1-9d9d-93541445809f
+  time_raw: 1991年11月
+  labels:
+    kind:
+    - event
+    code:
+    - W29
+    topic:
+    - 外交缓和
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  title: 中印签署维护实际控制线地区和平与安宁协定
+  brief: 双方同意在边界问题最终解决前维护实际控制线地区和平。双方对实际控制线走向并非处处一致，巡逻仍可能相遇。
+  time: 1993-09
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 协议
+  - 中印边境
+  references:
+  - https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldwdjqyxgty/202303/P020230320389088864727.pdf#page=1
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  related_events:
+  - 9525b57b-a29c-5c61-8ad0-a785eb099f8a
+  - f95ba599-8d08-5362-a8bf-d48509032665
+  - 65c689b5-a876-5c63-aae3-db5182ace2d8
+  - b1101afb-1659-5677-8d8c-ce6519840b75
+  time_raw: 1993年9月
+  labels:
+    kind:
+    - event
+    code:
+    - W32
+    topic:
+    - 协议
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 572d2855-7830-5b15-910e-b09355b20dd9
+  title: 第三次台海危机
+  brief: 李登辉访美后，大陆进行导弹试射和军事演习。台湾首次领导人直选前夕局势再度升级，美国派遣航母战斗群。此次危机未发展为两岸全面交战。
+  time: 1995-07/1996-03
+  places:
+  - 台湾海峡
+  tags:
+  - 主要
+  - 军事危机
+  - 台海
+  references:
+  - https://www.crisisgroup.org/sites/default/files/2024-01/333-taiwan-strait.pdf#page=26
+  - https://www.mfa.gov.cn/ziliao_674904/zcwj_674915/200011/t20001107_7949744.shtml
+  related_events:
+  - 5aaef891-9f7f-5d9a-8da4-d051fb5bcce8
+  - 19433ee7-a728-58a2-bc4c-8c4527de92c9
+  - c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  time_raw: 1995年7月—1996年3月
+  labels:
+    kind:
+    - event
+    code:
+    - W33
+    topic:
+    - 军事危机
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1b5f6c8f-6f30-548b-b4ad-5c48cb001052
+  title: 中俄等五国签署边境军事互信协定
+  brief: 中国与俄罗斯、哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦在上海签约，通过通报、限制军事活动等措施减少误判。原中苏边界的安全问题由多个邻国共同处理。
+  time: '1996-04-26'
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 协议
+  - 中亚
+  references:
+  - https://www.fmprc.gov.cn/web/ziliao_674904/zyjh_674906/201604/t20160413_9869828.shtml
+  related_events:
+  - c0fdf030-4549-520d-909b-87dec1e7b4bb
+  - 522e546b-4eb7-5841-abc2-bb745ee9fadd
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  time_raw: 1996年4月26日
+  labels:
+    kind:
+    - event
+    code:
+    - W58
+    topic:
+    - 协议
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 853d20f8-0fbb-5892-8988-976456856709
+  title: 中国驻南联盟使馆遭美军轰炸
+  brief: 北约空袭南联盟期间，美军炸弹击中中国使馆，三名中国记者遇难，多人受伤。美国称因目标识别错误而误炸，中方要求调查追责。采用北京时间，当地为五月七日晚。
+  time: '1999-05-08'
+  places:
+  - 贝尔格莱德
+  tags:
+  - 次主要
+  - 军事事件
+  - 中美关系
+  references:
+  - https://www.fmprc.gov.cn/ziliao_674904/historytoday_674971/200305/t20030508_7949058.shtml
+  - https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1999/05/08/statement
+  related_events:
+  - e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  - 6184edfb-8931-5a85-a330-f1dfeee9432c
+  time_raw: 1999年5月8日
+  labels:
+    kind:
+    - event
+    code:
+    - W34
+    topic:
+    - 军事事件
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 3a7d0a0f-06ef-54b1-9d9d-93541445809f
+  title: 中越陆地边界条约与实地勘界
+  brief: 两国签署陆地边界条约后，还要到山地、河谷逐段核查并立碑。2008年底宣布完成勘界立碑工作，后续另签管理文件。条约范围限于陆地边界。
+  time: 1999-12/2008-12
+  places:
+  - 云南
+  - 广西
+  - 河内
+  tags:
+  - 次主要
+  - 划界
+  - 中越边境
+  references:
+  - https://www.fmprc.gov.cn/web//gjhdq_676201/gj_676203/yz_676205/1206_677292/sbgx_677296/
+  - https://www.fmprc.gov.cn/web/wjbxw_673019/200904/t20090402_368710.shtml
+  related_events:
+  - 18f940ef-159e-5184-8145-d3d8de3df1bd
+  - 01eaacb2-773e-5d97-9eba-80c75bf41da5
+  time_raw: 1999年12月—2008年12月
+  labels:
+    kind:
+    - event
+    code:
+    - W35
+    topic:
+    - 划界
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6184edfb-8931-5a85-a330-f1dfeee9432c
+  title: 中美南海撞机事件
+  brief: 美军侦察机与中方战斗机相撞，中国飞行员王伟失踪，后被追认为烈士。美机降落陵水，美方人员经交涉离境。双方对碰撞责任的叙述不同。
+  time: '2001-04-01'
+  people:
+  - 王伟
+  places:
+  - 海南岛
+  - 南海
+  tags:
+  - 次主要
+  - 军事事件
+  - 中美关系
+  references:
+  - https://www.fmprc.gov.cn/web/ziliao_674904/zt_674979/ywzt_675099/2355_676073/2379_676137/200104/t20010403_9289942.shtml
+  - https://www.history.navy.mil/research/archives/Collections/ncdu-det-206/2001/ep-3-collision--crew-detainment-and-homecoming.html
+  - https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/bmz_679954/1206_680528/fyrygth_680536/200104/t20010411_9361186.shtml
+  related_events:
+  - 853d20f8-0fbb-5892-8988-976456856709
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  time_raw: 2001年4月1日
+  labels:
+    kind:
+    - event
+    code:
+    - W37
+    topic:
+    - 军事事件
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 522e546b-4eb7-5841-abc2-bb745ee9fadd
+  title: 中俄完成边界全线勘定与黑瞎子岛交接
+  brief: 中苏和后来的中俄通过多轮协议逐段解决边界问题。黑瞎子岛部分区域完成交接，边防管理有了明确依据。交接范围限于岛的一部分。
+  time: 2008-10
+  places:
+  - 黑瞎子岛
+  - 黑龙江
+  tags:
+  - 次主要
+  - 划界
+  - 中苏边境
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/4815541.html
+  - https://www.fmprc.gov.cn/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950078.shtml
+  related_events:
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  time_raw: 2008年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W36
+    topic:
+    - 划界
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: adfa22aa-bb47-5b5e-8765-dea73e8e3434
+  title: 中国海军首批亚丁湾护航编队启航
+  brief: 海盗袭击威胁商船和海员。中国派舰执行常态化护航，远海补给和跨国协调逐渐成为持续任务。这里只标首次启航。
+  time: '2008-12-26'
+  places:
+  - 三亚
+  - 亚丁湾
+  - 索马里海域
+  tags:
+  - 次主要
+  - 护航
+  - 海外安全
+  references:
+  - https://www.mod.gov.cn/gfbw/jsxd/hh/16278850.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  - b47f792c-394d-5e83-ab95-6d4ab8e8fe5e
+  time_raw: 2008年12月26日
+  labels:
+    kind:
+    - event
+    code:
+    - W38
+    topic:
+    - 护航
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2d1a7cb5-c674-50cd-99ff-c105bda90674
+  title: 利比亚战乱中大规模撤侨
+  brief: 战乱使工地停工、道路和机场受阻。中方协调客轮、包机、陆路交通和军舰护航，分批撤出在利人员。海外就业扩大也带来新的领事保护需求。
+  time: 2011-02/2011-03
+  places:
+  - 利比亚
+  - 希腊
+  - 埃及
+  tags:
+  - 次主要
+  - 撤离
+  - 海外安全
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/4832548_24.html
+  - https://cpc.people.com.cn/n1/2019/0927/c419242-31377783.html
+  related_events:
+  - adfa22aa-bb47-5b5e-8765-dea73e8e3434
+  - b47f792c-394d-5e83-ab95-6d4ab8e8fe5e
+  time_raw: 2011年2月—2011年3月
+  labels:
+    kind:
+    - event
+    code:
+    - W55
+    topic:
+    - 撤离
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: efb6cd4c-4219-5a76-b122-ea699aa4d436
+  title: 中菲黄岩岛对峙开始
+  brief: 菲律宾军舰试图扣查中国渔船，中国公务船介入。对峙后海上执法与出入条件发生变化，渔民能否进入传统渔场成为长期问题。
+  time: 2012-04
+  places:
+  - 黄岩岛
+  tags:
+  - 次主要
+  - 海上对峙
+  - 南海
+  references:
+  - https://amti.csis.org/counter-co-scarborough-standoff/
+  - https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhzcyfllc/201607/t20160713_7949950.shtml
+  related_events:
+  - 2d427bee-50f3-5115-97df-56f0f194477a
+  - 72faa763-5ed5-555a-9f1e-481269ba44b5
+  time_raw: 2012年4月
+  labels:
+    kind:
+    - event
+    code:
+    - W39
+    topic:
+    - 海上对峙
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: f2c4f8b8-2718-5653-81f3-938eb2056c17
+  title: 钓鱼岛购岛争端与巡航增加
+  brief: 日本政府向私人购买三座岛屿，中国反对并加强公务船巡航。日本实施行政管辖，中国大陆与台湾均主张主权。常态接触增加了海空意外风险。
+  time: 2012-09
+  places:
+  - 钓鱼岛
+  - 东海
+  tags:
+  - 次主要
+  - 海上对峙
+  - 东海
+  references:
+  - https://www.cfr.org/articles/chinas-maritime-disputes
+  - https://jp.china-embassy.gov.cn/zrdtx/202405/t20240507_11296347.htm
+  related_events:
+  - 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  - efb6cd4c-4219-5a76-b122-ea699aa4d436
+  time_raw: 2012年9月
+  labels:
+    kind:
+    - event
+    code:
+    - W44
+    topic:
+    - 海上对峙
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 6a271aa4-7101-5783-9991-e4d999525ad1
+  title: 中越围绕海洋石油981平台对峙
+  brief: 中国钻井平台作业引发越南抗议，双方船只发生碰撞。越南部分地区出现针对工厂的暴力事件，工人伤亡并有人撤离。平台撤走后争议仍存。
+  time: 2014-05/2014-07
+  places:
+  - 西沙群岛
+  - 越南
+  tags:
+  - 次主要
+  - 海上对峙
+  - 南海
+  references:
+  - https://amti.csis.org/counter-co-oil-rig-standoff/
+  - https://www.cfr.org/articles/chinas-maritime-disputes
+  related_events:
+  - 0e1b955e-9ce1-5d46-9e2d-e5404ea4c94b
+  - da86c2a0-af35-5b35-8f24-ec3c93f24740
+  - 3a7d0a0f-06ef-54b1-9d9d-93541445809f
+  time_raw: 2014年5月—2014年7月
+  labels:
+    kind:
+    - event
+    code:
+    - W40
+    topic:
+    - 海上对峙
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b47f792c-394d-5e83-ab95-6d4ab8e8fe5e
+  title: 中国海军从也门撤离中外公民
+  brief: 也门战事升级，执行护航任务的中国军舰转赴港口，分批将中国公民和部分外国公民送至吉布提。撤离行动与参加当地内战性质不同。
+  time: 2015-03/2015-04
+  places:
+  - 也门
+  - 吉布提
+  tags:
+  - 次主要
+  - 撤离
+  - 海外安全
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/4832548_24.html
+  - https://www.mod.gov.cn/gfbw/jsxd/hh/16278850.html
+  related_events:
+  - adfa22aa-bb47-5b5e-8765-dea73e8e3434
+  - 2d1a7cb5-c674-50cd-99ff-c105bda90674
+  time_raw: 2015年3月—2015年4月
+  labels:
+    kind:
+    - event
+    code:
+    - W42
+    topic:
+    - 撤离
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b0b9c3f7-78b7-5ded-a9a9-ebcf380ff3ac
+  title: 中国维和人员在南苏丹遇袭牺牲
+  brief: 朱巴交战期间，中国维和步兵营装甲车遭炮弹袭击，两名官兵牺牲，多人受伤。联合国维和人员在保护平民时也承受战火风险。
+  time: '2016-07-10'
+  places:
+  - 朱巴
+  - 南苏丹
+  tags:
+  - 次主要
+  - 维和
+  - 海外安全
+  references:
+  - https://www.mfa.gov.cn/nanhai/chn/fyrbt/201607/t20160712_8521971.htm
+  related_events:
+  - adfa22aa-bb47-5b5e-8765-dea73e8e3434
+  - b47f792c-394d-5e83-ab95-6d4ab8e8fe5e
+  time_raw: 2016年7月10日
+  labels:
+    kind:
+    - event
+    code:
+    - W45
+    topic:
+    - 维和
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2d427bee-50f3-5115-97df-56f0f194477a
+  title: 南海仲裁案裁决公布
+  brief: 菲律宾提起的仲裁涉及海洋权利、地物法律地位和有关海上行为。仲裁庭未裁定岛礁主权，也未划定两国海界。中国政府明确表示不接受、不承认裁决。
+  time: '2016-07-12'
+  places:
+  - 海牙
+  - 南海
+  tags:
+  - 次主要
+  - 法律争端
+  - 南海
+  references:
+  - https://amti.csis.org/arbitration-101-philippines-v-china/
+  - https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Press-Release-No-11-English.pdf#page=1
+  - https://www.fmprc.gov.cn/web/ziliao_674904/1179_674909/201607/t20160712_7947694.shtml
+  related_events:
+  - efb6cd4c-4219-5a76-b122-ea699aa4d436
+  - 72faa763-5ed5-555a-9f1e-481269ba44b5
+  time_raw: 2016年7月12日
+  labels:
+    kind:
+    - event
+    code:
+    - W41
+    topic:
+    - 法律争端
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 65c689b5-a876-5c63-aae3-db5182ace2d8
+  title: 洞朗对峙
+  brief: 中方修路引发争端，印度军队介入，中印人员对峙，八月现场脱离接触。此处涉及中国与不丹尚未划定的边界，需同时考察不丹立场。
+  time: 2017-06/2017-08
+  places:
+  - 洞朗
+  - 不丹
+  tags:
+  - 次主要
+  - 军事危机
+  - 中印边境
+  references:
+  - https://www.mnd.gov.tw/en/File/41428#page=3
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  related_events:
+  - a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  - b1101afb-1659-5677-8d8c-ce6519840b75
+  time_raw: 2017年6月—2017年8月
+  labels:
+    kind:
+    - event
+    code:
+    - W43
+    topic:
+    - 军事危机
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 01eaacb2-773e-5d97-9eba-80c75bf41da5
+  title: 广西法卡山雷场排雷后移交地方
+  brief: 边境扫雷人员在排除危险后把部分土地移交地方。对村民而言，能够重新种地、放牧和通行，是比外交公报更晚到来的变化。一次移交不能代表全线无雷。
+  time: 2018-10
+  places:
+  - 广西
+  - 凭祥
+  - 法卡山
+  tags:
+  - 次主要
+  - 战后恢复
+  - 中越边境
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/4828325.html
+  related_events:
+  - 30b438c0-44a1-5887-afa5-5d2d390a0994
+  - 89451ddb-7526-577a-b7fd-b18a1996b70a
+  - 3a7d0a0f-06ef-54b1-9d9d-93541445809f
+  time_raw: 2018年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W46
+    topic:
+    - 战后恢复
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b1101afb-1659-5677-8d8c-ce6519840b75
+  title: 加勒万河谷冲突
+  brief: 西段多地对峙期间，中印军人夜间发生近距离冲突，双方均有死亡。此后两国增兵并开展多轮军长级会谈。双方对越线责任说法不一。
+  time: '2020-06-15'
+  places:
+  - 加勒万河谷
+  tags:
+  - 主要
+  - 交战
+  - 中印边境
+  references:
+  - https://www.mnd.gov.tw/en/File/41428#page=3
+  - https://www.csis.org/analysis/frozen-line-himalayas
+  - https://www.fsi.mea.gov.in/Images/CPV/140725MEAAnnualReport2024English.pdf#page=78
+  related_events:
+  - a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  - 65c689b5-a876-5c63-aae3-db5182ace2d8
+  - 164d1e8a-c3fc-541e-bfb5-b18dbffa0677
+  time_raw: 2020年6月15日
+  labels:
+    kind:
+    - event
+    code:
+    - W47
+    topic:
+    - 交战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  title: 佩洛西访台与台岛周边演训
+  brief: 美国众议长访台后，解放军在台岛周边多处演训并发射导弹。海空交通需要避开演训区域，台海中线附近的军事活动趋于频繁。
+  time: 2022-08
+  people:
+  - 佩洛西
+  places:
+  - 台湾海峡
+  - 台湾
+  tags:
+  - 主要
+  - 军事危机
+  - 台海
+  references:
+  - https://www.crisisgroup.org/sites/default/files/2024-01/333-taiwan-strait.pdf#page=26
+  - https://www.mod.gov.cn/gfbw/qwfb/4917852.html
+  related_events:
+  - 572d2855-7830-5b15-910e-b09355b20dd9
+  - cf88af03-afe6-5a75-9a36-a8b664ddffb5
+  - 779820a4-7538-5db3-a8d2-72eec2f394c2
+  time_raw: 2022年8月
+  labels:
+    kind:
+    - event
+    code:
+    - W49
+    topic:
+    - 军事危机
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b83e1f2a-9522-5c77-987e-c8d1786ae90b
+  title: 中印东段东章地区冲突
+  brief: 中印边防人员近距离冲突后脱离接触，印方报告双方有人受伤。双方对谁越过实际控制线说法相反。西段谈判期间，东段仍有独立的摩擦风险。
+  time: '2022-12-09'
+  places:
+  - 东章
+  - 达旺
+  tags:
+  - 次主要
+  - 边境冲突
+  - 中印边境
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/4928314.html
+  - https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883008&lang=2&reg=48
+  related_events:
+  - b1101afb-1659-5677-8d8c-ce6519840b75
+  - 164d1e8a-c3fc-541e-bfb5-b18dbffa0677
+  time_raw: 2022年12月9日
+  labels:
+    kind:
+    - event
+    code:
+    - W59
+    topic:
+    - 边境冲突
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 72faa763-5ed5-555a-9f1e-481269ba44b5
+  title: 仁爱礁补给冲突与临时安排
+  brief: 菲律宾向坐滩军舰补给时与中国海警发生严重冲突，菲方人员受伤。七月双方达成补给临时安排，对具体条件仍有不同表述。
+  time: 2024-06/2024-07
+  places:
+  - 仁爱礁
+  tags:
+  - 次主要
+  - 海上对峙
+  - 南海
+  references:
+  - https://www.fmprc.gov.cn/nanhai/chn/fyrbt/202407/t20240722_11457472.htm
+  - https://www.cfr.org/articles/chinas-maritime-disputes
+  related_events:
+  - efb6cd4c-4219-5a76-b122-ea699aa4d436
+  - 2d427bee-50f3-5115-97df-56f0f194477a
+  time_raw: 2024年6月—2024年7月
+  labels:
+    kind:
+    - event
+    code:
+    - W51
+    topic:
+    - 海上对峙
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 164d1e8a-c3fc-541e-bfb5-b18dbffa0677
+  title: 中印就边境部分地段巡逻安排达成协议
+  brief: 双方就有关地段巡逻和脱离接触达成安排，缓解部分摩擦。要区分现场人员分开、兵力缩减和永久划界三个问题。
+  time: 2024-10
+  places:
+  - 中印边境西段
+  tags:
+  - 次主要
+  - 谈判
+  - 中印边境
+  references:
+  - https://www.fsi.mea.gov.in/Images/CPV/140725MEAAnnualReport2024English.pdf#page=78
+  - https://www.mfa.gov.cn/wjdt_674879/zcjd/202410/t20241030_11518445.shtml
+  related_events:
+  - b1101afb-1659-5677-8d8c-ce6519840b75
+  - a4549cfd-6abf-5ae2-924c-80e0b8a35c05
+  time_raw: 2024年10月
+  labels:
+    kind:
+    - event
+    code:
+    - W48
+    topic:
+    - 谈判
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: cf88af03-afe6-5a75-9a36-a8b664ddffb5
+  title: 台岛周边联合利剑－2024B演习
+  brief: 东部战区组织联合利剑－2024B演习。海空兵力同时在台岛多个方向活动，演习成为两岸政治紧张时反复出现的施压手段。
+  time: '2024-10-14'
+  places:
+  - 台湾海峡
+  tags:
+  - 次主要
+  - 军演
+  - 台海
+  references:
+  - https://www.mod.gov.cn/gfbw/wzll/dbzq/16345141.html
+  related_events:
+  - c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  - ff10696a-9503-55bf-92a4-9a8b713aa1a2
+  time_raw: 2024年10月14日
+  labels:
+    kind:
+    - event
+    code:
+    - W50
+    topic:
+    - 军演
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ff10696a-9503-55bf-92a4-9a8b713aa1a2
+  title: 海峡雷霆－2025A演练
+  brief: 东部战区宣布在台湾海峡中南部组织演练。它是四月台岛周边军事活动的一环，按具体演练日记录。
+  time: '2025-04-02'
+  places:
+  - 台湾海峡
+  tags:
+  - 次主要
+  - 军演
+  - 台海
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/yw_214049/16378527.html
+  related_events:
+  - cf88af03-afe6-5a75-9a36-a8b664ddffb5
+  - 439cfb8b-c29f-50aa-a220-c6cbb2fba4d1
+  time_raw: 2025年4月2日
+  labels:
+    kind:
+    - event
+    code:
+    - W52
+    topic:
+    - 军演
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 439cfb8b-c29f-50aa-a220-c6cbb2fba4d1
+  title: 正义使命－2025演习启动
+  brief: 东部战区宣布组织台岛周边联合演习。记录公告与启动时间，和四月行动分开，避免将间隔数月的演训画成一场持续战争。
+  time: '2025-12-29'
+  places:
+  - 台湾海峡
+  tags:
+  - 次主要
+  - 军演
+  - 台海
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/16429616.html
+  related_events:
+  - ff10696a-9503-55bf-92a4-9a8b713aa1a2
+  time_raw: 2025年12月29日
+  labels:
+    kind:
+    - event
+    code:
+    - W53
+    topic:
+    - 军演
+    importance:
+    - 次主要
+    review:
+    - 待复核

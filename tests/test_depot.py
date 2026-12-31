@@ -47,6 +47,36 @@ class TestDepot(TestCase):
                     for item in track.events:
                         self.assertIn(item if isinstance(item, str) else item.id, ids)
 
+    def test_china_reading_paths(self):
+        by_code = {}
+        for name, events in self.files.items():
+            if not name.startswith(("中国史/历代脉络/", "中国史/近现代史/")):
+                continue
+            for event in events:
+                code = event.first_tag("code")
+                self.assertTrue(code and event.has_time() and event.first_tag("brief"), name)
+                self.assertNotIn(code, by_code)
+                by_code[code] = event
+                self.assertLessEqual(event.since, event.until)
+                self.assertTrue(event.all_tags("references"), code)
+                for parent_id in event.all_tags("part_of"):
+                    parent = self.records[parent_id]
+                    self.assertLessEqual(parent.since, event.since, code)
+                    self.assertLessEqual(event.until, parent.until, code)
+
+        def visit(uid, path):
+            self.assertNotIn(uid, path)
+            for parent_id in self.records[uid].all_tags("part_of"):
+                visit(parent_id, path | {uid})
+
+        for event in by_code.values():
+            visit(event.uuid, set())
+        for code in ("A01", "D24", "R30", "N23", "W05", "W26"):
+            self.assertIn(code, by_code)
+        self.assertIn(by_code["N23"].uuid, by_code["W22"].all_tags("related_events"))
+        self.assertEqual([self.records[u].title() for u in by_code["W05"].all_tags("part_of")],
+                         ["朝鲜战争"])
+
     def test_centuries(self):
         self.assertGreater(sum(e.since is not None and e.since.year <= 0
                                for e in self.records.values()), 50)

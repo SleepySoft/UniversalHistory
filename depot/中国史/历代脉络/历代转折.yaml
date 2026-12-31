@@ -1,0 +1,1605 @@
+version: 1
+document_id: 985ea2b9-bb88-5146-9dde-a401e9481064
+events:
+- id: bbeb2621-a98b-5457-a4f4-8190dfd5a5e9
+  title: 二里头聚落与早期国家
+  brief: 道路、宫殿区与作坊显示劳动和资源已有集中组织。遗址年代与夏代后段相近，不能据此把它直接认定为某位夏王的都城。
+  time: 公元前16世纪~
+  places:
+  - 偃师
+  tags:
+  - 主要
+  - 城市
+  - 考古
+  references:
+  - https://xbbjb.ucass.edu.cn/__local/1/F6/34/19CB29C408EB6DDFB0E8D27049C_48A75877_7046A3.pdf#page=1
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  time_raw: 约公元前16世纪
+  labels:
+    kind:
+    - event
+    code:
+    - A01
+    topic:
+    - 城市
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4ea70264-630d-597c-a8c5-9a82a9d1703e
+  title: 殷墟的王室占卜与青铜生产
+  brief: 甲骨卜辞留下征战、收成和祭祀记录。王室能够征集人力和物资，也让我们能用同时代文字校对后世传说。
+  time: 公元前13世纪~
+  people:
+  - 武丁
+  places:
+  - 安阳
+  tags:
+  - 主要
+  - 制度
+  - 考古
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - bbeb2621-a98b-5457-a4f4-8190dfd5a5e9
+  time_raw: 约公元前13世纪
+  labels:
+    kind:
+    - event
+    code:
+    - A02
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1b0801b6-b6af-5433-a9e3-c716d68a7fdb
+  title: 西周分封与诸侯建国
+  brief: 周王室让宗亲和功臣在各地建国守土，以宗法、礼制维持关系。距离越远，王室越要依赖地方诸侯自己的军力。
+  time: 公元前11世纪~
+  people:
+  - 周公
+  places:
+  - 镐京
+  - 洛邑
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 613a9333-1adf-4b7c-bd64-77a69a44fafc
+  - 1f62c467-6f81-4ee9-98cb-c00798a157c2
+  time_raw: 约公元前11世纪
+  labels:
+    kind:
+    - event
+    code:
+    - A03
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 26a399a3-30dd-544d-a7c2-d89c74223e6d
+  title: 周平王东迁洛邑
+  brief: 西部安全恶化，王室依靠诸侯东迁。周王保有名义上的共主地位，诸侯开始争夺实际主持会盟和战争的权力。
+  time: -0769
+  people:
+  - 周平王
+  places:
+  - 洛邑
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - dd2ce4e8-049b-42cc-9808-253675823ca8
+  - 1b0801b6-b6af-5433-a9e3-c716d68a7fdb
+  time_raw: 公元前770年
+  labels:
+    kind:
+    - event
+    code:
+    - A04
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: fa346dff-6ee3-5462-81b7-b552f3f96989
+  title: 齐桓公葵丘会盟
+  brief: 齐国依托国力召集诸侯会盟。联盟可以暂时协调秩序，却没有消除各国争夺土地与人口的动机。
+  time: '-0650'
+  people:
+  - 齐桓公
+  - 管仲
+  places:
+  - 葵丘
+  tags:
+  - 次主要
+  - 外交
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 26a399a3-30dd-544d-a7c2-d89c74223e6d
+  time_raw: 公元前651年
+  labels:
+    person_ids:
+    - 25615c6a-0c9e-464d-87d2-5abfddf39ee4
+    kind:
+    - event
+    code:
+    - A05
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e1126fb4-8520-5074-8b6c-e9ae0c682eb8
+  title: 周王承认韩赵魏为诸侯
+  brief: 晋国内部卿族长期争权，韩、赵、魏获得诸侯名分。各国为长期征战重整户籍、土地与军队。
+  time: '-0402'
+  places:
+  - 晋国
+  tags:
+  - 次主要
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - fa346dff-6ee3-5462-81b7-b552f3f96989
+  time_raw: 公元前403年
+  labels:
+    kind:
+    - event
+    code:
+    - A06
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b9b59abe-9998-5e1e-9c5c-748f55940cb8
+  title: 秦孝公起用商鞅变法
+  brief: 以军功授爵、编户和奖耕等办法把农户直接纳入国家动员。秦取得组织优势，服役、连坐也深入日常生活。
+  time: '-0355'
+  people:
+  - 商鞅
+  - 秦孝公
+  places:
+  - 秦国
+  tags:
+  - 主要
+  - 治理
+  - 土地
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - e1126fb4-8520-5074-8b6c-e9ae0c682eb8
+  time_raw: 公元前356年
+  labels:
+    kind:
+    - event
+    code:
+    - A07
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 61c9ccce-913c-5a32-b93d-f8e7046eca63
+  title: 秦完成兼并并推行郡县制
+  brief: 中央任免地方官，统一文字和度量衡。征税、调兵与传递命令更容易，大规模工程和徭役也能迅速压到农户身上。
+  time: '-0220'
+  people:
+  - 秦始皇
+  places:
+  - 咸阳
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - b9b59abe-9998-5e1e-9c5c-748f55940cb8
+  - e4ac5450-d200-468a-984a-24131d7aefe7
+  - 8b114a07-6edf-4244-a6d0-cb462556e302
+  time_raw: 公元前221年
+  labels:
+    kind:
+    - event
+    code:
+    - A08
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 14fc12cf-a93d-507a-82ab-a4d1a4c6802b
+  title: 楚汉争夺天下
+  brief: 正面战场之外，关中持续供给粮兵、韩信等开辟侧翼，帮助刘邦扭转战局。西汉初年仍须与异姓诸侯分享权力。
+  time: -0205/-0201
+  people:
+  - 刘邦
+  - 项羽
+  - 萧何
+  places:
+  - 关中
+  - 荥阳
+  - 垓下
+  tags:
+  - 主要
+  - 战争
+  - 财政
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 56b23f04-25fd-4ac4-9e32-650078609536
+  - a854be16-f19e-4c59-a5f8-06045df08bc8
+  time_raw: 公元前206年—公元前202年
+  labels:
+    kind:
+    - event
+    code:
+    - A09
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4084c2c7-384b-5e84-9755-f3ab3021a6c7
+  title: 文景时期减轻田租与徭役
+  brief: 战乱后户口流散，朝廷减少部分征发，使家庭得以恢复耕作。积累增加的同时，诸侯王控制的资源也在增长。
+  time: -0179/-0140
+  people:
+  - 汉文帝
+  - 汉景帝
+  places:
+  - 长安
+  tags:
+  - 次主要
+  - 土地
+  - 民生
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 14fc12cf-a93d-507a-82ab-a4d1a4c6802b
+  time_raw: 公元前180年—公元前141年
+  labels:
+    kind:
+    - event
+    code:
+    - A10
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 75b2b4a9-21d9-51c0-a2a0-d2125c506186
+  title: 七国之乱与削藩
+  brief: 削藩触发吴楚等国起兵。叛乱平定后，诸侯王直接管理地方的权力进一步受限。
+  time: '-0153'
+  people:
+  - 汉景帝
+  - 晁错
+  - 周亚夫
+  places:
+  - 长安
+  tags:
+  - 次主要
+  - 治理
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 4084c2c7-384b-5e84-9755-f3ab3021a6c7
+  time_raw: 公元前154年
+  labels:
+    kind:
+    - event
+    code:
+    - A11
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 726fd3d1-fefc-58b3-a53e-e19c24154544
+  title: 张骞首次出使西域
+  brief: 汉廷原想联络大月氏夹击匈奴，结盟未成。使团带回沿途政治与物产信息，后续使者和商旅得以接续往来。
+  time: '-0137'
+  people:
+  - 张骞
+  - 汉武帝
+  places:
+  - 长安
+  - 西域
+  tags:
+  - 主要
+  - 外交
+  - 交通
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  time_raw: 公元前138年
+  labels:
+    kind:
+    - event
+    code:
+    - A12
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bfaedb95-ec31-56d1-95f7-8f3386febb03
+  title: 汉廷推行盐铁官营
+  brief: 对匈奴用兵和边地运输耗资巨大，朝廷把盐铁经营收入集中起来。官营器具的价格、质量和民间生计后来成为争论焦点。
+  time: -0118
+  people:
+  - 汉武帝
+  - 桑弘羊
+  places:
+  - 长安
+  tags:
+  - 次主要
+  - 财政
+  - 产业
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 726fd3d1-fefc-58b3-a53e-e19c24154544
+  time_raw: 公元前119年
+  labels:
+    kind:
+    - event
+    code:
+    - A13
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 450e3f33-37c4-51bb-ab2a-74e590b26937
+  title: 王莽代汉建立新朝
+  brief: 王莽试图用改制限制兼并，多次变更货币和制度。地方执行困难，灾荒与起义交织，新朝很快失去控制。
+  time: 0009
+  people:
+  - 王莽
+  places:
+  - 长安
+  tags:
+  - 次主要
+  - 土地
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - d21f144e-1be6-42c4-be18-c1fdde66a9a1
+  time_raw: 公元9年
+  labels:
+    kind:
+    - event
+    code:
+    - A14
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: cada973d-4a35-5cb2-9a5f-f6619fa5cf1c
+  title: 蔡伦奏报改进造纸方法
+  brief: 此前已有纸。利用树皮、麻头等原料改进工艺，给文书、典籍日后的大规模传播提供了更便宜的载体。
+  time: '0105'
+  people:
+  - 蔡伦
+  places:
+  - 洛阳
+  tags:
+  - 次主要
+  - 技术
+  - 教育
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - d21f144e-1be6-42c4-be18-c1fdde66a9a1
+  time_raw: 105年
+  labels:
+    kind:
+    - event
+    code:
+    - A15
+    topic:
+    - 技术
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 17bb5088-054c-5fe9-a7bd-c0d804e1b5ca
+  title: 曹操在许下推行屯田
+  brief: 战争使耕地荒废、军粮短缺。组织流民垦种并由官府分取收成，缓解军粮问题，也把耕作者置于严格管辖下。
+  time: 0196
+  people:
+  - 曹操
+  - 枣祗
+  places:
+  - 许昌
+  tags:
+  - 次主要
+  - 土地
+  - 战争
+  references:
+  - https://chiculture.org.hk/sites/mainsite/files/2021-11/0107_caocao_pdf_hk.pdf#page=20
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 900787eb-127f-40ef-90f9-965c782be4eb
+  - 8338b6ae-609b-4504-8978-0cef17bd8609
+  time_raw: 196年
+  labels:
+    person_ids:
+    - e32b131c-7018-48a0-8ff4-4881d9462818
+    kind:
+    - event
+    code:
+    - A16
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0ccaa6f9-cf57-5421-8d75-48cf54694f04
+  title: 八王之乱
+  brief: 西晋宗王围绕皇权调兵争斗，中央军力耗损。地方武装和各族首领乘势扩张，战乱迫使人口迁徙。
+  time: 0291/0306
+  places:
+  - 洛阳
+  - 长安
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 9ef161f4-b5fb-478c-9c35-d5fd2c16407c
+  time_raw: 291年—306年
+  labels:
+    kind:
+    - event
+    code:
+    - A17
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 653e4d7d-17f2-5e02-98dc-4d47a418eccb
+  title: 洛阳长安相继失守与东晋立足江南
+  brief: 西晋灭亡，南渡士族要与江南大族合作才能立足。南迁带来劳动力和技术，也带来土地安置与户籍冲突。
+  time: 0311/0317
+  people:
+  - 司马睿
+  places:
+  - 洛阳
+  - 长安
+  - 建康
+  tags:
+  - 主要
+  - 迁徙
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 0ccaa6f9-cf57-5421-8d75-48cf54694f04
+  time_raw: 311年—317年
+  labels:
+    person_ids:
+    - 7dc36e59-2f28-4a22-a1d6-69f958cb66e7
+    kind:
+    - event
+    code:
+    - A18
+    topic:
+    - 迁徙
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0f289d1c-c03f-54cd-af1f-777bda61bf3c
+  title: 淝水之战
+  brief: 前秦南下受挫，内部联盟随即瓦解。东晋保住江南，北方再次分裂，统一的时间表被改写。
+  time: 0383
+  people:
+  - 苻坚
+  - 谢玄
+  places:
+  - 淝水
+  tags:
+  - 次主要
+  - 战争
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 653e4d7d-17f2-5e02-98dc-4d47a418eccb
+  time_raw: 383年
+  labels:
+    kind:
+    - event
+    code:
+    - A19
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2bc138ff-b00d-57de-9f8c-9a480a12252a
+  title: 刘裕代晋建立刘宋
+  brief: 掌握军队的将领取代东晋皇室。此后宋、齐、梁、陈相继以建康为中心，江南经济成长与宫廷更替并行。
+  time: '0420'
+  people:
+  - 刘裕
+  places:
+  - 建康
+  tags:
+  - 次主要
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 653e4d7d-17f2-5e02-98dc-4d47a418eccb
+  time_raw: 420年
+  labels:
+    kind:
+    - event
+    code:
+    - A20
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 69c3d298-5158-58db-870d-aa26750da112
+  title: 北魏统一北方
+  brief: 北魏结束北方多国并立的主要局面。要从征服转入治理，朝廷必须掌握户口、土地和稳定的赋税来源。
+  time: 0439
+  people:
+  - 拓跋焘
+  places:
+  - 平城
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 0f289d1c-c03f-54cd-af1f-777bda61bf3c
+  time_raw: 439年
+  labels:
+    kind:
+    - event
+    code:
+    - A21
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
+  title: 北魏颁行均田令
+  brief: 国家按身份和劳动力分配可支配土地，把授田同租调、服役联系起来。已有私田和地方豪强限制了实际均分。
+  time: 0485
+  people:
+  - 冯太后
+  - 孝文帝
+  places:
+  - 平城
+  tags:
+  - 主要
+  - 土地
+  - 财政
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 69c3d298-5158-58db-870d-aa26750da112
+  time_raw: 485年
+  labels:
+    kind:
+    - event
+    code:
+    - A22
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b8460e99-0ebe-55e9-962f-c93679379148
+  title: 北魏迁都洛阳
+  brief: 朝廷向中原政治与粮食中心靠近，改服制、姓氏，推动通婚。北方军镇与新都之间的利益距离也随之拉大。
+  time: 0494
+  people:
+  - 孝文帝
+  places:
+  - 平城
+  - 洛阳
+  tags:
+  - 次主要
+  - 治理
+  - 文化
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
+  time_raw: 494年
+  labels:
+    kind:
+    - event
+    code:
+    - A23
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  title: 北魏分裂为东西魏
+  brief: 军镇起事后，军事集团分别拥立皇帝。东魏和西魏后来分别被北齐、北周取代，关中集团逐渐占优。
+  time: 0534/0535
+  people:
+  - 高欢
+  - 宇文泰
+  places:
+  - 邺
+  - 长安
+  tags:
+  - 次主要
+  - 战争
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - b8460e99-0ebe-55e9-962f-c93679379148
+  time_raw: 534年—535年
+  labels:
+    kind:
+    - event
+    code:
+    - A24
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2b86d20f-6445-54c8-8530-586b780708a5
+  title: 北周灭北齐
+  brief: 北周取得北方人口与赋税资源。数年后杨坚接管这一政权，得以集中兵力南下。
+  time: '0577'
+  people:
+  - 宇文邕
+  places:
+  - 邺
+  - 长安
+  tags:
+  - 次主要
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
+  time_raw: 577年
+  labels:
+    kind:
+    - event
+    code:
+    - A25
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
+  title: 隋朝建立并灭陈
+  brief: 隋从北周接收军政机构，平陈后结束南北长期分立。如何持续调运东南粮食成为统一政权的难题。
+  time: 0581/0589
+  people:
+  - 杨坚
+  places:
+  - 长安
+  - 建康
+  tags:
+  - 主要
+  - 治理
+  - 战争
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - 2bc138ff-b00d-57de-9f8c-9a480a12252a
+  - 2b86d20f-6445-54c8-8530-586b780708a5
+  time_raw: 581年—589年
+  labels:
+    kind:
+    - event
+    code:
+    - A26
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c3013dd2-98cd-5727-a911-c01c8e104953
+  title: 隋大规模开凿运河
+  brief: 连接既有水道，使江淮粮食能北运。后世长期受益，短期征发却挤占农时，承担工程的家庭未必等得到回报。
+  time: 0605/0610
+  people:
+  - 隋炀帝
+  places:
+  - 洛阳
+  - 扬州
+  - 涿郡
+  tags:
+  - 主要
+  - 交通
+  - 劳役
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
+  time_raw: 605年—610年
+  labels:
+    kind:
+    - event
+    code:
+    - A27
+    topic:
+    - 交通
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: be4c8bf9-f048-519e-b907-878d9905e05b
+  title: 隋三征高句丽
+  brief: 远征所需兵员、粮草与运输叠加在工程负担上。战事受挫，各地起兵，朝廷难以同时维持前线和地方秩序。
+  time: 0612/0614
+  people:
+  - 隋炀帝
+  places:
+  - 涿郡
+  - 辽东
+  tags:
+  - 次主要
+  - 战争
+  - 劳役
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - c3013dd2-98cd-5727-a911-c01c8e104953
+  time_raw: 612年—614年
+  labels:
+    kind:
+    - event
+    code:
+    - A28
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a8bf7d02-32d0-59d4-8ca9-559507983d3a
+  title: 唐朝建立
+  brief: 李渊在关中建唐，继续与各地割据势力争夺天下。唐沿用并调整隋的官制与选官办法，减少重新建制的成本。
+  time: 0618
+  people:
+  - 李渊
+  - 李世民
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/timelines/china_timeline.htm
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  related_events:
+  - be4c8bf9-f048-519e-b907-878d9905e05b
+  time_raw: 618年
+  labels:
+    kind:
+    - event
+    code:
+    - A29
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 94f88440-6ebd-5708-aa44-091b39c85b85
+  title: 贞观时期整顿吏治与赋役
+  brief: 唐廷在战后重建户籍、节制征役并听取谏诤。边疆扩张与对外交流也依赖恢复起来的财政。
+  time: 0627/0649
+  people:
+  - 唐太宗
+  - 魏征
+  places:
+  - 长安
+  tags:
+  - 次主要
+  - 治理
+  - 民生
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - a8bf7d02-32d0-59d4-8ca9-559507983d3a
+  time_raw: 627年—649年
+  labels:
+    kind:
+    - event
+    code:
+    - A30
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9a5485ee-1d0a-561a-bf1a-2cd30125ccf8
+  title: 文成公主入吐蕃
+  brief: 婚姻建立政治联系，使团、工匠与物品往来增加。唐蕃此后仍有战争与谈判，和亲没有永久消除边地竞争。
+  time: '0641'
+  people:
+  - 文成公主
+  - 松赞干布
+  places:
+  - 长安
+  - 拉萨
+  tags:
+  - 次主要
+  - 外交
+  - 文化
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  related_events:
+  - 94f88440-6ebd-5708-aa44-091b39c85b85
+  time_raw: 641年
+  labels:
+    kind:
+    - event
+    code:
+    - A31
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: ee096a33-30d8-50c6-b8cc-1b8e97c889e3
+  title: 武则天改唐为周
+  brief: 武则天改国号、扩大选才渠道，借新官僚制衡旧集团，也以严厉政治手段压制反对者。政权更替中官僚制度仍在延续。
+  time: 0690/0705
+  people:
+  - 武则天
+  places:
+  - 洛阳
+  tags:
+  - 次主要
+  - 治理
+  - 教育
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 94f88440-6ebd-5708-aa44-091b39c85b85
+  time_raw: 690年—705年
+  labels:
+    kind:
+    - event
+    code:
+    - A32
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: be425ae5-2a27-5046-9c1b-a8e1e53cf73c
+  title: 安史之乱
+  brief: 边镇军队反叛，两京失守。平乱依赖地方军镇和外援，朝廷对部分地区的军税控制减弱，更加倚重东南财赋。
+  time: 0755/0763
+  people:
+  - 安禄山
+  - 史思明
+  - 唐玄宗
+  places:
+  - 范阳
+  - 洛阳
+  - 长安
+  tags:
+  - 主要
+  - 战争
+  - 迁徙
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm
+  related_events:
+  - c3013dd2-98cd-5727-a911-c01c8e104953
+  time_raw: 755年—763年
+  labels:
+    kind:
+    - event
+    code:
+    - A33
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 2dd120d1-3243-5b88-9b03-1b516469ed3c
+  title: 唐推行两税法
+  brief: 人口流动、户籍失实使按丁征收困难。新法按居住地、资产和土地等核税，分夏秋征收，地方额外摊派并未就此消失。
+  time: 0780
+  people:
+  - 杨炎
+  - 唐德宗
+  places:
+  - 长安
+  tags:
+  - 主要
+  - 财政
+  - 土地
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - be425ae5-2a27-5046-9c1b-a8e1e53cf73c
+  time_raw: 780年
+  labels:
+    kind:
+    - event
+    code:
+    - A34
+    topic:
+    - 财政
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 5d6587cb-caa3-543c-b412-eae49bbeb72f
+  title: 王仙芝黄巢起义
+  brief: 盐业管制、灾荒与赋役压力下，起义军跨区流动。唐廷依赖地方将领镇压，军镇分立进一步加深。
+  time: 0875/0884
+  people:
+  - 王仙芝
+  - 黄巢
+  places:
+  - 山东
+  - 广州
+  - 长安
+  tags:
+  - 次主要
+  - 战争
+  - 民生
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 2dd120d1-3243-5b88-9b03-1b516469ed3c
+  time_raw: 875年—884年
+  labels:
+    kind:
+    - event
+    code:
+    - A35
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  title: 朱温代唐与五代更迭开始
+  brief: 北方政权多次由军事集团接替，南方多地维持相对稳定的地方政权。水网、城镇与区域贸易持续发展。
+  time: 0907
+  people:
+  - 朱温
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 治理
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 5d6587cb-caa3-543c-b412-eae49bbeb72f
+  time_raw: 907年
+  labels:
+    kind:
+    - event
+    code:
+    - A36
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  title: 耶律阿保机称帝
+  brief: 契丹政权发展出因地制宜的统治方式。农耕地区与草原社会并存，后来与宋形成长期并立格局。
+  time: 0916
+  people:
+  - 耶律阿保机
+  places:
+  - 契丹
+  tags:
+  - 次主要
+  - 治理
+  - 边疆
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  time_raw: 916年
+  labels:
+    kind:
+    - event
+    code:
+    - A37
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c743497b-2861-570c-9136-6a24499bd3f3
+  title: 陈桥兵变与北宋建立
+  brief: 宋廷逐步收回军队指挥、地方任官和部分财权，降低武将割据的机会，也要由中央负担庞大的常备军支出。
+  time: 0960
+  people:
+  - 赵匡胤
+  places:
+  - 开封
+  tags:
+  - 主要
+  - 治理
+  - 军事
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  related_events:
+  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
+  time_raw: 960年
+  labels:
+    kind:
+    - event
+    code:
+    - A38
+    topic:
+    - 治理
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  title: 宋辽澶渊之盟
+  brief: 宋辽议定边界秩序与岁币。固定财政支出换来较长期的停战，边地互市与生产得以恢复。
+  time: '1005'
+  people:
+  - 宋真宗
+  - 萧太后
+  places:
+  - 澶州
+  tags:
+  - 次主要
+  - 外交
+  - 财政
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 1005年
+  labels:
+    kind:
+    - event
+    code:
+    - A39
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 43a3f55d-1e3e-52f3-a3fc-6f0c3df6b782
+  title: 北宋在益州设交子务
+  brief: 四川铁钱笨重，商人先发行可兑换的纸券。官府接管发行后，便利交易和约束发行量成为同一个问题的两面。
+  time: '1023'
+  places:
+  - 成都
+  tags:
+  - 次主要
+  - 金融
+  - 商贸
+  references:
+  - https://www.csb.gov.hk/hkgcsb/ol/news/no104/html/sc/p4.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  time_raw: 1023年
+  labels:
+    kind:
+    - event
+    code:
+    - A40
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0f5395d2-1cd6-5489-8f37-bc9d37a7d310
+  title: 元昊称帝建立西夏
+  brief: 西夏控制西北交通要地。宋、辽、夏之间交替用兵与议和，马匹、茶叶、粮食和边市都成为谈判筹码。
+  time: '1038'
+  people:
+  - 元昊
+  places:
+  - 兴庆府
+  tags:
+  - 次主要
+  - 边疆
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
+  time_raw: 1038年
+  labels:
+    kind:
+    - event
+    code:
+    - A41
+    topic:
+    - 边疆
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9a7a8d78-8fea-500b-a3c2-2bb3dfcb050d
+  title: 王安石主持新法
+  brief: 新法试图用官贷、改役和整顿军政解决财政与防务困难。基层考核和强制放贷的风险，使救急与增收发生冲突。
+  time: '1069'
+  people:
+  - 王安石
+  - 宋神宗
+  places:
+  - 开封
+  tags:
+  - 次主要
+  - 财政
+  - 土地
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - c743497b-2861-570c-9136-6a24499bd3f3
+  - 0f5395d2-1cd6-5489-8f37-bc9d37a7d310
+  time_raw: 1069年
+  labels:
+    kind:
+    - event
+    code:
+    - A42
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: eb173f2a-a6b9-5f0d-a335-32b661aba3be
+  title: 金建国并灭辽
+  brief: 女真诸部建立金朝。宋试图联金收回燕云，辽亡后原有均势消失，宋直接面对更强的北方军队。
+  time: 1115/1125
+  people:
+  - 完颜阿骨打
+  places:
+  - 东北
+  tags:
+  - 主要
+  - 战争
+  - 边疆
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
+  time_raw: 1115年—1125年
+  labels:
+    kind:
+    - event
+    code:
+    - A43
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7345c12c-2554-5dd1-9e1e-41c30244644c
+  title: 靖康之变与南宋建立
+  brief: 金军俘走徽钦二帝，赵构在应天府即位。南迁人口、江南赋税和水运支撑朝廷重建，许多家庭长期隔绝于南北两地。
+  time: '1127'
+  people:
+  - 宋徽宗
+  - 宋钦宗
+  - 赵构
+  places:
+  - 开封
+  - 商丘
+  - 临安
+  tags:
+  - 主要
+  - 战争
+  - 迁徙
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  related_events:
+  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
+  time_raw: 1127年
+  labels:
+    kind:
+    - event
+    code:
+    - A44
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 5ddf64f3-0b02-5bb2-b945-040265aa803b
+  title: 铁木真统一蒙古诸部
+  brief: 草原诸部被重新组织进军政体系。此后的扩张改变了欧亚交通，也使西夏、金和南宋先后面临蒙古军队的进攻。
+  time: '1206'
+  people:
+  - 成吉思汗
+  places:
+  - 蒙古高原
+  tags:
+  - 次主要
+  - 边疆
+  - 战争
+  references:
+  - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  related_events:
+  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
+  time_raw: 1206年
+  labels:
+    kind:
+    - event
+    code:
+    - A45
+    topic:
+    - 边疆
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
+  title: 蒙古先后灭西夏与金
+  brief: 蒙古灭夏后转向金，南宋也参与攻金。金亡后，宋蒙在中原的直接冲突持续扩大。
+  time: 1227/1234
+  places:
+  - 兴庆府
+  - 蔡州
+  tags:
+  - 次主要
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 0f5395d2-1cd6-5489-8f37-bc9d37a7d310
+  - 5ddf64f3-0b02-5bb2-b945-040265aa803b
+  time_raw: 1227年—1234年
+  labels:
+    kind:
+    - event
+    code:
+    - A46
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 73ac374e-d898-523e-8f79-c8591809b6db
+  title: 忽必烈定国号大元与南宋覆亡
+  brief: 元军沿江推进，1276年临安降元。南宋流亡朝廷又坚持到崖山战败，首都陷落与政权终结相隔三年。
+  time: 1271/1279
+  people:
+  - 忽必烈
+  places:
+  - 大都
+  - 临安
+  - 崖山
+  tags:
+  - 主要
+  - 战争
+  - 治理
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 7345c12c-2554-5dd1-9e1e-41c30244644c
+  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
+  time_raw: 1271年—1279年
+  labels:
+    kind:
+    - event
+    code:
+    - A47
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 84274b2a-03d0-59db-9598-62d9b753a63b
+  title: 元廷试办江南粮食海运
+  brief: 大都与江南粮区相距遥远，元廷试办海运，后来海路和运河并用。节省陆路转运的同时也要承担海难风险。
+  time: '1282'
+  people:
+  - 忽必烈
+  places:
+  - 江南
+  - 大都
+  tags:
+  - 次主要
+  - 交通
+  - 财政
+  references:
+  - https://szzy.7lue.cn/read/fcdc7f28e76bc7877e1d17f9ba4c4f7b/3152856c9288c384113336b14942b568.md
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - c3013dd2-98cd-5727-a911-c01c8e104953
+  - 73ac374e-d898-523e-8f79-c8591809b6db
+  time_raw: 1282年
+  labels:
+    kind:
+    - event
+    code:
+    - A48
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: baeb1643-a826-5c3b-9b7a-2be29b345b60
+  title: 治河征役与红巾军起事
+  brief: 黄河水患、征役和货币困境叠加，起事蔓延。元廷求助地方武装，朱元璋等人也在战争中建立自己的军政组织。
+  time: '1351'
+  people:
+  - 韩山童
+  - 刘福通
+  places:
+  - 黄河下游
+  - 颍州
+  tags:
+  - 主要
+  - 劳役
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 84274b2a-03d0-59db-9598-62d9b753a63b
+  - 59f8db9d-265c-58dc-86ba-9149ea84a41d
+  time_raw: 1351年
+  labels:
+    kind:
+    - event
+    code:
+    - A49
+    topic:
+    - 劳役
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c6cc2d65-7d75-55e0-8e68-161d9e3965df
+  title: 朱元璋废中书省与丞相
+  brief: 胡惟庸案后，六部直接对皇帝负责。决策权更集中，繁重的文书工作又催生了内阁辅政的需要。
+  time: '1380'
+  people:
+  - 朱元璋
+  places:
+  - 南京
+  tags:
+  - 次主要
+  - 治理
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 59f8db9d-265c-58dc-86ba-9149ea84a41d
+  time_raw: 1380年
+  labels:
+    person_ids:
+    - da7c6a02-b576-5cc8-814c-a9801eb95001
+    kind:
+    - event
+    code:
+    - A50
+    topic:
+    - 治理
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c6a14e3a-bd00-5d64-9e83-d5fedce7284e
+  title: 明末农民战争与大顺政权兴起
+  brief: 旱灾、饥荒和军费摊派叠加，大批农民与失去生计的军民加入流动作战。攻入北京后，李自成还要应付军粮、地方接管与清军入关。
+  time: 1627/1644
+  people:
+  - 李自成
+  - 张献忠
+  places:
+  - 陕西
+  - 河南
+  - 西安
+  - 北京
+  tags:
+  - 主要
+  - 民生
+  - 战争
+  references:
+  - https://zh.wikipedia.org/wiki/中國歷史年表
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - b4a11d50-50d0-5cc2-90df-5c09a6091c8f
+  - 1dc0a300-a329-58dc-a939-5bac00415c07
+  - b04c29af-c148-5a25-92d2-32c59054a969
+  time_raw: 1627年—1644年
+  labels:
+    kind:
+    - event
+    code:
+    - A51
+    topic:
+    - 民生
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 854855f6-2b43-51ba-8fa8-9e18363fa4c9
+  title: 马戛尔尼使团访华
+  brief: 英国希望增开口岸并改善驻商条件，清廷拒绝多项要求。双方在礼仪、通商管理和常驻外交上存在分歧，此后广州贸易仍在继续。
+  time: '1793'
+  people:
+  - 弘历
+  - 马戛尔尼
+  places:
+  - 热河
+  - 北京
+  tags:
+  - 次主要
+  - 外交
+  - 贸易
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  time_raw: 1793年
+  labels:
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+    kind:
+    - event
+    code:
+    - A52
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 54596ed6-614e-5fe5-9d03-5f3c945c2e02
+  title: 林则徐在广州组织译报和搜集海外资料
+  brief: 禁烟交涉需要了解对手，译员把外国报刊和地理资料带进官署。战后魏源等人借这些材料进一步追问怎样理解外部世界。
+  time: 1839/1840
+  people:
+  - 林则徐
+  places:
+  - 广州
+  tags:
+  - 次主要
+  - 教育
+  - 外交
+  references:
+  - https://zh.wikipedia.org/wiki/中国近代史
+  - https://zh.wikipedia.org/wiki/中国历史
+  related_events:
+  - 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  - c57d2fae-4b19-5587-a864-8ed033b7049e
+  time_raw: 1839年—1840年
+  labels:
+    person_ids:
+    - 3e6e88f1-0b34-5d65-89a4-09a4461f2e51
+    kind:
+    - event
+    code:
+    - A53
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
