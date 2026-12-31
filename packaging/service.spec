@@ -15,8 +15,6 @@ ROOT = Path.cwd()
 PKG = ROOT / "universal_history"
 
 datas = [
-    (str(ROOT / "examples/qing/清朝纪事.json"), "examples/qing"),
-    (str(ROOT / "examples/qing/清代人物.json"), "examples/qing"),
     (str(ROOT / "SKILL"), "SKILL"),
     (str(PKG / "service" / "web"), "universal_history/service/web"),
 ]

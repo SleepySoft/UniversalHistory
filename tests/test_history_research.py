@@ -11,7 +11,10 @@ walk = import_module("SKILL.history-research.scripts.walk")
 
 class ResearchTests(unittest.TestCase):
     def test_qing_sources_and_relationships(self):
-        folder = Path(__file__).resolve().parents[1] / "examples" / "qing"
+        folder = Path(__file__).resolve().parents[2] / "History/depot/China_CN/清朝史"
+        if not folder.parents[1].is_dir():
+            self.skipTest("History depot not checked out")
+        self.assertTrue(folder.is_dir())
         with (folder / "sources.csv").open(encoding="utf-8") as file:
             sources = {row["url"]: row["records"].split() for row in csv.DictReader(file)}
         workspace = Workspace()

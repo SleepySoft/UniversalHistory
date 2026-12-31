@@ -408,7 +408,6 @@ i18n.register("zh-CN", "简体中文", {
   "Link {event} to {place} locally?": "在本地将“{event}”关联到“{place}”？",
   "Previous year": "上一年",
   "Next year": "下一年",
-  "Open Qing history": "打开清朝史",
   "Box select": "框选",
   "Draw route": "绘制路线",
   "Draw area": "绘制区域",

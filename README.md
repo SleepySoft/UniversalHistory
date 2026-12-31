@@ -1,6 +1,6 @@
 # UniversalHistory
 
-Choose **Open files → Open Qing history** to load both events and people. The first visit creates editable copies in your library. Subsequent visits reuse those copies and preserve your edits.
+In the migration checkout, the default local server also lists files under `../History/depot` without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
 
 The [map workspace](docs/spec/how/23-history-map.md) links places, time and geographic threads. Start with the offline terrain map or opt into online street tiles. Import and export GeoJSON, draw routes and regions, or overlay a georeferenced image. Custom layers are local to the browser origin.
 

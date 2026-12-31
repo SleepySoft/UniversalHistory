@@ -1,6 +1,6 @@
 # UniversalHistory
 
-在工作台选择 **打开文件 → 打开清朝史** 即可同时加载《清朝纪事》和《清代人物》。首次打开会在资料库创建可编辑副本，再次打开会保留本地修改。
+在迁移仓库中，本机默认启动时，**打开文件** 会列出 `../History/depot` 下的资料，不自动加载。指定文件、`--library-dir`、`--allow-root` 或其他监听地址时，仅使用显式配置和个人资料库。
 
 网页工作台通过 [HistoryTimeline 公开 API](docs/spec/how/22-history-timeline.md) 使用时间轴。坐标、分轨、绘制、准星和增量更新由控件负责，工作台管理文件、编辑、网络和布局持久化。可直接打开[离线双实例示例](universal_history/service/web/history-timeline/demo.html)。
 
@@ -8,7 +8,7 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [地理视图](docs/spec/how/23-history-map.md)支持浮动、并排、仅地图和仅时间轴。可按准星年份查看地名与历史图层，框选或绘制区域建立地域线索。默认离线地形，现代街道需联网。自建图层保存在当前站点的浏览器中，可导出 GeoJSON。内置清代地名与示意路线，精确历史疆域需要另行导入。
 
-[清朝史阅读框架](examples/qing/)从 1583 年建州起兵至 1912 年清帝退位，分为 160 条事件和 47 位人物两个 JSON 文件。可按主次和主题筛选，也可直接阅读[带来源和人物关联的编年表](examples/qing/阅读表.md)。本批尚待原典复核。
+[清朝史阅读框架](https://github.com/SleepySoft/History/tree/master/depot/China_CN/清朝史/)从 1583 年建州起兵至 1912 年清帝退位，分为 160 条事件和 47 位人物两个 JSON 文件。可按主次和主题筛选，也可直接阅读[带来源和人物关联的编年表](https://github.com/SleepySoft/History/blob/master/depot/China_CN/清朝史/阅读表.md)。本批尚待原典复核。
 
 [明朝史试编](examples/ming/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)从一个事件或年代出发，先梳理有出处的主线和转折，再按节点编号展开支线。默认交付阅读草稿，保留未决问题和续查入口。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
 

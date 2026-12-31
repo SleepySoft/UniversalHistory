@@ -284,7 +284,6 @@ def create_app(
                 "GET /api/parse_time?text=",
                 "GET /api/files",
                 "POST /api/files/load",
-                "POST /api/files/examples/qing",
                 "POST /api/files/import?name=",
                 "POST /api/files/import-pair?name= (text, yaml)",
                 "GET /api/agent/skill",
@@ -582,44 +581,6 @@ def create_app(
                 for item in files
             ],
         }
-
-    @app.post("/api/files/examples/qing")
-    @serialized
-    def open_qing(request: Request):
-        """Open the two editable library copies, preserving edits on repeat visits."""
-        import sys
-
-        if request.headers.get("sec-fetch-site") == "cross-site" or library_dir is None:
-            raise HTTPException(403, "Open the workspace to import files")
-        root = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[2]))
-        folder = root / "examples" / "qing"
-        names = ["清朝纪事.json", "清代人物.json"]
-        pending = []
-        # Check both sources before creating a copy. Never reload an open source.
-        seen = set()
-        for name in names:
-            path = library_dir / name
-            if name in source_paths:
-                continue
-            if path.is_symlink() or path in source_paths.values() or name in workspace.sources():
-                raise HTTPException(409, f"Source already belongs to another file: {name}")
-            original = folder / name
-            try:
-                exists = path.exists()
-                records = read_events(path if exists else original)
-                if not records or any(e.source != name or e.uuid in seen or
-                                      workspace.get_by_uuid(e.uuid) is not None for e in records):
-                    raise HTTPException(409, f"Conflicting example data: {name}")
-                seen.update(e.uuid for e in records)
-                pending.append((path, None if exists else original.read_bytes()))
-            except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
-                raise HTTPException(400, f"Invalid file: {exc}") from exc
-        for path, data in pending:
-            if data is None:
-                load_path(path, file_library.path_id(path))
-            else:
-                create_copy(path, data)
-        return {"sources": names, "event_count": sum(len(workspace.events(s)) for s in names)}
 
     @app.post("/api/files/load", response_model=FileLoadOut)
     @serialized

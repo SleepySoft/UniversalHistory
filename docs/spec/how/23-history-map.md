@@ -1,9 +1,9 @@
 # 历史地理工作台
 
-在 UniversalHistory 目录中启动带有[清朝史](../../../examples/qing/README.md)的工作台。要留住示例原件，可将两份 JSON 复制到自己的资料目录再启动。
+在两个仓库同级检出后，从 UniversalHistory 目录中启动带有[清朝史](https://github.com/SleepySoft/History/tree/master/depot/China_CN/清朝史)的工作台。要留住示例原件，可将两份 JSON 复制到自己的资料目录再启动。
 
 ```bash
-python -m universal_history --library-dir examples/qing examples/qing/清朝纪事.json examples/qing/清代人物.json
+python -m universal_history ../History/depot/China_CN/清朝史/清朝纪事.json ../History/depot/China_CN/清朝史/清代人物.json
 ```
 
 [并排阅读](http://127.0.0.1:8000/?map=split&year=1853&years=30) · [浮动地图](http://127.0.0.1:8000/?map=mini&year=1644&years=30) · [仅地图](http://127.0.0.1:8000/?map=map&year=1911&years=5) · [仅时间轴](http://127.0.0.1:8000/?map=off)

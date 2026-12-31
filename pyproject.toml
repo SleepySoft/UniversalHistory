@@ -27,9 +27,8 @@ universal-history-server = "universal_history.service.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["universal_history*", "SKILL", "examples.qing"]
+include = ["universal_history*", "SKILL"]
 
 [tool.setuptools.package-data]
-"examples.qing" = ["清朝纪事.json", "清代人物.json"]
 universal_history = ["service/web/*", "service/web/history-timeline/*", "service/web/history-map/*", "service/web/history-map/images/*"]
 SKILL = ["*/SKILL.md", "*/agents/*.yaml", "*/scripts/*.py"]

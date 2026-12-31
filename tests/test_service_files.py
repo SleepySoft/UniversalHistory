@@ -24,6 +24,33 @@ def _event_dict() -> dict:
     return event_to_dict(event)
 
 
+class TestDepotDiscovery(unittest.TestCase):
+    def test_default_local_checkout_and_explicit_scope(self):
+        from unittest.mock import patch
+        from universal_history.service import __main__ as cli
+
+        with tempfile.TemporaryDirectory() as tmp, patch("uvicorn.run") as run:
+            root = Path(tmp)
+            (root / ".gitmodules").touch()
+            depot = root / "History/depot/region"
+            depot.mkdir(parents=True)
+            (depot / "records.json").write_text(json.dumps([_event_dict()]))
+            entry = root / "UniversalHistory/universal_history/service/__main__.py"
+            with patch.object(cli, "__file__", str(entry)), patch.object(Path, "home", return_value=root):
+                cli.main([])
+                client = TestClient(run.call_args.args[0])
+                item, = client.get("/api/files").json()["files"]
+                self.assertEqual(item["path"], "region/records.json")
+                self.assertFalse(item["loaded"])
+                loaded = client.post("/api/files/load", json={"file_id": item["id"]})
+                self.assertEqual(loaded.json()["event_count"], 1)
+                for argv in [["--host", "0.0.0.0"], ["--library-dir", str(root / "private")],
+                             ["--allow-root", str(root / "private")]]:
+                    cli.main(argv)
+                    client = TestClient(run.call_args.args[0])
+                    self.assertEqual(client.get("/api/files").json()["files"], [])
+
+
 class TestAllowedFileLibrary(unittest.TestCase):
     def setUp(self):
         self._temp = tempfile.TemporaryDirectory()
@@ -54,25 +81,6 @@ class TestAllowedFileLibrary(unittest.TestCase):
 
 
 class TestServiceFilePanel(unittest.TestCase):
-    def test_qing_reopens_edited_copies_without_overwriting(self):
-        endpoint = "/api/files/examples/qing"
-        client = TestClient(create_app(library_dir=self.root))
-        self.assertEqual(client.post(endpoint, headers={"Sec-Fetch-Site": "cross-site"}).status_code, 403)
-        people = self.root / "清代人物.json"
-        people.write_text("invalid", encoding="utf8")
-        self.assertEqual(client.post(endpoint).status_code, 400)
-        self.assertFalse((self.root / "清朝纪事.json").exists())
-        self.assertEqual(people.read_text(encoding="utf8"), "invalid")
-        people.unlink()
-        self.assertEqual(client.post(endpoint).json()["event_count"], 207)
-        self.assertEqual(client.post(endpoint).json()["event_count"], 207)
-        data = json.loads(people.read_text(encoding="utf8"))
-        data["events"][0]["labels"]["title"] = ["Edited"]
-        people.write_text(json.dumps(data), encoding="utf8")
-        reopened = TestClient(create_app(library_dir=self.root))
-        self.assertEqual(reopened.post(endpoint).json()["event_count"], 207)
-        self.assertIn("Edited", [e["abstract"] for e in reopened.get("/api/events").json()])
-
     def setUp(self):
         self._temp = tempfile.TemporaryDirectory()
         self.root = Path(self._temp.name).resolve()

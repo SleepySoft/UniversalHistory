@@ -51,10 +51,17 @@ def main(argv: list[str] | None = None) -> int:
         help="Server file or directory exposed to the web file panel",
     )
     parser.add_argument("--library-dir", type=Path,
-                        default=Path.home() / ".universal-history" / "files",
+                        default=None,
                         help="Directory for new files and editable imports")
     args = parser.parse_args(argv)
-    library_dir = args.library_dir.expanduser().resolve()
+    # Only the paired local source checkout has an implicit data directory.
+    if (not getattr(sys, "frozen", False) and args.host == "127.0.0.1"
+            and not args.allow_root and not args.files and args.library_dir is None):
+        project = Path(__file__).resolve().parents[3]
+        depot = project / "History" / "depot"
+        if (project / ".gitmodules").is_file() and depot.is_dir() and depot.resolve() == depot:
+            args.allow_root.append(str(depot))
+    library_dir = (args.library_dir or Path.home() / ".universal-history" / "files").expanduser().resolve()
     library_dir.mkdir(parents=True, exist_ok=True)
 
     workspace, source_paths = build_workspace(list(args.files))
