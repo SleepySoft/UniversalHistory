@@ -4,6 +4,8 @@
 
 Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使用 Canvas 绘制。桌面代码与原说明见 [recycled](recycled/README.zh_CN.md)。
 
+[清朝史阅读框架](examples/qing/)从 1583 年建州起兵至 1912 年清帝退位，分为 160 条事件和 47 位人物两个 JSON 文件。可按主次和主题筛选，也可直接阅读[带来源和人物关联的编年表](examples/qing/阅读表.md)。本批尚待原典复核。
+
 [明朝史试编](examples/ming/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)从一个事件或年代出发，先梳理有出处的主线和转折，再按节点编号展开支线。默认交付阅读草稿，保留未决问题和续查入口。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
 
 [正文与 YAML 标注方案](docs/spec/how/19-document-yaml.md)已支持独立 YAML、Markdown 或 TXT 正文与同名 YAML 配对。原文和事件分别保存，一篇文章可标注多条事件。

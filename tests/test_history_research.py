@@ -4,11 +4,64 @@ from pathlib import Path
 import unittest
 
 from universal_history.adapters.json_adapter import JsonFileAdapter
+from universal_history.models.event import Workspace
 
 walk = import_module("SKILL.history-research.scripts.walk")
 
 
 class ResearchTests(unittest.TestCase):
+    def test_qing_sources_and_relationships(self):
+        folder = Path(__file__).resolve().parents[1] / "examples" / "qing"
+        with (folder / "sources.csv").open(encoding="utf-8") as file:
+            sources = {row["url"]: row["records"].split() for row in csv.DictReader(file)}
+        workspace = Workspace()
+        ids, codes = set(), set()
+        for filename, kind in (("清朝纪事.json", "event"), ("清代人物.json", "person")):
+            records = JsonFileAdapter().load_file(str(folder / filename))
+            self.assertTrue(records)
+            for record in records:
+                self.assertEqual((record.source, record.first_tag("kind")), (filename, kind))
+                code = record.first_tag("code")
+                self.assertNotIn(code, codes)
+                self.assertNotIn(record.uuid, ids)
+                ids.add(record.uuid)
+                codes.add(code)
+                self.assertTrue(record.all_tags("references"))
+                for url in record.all_tags("references"):
+                    self.assertIn(code, sources[url])
+                    self.assertIn(url, record.event_text())
+            workspace.load_events(records)
+
+        self.assertEqual(len(workspace.events()), len(ids))
+        for event in workspace.events():
+            self.assertEqual(event.temporal.status, "resolved", event.title())
+            self.assertLessEqual(event.since.value, event.until.value)
+            for target in event.all_tags("related_events"):
+                self.assertIn(target, ids)
+                self.assertNotEqual(target, event.uuid)
+            if event.first_tag("kind") == "person":
+                self.assertTrue(event.all_tags("related_events"))
+                continue
+            self.assertIn(event.first_tag("importance"), ["主要", "次主要"])
+            linked = [workspace.get_by_uuid(uid) for uid in event.all_tags("person_ids")]
+            self.assertEqual([person.title() for person in linked], event.all_tags("people"))
+            for person in linked:
+                self.assertIn(event.uuid, person.all_tags("related_events"))
+                # A death recorded to the year includes the whole year.
+                self.assertLess(person.since.value, event.temporal.parts[0].stop, event.title())
+                self.assertLess(event.since.value, person.temporal.parts[0].stop, event.title())
+            pending = [(event, {event.uuid})]
+            while pending:
+                node, seen = pending.pop()
+                for parent_id in node.to_index().part_of:
+                    self.assertNotIn(parent_id, seen)
+                    parent = workspace.get_by_uuid(parent_id)
+                    self.assertTrue(parent.is_period_event(), parent.title())
+                    self.assertLessEqual(parent.since.value, node.since.value, node.title())
+                    self.assertLessEqual(node.temporal.parts[0].stop,
+                                         parent.temporal.parts[0].stop, node.title())
+                    pending.append((parent, seen | {parent_id}))
+
     def test_scoped_links(self):
         reader = walk.Reader("https://zh.wikipedia.org/wiki/A")
         reader.feed('<a href="./B#x">b</a><a href="/wiki/B">b</a>'
