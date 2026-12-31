@@ -89,6 +89,12 @@ class TimelineTest(unittest.TestCase):
     def check_map(self, page):
         page.wait_for_function("allEvents.length === 207 && !needsSnapshot && !refreshTimer")
         before = page.evaluate("timeline.getViewState()")
+        self.assertEqual(page.locator(".geo-control span").inner_text(), "地图")
+        page.get_by_role("button", name="视图", exact=True).click()
+        page.get_by_role("button", name="地图与地域线索…").click()
+        page.wait_for_selector("#geo-drawer select")
+        self.assertEqual(page.input_value("#geo-mode"), "split")
+        page.select_option("#geo-mode", "off")
         for mode in ["mini", "split", "map", "off", "split"]:
             page.select_option("#geo-mode", mode)
             self.assertEqual(before, page.evaluate("timeline.getViewState()"))

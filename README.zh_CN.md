@@ -2,6 +2,8 @@
 
 在迁移仓库中，本机默认启动时，**打开文件** 会列出 `../History/depot` 下的资料，不自动加载。指定文件、`--library-dir`、`--allow-root` 或其他监听地址时，仅使用显式配置和个人资料库。
 
+选择 **视图 → 地图与地域线索**，可按地域添加线索。工具栏的 **地图** 下拉框可切换浮动、并排、仅地图或仅时间轴。
+
 网页工作台通过 [HistoryTimeline 公开 API](docs/spec/how/22-history-timeline.md) 使用时间轴。坐标、分轨、绘制、准星和增量更新由控件负责，工作台管理文件、编辑、网络和布局持久化。可直接打开[离线双实例示例](universal_history/service/web/history-timeline/demo.html)。
 
 Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使用 Canvas 绘制。桌面代码与原说明见 [recycled](recycled/README.zh_CN.md)。

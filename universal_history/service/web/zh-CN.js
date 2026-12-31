@@ -386,6 +386,8 @@ i18n.register("zh-CN", "简体中文", {
   "Drag a rectangle · Esc to cancel": "拖动框选 · Esc 取消",
   "Map selection": "地图选区",
   "Map unavailable. Check the connection or local assets.": "地图加载失败，请检查网络或本地资源。",
+  "Map": "地图",
+  "Map & geographic threads…": "地图与地域线索…",
   "Geography view": "地理视图",
   "Timeline only": "仅时间轴",
   "Floating map": "浮动地图",

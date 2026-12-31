@@ -640,7 +640,12 @@ const geography=(()=>{
   el("fit").onclick=()=>widget.fit();
   el("lock").setAttribute("aria-pressed",!!config.locked);
   el("lock").onclick=()=>{config.locked=!config.locked;el("lock").setAttribute("aria-pressed",config.locked);persist();};
-  el("browse").onclick=()=>{if(ready)browse();};
+  async function openPlaces(){
+    if(!enabled())setMode("split");
+    await load();
+    if(enabled())browse();
+  }
+  el("browse").onclick=openPlaces;
   el("layers").onclick=()=>{if(ready)layers();};
   el("summary").onclick=()=>{
     const features=selectedPlaces.length?selectedPlaces:index.get(current)?.features;
@@ -697,5 +702,5 @@ const geography=(()=>{
       msg(tr("Unlocated")+" · "+location);
     }
   }
-  return {sync,patch,matches,title,remove,select,locate};
+  return {sync,patch,matches,title,remove,select,locate,openPlaces};
 })();

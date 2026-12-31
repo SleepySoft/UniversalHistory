@@ -1,6 +1,7 @@
 #toolbar {overflow-x:auto;white-space:nowrap}
 #toolbar>* {flex-shrink:0}
 #geo-mode,.geo-panel select,.geo-panel button,.geo-panel input {border:1px solid #d4dee4;background:white;border-radius:6px;padding:5px 8px;font-size:12px;min-width:0}
+.geo-control {display:inline-flex;align-items:center;gap:6px;color:#155b62;font-weight:600;font-size:12px}
 #geo-mode {color:#155b62;font-weight:600;max-width:152px}
 #canvas-wrap {--geo-width:42%;--geo-height:42%;isolation:isolate}
 .geo-panel {position:absolute;inset:0 0 0 auto;width:var(--geo-width);display:flex;flex-direction:column;background:#fff;z-index:6;isolation:isolate;border-left:1px solid #c7d6dc;color:#193640;font-size:12px}
@@ -72,6 +73,6 @@
 #toolbar .toolbar-label {min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
 
 @media(max-width:900px) {
- #geo-mode {order:-1}
+ .geo-control {order:-1}
  .geo-head {scrollbar-width:thin}
 }

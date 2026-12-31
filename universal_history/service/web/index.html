@@ -177,6 +177,7 @@
       <button class="menu-item" data-action="reload">Reload from workspace</button>
     </div></div>
     <div class="menu"><button data-menu-button>View</button><div class="menu-list">
+      <button class="menu-item" data-action="places">Map &amp; geographic threads…</button>
       <button class="menu-item" data-action="filter">Filter…<kbd>Ctrl+L</kbd></button>
       <button class="menu-item" data-action="threads">Timeline Layout &amp; Sources…<kbd>Ctrl+M</kbd></button>
       <div class="menu-sep"></div>
@@ -200,6 +201,12 @@
     <button id="browse">Browse</button>
     <button class="toolbar-primary" data-action="editor">New event</button>
     <button data-action="files">Open files</button>
+    <label class="geo-control"><span>Map</span>
+    <select id="geo-mode" aria-label="Geography view">
+      <option value="off">Timeline only</option><option value="mini">Floating map</option>
+      <option value="split">Timeline + map</option><option value="map">Map only</option>
+    </select>
+    </label>
     <div class="toolbar-divider"></div>
     <button data-action="filter">Filter</button>
     <button data-action="threads">Layout &amp; sources</button>
@@ -207,10 +214,6 @@
     <button data-action="jump">Go to date</button>
     <button data-action="main-period">Main period</button>
     <button data-action="fit">Show all dates</button>
-    <select id="geo-mode" aria-label="Geography view">
-      <option value="off">Timeline only</option><option value="mini">Floating map</option>
-      <option value="split">Timeline + map</option><option value="map">Map only</option>
-    </select>
     <button data-action="orientation">Rotate timeline</button>
     <button id="live-toggle" aria-pressed="true" title="Pause incoming timeline updates">Live</button>
     <button id="tips" aria-pressed="true">Crosshair</button>
@@ -708,6 +711,7 @@ document.querySelectorAll("[data-action]").forEach(button => button.onclick = ()
 function runAction(action) {
   if (action === "files") openFileDialog();
   else if (action === "editor") openEditorForNew("", "");
+  else if (action === "places") geography.openPlaces();
   else if (action === "filter") openFilterDialog();
   else if (action === "threads") openThreadManager();
   else if (action === "optimize") optimizeLayout();
