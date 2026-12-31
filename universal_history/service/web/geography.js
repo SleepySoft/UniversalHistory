@@ -20,6 +20,9 @@ const geography=(()=>{
     const p=f.properties, label=name(f);
     return (p.approximate?"≈ ":"")+label+(p.name!==label?" · "+p.name:"");
   };
+  const localAxis=createPlaceTimeline({el,config,describe,details,eventsFor,
+    dismiss:()=>{if(drawer.hidden){selectedPlaces=[];focus();}},
+    matchesPlace:(event,feature)=>index.get(event.uuid)?.features.includes(feature)});
   function msg(text,delay=4300){
     clearTimeout(timer);
     el("message").textContent=text;
@@ -122,6 +125,7 @@ const geography=(()=>{
     }
     for(const id of records.keys())if(!next.has(id))index.delete(id);
     records=next;dataVersion++;
+    localAxis.sync(catalog);
     if(!records.has(current))current=null;
     for(const def of config.threads){
       const meta=threadMeta(def.id), events=allEvents.filter(e=>matches(e,def));
@@ -143,6 +147,7 @@ const geography=(()=>{
       if(e){records.set(id,e);index.set(id,catalog.resolve(e));}
       else {records.delete(id);index.delete(id);if(id===current)current=null;}
     }
+    localAxis.patch(changes);
     schedule();
   }
   function addThread(spec,suggested){
@@ -172,6 +177,7 @@ const geography=(()=>{
   function render(){
     if(!enabled())return;
     lastYear=year();
+    localAxis.labels();
     const [lo,hi]=extent();
     if(renderedVersion!==dataVersion || lastExtent?.[0]!==lo || lastExtent?.[1]!==hi){
       const counts=new Map();
@@ -201,7 +207,7 @@ const geography=(()=>{
     drawRaster();
     if(selectedPlaces.length && !drawer.hidden){
       const offset=drawer.scrollTop;
-      details(selectedPlaces);
+      details(selectedPlaces,false);
       drawer.scrollTop=offset;
     }else focus();
   }
@@ -280,7 +286,8 @@ const geography=(()=>{
     }
     more();
   }
-  function details(features){
+  function details(features,showAxis=true){
+    if(showAxis && features.length===1)localAxis.open(features[0]);
     selectedPlaces=features;
     const list=eventsFor(features,true);
     timeline.highlightEvents(list.map(e=>e.uuid));
@@ -335,7 +342,20 @@ const geography=(()=>{
     eventRows(list);
   }
   function pick(items){
-    if(items.length===1){details([items[0].feature]);return;}
+    if(items.length===1){
+      close();
+      const feature=items[0].feature;
+      localAxis.open(feature);
+      if(!config.locked && feature.geometry?.type==="Point"){
+        widget.resize();
+        widget.map.panInside(L.latLng(feature.geometry.coordinates.slice(0,2).reverse()),
+          {padding:[24,24],animate:false});
+      }
+      selectedPlaces=[feature];
+      focus();
+      return;
+    }
+    close();
     open(tr("Nearby places"),browse);
     drawer.append(button(tr("Zoom to group"),()=>{close();widget.fit(items.map(i=>i.feature),16);}));
     for(const i of items)drawer.append(entry(describe(i.feature),i.count,()=>details([i.feature])));
@@ -625,7 +645,7 @@ const geography=(()=>{
       if(!widget)init();
       load();
       widget.resize();schedule();
-    }else if(widget){cancel();close();}
+    }else if(widget){localAxis.close();cancel();close();}
     persist();
   }
   el("mode").onchange=()=>setMode(mode());

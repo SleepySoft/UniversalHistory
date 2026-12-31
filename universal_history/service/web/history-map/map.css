@@ -76,3 +76,36 @@
  .geo-control {order:-1}
  .geo-head {scrollbar-width:thin}
 }
+
+.geo-body {display:flex;flex-direction:column}
+.geo-surface {position:relative;flex:1;min-width:0;min-height:0}
+#geo-history {position:relative;display:flex;flex-direction:column;background:#f7fbfa;flex:0 0 var(--place-size,44%);min-height:0;min-width:0;padding-top:6px;box-sizing:border-box}
+#geo-divider {position:absolute;inset:0 0 auto;height:6px;background:#d1e2e1;cursor:ns-resize;touch-action:none}
+#geo-divider::before {content:"";position:absolute;inset:2px calc(50% - 18px);background:#739c9a;border-radius:2px}
+#geo-divider:hover,#geo-divider:focus-visible {background:#8ec6bf}
+.geo-history-head {display:flex;align-items:center;gap:4px;flex:none;padding:4px 6px;overflow:auto;scrollbar-width:thin;color:#155b62;border-bottom:1px solid #d9e6e5}
+.geo-history-head>* {flex:none;white-space:nowrap}
+#geo-place {flex:1;min-width:3em;overflow:hidden;text-overflow:ellipsis}
+#geo-count {color:#587478;font-variant-numeric:tabular-nums}
+.geo-history-head button {padding:3px 6px;color:#155b62}
+#geo-chart {flex:1;min-height:0;background:white}
+#geo-empty {padding:12px;text-align:center;color:#526970;overflow:auto}
+.geo-body[data-axis=vertical] {flex-direction:row}
+[data-axis=vertical] #geo-history {padding:0 0 0 6px}
+[data-axis=vertical] #geo-divider {inset:0 auto 0 0;height:auto;width:6px;cursor:ew-resize}
+[data-axis=vertical] #geo-divider::before {inset:calc(50% - 18px) 2px}
+[data-axis=vertical] .geo-history-head {flex-wrap:wrap}
+[data-axis=vertical] #geo-place {flex-basis:65%}
+[data-axis=vertical] #geo-count {margin-right:auto}
+
+/* A small map can temporarily cover the timeline without resizing its viewport. */
+#canvas-wrap[data-map=mini] .geo-panel:has(.geo-body[data-axis]) {
+  min-height:min(480px,95%);min-width:min(460px,95%);
+}
+@media(max-width:800px) {
+  #canvas-wrap[data-map=split] .geo-panel:has(.geo-body[data-axis]) {
+    min-height:min(500px,92%);box-shadow:0 -4px 14px #26465020;
+  }
+}
+[data-axis=horizontal] #geo-history {flex-basis:clamp(min(168px,60%),var(--place-size),78%)}
+[data-axis=vertical] #geo-history {flex-basis:clamp(min(180px,58%),var(--place-size),78%)}

@@ -2,6 +2,8 @@
 
 直接双击[离线示例](../../../universal_history/service/web/history-timeline/demo.html)即可查看两个独立实例。将同目录的 `history-timeline.js` 复制到自己的页面即可使用，无需构建或启动 Python。通过 HTTP 提供原生模块时，保留同目录的 `index.js`，用 `import {HistoryTimeline} from "./history-timeline/index.js"`。两种入口共用同一实现，经典脚本注册全局构造函数。
 
+构造选项 `preferPointLabels: true` 让小尺寸时间轴在远景缩放时仍尝试为单点排布短标题。空间不足时仍可退回圆点或聚合。默认关闭。地图的[地点时间轴](../../../universal_history/service/web/history-map/place-timeline.js)使用这个选项。
+
 ## 最小接入
 
 ```html

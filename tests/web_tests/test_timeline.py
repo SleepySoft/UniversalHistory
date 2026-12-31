@@ -105,11 +105,50 @@ class TimelineTest(unittest.TestCase):
           const event = allEvents.find(e=>e.abstract==="太平军定都天京");
           return event.locations.includes("南京") && !event.labels;
         }"""))
+        page.evaluate("""() => {
+          const Base = window.HistoryTimeline;
+          window.HistoryTimeline = class extends Base {
+            constructor(...args) { super(...args); window.child = this; }
+          };
+        }""")
         page.click("#geo-lock")
         page.click("#geo-browse")
         page.fill("#geo-drawer input", "天京")
         page.locator("#geo-drawer .geo-list").first.click()
         page.wait_for_selector("#geo-drawer .geo-list:has-text('太平军定都天京')")
+        page.wait_for_selector("#geo-history canvas")
+        self.assertGreater(page.evaluate("parseInt(document.querySelector('#geo-count').textContent)"), 1)
+        page.click("#geo-drawer header button:last-child")
+        page.click("#geo-dismiss")
+        page.locator('.hm-dot[title*="天京"]').first.click(timeout=4000)
+        if page.locator("#geo-drawer").is_visible():
+            page.locator("#geo-drawer .geo-list", has_text="天京").first.click()
+        page.wait_for_selector('#geo-place:has-text("南京")')
+        main = page.evaluate("timeline.getViewState()")
+        point = page.locator("#geo-chart canvas").evaluate("""canvas=>{
+          for(let y=5;y<canvas.clientHeight;y+=5)for(let x=5;x<canvas.clientWidth;x+=5) {
+            const hit=child.hitTest(x,y);
+            if(hit.eventId && !hit.group && [[-2,-2],[2,2]].every(([dx,dy])=>
+                child.hitTest(x+dx,y+dy).eventId===hit.eventId))return {x,y};
+          }
+        }""")
+        self.assertIsNotNone(point)
+        page.locator("#geo-chart canvas").click(position=point)
+        page.wait_for_selector("#editor.open", timeout=4000)
+        page.click("#ed-close")
+        page.evaluate("child.zoom(1.5); child.panBy(12)")
+        span = page.evaluate("child.visibleRange()")
+        page.click("#geo-rotate")
+        self.assertEqual(page.evaluate("child.getViewState().orientation"), "vertical")
+        for old, new in zip(span, page.evaluate("child.visibleRange()")):
+            self.assertAlmostEqual(old, new, delta=1000)
+        self.assertEqual(page.evaluate("timeline.getViewState()"), main)
+        page.focus("#geo-divider")
+        width = page.locator("#geo-chart").bounding_box()["width"]
+        page.keyboard.press("ArrowLeft")
+        self.assertGreater(page.locator("#geo-chart").bounding_box()["width"], width)
+        page.click("#geo-all")
+        page.click("#geo-details")
         page.once("dialog", lambda d: d.accept("江宁追踪"))
         page.click("#geo-drawer .geo-primary")
         count = page.evaluate("threads.find(t=>t.geo).events.length")
@@ -117,12 +156,19 @@ class TimelineTest(unittest.TestCase):
         view = page.evaluate("timeline.getViewState()")
         sample = {"source": "清朝纪事.json", "uuid": "geo-live", "focus_label": "event",
                   "labels": {"location": ["天京"], "time": ["1853年"], "title": ["新增地名"]}}
+        child_view = page.evaluate("child.getViewState()")
+        initial_count = page.evaluate("parseInt(document.querySelector('#geo-count').textContent)")
         for place, size in [("天京", count+1), ("北京", count)]:
             sample["labels"]["location"] = [place]
             response = page.request.post(page.url+"api/events", data=sample)
             self.assertTrue(response.ok, response.text())
             page.wait_for_function("n=>threads.find(t=>t.geo).events.length===n", arg=size)
             self.assertEqual(page.evaluate("timeline.getViewState()"), view)
+            page.wait_for_function("n=>parseInt(document.querySelector('#geo-count').textContent)===n",
+                                   arg=initial_count+size-count, timeout=3000)
+            self.assertEqual(page.evaluate("child.getViewState()"), child_view)
+        page.click("#geo-dismiss")
+        self.assertEqual(page.locator("#geo-history canvas").count(), 0)
         page.click("#geo-box-select")
         box = page.locator("#geo-map").bounding_box()
         page.once("dialog", lambda d: d.accept("框选区域"))
@@ -187,6 +233,8 @@ class TimelineTest(unittest.TestCase):
         page.locator("#geo-drawer input").first.fill("Drawn")
         page.get_by_text("Save layer", exact=True).click()
         page.wait_for_selector("#geo-drawer strong:has-text('Drawn')")
+        page.wait_for_selector("#geo-empty")
+        page.click("#geo-dismiss")
         page.click("#geo-layers")
         page.get_by_text("Add place", exact=True).click()
         page.locator("#geo-map").click(position={"x": 97, "y": 133})

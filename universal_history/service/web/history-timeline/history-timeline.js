@@ -190,8 +190,8 @@ const TimelineLayout = (() => {
   }
 
   function solve(events, scale, count, previous, measure, mode, pins, assignments,
-                 pieces = displayPieces(events)) {
-    const level = levelAt(scale, previous?.level);
+                 pieces = displayPieces(events), minLevel = 0) {
+    const level = Math.max(minLevel, levelAt(scale, previous?.level));
     // Reserve half-open time intervals. Minimum paint widths and text padding
     // must never turn neighbouring periods into competing reservations.
     const periods = Array.from({length:count}, () => []);
@@ -920,7 +920,8 @@ class HistoryTimeline {
         if (refresh || plan.mode !== mode) zoomHistory.set(thread.source, new Map());
         const history = zoomHistory.get(thread.source);
         const current = plan?.mode === mode && plan.orientation === orientation ? plan : null;
-        const level = TimelineLayout.levelAt(scale, current?.level);
+        const minLevel = options.preferPointLabels ? 1 : 0;
+        const level = Math.max(minLevel, TimelineLayout.levelAt(scale, current?.level));
         const key = [orientation, count, scale.toPrecision(10), level].join("/");
         const saved = history.get(key);
         if (covers(saved)) {
@@ -934,7 +935,7 @@ class HistoryTimeline {
           plan = TimelineLayout.solve(thread.events, scale, count, previous,
             (e, detail, width) => labelLength(pointCaption(e, detail, width)),
             mode, state?.offsets ?? meta.pins ?? {},
-            assignments, pieces);
+            assignments, pieces, minLevel);
           const placed = pieces.filter(e => plan.slots.has(TimelineLayout.key(e)));
           Object.assign(plan, {orientation, index, lo, hi, placed,
             assignments:state?.assignments, hasPoints:index.hasPoints});

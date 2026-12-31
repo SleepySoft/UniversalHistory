@@ -235,10 +235,24 @@
           <button id="geo-expand" title="Expand or restore map">⤢</button>
         </div>
         <div class="geo-body">
+          <div class="geo-surface">
           <div id="geo-map"></div>
           <div id="geo-sketch" class="geo-row" hidden></div>
           <div id="geo-box" hidden></div><div id="geo-message" role="status" hidden></div>
           <aside id="geo-drawer" hidden></aside>
+          </div>
+          <section id="geo-history" aria-label="Place timeline" hidden>
+            <div id="geo-divider" role="separator" aria-label="Resize place timeline" tabindex="0"></div>
+            <div class="geo-history-head">
+              <strong id="geo-place"></strong><span id="geo-count" title="Dated events across all periods"></span>
+              <button id="geo-details">Details</button>
+              <button id="geo-all" title="Show all dates">↔</button>
+              <button id="geo-rotate" title="Rotate timeline"></button>
+              <button id="geo-dismiss" title="Close">×</button>
+            </div>
+            <div id="geo-chart"></div>
+            <div id="geo-empty" hidden>No dated events for this place</div>
+          </section>
         </div>
         <div class="geo-foot">
           <button id="geo-prev" title="Previous year">‹</button>
@@ -570,7 +584,7 @@ async function reload(canApply = null) {
   return true;
 }
 
-function showGroup(item) {
+function showGroup(item, chart = timeline) {
   const page = document.getElementById("text-body");
   showTextDialog(tr("{count} events · {file}", {count:item.group.length, file:fileLabel(item.threadId)}), "");
   const zoom = document.createElement("button");
@@ -580,8 +594,8 @@ function showGroup(item) {
     const times = item.group.map(e => e.since);
     const lo = times.reduce((a,b) => Math.min(a,b)), hi = times.reduce((a,b) => Math.max(a,b));
     closeDialog("text-dialog");
-    if (hi > lo) timeline.setRange(lo-(hi-lo)/6, hi+(hi-lo)/6);
-    else { timeline.goTo(lo); timeline.zoom(4); }
+    if (hi > lo) chart.setRange(lo-(hi-lo)/6, hi+(hi-lo)/6);
+    else { chart.goTo(lo); chart.zoom(4); }
   };
   page.append(zoom);
   for (const event of item.group) {
@@ -1650,6 +1664,7 @@ resize();
 <script src="history-map/leaflet.js"></script>
 <script src="history-map/places.js"></script>
 <script src="history-map/history-map.js"></script>
+<script src="history-map/place-timeline.js"></script>
 <script src="geography.js"></script>
 <script>applyInitialView();reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));</script>
 <script src="live.js"></script>

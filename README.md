@@ -2,6 +2,8 @@
 
 In the migration checkout, the default local server also lists files under `../History/depot` without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
 
+Click a map marker to explore all dated records for that place on an independent timeline. Rotate it to dock below or beside the map, drag the divider to resize, and select an event to read it.
+
 The [map workspace](docs/spec/how/23-history-map.md) links places, time and geographic threads. Start with the offline terrain map or opt into online street tiles. Import and export GeoJSON, draw routes and regions, or overlay a georeferenced image. Custom layers are local to the browser origin.
 
 The [HistoryTimeline widget](docs/spec/how/22-history-timeline.md) runs without a backend. Open the [offline demo](universal_history/service/web/history-timeline/demo.html) to compare two independent views. The workspace handles files, editing, live subscriptions and layout persistence.
