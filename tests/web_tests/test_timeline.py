@@ -21,6 +21,18 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_open_bundled_qing_history(self):
+        def check(page):
+            for _ in range(2):
+                page.click("#toolbar [data-action=files]")
+                page.click("#open-qing")
+                page.wait_for_selector("#file-dialog", state="hidden")
+                page.wait_for_function("allEvents.length===207 && timeline.getThreads().length===2")
+                self.assertEqual(page.evaluate("threads.map(t=>t.eventCount).sort((a,b)=>a-b)"), [47, 160])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_browser(create_app(library_dir=Path(tmp)), check, locale="zh-CN", instrument=False)
+
     def test_map_workspace_and_live_threads(self):
         from universal_history.service.__main__ import build_workspace
         folder = Path(__file__).resolve().parents[2] / "examples/qing"

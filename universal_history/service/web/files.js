@@ -79,6 +79,11 @@ async function importRemote(url, name) {
   await importCopy(name, blob);
 }
 const remoteInput = byId("remote-url");
+runFileAction(byId("open-qing"), async () => {
+  const result = await api("/api/files/examples/qing", {method:"POST"});
+  await openLoadedFile(result);
+  timeline.goTo(timeline.fromYear(1750), {spanDays:365.2425*360});
+});
 runFileAction(byId("fetch-file"), () => {
   const url = remoteUrl(remoteInput.value.trim());
   return importRemote(url, decodeURIComponent(url.pathname.split("/").pop()));

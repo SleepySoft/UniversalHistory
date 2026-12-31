@@ -54,6 +54,25 @@ class TestAllowedFileLibrary(unittest.TestCase):
 
 
 class TestServiceFilePanel(unittest.TestCase):
+    def test_qing_reopens_edited_copies_without_overwriting(self):
+        endpoint = "/api/files/examples/qing"
+        client = TestClient(create_app(library_dir=self.root))
+        self.assertEqual(client.post(endpoint, headers={"Sec-Fetch-Site": "cross-site"}).status_code, 403)
+        people = self.root / "清代人物.json"
+        people.write_text("invalid", encoding="utf8")
+        self.assertEqual(client.post(endpoint).status_code, 400)
+        self.assertFalse((self.root / "清朝纪事.json").exists())
+        self.assertEqual(people.read_text(encoding="utf8"), "invalid")
+        people.unlink()
+        self.assertEqual(client.post(endpoint).json()["event_count"], 207)
+        self.assertEqual(client.post(endpoint).json()["event_count"], 207)
+        data = json.loads(people.read_text(encoding="utf8"))
+        data["events"][0]["labels"]["title"] = ["Edited"]
+        people.write_text(json.dumps(data), encoding="utf8")
+        reopened = TestClient(create_app(library_dir=self.root))
+        self.assertEqual(reopened.post(endpoint).json()["event_count"], 207)
+        self.assertIn("Edited", [e["abstract"] for e in reopened.get("/api/events").json()])
+
     def setUp(self):
         self._temp = tempfile.TemporaryDirectory()
         self.root = Path(self._temp.name).resolve()

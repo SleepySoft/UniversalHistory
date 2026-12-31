@@ -115,6 +115,8 @@
   .dialog-body { margin:0 12px 12px; padding:0 5px; overflow:auto; }
   .dialog-footer { display:flex; justify-content:flex-end; gap:8px; padding:0 16px 14px; }
   .file-tools { display:flex; gap:8px; flex-wrap:wrap; margin:0 16px 10px; }
+  #qing-example { align-items:center; color:var(--muted); font-size:13px; }
+  #qing-example[hidden] { display:none; }
   .file-tools input:not([hidden]) { flex:1; min-width:140px; padding:8px; border:1px solid var(--line); border-radius:6px; }
   #library-path,#owner-path { overflow-wrap:anywhere; font-size:12px; color:var(--muted); margin-bottom:8px; }
   #file-list .file-path { white-space:normal; overflow-wrap:anywhere; }
@@ -323,6 +325,10 @@
   <div class="dialog">
     <div class="dialog-header"><h3>Files</h3><button class="btn" data-close="file-dialog">×</button></div>
     <div class="dialog-hint" id="library-path"></div>
+    <div class="file-tools" id="qing-example" hidden>
+      <button class="btn btn-primary" id="open-qing">Open Qing history</button>
+      <span>清朝纪事.json · 清代人物.json</span>
+    </div>
     <div class="file-tools">
       <input id="new-name" placeholder="File name (.yaml, .md, .txt, .his, .json)" aria-label="New filename">
       <button class="btn" id="create-file">Create file</button>
@@ -819,6 +825,7 @@ async function refreshFiles() {
   fileList.append(loading);
   try {
     const catalog = await api("/api/files");
+    document.getElementById("qing-example").hidden = !catalog.library_dir;
     document.getElementById("library-path").textContent = catalog.library_dir
       ? tr("New files and copies go to {path}", {path:catalog.library_dir}) : tr("Imports disabled by server");
     fileList.replaceChildren();
