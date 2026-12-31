@@ -1591,6 +1591,7 @@ class HistoryTimeline {
 
 
     function hideTips() {
+      if (!guides.hidden) emit("crosshairLeave");
       frozenTip = false;
       guides.hidden = true;
       canvas.style.cursor = "";
@@ -1850,6 +1851,9 @@ class HistoryTimeline {
       setOrientation: orientation => setViewState({orientation}),
       zoom: factor => setViewState({pxPerDay:clamp(viewState.pxPerDay*factor,1e-11,1e8)}),
       panBy: pixels => setViewState({centerJd:viewState.centerJd-pixels/viewState.pxPerDay}),
+      centerYear: () => jdToGregorian(viewState.centerJd).year,
+      yearAt: us => jdToGregorian(usToJd(us)).year,
+      visibleRange: () => [0,axisLength()].map(pos => jdToUs(axisToTime(pos))),
       timeAt: position => jdToUs(axisToTime(position)),
       positionAt: us => timeToAxis(usToJd(us)),
       hitTest: (x,y) => hitInfo({x,y}),

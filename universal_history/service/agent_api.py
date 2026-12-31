@@ -80,6 +80,8 @@ class EventOut(BaseModel):
 class IndexOut(BaseModel):
     """EventIndex wire form: pointer + time range + abstract."""
     part_of: Optional[List[str]] = None
+    locations: Optional[List[str]] = None
+    place_ids: Optional[List[str]] = None
     time_text: Optional[str] = None
     temporal: Optional[dict] = None
     time_match: Optional[str] = None
@@ -169,6 +171,8 @@ def _index_to_dict(index) -> dict:
         **({"temporal": index.temporal.wire()} if index.temporal else {}),
         **({"time_text": index.time_text} if index.time_text and len(index.time_text) <= 64 else {}),
         **({"part_of": list(index.part_of)} if index.part_of else {}),
+        **({"locations": list(index.locations)} if index.locations else {}),
+        **({"place_ids": list(index.place_ids)} if index.place_ids else {}),
     }
 
 

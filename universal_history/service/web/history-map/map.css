@@ -1,0 +1,77 @@
+#toolbar {overflow-x:auto;white-space:nowrap}
+#toolbar>* {flex-shrink:0}
+#geo-mode,.geo-panel select,.geo-panel button,.geo-panel input {border:1px solid #d4dee4;background:white;border-radius:6px;padding:5px 8px;font-size:12px;min-width:0}
+#geo-mode {color:#155b62;font-weight:600;max-width:152px}
+#canvas-wrap {--geo-width:42%;--geo-height:42%;isolation:isolate}
+.geo-panel {position:absolute;inset:0 0 0 auto;width:var(--geo-width);display:flex;flex-direction:column;background:#fff;z-index:6;isolation:isolate;border-left:1px solid #c7d6dc;color:#193640;font-size:12px}
+.geo-panel[hidden],.geo-panel [hidden] {display:none!important}
+#canvas-wrap[data-map=split] #timeline {right:var(--geo-width)!important}
+#canvas-wrap[data-map=map] #timeline {visibility:hidden;pointer-events:none}
+#canvas-wrap[data-map=map] .geo-panel {width:100%}
+#canvas-wrap[data-map=mini] .geo-panel {right:12px;bottom:12px;top:auto;height:clamp(195px,var(--geo-height),95%);width:clamp(280px,var(--geo-width),95%);border:1px solid #bacdd3;box-shadow:0 8px 25px #23384930;border-radius:12px;overflow:hidden;max-width:98%}
+#canvas-wrap:not([data-map=off]) #status {right:auto;left:8px;bottom:6px;max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.geo-head,.geo-foot,.geo-buttons,.geo-row {display:flex;align-items:center;gap:5px;padding:6px 9px}
+.geo-head,.geo-buttons {overflow-x:auto;scrollbar-width:thin;flex:none}
+.geo-head>* ,.geo-buttons>* {flex:none;white-space:nowrap}
+.geo-head {border-bottom:1px solid #cbdbe0;padding-left:14px}
+.geo-title {font-weight:700;font-size:13px;letter-spacing:.04em;color:#215d62}
+.geo-panel button:hover,.geo-panel button[aria-pressed=true] {color:#165458;background:#e0f1ee;border-color:#77b6ad}
+.geo-panel .geo-primary {background:#19695f;color:white;border-color:#19695f}
+.geo-body {flex:1;position:relative;min-height:0}
+#geo-map {position:absolute;inset:0;z-index:0;background:#bfdbe4;outline:none}
+.geo-foot {background:#f9fbfc;border-top:1px solid #d1e1e4;min-height:35px;flex:none}
+.geo-foot button {background:transparent;border:none;white-space:nowrap;padding:3px;overflow:hidden;text-overflow:ellipsis;color:#185e66;text-align:left}
+#geo-summary {flex:1}
+#geo-drawer {position:absolute;z-index:2;right:0;top:0;bottom:21px;overflow:auto;background:#fffffff7;width:min(320px,88%);padding:10px;box-shadow:-3px 0 13px #28465621;overscroll-behavior:contain}
+#geo-drawer header {display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;font-size:14px}
+#geo-drawer button {white-space:normal}
+#geo-drawer p {line-height:1.55;margin:8px 0;color:#4c6570}
+#geo-drawer .geo-list {display:flex;width:100%;align-items:center;justify-content:space-between;border:0;border-bottom:1px solid #e3ecef;border-radius:0;text-align:left;gap:5px;padding:8px 4px;background:transparent}
+#geo-drawer .geo-list:hover {background:#e9f2f4}
+#geo-drawer small {white-space:nowrap;color:#627b86;font-size:11px}
+#geo-drawer label {display:flex;flex-direction:column;gap:4px;margin:7px 0}
+#geo-drawer .geo-row {padding:0;flex-wrap:wrap}
+#geo-drawer .geo-row>* {flex:auto;min-width:0}
+#geo-grip {position:absolute;z-index:5;left:0;top:0;width:7px;height:100%;cursor:ew-resize;touch-action:none;background:#a9bfca38}
+#geo-grip:hover {background:#61a6b890}
+[data-map=mini] #geo-grip {cursor:nwse-resize;width:13px;height:14px;border-bottom-right-radius:7px;background:#85acb8}
+[data-map=map] #geo-grip {display:none}
+.geo-panel .leaflet-control-attribution {font-size:10px}
+.geo-panel .leaflet-control-zoom a {width:26px;height:26px;line-height:24px;font-size:17px}
+.geo-panel .hm-dot {position:absolute;transform:translate(-50%,-50%);border:2px solid #fff;border-radius:50%;height:var(--diameter);width:var(--diameter);padding:0;background:#236c70;color:white;box-shadow:0 1px 4px #103a4566;font-size:10px;line-height:1;overflow:visible}
+.hm-dot span {position:absolute;left:calc(100% + 4px);top:50%;transform:translateY(-50%);color:#193d43;font-weight:600;font-size:12px;white-space:nowrap;text-shadow:0 0 3px white,1px 1px 1px white,-1px -1px 1px white;max-width:145px;overflow:hidden;text-overflow:ellipsis}
+.geo-panel .hm-area {border-radius:3px;background:#6c768f}
+.geo-panel .hm-group {background:#235889;min-width:19px;min-height:19px}
+.geo-panel .hm-current,.geo-panel .hm-dot:hover {background:#c34c22;color:white;border-color:white}
+.hm-current span {background:white;border-radius:4px;color:#ad4422;padding:3px}
+#geo-message {position:absolute;top:7px;left:48px;right:10px;z-index:1;padding:6px 9px;background:#fff9e9;color:#733e1f;border-radius:6px;box-shadow:0 2px 7px #0002;pointer-events:none}
+#geo-map.picking {cursor:crosshair}
+#geo-map.boxing {touch-action:none}
+#geo-box {position:absolute;background:#216b8340;border:2px dashed #206788;z-index:3;pointer-events:none}
+@container (max-width:470px) {
+ .geo-title {display:none}
+ .geo-head {gap:3px}
+ .geo-head button,.geo-head select {padding:4px}
+}
+.geo-panel {container-type:inline-size}
+@media(max-width:800px) {
+ #canvas-wrap[data-map=split] #timeline {right:0!important;bottom:var(--geo-height)!important}
+ #canvas-wrap[data-map=split] .geo-panel {top:auto;bottom:0;height:var(--geo-height);width:100%;border-left:0}
+ [data-map=split] #geo-grip {height:7px;width:100%;cursor:ns-resize}
+ #canvas-wrap:not([data-map=off]) #status {display:none}
+ #workspace:has(.geo-panel:not([hidden])) #editor.open {position:absolute;right:0;bottom:0;top:98px;max-width:98%;z-index:9}
+}
+
+#geo-sketch {position:absolute;z-index:2;left:50%;bottom:28px;transform:translateX(-50%);border-radius:8px;background:white;box-shadow:0 2px 10px #112f4833;white-space:nowrap}
+.geo-panel button:disabled {opacity:.5;cursor:default}
+#geo-drawer summary {cursor:pointer;color:#215d62;padding:6px 1px}
+#geo-drawer input[type=checkbox] {align-self:start}
+#geo-drawer a {color:#216d86}
+
+#page-details .locate-place {margin-right:8px;color:#156b65;background:#eef8f5}
+#toolbar .toolbar-label {min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
+
+@media(max-width:900px) {
+ #geo-mode {order:-1}
+ .geo-head {scrollbar-width:thin}
+}

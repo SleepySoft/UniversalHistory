@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UniversalHistory</title>
+<link rel="stylesheet" href="history-map/leaflet.css">
+<link rel="stylesheet" href="history-map/map.css">
 <style>
   :root { --bg:#eef2f7; --panel:#ffffff; --panel-soft:#f7f9fc; --line:#dce3ed;
     --text:#182230; --muted:#66758a; --accent:#3569d4; --accent-soft:#edf3ff; --shadow:0 12px 28px rgba(28,45,76,.10); }
@@ -205,14 +207,44 @@
     <button data-action="jump">Go to date</button>
     <button data-action="main-period">Main period</button>
     <button data-action="fit">Show all dates</button>
+    <select id="geo-mode" aria-label="Geography view">
+      <option value="off">Timeline only</option><option value="mini">Floating map</option>
+      <option value="split">Timeline + map</option><option value="map">Map only</option>
+    </select>
     <button data-action="orientation">Rotate timeline</button>
     <button id="live-toggle" aria-pressed="true" title="Pause incoming timeline updates">Live</button>
     <button id="tips" aria-pressed="true">Crosshair</button>
     <span class="toolbar-label">Shift to compare · Alt + drag a label · Ctrl + wheel to zoom</span>
   </div>
   <div id="workspace">
-    <div id="canvas-wrap">
+    <div id="canvas-wrap" data-map="off">
       <div id="timeline" style="position:absolute;inset:0"></div>
+      <section class="geo-panel" id="geo-panel" aria-label="Geography" hidden>
+        <div id="geo-grip" title="Drag to resize map"></div>
+        <div class="geo-head">
+          <button id="geo-browse">Places</button>
+          <select id="geo-scope" aria-label="Time on map">
+            <option value="all">All dates</option><option value="window">Visible dates</option><option value="year">Cursor year</option>
+          </select>
+          <button id="geo-fit">Fit map</button>
+          <button id="geo-lock" aria-pressed="false" title="Keep the map in place on selection">Lock</button>
+          <button id="geo-layers">Layers</button>
+          <button id="geo-expand" title="Expand or restore map">⤢</button>
+        </div>
+        <div class="geo-body">
+          <div id="geo-map"></div>
+          <div id="geo-sketch" class="geo-row" hidden></div>
+          <div id="geo-box" hidden></div><div id="geo-message" role="status" hidden></div>
+          <aside id="geo-drawer" hidden></aside>
+        </div>
+        <div class="geo-foot">
+          <button id="geo-prev" title="Previous year">‹</button>
+          <button id="geo-year" title="Jump to time"></button>
+          <button id="geo-next" title="Next year">›</button>
+          <button id="geo-summary"></button>
+          <button id="geo-box-select" title="Drag a box to create a geographic thread">Box select</button>
+        </div>
+      </section>
       <div id="status">connecting…</div>
     </div>
     <aside id="editor">
@@ -256,7 +288,7 @@
           <label><input name="ed-focus" type="radio" value="organization">Org</label>
           <label><input name="ed-focus" type="radio" value="event" checked>Event</label>
         </div></div>
-        <div class="field"><label>Location</label><div class="field-row"><input id="ed-location" type="text"><label><input id="lock-location" type="checkbox">Lock</label></div></div>
+        <div class="field"><label>Location</label><div class="field-row"><input id="ed-location" type="text" list="geo-names"><datalist id="geo-names"></datalist><label><input id="lock-location" type="checkbox">Lock</label></div></div>
         <div class="field"><label>People</label><div class="field-row"><input id="ed-people" type="text"><label><input id="lock-people" type="checkbox">Lock</label></div></div>
         <div class="field"><label>Organization</label><div class="field-row"><input id="ed-organization" type="text"><label><input id="lock-organization" type="checkbox">Lock</label></div></div>
         <div class="field"><label>Tags</label><div class="field-row"><input id="ed-tags" type="text"><label><input id="lock-tags" type="checkbox">Lock</label></div></div>
@@ -438,6 +470,7 @@ function threadMeta(source) {
 
 
 function syncThreads() {
+  geography.sync();
   const current = new Set(timeline.getThreads().map(t => t.id));
   timeline.setThreads(threads.map(t => {
     const state = layoutFiles.get(t.source);
@@ -802,10 +835,12 @@ async function refreshFiles() {
 /* ---------- thread manager -------------------------------------------------- */
 function fileLabel(source) {
   if (source === "__filter__") return tr("(filter result)");
+  if (geography.title(source)) return geography.title(source);
   return owners.get(source)?.split(/[\\/]/).pop() || sourceKey(source);
 }
 function sourceDisplay(source) {
   if (source === "__filter__") return tr("(filter result)");
+  if (geography.title(source)) return geography.title(source);
   const path = owners.get(source);
   if (!path) return source + tr(" (memory only)");
   return source === path ? path : `${path} · ${source}`;
@@ -928,6 +963,7 @@ function switchThreadSide(source) {
 }
 function removeThread(source) {
   if (!confirm(tr("Remove '{file}' from the view?\nEvents remain in the workspace.", {file:sourceDisplay(source)}))) return;
+  geography.remove(source);
   threadMeta(source).visible = false;
   threads = threads.filter(thread => thread.source !== source);
   if (source === "__filter__") { activeFilter = null; filterEvents = null; prefs.filterConfig = null; }
@@ -946,7 +982,7 @@ function openFilterDialog() {
   select.replaceChildren();
   const empty = document.createElement("option"); empty.value = ""; empty.textContent = tr("(all sources)");
   select.append(empty);
-  for (const thread of threads.filter(t => t.source !== "__filter__")) {
+  for (const thread of threads.filter(t => !t.custom)) {
     const option = document.createElement("option"); option.value = thread.source;
     option.textContent = sourceDisplay(thread.source); select.append(option);
   }
@@ -1178,6 +1214,7 @@ async function showEvent(uuid, edit = false, content = false) {
     if (version !== selectionVersion || editorDirty) return;
     selected = event;
     editor.classList.add("open"); resize();
+    geography.select(uuid);
     await loadEventIntoEditor(event, edit && !!owners.get(event.source));
     if (content) { switchTab("content"); showDocumentContent(event); }
   } catch (error) { setStatus(localError(error)); }
@@ -1330,6 +1367,13 @@ function renderDetails(event) {
         link.title = tr("Browse records with this {field} label", {field:fieldName(label)});
         link.onclick = () => openBrowse(value, label);
         valueNode.append(link);
+        if (label === "location") {
+          const locate = document.createElement("button");
+          locate.className = "btn locate-place";
+          locate.textContent = tr("Locate");
+          locate.onclick = () => geography.locate(event.uuid, value);
+          valueNode.append(locate);
+        }
       }
     }
     target.append(labelNode, valueNode);
@@ -1580,7 +1624,8 @@ function connectWs() {
 }
 // A shared link can open at a specific era without fitting every data source.
 const initialView = new URLSearchParams(location.search);
-if (initialView.has("year")) {
+function applyInitialView() {
+  if (!initialView.has("year")) return;
   const year = Number(initialView.get("year"));
   const span = Number(initialView.get("years") || 30);
   if (Number.isInteger(year) && Math.abs(year) <= 999999 && span >= 1 && span <= 1e6) {
@@ -1592,7 +1637,11 @@ resize();
 <script src="layout-files.js"></script>
 <script src="files.js"></script>
 <script src="documents.js"></script>
-<script>reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));</script>
+<script src="history-map/leaflet.js"></script>
+<script src="history-map/places.js"></script>
+<script src="history-map/history-map.js"></script>
+<script src="geography.js"></script>
+<script>applyInitialView();reload().catch(error => setStatus(tr("load failed: {error}", {error:localError(error)})));</script>
 <script src="live.js"></script>
 </body>
 </html>

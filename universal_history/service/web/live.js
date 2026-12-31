@@ -82,6 +82,8 @@ function reconcileSnapshot(events, matches) {
     if (!prior || prior.source !== event.source || prior.since !== event.since ||
         prior.until !== event.until || prior.time_text !== event.time_text || prior.abstract !== event.abstract ||
         JSON.stringify(prior.temporal) !== JSON.stringify(event.temporal) ||
+        JSON.stringify(prior.locations) !== JSON.stringify(event.locations) ||
+        JSON.stringify(prior.place_ids) !== JSON.stringify(event.place_ids) ||
         JSON.stringify(prior.part_of) !== JSON.stringify(event.part_of) ||
         before.has(event.uuid) !== after.has(event.uuid) || selected?.uuid === event.uuid) {
       changes.set(event.uuid, event);
@@ -95,11 +97,13 @@ function reconcileSnapshot(events, matches) {
 
 function patchWorkspace(changes, matches) {
   // A deleted or moved record may have no projected item in the current window.
-  const affected = new Set(threads.filter(t => t.events.some(e => changes.has(e.uuid)) ||
+  const affected = new Set(threads.filter(t => t.geo || t.events.some(e => changes.has(e.uuid)) ||
     (t.custom ? matches?.size : [...changes.values()].some(e => e?.source === t.source))));
   patchRecords(allEvents, changes, () => true);
   if (filterEvents) patchRecords(filterEvents, changes, e => matches.has(e.uuid));
+  geography.patch(changes);
   for (const thread of threads) {
+    if (thread.geo) patchRecords(thread.events,changes,e => geography.matches(e,thread.geo));
     if (!thread.custom) patchRecords(thread.events, changes, e => e.source === thread.source);
     thread.eventCount = thread.events.length;
   }
@@ -107,7 +111,7 @@ function patchWorkspace(changes, matches) {
   for (const t of affected) {
     const updated = [], removed = [];
     for (const [id,record] of changes) {
-      if (record && (t.custom ? matches.has(id) : record.source === t.source)) updated.push(record);
+      if (record && (t.geo ? geography.matches(record,t.geo) : t.custom ? matches.has(id) : record.source === t.source)) updated.push(record);
       else removed.push(id);
     }
     batch.push({threadId:t.source, updated, removed});
@@ -148,7 +152,7 @@ async function refreshSelection(next) {
 // Local writes are already committed. Reflect them even if Live is paused.
 async function applyLocalChange(id, event) {
   const index = event && {uuid:id, source:event.source, abstract:event.abstract,
-    since:event.since, until:event.until, temporal:event.temporal, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
+    since:event.since, until:event.until, temporal:event.temporal, locations:event.labels?.location, place_ids:event.labels?.place_ids, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
   pending.delete(id);
   const changes = new Map([[id, index]]);
   const filter = activeFilter;

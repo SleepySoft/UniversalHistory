@@ -21,6 +21,120 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_map_workspace_and_live_threads(self):
+        from universal_history.service.__main__ import build_workspace
+        folder = Path(__file__).resolve().parents[2] / "examples/qing"
+        ws, _ = build_workspace([str(path) for path in folder.glob("*.json")])
+        self.run_browser(create_app(ws), self.check_map, locale="zh-CN", instrument=False)
+
+    def check_map(self, page):
+        page.wait_for_function("allEvents.length === 207 && !needsSnapshot && !refreshTimer")
+        before = page.evaluate("timeline.getViewState()")
+        for mode in ["mini", "split", "map", "off", "split"]:
+            page.select_option("#geo-mode", mode)
+            self.assertEqual(before, page.evaluate("timeline.getViewState()"))
+        page.select_option("#geo-scope", "year")
+        page.evaluate("timeline.goTo(timeline.fromYear(1853))")
+        page.wait_for_selector('.hm-dot[title*="天京"]')
+        self.assertTrue(page.evaluate("""() => {
+          const event = allEvents.find(e=>e.abstract==="太平军定都天京");
+          return event.locations.includes("南京") && !event.labels;
+        }"""))
+        page.click("#geo-lock")
+        page.click("#geo-browse")
+        page.fill("#geo-drawer input", "天京")
+        page.locator("#geo-drawer .geo-list").first.click()
+        page.wait_for_selector("#geo-drawer .geo-list:has-text('太平军定都天京')")
+        page.once("dialog", lambda d: d.accept("江宁追踪"))
+        page.click("#geo-drawer .geo-primary")
+        count = page.evaluate("threads.find(t=>t.geo).events.length")
+        self.assertGreater(count, 0)
+        view = page.evaluate("timeline.getViewState()")
+        sample = {"source": "清朝纪事.json", "uuid": "geo-live", "focus_label": "event",
+                  "labels": {"location": ["天京"], "time": ["1853年"], "title": ["新增地名"]}}
+        for place, size in [("天京", count+1), ("北京", count)]:
+            sample["labels"]["location"] = [place]
+            response = page.request.post(page.url+"api/events", data=sample)
+            self.assertTrue(response.ok, response.text())
+            page.wait_for_function("n=>threads.find(t=>t.geo).events.length===n", arg=size)
+            self.assertEqual(page.evaluate("timeline.getViewState()"), view)
+        page.click("#geo-box-select")
+        box = page.locator("#geo-map").bounding_box()
+        page.once("dialog", lambda d: d.accept("框选区域"))
+        page.mouse.move(box["x"]+55, box["y"]+55)
+        page.mouse.down()
+        page.mouse.move(box["x"]+box["width"]-30, box["y"]+box["height"]-30, steps=5)
+        page.mouse.up()
+        page.wait_for_function("threads.filter(t=>t.geo).length===2")
+        page.select_option("#geo-mode", "off")
+        page.reload()
+        page.wait_for_function("threads.filter(t=>t.geo).length===2")
+        self.assertTrue(page.evaluate("threads.filter(t=>t.geo).every(t=>t.events.length>0)"))
+
+    def test_geography_local_data(self):
+        self.run_browser(create_app(Workspace()), self.check_map_import, instrument=False)
+
+    def check_map_import(self, page):
+        import json
+        page.select_option("#geo-mode", "split")
+        page.wait_for_function("document.querySelector('#geo-summary').textContent.length>0")
+        page.click("#geo-layers")
+        geo = {"type": "FeatureCollection", "features": [
+            {"type": "Feature", "id": "test", "properties": {"name": "Harbour", "aliases": ["Port"]},
+             "geometry": {"type": "Point", "coordinates": [116, 36]}},
+            {"type": "Feature", "id": "ring", "properties": {"name": "District", "containsPlaces": True,
+                                                               "start": 1840, "end": 1860},
+             "geometry": {"type": "Polygon", "coordinates": [[[115,35],[117,35],[117,37],[115,37],[115,35]]]}}
+        ]}
+        self.assertTrue(page.evaluate("""geo=>{
+            const store=new HistoryPlaces(HistoryPlaces.parse(geo),timeline.yearAt);
+            const resolve=y=>store.resolve({locations:["Port"],since:timeline.fromYear(y)}).features.length;
+            return resolve(1841)===2 && resolve(1870)===1;
+        }""", geo))
+        with page.expect_file_chooser() as file:
+            page.get_by_text("Import GeoJSON", exact=True).click()
+        file.value.set_files({"name": "test.geojson", "mimeType": "application/geo+json",
+                              "buffer": json.dumps(geo).encode()})
+        page.wait_for_selector("#geo-drawer:has-text('Local places · 2')")
+        page.evaluate("timeline.goTo(timeline.fromYear(1850))")
+        page.click("#geo-browse")
+        page.fill("#geo-drawer input", "Port")
+        page.wait_for_selector("#geo-drawer .geo-list:has-text('Harbour')")
+        page.click("#geo-layers")
+        with page.expect_file_chooser() as file:
+            page.get_by_text("Historical map", exact=True).click()
+        file.value.set_files(str(_WEB_DIR / "history-map/images/layers.png"))
+        page.get_by_text("Apply image", exact=True).click()
+        page.wait_for_selector(".leaflet-overlay-pane img")
+        page.reload()
+        page.wait_for_selector(".leaflet-overlay-pane img")
+        page.click("#geo-layers")
+        page.wait_for_selector("#geo-drawer:has-text('Local places · 2')")
+        with page.expect_download() as download:
+            page.get_by_text("Export GeoJSON", exact=True).click()
+        exported = json.loads(download.value.path().read_text(encoding="utf8"))
+        self.assertEqual(exported["features"][-2:], geo["features"])
+        page.get_by_text("Draw area", exact=True).click()
+        for x, y in [(70, 110), (360, 110), (340, 300), (70, 300)]:
+            page.locator("#geo-map").click(position={"x": x, "y": y})
+        page.get_by_text("Undo", exact=True).click()
+        page.get_by_text("Finish", exact=True).click()
+        page.locator("#geo-drawer input").first.fill("Drawn")
+        page.get_by_text("Save layer", exact=True).click()
+        page.wait_for_selector("#geo-drawer strong:has-text('Drawn')")
+        page.click("#geo-layers")
+        page.get_by_text("Add place", exact=True).click()
+        page.locator("#geo-map").click(position={"x": 97, "y": 133})
+        page.locator("#geo-drawer input").first.fill("Marker")
+        page.get_by_text("Save place", exact=True).click()
+        page.wait_for_selector("#geo-drawer strong:has-text('Marker')")
+        page.click("#geo-layers")
+        with page.expect_download() as saved:
+            page.get_by_text("Export GeoJSON", exact=True).click()
+        features = json.loads(saved.value.path().read_text(encoding="utf8"))["features"]
+        self.assertEqual(len(features[-2]["geometry"]["coordinates"][0]), 4)
+        self.assertEqual(features[-1]["properties"]["name"], "Marker")
+
     def test_offline_widget_instances(self):
         with sync_playwright() as pw:
             browser = pw.chromium.launch(channel=os.getenv("UH_BROWSER"))

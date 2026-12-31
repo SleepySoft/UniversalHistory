@@ -30,5 +30,5 @@ where = ["."]
 include = ["universal_history*", "SKILL"]
 
 [tool.setuptools.package-data]
-universal_history = ["service/web/*", "service/web/history-timeline/*"]
+universal_history = ["service/web/*", "service/web/history-timeline/*", "service/web/history-map/*", "service/web/history-map/images/*"]
 SKILL = ["*/SKILL.md", "*/agents/*.yaml", "*/scripts/*.py"]
