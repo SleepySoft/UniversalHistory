@@ -796,7 +796,7 @@ class HistoryTimeline {
       const axis = viewState.orientation === "horizontal" ? pos.x : pos.y;
       const threadId = thread?.source;
       const event = item?.group ? null : item?.event;
-      return {...pos,threadId, eventId:event?.uuid, event, group:item?.group,
+      return {...pos,side:sideAt(pos.x,pos.y),threadId, eventId:event?.uuid, event, group:item?.group,
         part:event?.partIndex ?? 0,track:item?.track,
         pinned:event && arrangements.get(threadId)?.assignments.get(TimelineLayout.key(event))?.manual,
         time:jdToUs(axisToTime(axis)),date:clickedTimeText(pos.x,pos.y),

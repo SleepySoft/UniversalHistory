@@ -610,7 +610,7 @@ timeline.on("contextMenu", info => {
   if (item && !item.group && !contextThread.custom && owners.get(item.event.source)) addButton(tr("Delete event"), () => deleteEvent(item.event.uuid));
   if (item) menu.append(Object.assign(document.createElement("hr")));
   addButton(tr("Manage timeline layout…"), () => openThreadManager(contextThread?.source));
-  addButton(tr("Load file"), () => openFileDialog());
+  addButton(tr("Load file"), () => openFileDialog({side:info.side, after:info.threadId}));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
     addButton(tr("New event"), () => openEditorForNew(contextThread.source, info.date));
   if (contextThread && !contextThread.custom && owners.get(contextThread.source))
@@ -791,13 +791,14 @@ function makeFileItem(file) {
   const action = document.createElement("button"); action.className = "btn";
   action.textContent = file.loaded ? tr("Reload") : tr("Load");
   action.onclick = async () => {
+    const target = fileTarget;
     action.disabled = true; action.textContent = tr("Loading…"); fileError.textContent = "";
     try {
       const result = await api("/api/files/load", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ file_id: file.id })
       });
-      await openLoadedFile(result);
+      await openLoadedFile(result, target);
       setStatus(tr("Loaded {count} events from {file}", {count:result.event_count, file:file.name}));
       action.textContent = tr("Reload");
     } catch (error) {
@@ -811,7 +812,12 @@ function makeFileItem(file) {
   } else row.append(details, action);
   return row;
 }
-async function openFileDialog() { openDialog("file-dialog"); await refreshFiles(); }
+let fileTarget = null;
+async function openFileDialog(target = null) {
+  fileTarget = target;
+  openDialog("file-dialog");
+  await refreshFiles();
+}
 async function refreshFiles() {
   fileError.textContent = ""; fileList.replaceChildren();
   document.getElementById("file-query").value = "";

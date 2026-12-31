@@ -21,6 +21,62 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_context_file_placement(self):
+        import json
+        from universal_history.adapters import event_to_dict
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in "abcd":
+                date = JDNTimestamp.from_year(1700)
+                record = Event(uuid=name, source=name, since=date, until=date,
+                               focus_label="event", labels={"title": [name]})
+                (root / f"{name}.json").write_text(json.dumps([event_to_dict(record)]))
+            self.run_browser(create_app(library_dir=root, file_library=AllowedFileLibrary([root])),
+                             self.check_context_files, instrument=False)
+
+    def check_context_files(self, page):
+        def menu(orientation, offset, fraction):
+            page.evaluate("view => timeline.setViewState(view)",
+                          {"orientation": orientation, "axisOffset": offset})
+            page.evaluate("() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))")
+            box = page.locator(".ht-canvas").bounding_box()
+            x, y = (0.3, fraction) if orientation == "horizontal" else (fraction, 0.3)
+            page.mouse.click(box["x"] + box["width"] * x, box["y"] + box["height"] * y,
+                             button="right")
+            page.locator("#context-menu button", has_text="Load file").click()
+
+        def load(name, side):
+            page.locator("#file-list .file-item", has_text=name + ".json").locator("button").click()
+            page.wait_for_selector("#file-dialog", state="hidden", timeout=4000)
+            self.assertEqual(page.evaluate("id => threads.find(t => t.source === id).side", name), side)
+
+        # Click across the canvas midpoint, but still on the intended side of the moved axis.
+        menu("horizontal", 90, 0.6)
+        load("a", "left")
+        menu("horizontal", 10, 0.4)
+        load("b", "right")
+        menu("vertical", 90, 0.6)
+        load("c", "left")
+        menu("vertical", 10, 0.4)
+        load("d", "right")
+        menu("vertical", 90, 0.6)
+        load("b", "left")
+        self.assertEqual(page.evaluate("threads.filter(t => t.side === 'left').map(t => t.source)"),
+                         ["a", "b", "c"])
+        page.reload()
+        page.wait_for_function("threads.length === 4")
+        self.assertEqual(page.evaluate("threads.find(t => t.source === 'b').side"), "left")
+        menu("vertical", 10, 0.4)
+        page.click("[data-close=file-dialog]")
+        page.click("#toolbar [data-action=files]")
+        load("b", "left")
+        menu("horizontal", 90, 0.6)
+        page.fill("#new-name", "draft.json")
+        page.click("#create-file")
+        page.wait_for_selector("#ed-title")
+        self.assertEqual(page.evaluate("threads.find(t => t.source.endsWith('draft.json')).side"), "left")
+
     def test_map_workspace_and_live_threads(self):
         from universal_history.service.__main__ import build_workspace
         folder = Path(__file__).resolve().parents[3] / "History/depot/China_CN/清朝史"

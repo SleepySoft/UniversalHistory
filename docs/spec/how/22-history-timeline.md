@@ -44,6 +44,6 @@
 
 `on(name, callback)` 返回取消订阅函数。事件按实例分发。
 
-- `eventClick`、`eventDoubleClick`、`blankDoubleClick`、`groupClick`、`contextMenu`、`crosshairChanged` 提供命中信息。按命中对象可取 threadId、eventId、event、part、track、group、time、date、eventTime、progress 和坐标。右键另有 clientX、clientY。
+- `eventClick`、`eventDoubleClick`、`blankDoubleClick`、`groupClick`、`contextMenu`、`crosshairChanged` 提供命中信息。按命中对象可取 threadId、eventId、event、part、track、group、time、date、eventTime、progress 和坐标。命中信息中的 `side` 按当前轴线位置判断，横轴上方、纵轴左侧为 `left`，另一侧为 `right`，空白区域也有效。右键另有 clientX、clientY。
 - `selectionChanged` 返回选中记录及标识，清空时返回 null。`threadChanged` 返回线索配置数组，`viewportChanged` 返回视口快照。
 - `layoutChanged` 提供 threadId。宿主按需调用 exportLayout，自己决定何时保存。应用示例见[工作台](../../../universal_history/service/web/index.html)、[增量同步](../../../universal_history/service/web/live.js)和[布局保存](../../../universal_history/service/web/layout-files.js)。

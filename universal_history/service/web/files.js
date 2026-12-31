@@ -34,8 +34,24 @@ async function fetchRemote(url) {
   }
   return {blob:new Blob(chunks), url:response.url};
 }
-async function openLoadedFile(result) {
-  for (const source of result.sources) threadMeta(source).visible = true;
+async function openLoadedFile(result, target) {
+  for (const source of result.sources) {
+    const meta = threadMeta(source);
+    meta.visible = true;
+    if (target) meta.side = target.side;
+  }
+  // Same-side bands run from the axis outwards. Keep existing neighbours in order.
+  if (target?.after && !result.sources.includes(target.after)) {
+    const incoming = result.sources.map(threadMeta);
+    const ordered = Object.values(prefs.threadMeta).filter(meta => !incoming.includes(meta))
+      .sort((a,b) => (a.order ?? 0) - (b.order ?? 0));
+    const index = ordered.indexOf(prefs.threadMeta[sourceKey(target.after)]);
+    if (index >= 0) {
+      ordered.splice(index + 1, 0, ...incoming);
+      ordered.forEach((meta, order) => { meta.order = order; });
+    }
+  }
+  persist();
   await reload();
   fitToView("main");
   closeDialog("file-dialog");
@@ -45,7 +61,7 @@ async function openLoadedFile(result) {
     else { selected = null; editor.classList.remove("open"); resize(); }
   }
 }
-async function importCopy(name, data) {
+async function importCopy(name, data, target = fileTarget) {
   if (!name || !/\.(his|json|ya?ml|md|txt)$/i.test(name)) throw new Error(tr("Choose a YAML, Markdown, text, HIS or JSON file."));
   if (data.size > maxBytes) throw new Error(tr("File exceeds 16 MiB."));
   let result;
@@ -57,9 +73,9 @@ async function importCopy(name, data) {
     if (error.status !== 409 || !error.message.startsWith("File already exists")) throw error;
     const nextName = prompt(tr("A file with this name already exists. Name the new copy:"), name);
     if (!nextName || nextName === name) return;
-    return importCopy(nextName, data);
+    return importCopy(nextName, data, target);
   }
-  await openLoadedFile(result);
+  await openLoadedFile(result, target);
   setStatus(tr("Opened {file}", {file:sourceDisplay(result.sources[0])}));
 }
 function runFileAction(button, task) {
@@ -73,10 +89,10 @@ function runFileAction(button, task) {
     } finally { button.disabled = false; }
   };
 }
-async function importRemote(url, name) {
+async function importRemote(url, name, target = fileTarget) {
   const {blob} = await fetchRemote(url);
   if (!blob.size) throw new Error(tr("Remote file is empty."));
-  await importCopy(name, blob);
+  await importCopy(name, blob, target);
 }
 const remoteInput = byId("remote-url");
 runFileAction(byId("fetch-file"), () => {
@@ -116,11 +132,12 @@ runFileAction(byId("fetch-list"), async () => {
 runFileAction(byId("create-file"), () => importCopy(byId("new-name").value.trim(), new Blob()));
 byId("browse-local").onclick = () => byId("local-file").click();
 byId("local-file").onchange = async event => {
+  const target = fileTarget;
   const files = [...event.target.files];
   event.target.value = "";
   if (!files.length) return;
   try {
-    if (files.length === 1) return await importCopy(files[0].name, files[0]);
+    if (files.length === 1) return await importCopy(files[0].name, files[0], target);
     const body = files.find(f => /\.(md|txt)$/i.test(f.name));
     const side = files.find(f => f.name.replace(/\.ya?ml$/i, "") === body?.name && f !== body);
     if (files.length !== 2 || !body || !side)
@@ -131,7 +148,7 @@ byId("local-file").onchange = async event => {
     const result = await api("/api/files/import-pair?" + new URLSearchParams({name:body.name}), {
       method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(data)
     });
-    await openLoadedFile(result);
+    await openLoadedFile(result, target);
   } catch (error) { fileError.textContent = localError(error); }
 };
 byId("local-list").onclick = refreshFiles;
