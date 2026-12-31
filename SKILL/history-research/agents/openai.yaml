@@ -1,4 +1,4 @@
 interface:
   display_name: "历史资料递归研究"
   short_description: "递归核查史料，区分人物、地点和事件，构建可追溯且去重的时间轴资料库"
-  default_prompt: "使用 $history-research 研究一个历史主题，生成带来源的时间轴记录。"
+  default_prompt: "使用 $history-research，从我给出的事件或年代出发，递归查阅多种百科和史料。先搭出有出处的主线，标明转折、并行线索和缺口，留下可按编号继续展开的阅读问题。"
