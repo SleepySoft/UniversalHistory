@@ -6,7 +6,7 @@
 
 - `python -m universal_history` → `main_window.main()`；QApplication 只传 `sys.argv[0]`（注释：防 PyCharm 调试参数被 Qt 误解析）。
 - 标题 "UniversalHistory"，窗口 1400×900（旧版是屏幕 80% 居中——差异）。
-- **启动自动加载** `parents[2]/History/depot/example/example.his`（存在则加载为右侧 Thread 并 `show_events_at_default_scale`；不存在静默跳过）——因此应在完整工作区（History/ 与 UniversalHistory/ 同级）运行。
+- **启动自动加载** `parents[2]/tests/fixtures/example.his`（存在则加载为右侧 Thread 并 `show_events_at_default_scale`；不存在静默跳过）——因此应在完整工作区（History/ 与 UniversalHistory/ 同级）运行。
 - 无状态栏；**Help 菜单已实现（P7）**：Help Contents / About UniversalHistory（QMessageBox，i18n 文案，内容含导航、事件操作、时间自然语言说明）；**退出确认已恢复**（2026-09-18 决策，closeEvent 确认框，i18n 文案）。
 
 ## 2. 菜单与快捷键

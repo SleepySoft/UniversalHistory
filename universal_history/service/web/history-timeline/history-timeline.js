@@ -1614,7 +1614,7 @@ class HistoryTimeline {
       const p = e.part;
       // Legacy bounds can turn a century into its final day. Keep the source
       // precision and shorten only explicit year numbers in the original text.
-      if (!p && e.time_text) {
+      if ((!p || (p.end?.precision === "window" && e.time_text?.includes("世纪"))) && e.time_text) {
         return e.time_text.replace(/\b[1-9]\d{4,11}(?=年|\s*(?:BC|AD)\b)/gi,
           digits => yearMagnitude(Number(digits))).replace(/年-(?=公元|前)/g, "年 – ");
       }
@@ -1637,7 +1637,8 @@ class HistoryTimeline {
       const start = jdToGregorian(usToJd(e.since)).year;
       const boundary = e.part?.end;
       const end = boundary?.precision === "year" && boundary.lo === e.until
-        ? jdToGregorian(usToJd(e.until) - 1).year : jdToGregorian(usToJd(boundary?.lo ?? e.until)).year;
+        ? jdToGregorian(usToJd(e.until) - 1).year : boundary?.precision === "window"
+          ? jdToGregorian(usToJd(boundary.stop) - 1).year : jdToGregorian(usToJd(boundary?.lo ?? e.until)).year;
       const fraction = clamp((time - e.since)/(e.until - e.since), 0, 1);
       const percent = fraction > 0 && fraction < 0.005 ? "<1%" :
         fraction >= 0.995 && fraction < 1 ? ">99%" : Math.round(fraction*100) + "%";

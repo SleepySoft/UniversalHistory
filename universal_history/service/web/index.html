@@ -1400,6 +1400,20 @@ function renderDetails(event) {
         }
       }
     }
+    if (label === "references") {
+      valueNode.replaceChildren();
+      for (const value of values) {
+        const row = document.createElement("div");
+        let url;
+        try { url = new URL(value); } catch {}
+        if (url && ["https:", "http:"].includes(url.protocol) && !url.username && !url.password) {
+          const link = document.createElement("a");
+          link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
+          link.textContent = value; row.append(link);
+        } else row.textContent = value;
+        valueNode.append(row);
+      }
+    }
     target.append(labelNode, valueNode);
     if (["brief", "event"].includes(label)) renderMarkdown(valueNode, values.join("\n\n"));
   }

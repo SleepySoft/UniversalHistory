@@ -1,0 +1,158 @@
+version: 1
+document_id: f719d1bb-f5db-5273-a7d8-0b92fa8e03fb
+events:
+- id: da7c6a02-b576-5cc8-814c-a9801eb95001
+  title: 朱元璋
+  brief: 明朝开国皇帝，庙号太祖。
+  time: 1328/1398
+  people:
+  - 朱元璋
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%98%8E%E5%A4%AA%E7%A5%96
+  related_events:
+  - 59f8db9d-265c-58dc-86ba-9149ea84a41d
+  time_raw: 1328年—1398年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 0eaccf82-8347-5ed6-a80d-58ad8124f7ba
+  title: 于谦
+  brief: 钱塘人，土木之变后主持京师防务，英宗复位后被杀。
+  time: 1398/1457
+  people:
+  - 于谦
+  places:
+  - 钱塘
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%BA%8E%E8%AC%99
+  related_events:
+  - 46225ee5-b80b-537f-bc1e-a0573f7c55b0
+  - 9912803f-9fdf-5551-ac38-156883c3491c
+  time_raw: 1398年—1457年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: cb038089-ceca-5a71-8786-0f4f889f4fa8
+  title: 严嵩
+  brief: 分宜人，嘉靖年间长期执掌内阁。
+  time: 1480/1567
+  people:
+  - 严嵩
+  places:
+  - 分宜
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%A5%E5%B5%A9
+  time_raw: 1480年—1567年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 2cc671d2-3942-5e49-b267-479411fbba1e
+  title: 高拱
+  brief: 新郑人，隆庆年间入阁，万历初离职。
+  time: 1513/1578
+  people:
+  - 高拱
+  places:
+  - 新郑
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%AB%98%E6%8B%B1
+  related_events:
+  - 3aeeb04a-7f06-59c5-be0a-b3b06e9088cd
+  time_raw: 1513年—1578年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 2f7d9446-b142-5c97-b2cb-ee2a4f00a5aa
+  title: 海瑞
+  brief: 琼山人，任地方官时关注土地和赋役问题。
+  time: 1514/1587
+  people:
+  - 海瑞
+  places:
+  - 琼山
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%91%9E
+  time_raw: 1514年—1587年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 123b8c69-0514-5197-a2f3-69bdfa92d7a1
+  title: 张居正
+  brief: 江陵人，万历初主持考核、清丈和赋役改革。
+  time: 1525/1582
+  people:
+  - 张居正
+  places:
+  - 江陵
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E5%B1%85%E6%AD%A3
+  related_events:
+  - 52103d07-48a1-54f4-ab0d-62a8081046d4
+  time_raw: 1525年—1582年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: ba8b5f1b-d46f-5b3a-862f-2124ef89ce3c
+  title: 戚继光
+  brief: 参与东南沿海抗倭，后在蓟镇练兵守边。
+  time: 1528/1588
+  people:
+  - 戚继光
+  places:
+  - 蓟镇
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%88%9A%E7%BB%A7%E5%85%89
+  - https://zh.wikipedia.org/wiki/%E5%80%AD%E5%AF%87
+  time_raw: 1528年—1588年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 81c8a331-3dd7-504e-a05d-795160dafe60
+  title: 徐光启
+  brief: 上海人，研究农学、数学和历法，参与翻译西方数学著作。
+  time: 1562/1633
+  people:
+  - 徐光启
+  places:
+  - 上海
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%89%E5%95%9F
+  related_events:
+  - 9db203e7-6f45-5460-addc-aca7deb9bddd
+  time_raw: 1562年—1633年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person
+- id: 2e62a033-a4a8-5764-ba92-3db0c04952f4
+  title: 朱由检
+  brief: 明思宗，年号崇祯。
+  time: 1611/1644
+  people:
+  - 朱由检
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A5%AF%E5%B8%9D
+  related_events:
+  - 6e8bfefd-734b-5fcc-bac4-7d1d4f331c48
+  - b04c29af-c148-5a25-92d2-32c59054a969
+  time_raw: 1611年—1644年
+  labels:
+    review:
+    - 待复核
+    kind:
+    - person

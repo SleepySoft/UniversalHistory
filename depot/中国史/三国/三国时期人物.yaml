@@ -1,0 +1,441 @@
+version: 1
+document_id: 8debc0e4-abb7-5aa7-a6a5-c30b370e019c
+events:
+- id: e32b131c-7018-48a0-8ff4-4881d9462818
+  title: 曹操
+  brief: 东汉末年统领北方的政治、军事人物，曹魏建立后追尊为武帝。
+  time: 0155/0220-03-15
+  people:
+  - 曹操
+  references:
+  - https://zh.wikipedia.org/wiki/曹操
+  time_raw: 155年－220年3月15日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 原出处待核，末条链接为补充阅读
+- id: 9c93522c-fc2a-4347-878b-0f552dd351fc
+  title: 刘备
+  brief: 汉末群雄之一，在成都称帝，建立蜀汉。
+  time: 0161/0223-06-10
+  people:
+  - 刘备
+  references:
+  - https://baike.baidu.com/item/%E5%88%98%E5%A4%87/30564
+  time_raw: 161年－223年6月10日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 91bbb02e-5121-4f5c-a260-217059b7a5b1
+  title: 孙权
+  brief: 继承孙策在江东的势力，后称帝建立孙吴。
+  time: 0182/0252-05-21
+  people:
+  - 孙权
+  references:
+  - https://zh.wikipedia.org/wiki/孫權
+  time_raw: 182年－252年5月21日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 原出处待核，末条链接为补充阅读
+    legacy_ids:
+    - 57d7bbad-3550-42bd-b217-3f4685a38278
+- id: ffb60955-3554-45b3-be28-a9dd017546a5
+  title: 司马懿
+  time: 0179/0251-09-07
+  people:
+  - 司马懿
+  references:
+  - https://baike.baidu.com/item/%E5%8F%B8%E9%A9%AC%E6%87%BF/9367
+  time_raw: 179年—251年9月7日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 90a632c2-e447-4cf1-8847-e1021ab88dcf
+  title: 司马昭
+  time: 0211/0265-09-06
+  people:
+  - 司马昭
+  references:
+  - https://baike.baidu.com/item/%E5%8F%B8%E9%A9%AC%E6%98%AD/29292
+  time_raw: 211年—265年9月6日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 6e57e6f2-d531-4a7e-81f4-5f107f55ca49
+  title: 司马炎
+  time: 0236/0290-05-16
+  people:
+  - 司马炎
+  references:
+  - https://baike.baidu.com/item/%E5%8F%B8%E9%A9%AC%E7%82%8E
+  time_raw: 236年—290年5月16日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 2bd7657b-5f7e-400f-908f-6b75f63ce8e9
+  title: 司马师
+  time: 0208/0255-03-23
+  people:
+  - 司马师
+  references:
+  - https://baike.baidu.com/item/%E5%8F%B8%E9%A9%AC%E5%B8%88/949451
+  time_raw: 208年—255年3月23日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 9360ad1a-5cbc-409b-8a6b-ddd692e67827
+  title: 曹丕
+  brief: 曹操之子，受汉献帝禅让，建立曹魏。
+  time: 0187/0226-06-29
+  people:
+  - 曹丕
+  references:
+  - https://baike.baidu.com/item/%E6%9B%B9%E4%B8%95/5980
+  time_raw: 187年－226年6月29日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 合并同名记录，待复核
+    legacy_ids:
+    - 352df9df-1cdb-44ef-beaf-2c41341eee2a
+- id: 039eba2b-2b68-48ae-8cfc-57bb458627cd
+  title: 曹叡
+  time: 0204/0239-01-22
+  people:
+  - 曹叡
+  references:
+  - https://baike.baidu.com/item/%E6%9B%B9%E5%8F%A1/2669752
+  time_raw: 204年－239年1月22日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+- id: 9d0f3155-6aac-4f9b-9494-f59289ca6224
+  title: 曹芳
+  time: 0232/0274
+  people:
+  - 曹芳
+  time_raw: 232-274年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: d860aece-1ce7-438a-ada3-d11f3831067c
+  title: 诸葛亮
+  brief: 刘备与刘禅时期的蜀汉重臣，主持蜀汉北伐。
+  time: 0181/0234
+  people:
+  - 诸葛亮
+  references:
+  - https://zh.wikipedia.org/wiki/諸葛亮
+  time_raw: 181-234年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 原出处待核，末条链接为补充阅读
+    legacy_ids:
+    - ce0f5cfa-e758-4805-938f-87fb2fef9456
+- id: fabaac15-398f-4b12-8f93-faf8b94bc3d2
+  title: 姜维
+  brief: 蜀汉后期将领，曾多次率军北伐。
+  time: 0202/0264
+  people:
+  - 姜维
+  references:
+  - https://zh.wikipedia.org/wiki/姜維
+  time_raw: 202-264年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 原出处待核，末条链接为补充阅读
+    legacy_ids:
+    - f25ce1d3-a9f1-44ff-8dc7-a85db2c99225
+- id: 59590f03-6eed-4d28-bd45-23f6ee1be237
+  title: 董卓
+  time: 141年（估）-192年5月22日
+  people:
+  - 董卓
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: bd5e67e8-9fcb-49b4-949a-1240418023b6
+  title: 孙坚
+  brief: 孙坚（155-191）：字文台，吴郡富春县（今浙江省杭州市富阳区）人，东汉末年军阀诸侯将领，是东吴政权奠基者孙策、建国者孙权的父亲，汉破虏将军乌程侯、领豫州刺史、长沙太守。其次子孙权称帝后，追尊为武烈皇帝。
+  time: 0155/0191
+  people:
+  - 孙坚
+  time_raw: 155-191
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 389d47de-4ec9-429d-adac-7830c4e956c3
+  title: 吕布
+  brief: 吕布（158-199）：字奉先，五原郡九原县（今内蒙古自治区包头市九原区）人，东汉末年著名武将与军阀。
+  time: 0158/0199
+  people:
+  - 吕布
+  time_raw: 158-199
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 716b6464-82a7-4134-a987-7577e32c1b98
+  title: 关羽
+  brief: 关羽（160-220）：字云长，本字长生，河东郡解县（今山西省运城市）人，东汉末年、三国时期蜀汉重要将领，「五虎上将」之首，与张飞并称「万人敌」。封汉寿亭侯，蜀汉后主刘禅追谥为壮缪侯。
+  time: 0160/0220
+  people:
+  - 关羽
+  time_raw: 160-220
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 930f15fb-d575-4fdb-a3d9-b2bc79db7d0f
+  title: 荀彧
+  brief: 荀彧（163-212）：字文若，颍川郡颍阴县（今河南省许昌市魏都区）人，东汉末年曹操帐下的政战两略谋臣；著名的战略家和政治家，被曹操称赞为「吾之子房」。官至汉侍中，守尚书令，追赠为太尉，谥号为敬侯。
+  time: 0163/0212
+  people:
+  - 荀彧
+  time_raw: 163-212
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 949f35ec-3d74-47a4-a878-47457492322b
+  title: 张飞
+  brief: 张飞（168-221）：字益德，涿郡涿县（今河北省保定市涿州市）人，东汉末年、三国时期蜀汉重要将领，「五虎上将」之一，与关羽并称「万人敌」。封西乡侯，蜀汉后主刘禅追谥为桓侯。
+  time: 0168/0221
+  people:
+  - 张飞
+  time_raw: 168-221
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 6d53c716-3ade-414b-809f-161b0be34590
+  title: 赵云
+  brief: 赵云（168-229）：字子龙，常山郡真定县（今河北省石家庄市正定县）人，东汉末年、三国时期蜀汉著名将领，「五虎上将」之一。封永昌亭侯，蜀汉后主刘禅追谥为顺平侯。
+  time: 0168/0229
+  people:
+  - 赵云
+  time_raw: 168-229
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: fc64ecf5-9b20-46b3-8c25-0b1d5f846d46
+  title: 张辽
+  brief: 张辽（169-222）：字文远，雁门郡马邑县（今山西省朔州市朔城区）人，三国时期曹魏名将，五子良将之首；官至前将军，谥号为刚侯。
+  time: 0169/0222
+  people:
+  - 张辽
+  time_raw: 169-222
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 3149c72e-d780-4f0f-862b-3a3d471e70c3
+  title: 郭嘉
+  brief: 郭嘉（170-207）：字奉孝，颍川郡阳翟县（今河南省禹州市）人，曹操麾下重要谋士，任司空军祭酒，封洧阳亭侯，谥号为贞侯。
+  time: 0170/0207
+  people:
+  - 郭嘉
+  time_raw: 170-207
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: a540ae31-69e8-4b64-9676-1e2e01d262f6
+  title: 孙策
+  brief: 孙策（175-200）：字伯符，吴郡富春县（今浙江省杭州市富阳区）人，长沙太守孙坚之嫡长子，吴大帝孙权之长兄，是东吴政权奠基者，有「小霸王」的美誉。其弟孙权登基称帝后，追谥其为长沙桓王。
+  time: 0175/0200
+  people:
+  - 孙策
+  time_raw: 175-200
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: cd6e6817-633f-47ff-aa10-964ab3280c33
+  title: 周瑜
+  brief: 周瑜（175-210）：字公瑾，庐江郡舒县（今安徽省庐江县）人，东汉末年、三国时期东吴重要将领，也是杰出的军事家、战略家、政治家。与鲁肃、吕蒙和陆逊合称四大都督。
+  time: 0175/0210
+  people:
+  - 周瑜
+  time_raw: 175-210
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: d44af495-ec6d-41f9-8bb2-b7009ebe6811
+  title: 马超
+  brief: 马超（176-222）：字孟起，扶风郡茂陵县（今陕西省兴平市）人，东汉末年、三国时期蜀汉著名将领，「五虎上将」之一。封斄乡侯，蜀汉后主刘禅追谥为威侯。
+  time: 0176/0222
+  people:
+  - 马超
+  time_raw: 176-222
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 84c3f6cd-38e9-4e24-a427-c0a02fa162a4
+  title: 吕蒙
+  brief: 吕蒙（178-220）：字子明，汝南郡富陂县（今安徽省阜阳市阜南县）人，东汉末年、三国时期东吴著名将领，与周瑜、鲁肃和陆逊合称四大都督。
+  time: 0178/0220
+  people:
+  - 吕蒙
+  time_raw: 178-220
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: d5dd24d6-fc3b-428a-8399-f28da4ef6503
+  title: 庞统
+  brief: 庞统（179-214）：字士元，襄阳郡（今湖北省襄阳市襄州区）人，刘备麾下重要谋士，被称为「凤雏」，与「卧龙」诸葛亮齐名。蜀汉后主刘禅追封为关内侯，追谥为靖侯。
+  time: 0179/0214
+  people:
+  - 庞统
+  time_raw: 179-214
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 541c28fd-48d1-45bb-985f-c8900111454d
+  title: 陆逊
+  brief: 陆逊（183-245）：字伯言，吴郡吴县（今江苏省苏州市）人，三国时期东吴著名军事家、政治家。历任吴国大都督、上大将军、丞相，追谥为昭侯。
+  time: 0183/0245
+  people:
+  - 陆逊
+  time_raw: 183-245
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 0a42e0fc-1255-4f73-9afc-cf1369d59f28
+  title: 邓艾
+  brief: 邓艾（195-264）：字士载，义阳郡棘阳县（今河南省南阳市新野县）人，三国时曹魏后期名将。邓艾多年在曹魏西边战线防备蜀汉姜维，后来偷渡阴平，逼使蜀帝刘禅投降，建立灭蜀奇功，获封太尉。
+  time: 0195/0264
+  people:
+  - 邓艾
+  time_raw: 195-264
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: f1e3ecec-fe4d-41a2-9cb0-2d09d26b7d67
+  title: 曹植
+  brief: 曹植（192-232）：字子桓，沛国谯县（今安徽省亳州市）人，出生于济阴郡鄄城县（今山东省菏泽市鄄城县）或东郡东武阳县（今山东省聊城市莘县），三国时期曹魏的著名诗人。「才高八斗」（「八斗之才」）、「七步成诗」等词之语源。
+  time: 0192/0232
+  people:
+  - 曹植
+  time_raw: 192-232
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 46cea214-7156-4478-ba34-a9c80ef019dc
+  title: 钟会
+  brief: 钟会（225-264）：字士季，颍川郡长社县（今中国河南省长葛市东部）人，三国时期曹魏大臣，官至司徒。
+  time: 0225/0264
+  people:
+  - 钟会
+  time_raw: 225-264
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 05778f7f-11e0-44f6-89a6-23bb89ad535f
+  title: 陆抗
+  brief: 陆抗（226-274）：字幼节，吴郡吴县（今江苏省苏州市）人，陆逊次子，三国时期东吴后期名将，官至大司马、荆州牧，封江都侯，谥号为武侯。
+  time: 0226/0274
+  people:
+  - 陆抗
+  time_raw: 226-274
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 7dc36e59-2f28-4a22-a1d6-69f958cb66e7
+  title: 司马睿
+  brief: 司马睿（276-323)，字景文，晋元帝，司马懿的曾孙，东晋开国皇帝。
+  time: 0276/0323
+  people:
+  - 司马睿
+  time_raw: 276-323
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核

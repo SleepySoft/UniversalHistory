@@ -1,0 +1,471 @@
+version: 1
+document_id: c3fc9b25-0e6f-5ca6-a2ea-62293f495db6
+events:
+- id: e88def03-930e-4c93-8937-bce211c11eb2
+  title: 夏朝
+  time: -2069/-1599
+  people:
+  - 禹
+  places:
+  - 安邑(山西夏县)
+  organizations:
+  - 夏朝
+  references:
+  - https://baike.baidu.com/item/夏朝/22101?fr=aladdin
+  time_raw: 前2070~前1600
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: fc49742e-deb1-47c4-94aa-0a68f667cd02
+  title: 商朝
+  time: -1599/-1045
+  people:
+  - 汤
+  places:
+  - 亳(河南商丘)
+  organizations:
+  - 商朝
+  references:
+  - https://baike.baidu.com/item/%E5%95%86%E6%9C%9D
+  time_raw: 公元前1600年 - 公元前1046年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: e3b2b7d8-fc6d-4219-bef4-1d2b49e2e855
+  title: 西周
+  brief: 西周 约前1070～771 文王昌（姬姓） 前1070年称王，前1051年武王发灭商
+  time: -1045/-0770
+  people:
+  - 周文王-姬昌
+  places:
+  - 镐京(陕西西安)
+  organizations:
+  - 西周
+  tags:
+  - 西周
+  references:
+  - https://baike.baidu.com/item/%E8%A5%BF%E5%91%A8/510056
+  time_raw: 前1046-前771
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 5e5ef264-8c40-4af2-8b66-5900fe011993
+  title: 东周
+  time: -0769/-0255
+  people:
+  - 周平王-姬宜臼
+  places:
+  - 洛邑
+  organizations:
+  - 东周
+  references:
+  - https://baike.baidu.com/item/%E4%B8%9C%E5%91%A8/507892
+  time_raw: 公元前770年-公元前256年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 7c7a6056-ad8b-4e42-ad5e-b5e3331065e4
+  title: 春秋
+  time: -0769/-0475
+  people:
+  - 周平王-姬宜臼
+  places:
+  - 洛邑(河南洛阳)
+  organizations:
+  - 春秋
+  time_raw: 公元前770年-公元前476年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3d721692-290d-4d1c-b078-cedc3aa623aa
+  title: 战国
+  brief: 战国时期简称战国，指公元前475年~公元前221年，是中国历史上东周后期至秦统一中原前，各国混战不休，故被后世称之为“战国”。“战国”一名取自于西汉刘向所编注的《战国策》。
+  time: -0474/-0220
+  organizations:
+  - 战国
+  time_raw: 公元前475年-公元前221年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 26a9e3d5-1aa9-478b-bb7d-bf6bdc497c2b
+  title: 秦朝
+  time: -0220/-0206
+  people:
+  - 始皇帝-嬴政
+  places:
+  - 咸阳
+  organizations:
+  - 秦朝
+  references:
+  - https://baike.baidu.com/item/%E7%A7%A6%E6%9C%9D
+  time_raw: 前221-前207
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 13362e3f-66dd-423f-a2e9-8338bf9cf866
+  title: 汉朝
+  time: -0201/0220
+  organizations:
+  - 汉朝
+  references:
+  - https://baike.baidu.com/item/%E6%B1%89%E6%9C%9D
+  time_raw: 前202年-220年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 8b4522c5-88bf-4c02-a7a9-0f9b273b9889
+  title: 三国
+  time: 0220/0280
+  organizations:
+  - 三国
+  references:
+  - https://baike.baidu.com/item/%E4%B8%89%E5%9B%BD/5428?fromtitle=%E4%B8%89%E5%9B%BD%E6%97%B6%E6%9C%9F&fromid=3745253
+  time_raw: 220年-280年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 0dbf6c09-27b7-4b94-8751-17672e13d851
+  title: 晋朝
+  time: 0266/0420
+  organizations:
+  - 晋朝
+  references:
+  - https://baike.baidu.com/item/%E6%99%8B%E6%9C%9D/195770
+  time_raw: 266年-420年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: fa980ba5-50c5-4a80-bf3c-133e65fc97e1
+  title: 西晋
+  brief: 316年匈奴攻占长安,西晋结束
+  time: 0266/0316
+  organizations:
+  - 西晋
+  time_raw: 266-316
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0cf22e8f-da67-4bea-bd7e-37735f838feb
+  title: 东晋
+  time: 0317/0420
+  organizations:
+  - 东晋
+  time_raw: 317-420
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e8bb62b5-2fb5-4e76-9c74-3ad3d402eac5
+  title: 南北朝
+  time: 0420/0589
+  organizations:
+  - 南北朝
+  references:
+  - https://baike.baidu.com/item/%E5%8D%97%E5%8C%97%E6%9C%9D/6417#9999
+  time_raw: 420年-589年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 353807b4-a658-4426-aa1d-6b6caa7fe09c
+  title: 北朝
+  brief: 北朝是北魏、东魏、西魏、北齐、北周。
+  time: 0439/0581
+  organizations:
+  - 北朝
+  time_raw: 439年-581年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3851a827-1a85-4583-b34f-f45691e1230c
+  title: 南朝
+  brief: 南朝依次是刘宋、萧齐、萧梁、南陈。
+  time: 0420/0589
+  organizations:
+  - 南朝
+  time_raw: 公元420年-589年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4c819dd4-7900-41b2-a242-8c98ea3baf65
+  title: 隋朝
+  time: 0581/0619
+  organizations:
+  - 隋朝
+  references:
+  - https://baike.baidu.com/item/%E9%9A%8B%E6%9C%9D
+  time_raw: 581-619
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 1be649d2-3b78-45f5-9e4a-f00ecc6cf6c7
+  title: 唐朝
+  time: 0618/0907
+  organizations:
+  - 唐朝
+  references:
+  - https://baike.baidu.com/item/%E5%94%90%E6%9C%9D/53699
+  time_raw: 618 - 907
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: f363dfbe-f78f-45fa-859b-db27f2ae9cd6
+  title: 五代十国
+  time: 0907/0979
+  organizations:
+  - 五代十国
+  references:
+  - https://baike.baidu.com/item/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD/433599
+  time_raw: 907-979
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: f06d05ef-e8f0-41dd-83db-ac51f94cccfc
+  title: 十国
+  time: 0902/0979
+  organizations:
+  - 十国
+  time_raw: 902 - 979
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 324ff848-572a-4696-b96e-dfab93d45829
+  title: 宋朝
+  time: 0960/1279
+  organizations:
+  - 宋朝
+  references:
+  - https://baike.baidu.com/item/%E5%AE%8B%E6%9C%9D/2919
+  time_raw: 960年-1279年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 5b9cf38c-597b-46d7-9688-19aecccc08bc
+  title: 元朝
+  time: 1271/1368
+  organizations:
+  - 元朝
+  references:
+  - https://baike.baidu.com/item/%E5%85%83%E6%9C%9D/266205
+  time_raw: 1271年—1368年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    original_time:
+    - 1271年—1368年d
+- id: b62447f9-30a1-4c94-a2b3-96cf70daf349
+  title: 明朝
+  time: 1368/1644
+  organizations:
+  - 明朝
+  references:
+  - https://baike.baidu.com/item/%E6%98%8E%E6%9C%9D/141291
+  time_raw: 1368年―1644年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: c38f5094-2694-457f-843e-e66947f80452
+  title: 清朝
+  time: 1636/1912
+  organizations:
+  - 清朝
+  time_raw: 1636年—1912年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 26d44377-ac3a-488c-8b6a-5eb123de665e
+  title: 原始社会
+  time: -1699999/公元前21世纪
+  organizations:
+  - 原始社会
+  time_raw: 公元前1700000年-公元前21世纪
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3df5e3b7-4b31-4467-9624-c447c8930f9c
+  title: 魏
+  brief: 265年西晋建立,魏亡
+  time: 0220/0265
+  organizations:
+  - 魏
+  time_raw: 220年-265年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 8b804a57-48de-47de-9ba8-a3b7d3cd4c26
+  title: 蜀
+  brief: 263年魏灭蜀
+  time: 0221/0263
+  organizations:
+  - 蜀
+  time_raw: 221年-263年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 51b16df5-5756-4000-bbd3-3d4ec6667ce2
+  title: 吴
+  brief: 280年东晋灭吴
+  time: 0222/0280
+  organizations:
+  - 吴
+  time_raw: 222年-280年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 23b180bf-d90e-4d83-a969-b804f229e4ed
+  title: 黄帝时期
+  time: -2659/-2069
+  organizations:
+  - 黄帝时期
+  time_raw: 公元前2660年-公元前2070年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 99657785-bd3a-4edf-9a41-27da9150b405
+  title: 楚国
+  brief: 楚国 前704～前223 武王熊通（芈姓） 前704年称王
+  time: -0703/-0222
+  organizations:
+  - 楚国
+  time_raw: 前704～前223
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 73912bbb-9c07-4450-b6b7-9a746cb569fa
+  title: 晋国
+  brief: 晋国 前632～前403 文公重耳（姬姓） 前632年开创宗室诸侯的霸业
+  time: -0631/-0402
+  organizations:
+  - 晋国
+  time_raw: 前632～前403
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e8a7a77b-575c-46ca-985e-01805a2bd94d
+  title: 魏国
+  brief: 魏国 前403～前225 文侯魏斯（姬姓） 前403年继承宗室诸侯的霸业
+  time: -0402/-0224
+  organizations:
+  - 魏国
+  time_raw: 前403-前225
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3d260869-0da9-45f5-9d67-b10333bfc827
+  title: 齐国
+  brief: 齐国 前341～前221 威王田因齐（妫姓） 前341年称王
+  time: -0340/-0220
+  organizations:
+  - 齐国
+  time_raw: 前341-前221
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 540d5bc0-ce13-4b4b-a657-1fd5f70380c5
+  title: 赵国
+  brief: 赵国 前323～前222 武灵王赵雍（嬴姓） 前323年称王
+  time: -0322/-0221
+  organizations:
+  - 赵国
+  time_raw: 前323-前222
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: bbd9c184-31ca-40cf-859f-9c4c5d98d8fc
+  title: 东汉
+  time: 0025/0220
+  organizations:
+  - 东汉
+  time_raw: 25年-220年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

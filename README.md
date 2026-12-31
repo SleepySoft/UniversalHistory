@@ -1,6 +1,6 @@
 # UniversalHistory
 
-In the migration checkout, the default local server also lists files under `../History/depot` without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
+UniversalHistory runs independently. The default local server lists its [YAML collections](depot/) without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
 
 Click a map marker to explore all dated records for that place on an independent timeline. Rotate it to dock below or beside the map, drag the divider to resize, and select an event to read it.
 
@@ -10,7 +10,7 @@ The [HistoryTimeline widget](docs/spec/how/22-history-timeline.md) runs without 
 
 A web timeline for comparing historical events across multiple threads. The Python 3.10+ service exposes REST and WebSocket endpoints and serves the Canvas workspace. See the [Chinese guide](README.zh_CN.md) for interactions and [archived desktop guide](recycled/README.md) for migration context.
 
-Explore the [Ming sample](examples/ming/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).
+Explore the [Ming sample](depot/中国史/明朝/), the [recursive research skill](SKILL/history-research/SKILL.md) and the proposed [historical object model](docs/spec/how/18-object-model.md).
 
 Use [standalone YAML or document annotations](docs/spec/how/19-document-yaml.md) for event collections. Import a Markdown or text file to create its YAML sidecar, or select both files together. Saving an event leaves the original text untouched.
 
@@ -22,11 +22,11 @@ The [offline time expression prototype](experiments/time_expressions/) replays m
 
 ## Run locally
 
-From this directory in a virtual environment, replace the sample data path with your own if needed.
+From the UniversalHistory directory in a virtual environment, run the following commands.
 
 ```bash
 python -m pip install -e ".[test]"
-python -m universal_history --allow-root ../History/depot
+python -m universal_history
 ```
 
 Open [the workspace](http://127.0.0.1:8000/), then choose **Open files**. The timeline opens on the main period. Press **Home** to return to it or choose **Show all dates** (Ctrl+0) to include distant events. Edits can overwrite allowed files. Use copies when experimenting. Keep the unauthenticated service on localhost.

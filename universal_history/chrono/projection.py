@@ -111,6 +111,12 @@ def _bound(raw, anchor, calendar, seasons):
             raise ValueError
         q = "~" if text.startswith("约") else text[-1]
         return replace(value, qualifier=q, text=value.text + q)
+    if century := re.fullmatch(r"(公元前|前|公元)?([1-9]\d{0,3})世纪", text):
+        number = int(century[2])
+        before = century[1] in ("公元前", "前")
+        start = 1 - number * 100 if before else 1 + (number - 1) * 100
+        return Bound(Stamp.from_year(start).value, Stamp.from_year(start + 100).value,
+                     "window", text)
     if re.fullmatch(r"\d{2}(?:\d|[Xx])[Xx]", text):
         start = int(text.upper().replace("X", "0"))
         return Bound(Stamp.from_year(start).value, Stamp.from_year(start + (100 if text[-2] in "Xx" else 10)).value,
@@ -213,7 +219,7 @@ def project(raw: str, *, anchor=None, calendar=None, seasons="") -> Projection:
             piece = piece.strip()
             if re.fullmatch(r"\d{1,6}-\d{3,6}年?", piece) or re.fullmatch(r"约?(?:公元)?前\d+-约?(?:公元)?前\d+年?", piece):
                 piece = piece.replace("-", "/")
-            pair = re.split(r"(?<=[年月日春夏秋冬?Xx\d])[至到]|[—－–/～]|~(?=[约公前\d])|(?<=[年月日春夏秋冬?])-", piece)
+            pair = re.split(r"(?<=[年月日春夏秋冬?Xx\d])[至到]|[—－–―/～]|~(?=[约公前\d])|(?<=[年月日春夏秋冬纪?])-", piece)
             if len(pair) > 2 or any(not p.strip() for p in pair):
                 raise ValueError
             try:

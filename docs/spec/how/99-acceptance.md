@@ -31,7 +31,7 @@
 
 ## 4. 数据与兼容（红线）
 
-- [ ] `History/depot/example/example.his` 6 条事件解析一致（时间/标签/source/focus）；
+- [ ] `tests/fixtures/example.his` 6 条事件解析一致（时间/标签/source/focus）；
 - [ ] `China_CN/`、`World_CN/` 真实数据可加载；
 - [ ] 保存-重载往返一致（uuid/focus/time/tags/since/until）；
 - [ ] 写回不静默改写用户数据；事件间分隔注释、`focus: end` 兜底、`"""` 包裹规则保持；

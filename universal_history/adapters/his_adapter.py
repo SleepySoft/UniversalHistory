@@ -95,7 +95,7 @@ class HisFileAdapter:
     def load_source(self, source: str) -> List[Event]:
         """Load by source path (relative to depot root or absolute)."""
         if not HistoryRecordLoader.is_web_url(source):
-            self._remember_fingerprint(HistoryRecordLoader.source_to_absolute_path(source))
+            return self.load_file(str(self.depot_root / source))
         result = HistoryRecordLoader.from_source(source)
         events: List[Event] = []
         for records in result.values():
@@ -104,7 +104,7 @@ class HisFileAdapter:
 
     def load_depot(self, depot_name: str) -> Dict[str, List[Event]]:
         """Load an entire depot directory (e.g. 'example', 'China_CN')."""
-        raw = HistoryRecordLoader.from_local_depot(depot_name)
+        raw = HistoryRecordLoader.from_directory(str(self.depot_root / depot_name))
         for path in raw.keys():
             self._remember_fingerprint(path)
         return self._convert_raw(raw)

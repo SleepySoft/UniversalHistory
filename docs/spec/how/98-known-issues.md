@@ -14,7 +14,7 @@
 | 2 | ~~`models/event.py:142-145`~~ | ~~`upsert()` 替换时双发信号（先 event_removed 再 event_updated），监听方需自行去抖~~ | **已修复（2026-09-18，P5）**：内部 `_remove_silent()`，替换只发单次 `event_updated` |
 | 3 | ~~`models/event.py:133-138`~~ | ~~`add()` 允许重复 uuid；`remove`/`get_by_uuid` 只命中第一条~~ | **已修复（2026-09-18，P5）**：`add()` 重复 uuid 抛 `ValueError`；`load` 路径重复 uuid 跳过并告警；边界测试 `tests/test_workspace_boundaries.py` |
 | 4 | ~~`models/event.py:96-97`~~ | ~~EventIndex 缺 `is_period_event`/`has_time`~~ | **已修复（2026-09-18，P5）**：两个谓词已补上 |
-| 5 | ~~`adapters/his_adapter.py:19`、`chrono/history_time_adapter.py:22`~~ | ~~sys.path 注入同级 `History/` 仓库的硬依赖（`parents[3]` 路径假定）~~ | **已修复（2026-09-18，P4）**：解析器移植为 `universal_history/parsing/` 包（token_parser / label_tag / history_record / history_time / cn_num / text_utils）；sys.path 注入全部删除；`History/depot` 仅作数据目录按路径引用 |
+| 5 | ~~`adapters/his_adapter.py:19`、`chrono/history_time_adapter.py:22`~~ | ~~sys.path 注入同级 `History/` 仓库的硬依赖（`parents[3]` 路径假定）~~ | **已修复（2026-09-18，P4）**：解析器移植为 `universal_history/parsing/` 包（token_parser / label_tag / history_record / history_time / cn_num / text_utils）；sys.path 注入全部删除；`depot` 仅作数据目录按路径引用 |
 | 6 | ~~`adapters/his_adapter.py`~~ | ~~保存无错误码、无冲突检测、无只读/Web source 拒绝；整文件覆写「最后写入者胜」~~ | **已修复（2026-09-18，P6）**：sha256 指纹冲突检测，`save_file(..., force=False)` 冲突时抛 `SaveConflictError`；编辑器与主窗口删除路径捕获后弹「Overwrite?」确认；只读/Web source 拒绝仍未实现（无此类 source 类型，登记为预留） |
 | 7 | ~~`adapters/his_adapter.py`~~ | ~~加载失败与空文件不可区分（继承旧版静默吞错）~~ | **已修复（2026-09-18，P4）**：移植版 `HistoryRecordLoader.from_file` 读取失败抛 `OSError`，空文件正常返回空列表；UI 四处加载入口均有 try/except 弹窗（`editor.py` 补上了缺失的一处） |
 | 8 | ~~`adapters/his_adapter.py:167`~~ | ~~`_label_line` 函数内 import~~ | **已修复（2026-09-18，P4）**：`LabelTagParser` 随包顶层 import |

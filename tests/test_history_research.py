@@ -3,7 +3,7 @@ import csv
 from pathlib import Path
 import unittest
 
-from universal_history.adapters.json_adapter import JsonFileAdapter
+from universal_history.adapters.yaml_adapter import load_yaml
 from universal_history.models.event import Workspace
 
 walk = import_module("SKILL.history-research.scripts.walk")
@@ -11,19 +11,17 @@ walk = import_module("SKILL.history-research.scripts.walk")
 
 class ResearchTests(unittest.TestCase):
     def test_qing_sources_and_relationships(self):
-        folder = Path(__file__).resolve().parents[2] / "History/depot/China_CN/清朝史"
-        if not folder.parents[1].is_dir():
-            self.skipTest("History depot not checked out")
+        folder = Path(__file__).resolve().parents[1] / "depot/中国史/清朝"
         self.assertTrue(folder.is_dir())
         with (folder / "sources.csv").open(encoding="utf-8") as file:
             sources = {row["url"]: row["records"].split() for row in csv.DictReader(file)}
         workspace = Workspace()
         ids, codes = set(), set()
-        for filename, kind in (("清朝纪事.json", "event"), ("清代人物.json", "person")):
-            records = JsonFileAdapter().load_file(str(folder / filename))
+        for filename, kind in (("清朝纪事.yaml", "event"), ("清代人物.yaml", "person")):
+            records = load_yaml(folder / filename)
             self.assertTrue(records)
             for record in records:
-                self.assertEqual((record.source, record.first_tag("kind")), (filename, kind))
+                self.assertEqual((Path(record.source).name, record.first_tag("kind")), (filename, kind))
                 code = record.first_tag("code")
                 self.assertNotIn(code, codes)
                 self.assertNotIn(record.uuid, ids)
@@ -32,7 +30,7 @@ class ResearchTests(unittest.TestCase):
                 self.assertTrue(record.all_tags("references"))
                 for url in record.all_tags("references"):
                     self.assertIn(code, sources[url])
-                    self.assertIn(url, record.event_text())
+                self.assertTrue(record.first_tag("brief"))
             workspace.load_events(records)
 
         self.assertEqual(len(workspace.events()), len(ids))
@@ -88,15 +86,15 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(len(list(walk.walk("A", set("ABCDEF"), 2, 1, fetch))), 1)
 
     def test_ming_sample(self):
-        folder = Path(__file__).resolve().parents[1] / "examples" / "ming"
+        folder = Path(__file__).resolve().parents[1] / "depot/中国史/明朝"
         with (folder / "sources.csv").open(encoding="utf-8") as file:
             sources = list(csv.DictReader(file))
         self.assertEqual(len(sources), len({s["canonical"] for s in sources}))
         urls = {s["url"] for s in sources}
         records = {}
-        for file in folder.glob("*.json"):
-            for event in JsonFileAdapter().load_file(str(file)):
-                self.assertEqual(file.name, event.source)
+        for file in folder.glob("*.yaml"):
+            for event in load_yaml(file):
+                self.assertEqual(file, Path(event.source))
                 self.assertNotIn(event.uuid, records)
                 self.assertTrue(urls.intersection(event.labels["references"]))
                 records[event.uuid] = event

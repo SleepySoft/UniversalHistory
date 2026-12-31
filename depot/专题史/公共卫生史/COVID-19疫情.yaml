@@ -1,0 +1,93 @@
+version: 1
+document_id: 53819124-7323-5b96-8b6f-5e52a4d4fa25
+events:
+- id: 78a77be2-8d88-451a-905c-62210486e72f
+  title: 武汉封城
+  time: 2020-01-23/2020-04-08
+  time_raw: '[2020-01-23 ] - [2020-04-08 ]'
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7d805fcb-857f-42c0-b17b-590fb5e69b88
+  title: COVID-19 疫情开始
+  time: '2019-12-12'
+  time_raw: '[2019-12-12]'
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 5c20e73c-26b7-438a-a307-09c5b48b96bd
+  title: 上海关闭非必要的公共设施
+  time: '2020-01-25'
+  time_raw: '[2020-01-25]'
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3560c6af-58de-409c-98a5-b254bb01d279
+  title: 上海启动一级响应机制
+  time: '2020-01-24'
+  time_raw: '[2020-01-24]'
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e88b88e0-e343-4435-9ab1-2866348f64ab
+  title: 上海暂停所有跨省客运服务
+  time: '2020-01-26'
+  time_raw: 2020年1月26日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: acc18023-a972-4084-9179-d490767615b5
+  title: 上海要求所有企业不得早于2月9日复工
+  time: '2020-01-27'
+  time_raw: 2020年1月27日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: ab2b16e8-f69a-4e42-831e-650462ba8d47
+  title: 上海开始实施分区管控措施
+  time: '2022-03-28'
+  time_raw: 2022年3月28日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d57cf57b-4a1d-4189-809e-a2129b9bc148
+  title: 上海封城
+  time: 2022-04-01/2022-06-01
+  time_raw: 2022年4月1日 - 2022年6月1日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 16755410-d16a-48f0-816a-cb0280e6b7a1
+  title: 全国解除动态清零政策
+  time: '2022-12-07'
+  time_raw: 2022年12月7日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4e021fa8-0225-4a3b-b411-2f31985ecf0b
+  title: 上海企业逐步恢复工作
+  time: '2020-02-10'
+  time_raw: 2020年2月10日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

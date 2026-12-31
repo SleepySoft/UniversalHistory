@@ -16,16 +16,16 @@ python scripts/uh.py schema
 python scripts/uh.py sources
 python scripts/uh.py search --undated
 python scripts/uh.py search 周瑜 --field people
-python scripts/uh.py add --source 示例.json --markdown 资料.md
+python scripts/uh.py add --source 示例.yaml --markdown 资料.md
 python scripts/uh.py files
 python scripts/uh.py open FILE_ID
-python scripts/uh.py create 新文件.json
+python scripts/uh.py create 新文件.yaml
 python scripts/uh.py search 赤壁 --start 200年 --end 220年 --limit 10
 python scripts/uh.py get EVENT_UUID --summary
 python scripts/uh.py get EVENT_UUID
 python scripts/uh.py time "公元前221年"
-python scripts/uh.py add --source 示例.json --title 事件标题 --time 2001-01-01 --label "people=人物" --label "event=正文"
-python scripts/uh.py batch --source 示例.json events.json
+python scripts/uh.py add --source 示例.yaml --title 事件标题 --time 2001-01-01 --label "people=人物" --label "event=正文"
+python scripts/uh.py batch --source 示例.yaml events.json
 ```
 
 - search 匹配摘要和所有标签，包括正文。使用 --source 限定文件，--offset 传入 next_offset 翻页。原始时间在 time，解析日期在 start 和 end。按年查询时结束边界包含全年。time_match 为 certain 或 possible。加 --certain-only 可排除可能命中。
@@ -33,6 +33,8 @@ python scripts/uh.py batch --source 示例.json events.json
 - 相对日期用 --label "time_anchor=同文件参照事件ID"。仅在依据明确时用 --label "time_seasons=gregorian" 按公历季节计算。time 命令单独解析文本，add 预览结合参照。pending、partial、ambiguous、conflict 和 cycle 都需复核，不得当作完整确定日期。
 - open 和 create 直接改变工作区。add 和 batch 默认预览。仅在用户要求写入且预览已核实后，在同一命令末尾加 --commit。--label 可重复。batch 的文件为下方 events 数组，使用 - 从标准输入读取。
 - 只有 HTTP 客户端时可调用下列接口。GET /api/agent/search 提供 q、source、start、end、limit、offset 参数。GET /api/agent/cli 返回脚本文本。
+
+正式资料优先使用 YAML。示例中的 --source 请替换为 sources 实际返回的路径。用 brief 保存简述、references 保存来源链接，不粘贴百科长文。
 
 ## 独立 YAML 与配套原文
 

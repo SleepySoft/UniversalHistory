@@ -1,6 +1,6 @@
 # 自由正文与独立 YAML 标注
 
-[靖难之役原文](../../../examples/sidecar/靖难之役.md)和[配套 YAML](../../../examples/sidecar/靖难之役.md.yaml)包含一个持续事件和两个阶段单点。样例复用[明朝纪事](../../../examples/ming/明朝纪事.json)的三个 UUID，请分别加载两种表示，避免重复定义。
+[靖难之役原文](../../../examples/sidecar/靖难之役.md)和[配套 YAML](../../../examples/sidecar/靖难之役.md.yaml)包含一个持续事件和两个阶段单点。样例复用[明朝纪事](../../../depot/中国史/明朝/明朝纪事.yaml)的三个 UUID，请分别加载两种表示，避免重复定义。
 
 ## 试用
 

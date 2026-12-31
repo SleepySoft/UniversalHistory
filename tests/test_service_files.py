@@ -31,8 +31,7 @@ class TestDepotDiscovery(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp, patch("uvicorn.run") as run:
             root = Path(tmp)
-            (root / ".gitmodules").touch()
-            depot = root / "History/depot/region"
+            depot = root / "UniversalHistory/depot/region"
             depot.mkdir(parents=True)
             (depot / "records.json").write_text(json.dumps([_event_dict()]))
             entry = root / "UniversalHistory/universal_history/service/__main__.py"

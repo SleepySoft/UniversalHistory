@@ -1,0 +1,133 @@
+version: 1
+document_id: ad10c366-67fd-5550-b34d-8a6b521543bd
+events:
+- id: 1f62c467-6f81-4ee9-98cb-c00798a157c2
+  title: 三监之乱
+  time: -1040/-1038
+  people:
+  - 管叔鲜
+  - 周公旦
+  - 周成王
+  - 霍叔处
+  - 蔡叔度
+  time_raw: 公元前1041年-公元前1039年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a60d915c-e079-4498-9524-b295d743b8ab
+  title: 成康之治
+  brief: 公元前1042年至公元前996年的四十六年间，天下安宁，刑错四十馀年不用，新的都城成周洛邑（今河南洛阳）建成，周公还政周成王，周朝进入巩固时期，史称“成康之治”。
+  time: -1041/-0995
+  time_raw: 公元前1042年-公元前996年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0893708d-38d8-4144-b5a6-a9ea6c228ea4
+  title: 共和元年
+  brief: 国人暴动，厉王出奔到彘（今山西霍县）。朝中由召穆公虎、周定公两大臣行政，号为共和（一说由诸侯共伯和摄行政事）。
+  time: -0840
+  people:
+  - 周厉王
+  - 召穆公虎
+  - 周定公
+  places:
+  - 山西霍县
+  organizations:
+  - 周朝
+  time_raw: 公元前841年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0264645c-1a23-45f9-bf63-cfb0fa8fdf5e
+  title: 宣王即位/宣王中兴
+  time: -0827
+  people:
+  - 周宣王
+  organizations:
+  - 周朝
+  time_raw: 公元前828年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: b3473bd9-3b3b-4682-a15d-15f8e02b2cf1
+  title: 周幽王继位
+  brief: 周幽王继位，任用好利的虢石父执政，朝政腐败，国人怨声四起
+  time: -0780
+  people:
+  - 周幽王
+  - 虢石父
+  organizations:
+  - 周朝
+  time_raw: 公元前781年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: dd2ce4e8-049b-42cc-9808-253675823ca8
+  title: 犬戎之祸
+  brief: 幽王三年（公元前779年），伐六济之戎失败；同时天灾频仍，周朝统治内外交困。幽王废正后申侯之女及太子宜臼，改以嬖宠美人褒姒为后，其子伯服为太子。宜臼逃奔申国，申侯联合缯国与犬戎攻入镐京（今陕西西安）。周幽王与伯服均被犬戎杀死于戏。
+  time: -0778
+  people:
+  - 周幽王
+  - 褒姒
+  - 伯服
+  - 宜臼
+  organizations:
+  - 周朝
+  time_raw: 公元前779年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: efe67da1-bb35-44ed-a7d4-cf276b44ceb6
+  title: 晋文侯杀周携王
+  brief: 晋文侯杀周携王，“二王并立”结束。
+  time: -0749
+  people:
+  - 周携王
+  time_raw: 公元前750年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e4ac5450-d200-468a-984a-24131d7aefe7
+  title: 秦灭韩
+  brief: 秦始皇十七年，韩王安九年（公元前230年），秦为彻底灭韩，派内史腾率兵再度对韩进攻，韩无力抵抗，内史腾指挥秦军攻克韩都，俘虏韩王安，把所得韩地改建为颍川郡。这样，韩成为当时六国最先被灭亡之国。
+  time: -0229
+  people:
+  - 内史腾
+  places:
+  - 颍川郡
+  organizations:
+  - 秦国
+  - 韩国
+  time_raw: 公元前230年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 8b114a07-6edf-4244-a6d0-cb462556e302
+  title: 秦灭赵
+  time: -0231/-0229
+  organizations:
+  - 李牧
+  - 王翦
+  - 郭开
+  time_raw: 公元前232年-公元前230年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

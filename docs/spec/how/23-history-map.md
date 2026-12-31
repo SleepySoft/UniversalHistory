@@ -1,9 +1,9 @@
 # 历史地理工作台
 
-在两个仓库同级检出后，从 UniversalHistory 目录中启动带有[清朝史](https://github.com/SleepySoft/History/tree/master/depot/China_CN/清朝史)的工作台。要留住示例原件，可将两份 JSON 复制到自己的资料目录再启动。
+在 UniversalHistory 目录中运行以下命令即可打开[清朝史](../../../depot/中国史/清朝/)。
 
 ```bash
-python -m universal_history ../History/depot/China_CN/清朝史/清朝纪事.json ../History/depot/China_CN/清朝史/清代人物.json
+python -m universal_history depot/中国史/清朝/清朝纪事.yaml depot/中国史/清朝/清代人物.yaml
 ```
 
 [并排阅读](http://127.0.0.1:8000/?map=split&year=1853&years=30) · [浮动地图](http://127.0.0.1:8000/?map=mini&year=1644&years=30) · [仅地图](http://127.0.0.1:8000/?map=map&year=1911&years=5) · [仅时间轴](http://127.0.0.1:8000/?map=off)

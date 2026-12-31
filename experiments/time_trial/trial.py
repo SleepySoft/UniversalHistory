@@ -14,38 +14,26 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
-from universal_history.adapters import HisFileAdapter
 from universal_history.chrono.time_utils import parse_time_text
 
 HERE = Path(__file__).resolve().parent
-HISTORY = HERE.parents[2] / "History"
-sys.path.insert(0, str(HISTORY))
-from Utility import HistoryTime as old
-
 BASE = [2024, 1, 1]
 
 
 def samples():
-    with (HERE / "cases.csv").open(encoding="utf-8") as stream:
-        cases = list(csv.DictReader(stream))
-    records = {}
-    with redirect_stdout(StringIO()):
-        for path in sorted((HISTORY / "depot").rglob("*.his")):
-            for n, event in enumerate(HisFileAdapter().load_file(str(path)), 1):
-                records[path.stem, str(n)] = event
-    expected = {(f, uid) for (f, uid), e in records.items() if e.time_text()}
-    actual = [(c["file"], c["record"]) for c in cases if c["field"] == "time"]
-    if set(actual) != expected or len(actual) != len(expected):
-        raise ValueError("Time field inventory changed")
-    for row in cases:
-        e = records[row["file"], row["record"]]
-        if row["field"] == "time":
-            if e.time_text() != row["text"]:
-                raise ValueError(row)
-        elif not any(row["text"] in s for s in e.all_tags(row["field"])):
-            raise ValueError(row)
-    print(f"{len(records)} records, {len(expected)} with dates, {len(cases)-len(expected)} excerpts")
-    return cases, records
+    # The original parser and unabridged source files are archived. Use the
+    # measured baseline only for exactly matching inputs, never as new output.
+    def rows(name):
+        with (HERE / name).open(encoding="utf-8-sig") as stream:
+            return list(csv.DictReader(stream))
+
+    cases = rows("cases.csv")
+    recorded = rows("results.csv")
+    if len(cases) != len(recorded) or any(
+        any(row[k] != v for k, v in case.items()) for case, row in zip(cases, recorded)
+    ):
+        raise ValueError("Archived time sample mismatch")
+    return cases, recorded
 
 
 def ymd(ts):
@@ -62,11 +50,6 @@ def endpoints(seq):
 def current(text):
     a, b, _ = parse_time_text(text)
     return endpoints([ymd(a), ymd(b)]) if a and b else []
-
-
-def legacy(text):
-    ticks = old.time_text_to_ticks(text)
-    return endpoints([old.tick_to_date_time_data(t)[:3] for t in sorted(ticks)])
 
 
 def date(value):
@@ -163,13 +146,10 @@ def main():
     ht = dict(heidel(inputs, args.heidel)) if args.heidel else {}
     results = []
     raw = []
-    for case in cases:
+    for case, baseline in zip(cases, records):
         text = case["text"]
-        runs = {"legacy": lambda: (legacy(text), None), "current": lambda: (current(text), None)}
-        if case["field"] == "time":
-            item = records[case["file"], case["record"]]
-            runs["loaded"] = lambda: (endpoints([ymd(item.since), ymd(item.until)]) if item.has_time() else [], None)
-        else:
+        runs = {"current": lambda: (current(text), None)}
+        if case["field"] != "time":
             runs["explicit"] = lambda: explicit_years(text)
         if args.jio:
             runs["jio"] = lambda: external_jio(text, False)
@@ -178,6 +158,8 @@ def main():
             runs["heidel"] = lambda: ht[text]
             runs["spaced"] = lambda: ht[spaced[text]]
         row = dict(case)
+        for col in ("legacy", "legacy_value", "loaded", "loaded_value"):
+            row[col] = baseline[col]
         for engine, run in runs.items():
             with redirect_stdout(StringIO()):
                 try:

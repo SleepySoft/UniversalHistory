@@ -1,0 +1,1285 @@
+version: 1
+document_id: e239d386-2b13-590a-9549-8055f55a6aa6
+events:
+- id: 900787eb-127f-40ef-90f9-965c782be4eb
+  title: 黄巾起义
+  brief: 张角等领导的起义。东汉朝廷调集各地军队镇压，地方武装势力随之扩大。
+  time: 0184-02/0184-08
+  people:
+  - 汉灵帝
+  - 张角
+  references:
+  - https://baike.baidu.com/item/%E9%BB%84%E5%B7%BE%E8%B5%B7%E4%B9%89/620546?fromtitle=%E9%BB%84%E5%B7%BE%E4%B9%8B%E4%B9%B1&fromid=6161035
+  - https://zh.wikipedia.org/wiki/黃巾之亂
+  time_raw: 184年2月-184年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 原出处待核，末条链接为补充阅读
+- id: 5fd5d84a-a63e-4967-81d1-834143b9f629
+  title: 曹丕称帝，历史进入三国时期
+  brief: 11 月 25 日（十月十三日乙卯），曹丕篡汉，迫汉献帝刘协禅让帝位。12 月 11 日（十月廿九日辛未）曹丕正式登基，改国号为「魏」，中国历史进入三国时期。
+  time: '0220-11-25'
+  people:
+  - 曹丕
+  time_raw: 220年11月25日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d33ad71e-3464-4ac0-a384-11c168fd67ce
+  title: 第二次党锢之祸
+  brief: 10 月 25 日（九月初七辛亥），东汉发生政变，陈蕃被宦官杀害，窦武兵败自杀，第二次党锢之祸兴起
+  time: '0168-10-25'
+  references:
+  - https://baike.baidu.com/item/%E5%85%9A%E9%94%A2%E4%B9%8B%E7%A5%B8
+  time_raw: 公元168年10月25日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 427bfb76-637a-49b2-b858-e9511d8a3877
+  title: 第一次党锢之祸
+  time: '0166'
+  references:
+  - https://baike.baidu.com/item/%E5%85%9A%E9%94%A2%E4%B9%8B%E7%A5%B8
+  time_raw: 公元166年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: a08e89e0-65eb-4aad-8459-293f8d873406
+  title: 董卓入京
+  brief: 汉灵帝死，长子刘辩继立为帝，其生母何太后临朝听政，于是外戚同宦官的斗争又重新激烈起来。太后兄大将军何进为了一举杀尽宦官，召并州牧董卓带兵入京，董卓还没有赶到，何进已为宦官所诱杀，官僚世族袁绍等又大杀宦官。
+  time: 0189
+  people:
+  - 董卓
+  - 何进
+  time_raw: 189年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 5ec0284f-ed8b-4d6f-a4b6-4a0fa3ddb365
+  title: 关东州郡讨伐董卓
+  time: 0190
+  people:
+  - 曹操
+  - 袁绍
+  - 袁术
+  time_raw: 190年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 742624d2-5358-4021-a888-37147d591be9
+  title: 黄巾军重新起义
+  time: 0188-02
+  time_raw: 188年2月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 50025800-5072-4635-8baf-ff175d860091
+  title: 董卓迁都长安
+  brief: 董卓火烧雒阳，挟汉献帝迁都长安，群雄割据的局面开始。
+  time: 0190-02
+  people:
+  - 董卓
+  time_raw: 190年2月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 17731478-e3c3-4478-a5c4-808762a951dc
+  title: 吕布诛杀董卓
+  time: 0192
+  time_raw: 192年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 88f3b003-3b24-417d-b463-6ea3e89f8f69
+  title: 汉灵帝刘宏即位
+  brief: 汉灵帝刘宏即位：1 月 25 日（永康元年十二月廿八日丁丑），汉桓帝刘志去世。2 月 17 日（正月廿一日庚子），刘宏即位为汉灵帝。
+  time: '0168-01-25'
+  time_raw: 168年1月25日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6108e8c7-7641-4dcb-80d7-1b4d13a70772
+  title: 汉少帝刘辩即位
+  brief: 5 月 13 日（四月十一日丙辰），汉灵帝刘宏去世，长子刘辩即位为汉少帝。
+  time: '0189-05-13'
+  time_raw: 189 年5 月 13 日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c0d80f8b-c513-446d-b258-a2ff2df19bd3
+  title: 汉献帝刘协即位
+  brief: 9 月 28 日（九月初一甲戌），董卓入洛阳，逼何太后下诏书废黜汉少帝，立当时九岁的陈留王刘协为汉献帝。
+  time: '0189-09-28'
+  people:
+  - 汉献帝刘协
+  time_raw: 189年9月28日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4744c77f-bf0f-4516-a4b8-ea03d914cf50
+  title: 荥阳之战
+  time: 0190
+  time_raw: 190年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 84aeb53e-dab5-4968-84fb-9a7dc11c7b6b
+  title: 襄阳之战
+  time: 0191
+  people:
+  - 孙坚
+  - 刘表
+  time_raw: 191年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c872e22f-dada-4f10-a8ab-9cdcbccb2e8e
+  title: 袁绍击败韩馥，占据邺。
+  time: 0191
+  people:
+  - 袁绍
+  - 韩馥
+  time_raw: 191年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 63d3ca94-cf2c-4961-a39f-eadba3bc8294
+  title: 界桥之战
+  time: 0191
+  people:
+  - 袁绍、公孙瓒
+  time_raw: 191年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e3bec058-9314-43b5-8a44-da89c5162cfd
+  title: 吕布杀董卓
+  brief: 吕布受王允计刺杀死董卓，董卓余部李傕、郭汜等为了报仇而率兵十余万大军攻占长安。吕布与张辽逃奔华东，王允被李傕杀害，弃尸于市，并夷三族。
+  time: 0192
+  people:
+  - 吕布
+  - 董卓
+  - 李傕
+  - 郭汜
+  - 王允
+  time_raw: 192年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4f4d2479-4c60-4e5d-89ba-56ec7b634377
+  title: 武阳之战
+  time: 0192
+  people:
+  - 曹操
+  time_raw: 192年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 872e7179-19fa-47f9-abb0-59a2ff493e7b
+  title: 曹操屠徐州
+  brief: 由于曹操之父曹嵩与其一家大小被徐州牧陶谦部下张闿所杀，因此曹操攻打徐州，期间在徐州地区对平民展开大屠杀。
+  time: 0193
+  people:
+  - 曹操
+  time_raw: 193年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e3095a72-f4e7-485c-8ebc-82a8b15da594
+  title: 刘璋继益州牧，刘备为徐州牧
+  time: 0194-12
+  people:
+  - 刘璋
+  - 刘备
+  time_raw: 194年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 5c41f4db-6345-4ce9-9a39-4cd1ef87c40d
+  title: 曲阿之战
+  brief: 孙策成功夺取扬州牧刘繇根据地曲阿。
+  time: 0195
+  people:
+  - 孙策
+  - 刘繇
+  time_raw: 195年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4ed0b898-9f0c-4281-9acc-5639d901f8d3
+  title: 曹操破张邈
+  brief: 曹操破张邈，围张超数月，屠杀张邈、张超三族。
+  time: 0195
+  time_raw: 195年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 86e98f68-559e-410a-ad57-7fc410069672
+  title: 挟天子以令诸侯
+  brief: 曹操迎汉献帝到许昌，被后人称为「挟天子以令诸侯」
+  time: 0196
+  people:
+  - 曹操
+  - 汉献帝
+  time_raw: 196年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a3d25547-d275-4112-abb1-07ebca4bad24
+  title: 孙策讨吴郡严白虎，王朗投降孙策
+  brief: 孙策征讨吴郡严白虎，会稽太守王朗投降孙策。
+  time: 0196
+  people:
+  - 孙策
+  - 严白虎
+  - 王朗
+  time_raw: 196年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 89f5ee93-985a-4761-9e46-5550c1449303
+  title: 袁术称帝
+  brief: 袁术称帝，孙策宣布与之决裂。
+  time: 0197
+  people:
+  - 袁术
+  time_raw: 197年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7566ba18-127b-49f0-ad14-8c7a4a28e327
+  title: 宛城之战
+  brief: 曹操与张绣展开宛城之战，张绣根据贾诩之计诈降击败曹操。曹操长子曹昂、侄曹安民与大将典韦在宛城之战中战死。
+  time: 0197
+  people:
+  - 曹操
+  - 张绣
+  - 曹昂
+  - 曹安民
+  - 典韦
+  time_raw: 197年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 67bb84b9-e62c-4a30-bab1-4be78ec21954
+  title: 曹操击败吕布
+  time: '0199-02-07'
+  people:
+  - 曹操
+  - 吕布
+  - 张辽
+  time_raw: 199年2月7日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 65c897a2-173c-4b1f-af1f-c721407e3e51
+  title: 袁绍击败公孙瓒
+  brief: 公孙瓒被袁绍击败，袁绍取得幽州，公孙瓒兵败自杀。
+  time: 0199
+  people:
+  - 袁绍
+  - 公孙瓒
+  time_raw: 199年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4ed577c7-d2a0-48b2-bd57-1d919f4f4b7f
+  title: 曹操击败袁术
+  brief: 袁术被曹操击败，吐血而死。
+  time: 0199
+  people:
+  - 曹操
+  - 袁术
+  time_raw: 199年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6ac3259e-d77e-4d91-a4ea-3f25954753e6
+  title: 董承密谋诛杀曹操失败
+  time: '0200'
+  people:
+  - 董承
+  - 曹操
+  time_raw: 200年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 8338b6ae-609b-4504-8978-0cef17bd8609
+  title: 官渡之战
+  brief: 曹操与袁绍在官渡一带交战，曹军袭击乌巢，袁军败退。
+  time: '0200'
+  people:
+  - 曹操
+  - 袁绍
+  references:
+  - https://zh.wikipedia.org/wiki/官渡之戰
+  time_raw: 200年
+  labels:
+    kind:
+    - event
+    review:
+    - 原出处待核，末条链接为补充阅读
+- id: 789ac0c0-ec50-44d6-8279-135f5612d01b
+  title: 孙策遇刺身亡，孙权即位
+  brief: 5 月 5 日（四月初四），孙策遭到许贡刺客暗杀身亡，终年 25 岁。其弟孙权继位。
+  time: '0200-05-05'
+  people:
+  - 孙策
+  - 许贡
+  - 孙权
+  time_raw: 200年5月5日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: fec18773-0951-4f02-9803-d6758b731176
+  title: 仓亭之战
+  brief: 四月，曹操主动北上，在仓亭大破袁绍剩余兵力，袁绍从此无力再抗衡曹操。次年 6 月 28 日（建安七年五月廿一日庚戌），袁绍病亡。
+  time: 0201-04
+  people:
+  - 曹操
+  - 袁绍
+  places:
+  - 仓亭
+  time_raw: 201年4月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 67e6e894-5298-4956-80cc-198dd4b71a0a
+  title: 黎阳之战
+  brief: 九月，曹操、袁尚爆发黎阳之战。根据郭嘉的建议，曹操撤军。
+  time: 0202-09
+  people:
+  - 曹操
+  - 袁尚
+  - 郭嘉
+  time_raw: 202年9月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c4a892d7-644c-41b9-8557-e9c67e04c6b4
+  title: 博望坡之战
+  brief: 刘表趁曹操北上，派刘备袭击许都，于博望爆发博望坡之战，刘备击退夏侯惇，李典指挥人马攻击刘备并救出夏侯惇。
+  time: '0202'
+  people:
+  - 刘备
+  time_raw: 202年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: caa877b9-1c2c-4e69-978b-962c6e4fdc42
+  title: 袁谭投降曹操
+  brief: 袁绍之子内讧，袁谭攻打袁尚失败，退守南皮。袁尚反攻，大破袁谭，袁谭投降曹操。
+  time: '0203'
+  people:
+  - 曹操
+  time_raw: 203年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 00ae572f-eccd-4bbb-86b2-a06d74446c4e
+  title: 白狼山之战
+  time: 0207-08
+  people:
+  - 曹操
+  - 蹋顿
+  - 郭嘉
+  time_raw: 207年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 8e4000bf-59d9-4c0b-8388-89c01cb1eab2
+  title: 曹操统一北方
+  brief: 九月，公孙康斩袁尚、袁熙，将首级送予曹操。曹操统一北方。
+  time: 0207-09
+  people:
+  - 曹操
+  time_raw: 207年9月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e322a9ca-0481-4bc5-9bed-ff100460ea97
+  title: 三顾茅庐
+  brief: 建安十二年（207 年）冬至十三年（208 年）春，在徐庶的建议下，刘备三次到隆中拜访诸葛亮，最终请得诸葛亮出山成为刘备的军师。
+  time: 207年冬-208年春
+  people:
+  - 诸葛亮
+  - 刘备
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: aced4016-0568-4ad1-a02d-8405a2b6932a
+  title: 赤壁之战
+  brief: 孙权、刘备联合抗击南下的曹军，战后各方继续争夺荆州。
+  time: 0208-07/0208-12
+  people:
+  - 曹操
+  - 刘备
+  - 周瑜
+  - 孙权
+  references:
+  - https://zh.wikipedia.org/wiki/赤壁之戰
+  time_raw: 208年7月-208年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 原出处待核，末条链接为补充阅读
+- id: 97e608f2-2c23-4e4a-88f6-0ac03969103a
+  title: 孙权分荆州南部给刘备，嫁孙尚香
+  brief: 孙权分荆州南部给刘备军，并将其妹嫁予刘备，结成政治婚姻。
+  time: 0209
+  people:
+  - 孙权
+  - 刘备
+  - 孙尚香
+  time_raw: 209年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a6a80e7a-3704-4837-8f31-03e9544e0b14
+  title: 周瑜攻克江陵
+  brief: 十二月，周瑜攻克江陵，曹仁败走。
+  time: 0209-12
+  people:
+  - 周瑜
+  - 曹仁
+  places:
+  - 江陵
+  time_raw: 209年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a7fecb87-9392-48b4-817c-a612c211abfc
+  title: 刘备借荆州
+  brief: 刘备借荆州，分得荆南四郡，治所由公安迁往江陵。
+  time: '0210'
+  people:
+  - 刘备
+  time_raw: 210年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 78ad4bb2-0cf6-465b-887b-ecf9fdc1c89f
+  title: 曹操建铜雀台
+  brief: 冬，曹操在邺建造铜雀台。
+  time: 210年冬
+  people:
+  - 曹操
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: da5661a7-6f54-4e20-95a0-14ccd90b2af5
+  title: 潼关之战
+  brief: 三月，关西马超、韩遂等十个军团起兵，不满曹操，攻向潼关，爆发潼关之战。七月，曹操至潼关与关西联军交战。至九月，曹军大胜。次年（建安十七年）五月，在京为官的马腾，马铁，马休被曹操处死。
+  time: 0211-03
+  people:
+  - 曹操
+  - 马超
+  - 韩遂
+  - 马腾
+  - 马铁
+  - 马休
+  time_raw: 211年3月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4c557d26-fdee-4e3c-8744-810cc63ce064
+  title: 孙权迁秣陵筑石头城
+  time: 0211/0212
+  people:
+  - 孙权
+  places:
+  - 秣陵（南京）
+  time_raw: 211年-212年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 05f314d7-537e-4242-bd4d-936f78587090
+  title: 刘备入蜀
+  time: 0213-05
+  people:
+  - 刘备
+  time_raw: 213年5月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d5898eda-5e48-403f-b973-b62552076a5f
+  title: 曹操封魏公
+  time: 0213-05
+  people:
+  - 曹操
+  time_raw: 213年5月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: afb59ce1-e5d0-4336-83fb-7f1958ed551e
+  title: 刘备成为益州之主
+  time: '0214'
+  people:
+  - 刘备
+  time_raw: 214年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 56bcdbdd-55d8-45fb-8cda-f3b76fb807db
+  title: 曹操占领汉中
+  time: 0215-03
+  people:
+  - 曹操
+  time_raw: 215年3月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 689e6d3f-e221-405a-8bfc-2a285a07a7c0
+  title: 逍遥津之战
+  brief: 八月，孙权见曹操困于汉中未能返回东方，率十万人围攻合肥，守将张辽、李典、乐进奋战，无人能挡，孙权军望风披靡。经此一役，张辽威震江东。此战为第二次合肥之战，又称逍遥津之战。
+  time: 0215-08
+  people:
+  - 孙权
+  - 张辽
+  - 李典
+  - 乐进
+  time_raw: 215年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d412f7ef-bafd-425a-9bfa-80a733be7b6a
+  title: 曹操晋爵魏王
+  time: 0216-05
+  people:
+  - 曹操
+  time_raw: 216年5月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d2859d5a-8483-4d5d-b1a9-54486d097b3a
+  title: 汉中之战
+  time: 0217/0219-05
+  people:
+  - 刘备、张飞、马超、赵云、黄忠、法正、黄权、曹操、夏侯渊、曹休、曹真、曹洪、张郃、徐晃、郭淮
+  references:
+  - https://baike.baidu.com/item/%E6%B1%89%E4%B8%AD%E4%B9%8B%E6%88%98/62503
+  time_raw: 217年-219年5月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: a616fa31-3385-4c48-910b-6f18a18fe8c8
+  title: 关羽进攻樊城水淹七军
+  brief: 关羽进攻樊城曹仁。八月，乘暴雨水涨，关羽大败魏军援军。于禁投降，庞德宁死不降，为关羽所杀，关羽一时威震华夏。后徐晃救兵到来，曹仁与徐晃前后防御关羽，关羽最后退走。
+  time: 0219-08
+  people:
+  - 关羽
+  - 于禁
+  - 庞德
+  - 曹仁
+  - 徐晃
+  time_raw: 219年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e28337c0-71ff-4cec-87cc-30099824b430
+  title: 关羽败走麦城
+  time: 0219-10
+  people:
+  - 关羽、关平
+  time_raw: 219年10月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 657eae25-2ea6-4db0-86a8-4cd0f8c87b71
+  title: 曹操病逝，曹丕嗣魏王
+  time: '0220-03-15'
+  people:
+  - 曹操
+  - 曹丕
+  time_raw: 220年3月15日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 2d9e70d2-16fa-4679-967a-08158ac7949f
+  title: 刘备称帝
+  time: '0221'
+  people:
+  - 刘备
+  time_raw: 221年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4ba9df05-80b5-40c0-8608-22b1f8272bbe
+  title: 夷陵之战
+  brief: 孙权以陆逊率军应战刘备，闰六月至八月，陆逊以逸待劳，挡住蜀军攻势，然后由守转攻，在夷陵之战以火烧连营大破汉军，刘备狼狈逃至永安白帝城。孙权擢升陆逊辅国将军，改封江陵侯。
+  time: '0222'
+  people:
+  - 刘备
+  - 陆逊
+  time_raw: 222年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 018a5d61-a6e1-456c-becc-f61b3da26276
+  title: 孙权称吴王，天下三分
+  time: 0222-10
+  people:
+  - 孙权
+  time_raw: 222年10月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 3e890748-16ca-4af4-b399-ab1561a4f796
+  title: 刘禅登基
+  time: 0223-05
+  people:
+  - 刘禅
+  time_raw: 223年5月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: ea4f1a7d-ff35-4e00-8c37-03102fa65676
+  title: 诸葛亮南征
+  brief: 三月至十二月，蜀汉丞相诸葛亮南征，又称南中平定战。诸葛亮亲率大军南下，击败雍闿、高定等叛军。后七擒七纵孟获，平定南方。
+  time: 0225-03/0225-10
+  people:
+  - 诸葛亮
+  time_raw: 225年3月-225年10月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c360ccea-f40e-4f22-9644-ba5b237ac22b
+  title: 曹丕攻东吴
+  brief: 八月，曹丕率军南攻东吴，被东吴打败。十月，曹丕回师。
+  time: 0225-08/0225-10
+  people:
+  - 曹丕
+  time_raw: 225年8月-225年10月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 03bc95c8-1937-4bd8-bc9d-a1c4e57e3140
+  title: 曹丕死，曹叡继位为魏明帝
+  time: 0226-06
+  people:
+  - 曹丕
+  - 曹叡
+  time_raw: 226年6月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c96cde74-a41c-46fd-b497-2c15cc5c4880
+  title: 诸葛亮上《出师表》，准备北伐
+  brief: 蜀汉丞相诸葛亮向刘禅上《出师表》，准备北伐。
+  time: '0227'
+  people:
+  - 诸葛亮
+  time_raw: 227年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c5706d9a-a5c6-46bd-b7c4-fef3f022ab3c
+  title: 新城之乱
+  brief: 正月，投魏的原蜀将孟达在新城发动叛乱。正月，司马懿进攻新城，叛乱在一月之内被迅速平定，孟达被俘伏诛。
+  time: 228年正月
+  people:
+  - 孟达
+  - 司马懿
+  places:
+  - 新城
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6e6732b6-3725-4d37-ac36-7accce4cd500
+  title: 诸葛亮第一次北伐
+  time: 228年春
+  people:
+  - 诸葛亮
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 42ae8e9c-776b-4cf7-acfc-56124db0ea46
+  title: 石亭之战
+  brief: 八月，东吴鄱阳太守周鲂向曹魏诈降，魏大司马曹休中计深入，陆逊在石亭之战大败曹休。曹休在石亭之战后不久发背疽而死。
+  time: 0228-08
+  people:
+  - 周鲂
+  - 曹休
+  - 陆逊
+  time_raw: 228年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6017d71d-af81-499a-bb84-fd9bb91d8c50
+  title: 诸葛亮第二次北伐
+  brief: 十二月，诸葛亮得知曹休在石亭被陆逊打败后趁机再次率军北上出兵散关，不过郝昭已筑陈仓城防备，双方激战二十余日未有胜负，最终诸葛亮因粮尽而撤退
+  time: 0228-12
+  people:
+  - 诸葛亮
+  - 郝昭
+  time_raw: 228年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7b6205fc-dd6c-4695-babf-286d6e29d29d
+  title: 诸葛亮第三次北伐
+  brief: 春，诸葛亮发起第三次北伐。最终汉军逆袭下大破魏军取得胜利。
+  time: 229年春
+  people:
+  - 诸葛亮
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: f7772434-96fc-4eb8-bb06-f5f872527afe
+  title: 孙权称帝
+  brief: 5 月 23 日（四月十三日丙申），吴王孙权正式登基为帝，改年号为黄龙。追谥父亲孙坚为武烈皇帝，母亲吴氏为武烈皇后，长兄孙策为长沙桓王。
+  time: '0229-05-23'
+  people:
+  - 孙权
+  time_raw: 229年5月23日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a8e29592-0c15-4825-b86b-eb08f3196e20
+  title: 孙权迁都建业
+  time: 0229-09
+  people:
+  - 孙权
+  places:
+  - 建业
+  time_raw: 229年9月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 92641b2b-5282-4751-b655-3bcb4e5e81b3
+  title: 诸葛亮第四次北伐
+  time: 231年春
+  people:
+  - 诸葛亮
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 9dec0ae1-fdc2-43d7-b06e-4f7baee4d093
+  title: 诸葛亮第五次北伐
+  time: 0234-02
+  people:
+  - 诸葛亮
+  places:
+  - 斜谷口
+  time_raw: 234年2月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: cb93a293-b599-4560-8ea6-a0af4b9f8c97
+  title: 公孙渊叛魏称燕王
+  brief: 七月，公孙渊自称燕王，改元绍汉，叛魏自立。
+  time: 0237-07
+  people:
+  - 公孙渊
+  time_raw: 237年7月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4adf320f-5923-4cca-a6d4-150818a6306d
+  title: 魏灭燕之战
+  brief: 魏明帝曹叡派时任太尉的司马懿讨伐公孙渊，双方在襄平展开激战，八月城破，公孙渊被俘。自此辽东地区直接归于魏国统治。
+  time: 0238-08
+  people:
+  - 司马懿
+  - 公孙渊
+  time_raw: 238年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c7fd61e8-c6ea-4d55-a902-f6d31b87e3a1
+  title: 曹叡病逝，曹芳登基
+  time: '0239-01-22'
+  people:
+  - 曹叡
+  - 曹芳
+  time_raw: 239年1月22日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a15d16d6-0b3a-4e44-b786-cd00cd87b9cb
+  title: 姜维第一次北伐
+  brief: 第一次北伐，公元238年（延熙元年）姜维和蒋琬率偏师出陇右，在南安与魏军相持不下。
+  time: 0238
+  people:
+  - 姜维
+  time_raw: 238年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 2bd93dc7-a467-4df1-ad9e-35bf32b229d1
+  title: 兴势之战
+  brief: 二月，曹魏大将军曹爽领兵伐蜀，以失败告终。
+  time: 0244-02
+  people:
+  - 曹爽
+  time_raw: 244年2月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: f8c3f43b-b479-4ff5-843b-64722c5d0094
+  title: 姜维第二次北伐
+  brief: 第二次北伐，公元244年（延熙七年）汉中都督王平兴兵据势，姜维和费祎等率军前去支援，曹爽大败。
+  time: '0244'
+  people:
+  - 姜维
+  time_raw: 244年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0c85f1f4-7130-48ef-860e-ad9d321b73ad
+  title: 高平陵之变
+  time: '0249-02-05'
+  people:
+  - 司马懿
+  time_raw: 249年2月5日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d63e82d7-d3ca-474b-9815-f50ab2743b9d
+  title: 司马懿称病不朝
+  brief: 司马懿以正妻张春华去世为由称病不朝。
+  time: '0247'
+  people:
+  - 司马懿
+  time_raw: 247年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 18bba026-b463-4f7e-9511-5f8f5ef9c0e8
+  title: 东吴二宫之争
+  brief: 东吴太子孙和被废黜，鲁王孙霸被赐死，二宫之争结束。十一月，孙亮被立为东吴太子。
+  time: '0250'
+  people:
+  - 孙和
+  - 孙霸
+  - 孙亮
+  organizations:
+  - 东吴
+  time_raw: 250年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0fd3024f-b639-41b3-932c-6ec38af7e0b3
+  title: 姜维第三次北伐
+  brief: 第三次北伐，公元247年（延熙十年）出陇西，与魏将郭淮，夏侯霸大战洮西。
+  time: '0247'
+  people:
+  - 姜维
+  time_raw: 247年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4bbad068-b009-49aa-979d-7a87f2d7cd2b
+  title: 寿春三叛之王凌之叛
+  brief: 太尉王凌与侄兖州刺史令狐愚密谋废立，迎曹操子曹彪登帝位。阴谋泄漏，司马懿夷王凌、令狐愚三族，并赐死 57 岁的曹彪。
+  time: '0251'
+  time_raw: 251年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 80759614-20ec-4627-8f76-c3a98013e46e
+  title: 孙权死，孙亮即位
+  time: '0252-05-21'
+  people:
+  - 孙权
+  - 孙亮
+  time_raw: 252年5月21日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a976eed6-3d72-4084-b13d-8828b604454f
+  title: 东兴之战
+  brief: 十一月，曹魏大将军司马师趁孙权病亡兵分三路征伐孙吴，吴军在诸葛恪、丁奉的指挥下大获全胜。
+  time: 0252-11
+  people:
+  - 司马师
+  - 诸葛恪
+  - 丁奉
+  time_raw: 252年11月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c6e61e46-739e-4dd1-a2f7-6b110cecc712
+  title: 司马师废黜曹芳，曹髦即位
+  brief: 10 月 17 日，曹魏大将军司马师废黜齐王曹芳。11 月 25 日，高贵乡公曹髦即位为帝。
+  time: '0254-10-17'
+  people:
+  - 司马师
+  - 曹芳
+  - 曹髦
+  time_raw: 254年10月17日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: fc09ea00-64f9-4577-af4c-03d6e14ba0c3
+  title: 寿春三叛之毌丘俭文钦之叛
+  time: 255年正月
+  people:
+  - 毌丘俭
+  - 文钦
+  - 文鸯
+  - 司马师
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 33b612b7-6beb-4b92-83b4-4181b9915944
+  title: 姜维第四次北伐
+  brief: 第四次北伐，公元249年（延熙十二年）姜维派廖化去洮城，此时已是“蜀中无大将，廖化作先锋”的情况下，姜维独力与魏国众多将领作战，双方互有胜负。
+  time: 0249
+  people:
+  - 姜维
+  time_raw: 249年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: bae81c12-957f-4342-86a2-70d06a733935
+  title: 姜维第五次北伐
+  brief: 第五次北伐，公元250年（延熙十三年）姜维以羌胡为辅，与郭淮战于洮西，双方平手。
+  time: '0250'
+  people:
+  - 姜维
+  time_raw: 250年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 051ef302-7e92-468d-8b86-5ddba5ff24fa
+  title: 姜维第六次北伐
+  brief: 第六次北伐，公元253年（延熙十六年）费祎遇刺被害后，姜维出兵包围南安，粮尽而退。
+  time: '0253'
+  people:
+  - 姜维
+  time_raw: 253年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 5be37bf2-5789-4997-964b-c9e4ce379432
+  title: 姜维第七次北伐
+  brief: 第七次北伐，公元254年（延熙十七年）出陇西狄道，斩魏将徐质。
+  time: '0254'
+  people:
+  - 姜维
+  time_raw: 254年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 49054f6c-f515-481b-af37-a2c3f3e20c36
+  title: 姜维第八次北伐
+  brief: 第八次北伐，公元255年（延熙十八年）与夏侯霸出狄道，大破王经于洮西，王经退守狄道城，后陈泰派兵解围。
+  time: '0255'
+  people:
+  - 姜维
+  time_raw: 255年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 90852d6c-f3b2-44bb-a4a4-eac92f565da6
+  title: 姜维第九次北伐
+  brief: 第九次北伐，公元256年（延熙十九年）姜维再次出兵，蜀将胡济失期不至，为邓艾破于段谷，死伤惨重。
+  time: '0256'
+  people:
+  - 姜维
+  time_raw: 256年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 293e0237-d354-4097-8975-ce4bccb74121
+  title: 姜维第十次北伐
+  brief: 第十次北伐，公元257年（延熙二十年）乘魏将诸葛诞叛乱，姜维出兵秦川，魏军坚守不战，到了公元258年（永安元年）诸葛诞兵败后始退兵。
+  time: '0257'
+  people:
+  - 姜维
+  time_raw: 257年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0b83fa9b-7b73-46a5-958f-3b90b4f77db6
+  title: 姜维第十一次北伐
+  time: '0262'
+  people:
+  - 姜维
+  time_raw: 262年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 2692b5b4-ae40-4bf7-885b-491aae506913
+  title: 寿春三叛之诸葛诞之叛
+  time: '0257-05-24'
+  time_raw: 257年5月24日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 85bf1723-40b1-4ac8-8fc4-41a268ac974d
+  title: 司马昭弑曹髦，曹奂即位
+  time: '0260-06-27'
+  people:
+  - 司马昭
+  - 曹髦
+  - 曹奂
+  time_raw: 260年6月27日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c4a87fa8-d31e-4ae8-8811-f699ed9005e0
+  title: 魏灭蜀之战
+  brief: 八月，司马昭决定伐蜀，十八万魏军分三路南下。十月，征西将军邓艾率三万多的人马，自阴平小道，走了七百多公里的无人之地到达江油、成都。十一月，刘禅开城降魏，蜀汉正式灭亡。
+  time: 0263-08
+  time_raw: 263年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d9e5cd24-4fdd-4bd8-a1ed-138d7bacd934
+  title: 钟会之乱
+  time: 0264-02-29/0264-03-03
+  people:
+  - 钟会
+  - 姜维
+  - 邓艾
+  time_raw: 264年2月29日-264年3月3日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 9ef161f4-b5fb-478c-9c35-d5fd2c16407c
+  title: 司马炎称帝
+  brief: 2 月 8 日（泰始元年十二月十七日），魏国皇帝曹奂被迫禅位于司马炎，晋朝建立。
+  time: '0266-02-08'
+  people:
+  - 司马炎
+  time_raw: 266年2月8日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4c0e6482-bc68-415f-b516-bbdc2a2eed0f
+  title: 西陵之战
+  brief: 九月至十二月，因东吴西陵督步阐降西晋而演变成吴军与晋军间的战争，最终东吴大将陆抗击败西晋羊祜的进攻。
+  time: 0272-09/0272-12
+  time_raw: 272年9月-272年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: b688186b-0b5a-4f92-b5d9-03f3e9dc1586
+  title: 晋武帝伐吴
+  brief: 十一月，晋武帝司马炎下令大举伐吴，并按羊祜生前制定的作战计划，将二十余万晋军兵分六路出击。
+  time: 0279-11
+  people:
+  - 司马炎
+  time_raw: 279年11月
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 99506747-758b-49ea-8bc4-bc301b383d87
+  title: 晋灭吴之战
+  time: 280年正月-280年5月1日
+  people:
+  - 杜预
+  - 王濬
+  - 唐彬
+  - 张悌
+  - 孙皓
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

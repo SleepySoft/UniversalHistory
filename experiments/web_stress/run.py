@@ -24,13 +24,14 @@ from universal_history.service.__main__ import _WEB_DIR
 from universal_history.service.agent_api import create_app
 
 HERE = Path(__file__).resolve().parent
-DEPOT = HERE.parents[2] / "History/depot/China_CN"
+DEPOT = HERE.parents[1] / "depot/中国史"
 
 
 def prepare(root, size, kind, sources, inside=None):
     if size == 0:
         for title in ("三国时期事件", "中国朝代表", "三国时期人物"):
-            shutil.copyfile(DEPOT / (title + ".his"), root / (title + ".his"))
+            source = DEPOT / ("三国" if title.startswith("三国") else "") / (title + ".yaml")
+            shutil.copyfile(source, root / source.name)
         return
     rng = random.Random(1097)
     rows = []

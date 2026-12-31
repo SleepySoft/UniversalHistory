@@ -1,0 +1,4971 @@
+version: 1
+document_id: 655d9244-b0a7-50e8-8552-cf0b555080ea
+events:
+- id: 2f1601f1-e8b5-5871-825c-6947ccf48b2a
+  title: 努尔哈赤起兵
+  brief: 努尔哈赤从建州争夺部众和城寨，逐步把分散的女真力量组织到自己的指挥之下。
+  time: '1583'
+  people:
+  - 努尔哈赤
+  places:
+  - 建州
+  tags:
+  - 主要
+  - 政治
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1583年
+  labels:
+    kind:
+    - event
+    code:
+    - Q001
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 2c43a8e3-82fa-55d2-9589-74ee6584ffa6
+  title: 八旗编制形成
+  brief: 四旗扩为八旗。旗既编组军队，也管辖家户，征战、生产与身份从此紧密相连。
+  time: '1615'
+  people:
+  - 努尔哈赤
+  places:
+  - 建州
+  tags:
+  - 次主要
+  - 制度
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%85%AB%E6%97%97%E5%88%B6%E5%BA%A6
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1615年
+  labels:
+    kind:
+    - event
+    code:
+    - Q002
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  title: 后金政权
+  brief: 努尔哈赤称汗建金，史称后金。二十年间，汗廷从山地城寨走向辽东城镇，统治对象也从部众扩展到大量农民和工匠。
+  time: 1616/1636
+  people:
+  - 努尔哈赤
+  - 皇太极
+  places:
+  - 赫图阿拉
+  tags:
+  - 主要
+  - 政治
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1616年—1636年
+  labels:
+    kind:
+    - event
+    code:
+    - Q003
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+- id: 5c2246d6-8249-5658-9df3-545806cf5ea7
+  title: 后金攻取抚顺
+  brief: 后金攻占明朝边城，原来兼有互市和防守功能的边界成为大规模交战的前线。
+  time: '1618'
+  people:
+  - 努尔哈赤
+  places:
+  - 抚顺
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1618年
+  labels:
+    kind:
+    - event
+    code:
+    - Q004
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: bd8297c4-831f-5b97-bade-43faf75c441b
+  title: 萨尔浒之战
+  brief: 明军分路进攻，后金集中兵力逐路迎击，明朝此后越来越依赖据城防守。
+  time: '1619'
+  people:
+  - 努尔哈赤
+  places:
+  - 萨尔浒
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1619年
+  labels:
+    kind:
+    - event
+    code:
+    - Q005
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 34eca032-491f-5973-8708-07dc574db570
+  title: 后金夺取沈阳和辽阳
+  brief: 两座辽东重镇相继失守，后金取得进出辽河平原的据点。
+  time: '1621'
+  people:
+  - 努尔哈赤
+  places:
+  - 沈阳
+  - 辽阳
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1621年
+  labels:
+    kind:
+    - event
+    code:
+    - Q006
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 953defca-26c7-556e-82e4-7061bc513981
+  title: 宁远守军击退后金
+  brief: 明军凭城防和火炮守住宁远，后金向山海关的推进受阻。
+  time: '1626'
+  people:
+  - 努尔哈赤
+  places:
+  - 宁远
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1626年
+  labels:
+    kind:
+    - event
+    code:
+    - Q007
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 94d5b144-dac0-500e-bb98-62a9b07d0301
+  title: 皇太极继汗位
+  brief: 努尔哈赤去世后皇太极继位，他逐渐加强汗权，并吸收蒙古、汉人兵力与官僚。
+  time: '1626'
+  people:
+  - 皇太极
+  - 努尔哈赤
+  places:
+  - 辽东
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1626年
+  labels:
+    kind:
+    - event
+    code:
+    - Q008
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+    - 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+- id: 9063edcf-1160-57e5-9d7b-3d96f650d372
+  title: 皇太极定族名为满洲
+  brief: 政权推行新的族称，重新界定原先被称作女真的各部共同身份。
+  time: '1635'
+  people:
+  - 皇太极
+  places:
+  - 盛京
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1635年
+  labels:
+    kind:
+    - event
+    code:
+    - Q009
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+- id: 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  title: 清朝
+  brief: 以皇太极在盛京称帝、改国号大清为起点，以清帝退位为终点。1644年入关和迁都另列，战争与地方接管历时更久。
+  time: 1636/1912-02-12
+  people:
+  - 皇太极
+  - 溥仪
+  places:
+  - 盛京
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1636年—1912年2月12日
+  labels:
+    kind:
+    - event
+    code:
+    - Q010
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+    - 4f0086a5-4660-5420-8d63-2e4b84f746d1
+- id: b0051be4-fb13-5111-bdf6-553ecabfde89
+  title: 清军再征朝鲜
+  brief: 清军围困南汉山城，朝鲜仁祖出降，朝鲜与明、清之间的外交关系发生逆转。
+  time: 1636/1637
+  people:
+  - 皇太极
+  places:
+  - 朝鲜
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1636年—1637年
+  labels:
+    kind:
+    - event
+    code:
+    - Q011
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+- id: a5716049-a3e1-59cc-87a6-c7c5d30f6b81
+  title: 汉军八旗编成
+  brief: 清廷将汉军扩编为八旗，掌握火器、攻城技术的军人也被纳入旗制。
+  time: '1642'
+  people:
+  - 皇太极
+  places:
+  - 盛京
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%85%AB%E6%97%97%E5%88%B6%E5%BA%A6
+  time_raw: 1642年
+  labels:
+    kind:
+    - event
+    code:
+    - Q012
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+- id: 169ad2fc-6dda-538a-9242-a5453b2000c8
+  title: 福临即位与摄政
+  brief: 皇太极猝逝后，年幼的福临继位，多尔衮与济尔哈朗共同辅政。入关决策由摄政体制作出。
+  time: '1643'
+  people:
+  - 福临
+  - 多尔衮
+  - 皇太极
+  places:
+  - 盛京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  time_raw: 1643年
+  labels:
+    kind:
+    - event
+    code:
+    - Q013
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 729d337e-1f08-58aa-aae6-098836ee1364
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+    - 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+- id: ed28d0e5-6b7b-595f-bab0-1548bfffb4d7
+  title: 山海关之战
+  brief: 北京已被李自成军占领。吴三桂转与清军合兵，击败大顺军，清军得以迅速向北京推进。
+  time: '1644'
+  people:
+  - 多尔衮
+  - 吴三桂
+  places:
+  - 山海关
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  - https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B8%89%E6%A1%82
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  time_raw: 1644年
+  labels:
+    kind:
+    - event
+    code:
+    - Q014
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+    - e12ac43a-1199-54f5-bdaa-7b5d44569829
+- id: 8c4b793b-37e9-58c5-b6c7-b9d589a112d7
+  title: 清廷迁都北京
+  brief: 顺治帝由盛京迁入北京，清廷开始利用明朝留下的行政机构向各省派官。
+  time: '1644'
+  people:
+  - 福临
+  - 多尔衮
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  related_events:
+  - ed28d0e5-6b7b-595f-bab0-1548bfffb4d7
+  time_raw: 1644年
+  labels:
+    kind:
+    - event
+    code:
+    - Q015
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 729d337e-1f08-58aa-aae6-098836ee1364
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+- id: 28b07a99-67dc-5432-836f-f11349768bed
+  title: 清军与南明各政权的战争
+  brief: 南京失守后，明朝宗室和地方武装在不同地区继续抵抗。这里以永历帝遇害为止，海上的郑氏势力另叙。
+  time: 1644/1662
+  people:
+  - 多尔衮
+  - 吴三桂
+  places:
+  - 江南
+  - 西南
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  - https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B8%89%E6%A1%82
+  time_raw: 1644年—1662年
+  labels:
+    kind:
+    - event
+    code:
+    - Q016
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+    - e12ac43a-1199-54f5-bdaa-7b5d44569829
+- id: 5f9c26cc-d2ad-5bee-a1d6-0169d32ab15b
+  title: 扬州陷落与屠杀
+  brief: 史可法守城失败，清军入城后大规模杀戮居民。幸存者记录留下了城市家庭逃难的细节，具体死难人数有争议。
+  time: '1645'
+  people:
+  - 史可法
+  places:
+  - 扬州
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 28b07a99-67dc-5432-836f-f11349768bed
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%8F%9A%E5%B7%9E%E5%8D%81%E6%97%A5
+  - https://zh.wikipedia.org/wiki/%E5%8F%B2%E5%8F%AF%E6%B3%95
+  time_raw: 1645年
+  labels:
+    kind:
+    - event
+    code:
+    - Q017
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 35eb470c-48c8-5804-a631-ad1315a821c5
+- id: 92f76334-3123-5807-845c-1fd9d94c7fe7
+  title: 强制剃发引发地方抵抗
+  brief: 清廷重申剃发令，把身体习俗变成服从新政权的标志。江南多地居民参与抵抗，冲突从城防延伸到日常生活。
+  time: '1645'
+  people:
+  - 多尔衮
+  places:
+  - 江南
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  time_raw: 1645年
+  labels:
+    kind:
+    - event
+    code:
+    - Q018
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+- id: 1a831099-7fe1-5b54-a96f-45c11c2d04b6
+  title: 嘉定居民抗剃发与屠杀
+  brief: 地方士民结集守城反对剃发，清军攻破嘉定后屡次屠杀。此事与扬州陷落分属不同城镇和抵抗过程。
+  time: '1645'
+  places:
+  - 嘉定
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%98%89%E5%AE%9A%E4%B8%89%E5%B1%A0
+  related_events:
+  - 92f76334-3123-5807-845c-1fd9d94c7fe7
+  - 5f9c26cc-d2ad-5bee-a1d6-0169d32ab15b
+  time_raw: 1645年
+  labels:
+    kind:
+    - event
+    code:
+    - Q142
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: 5d299353-a905-506f-9142-4db9482c15ad
+  title: 多尔衮去世
+  brief: 摄政王去世，顺治帝得以在次年亲政。原摄政集团随后遭到清算。
+  time: '1650'
+  people:
+  - 多尔衮
+  - 福临
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1650年
+  labels:
+    kind:
+    - event
+    code:
+    - Q019
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+    - 729d337e-1f08-58aa-aae6-098836ee1364
+- id: 656db12a-8c61-533d-aea3-72d39bbf4953
+  title: 江南追欠条例与奏销案前奏
+  brief: 朝廷立例惩处拖欠钱粮的江南士绅，随后数年加紧追查，许多有功名者被革除资格。追征钱粮也改变了地方精英与官府的关系。
+  time: '1659'
+  places:
+  - 江南
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97%E5%A5%8F%E9%8A%B7%E6%A1%88
+  time_raw: 1659年
+  labels:
+    kind:
+    - event
+    code:
+    - Q022
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: 035ea24e-81d2-5f84-904e-86c5f64371e7
+  title: 康熙帝幼年继位
+  brief: 顺治帝去世，玄烨即位。四位辅政大臣共同处理政务，权力逐渐向鳌拜集中。
+  time: '1661'
+  people:
+  - 福临
+  - 玄烨
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1661年
+  labels:
+    kind:
+    - event
+    code:
+    - Q020
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 729d337e-1f08-58aa-aae6-098836ee1364
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 084f2fc2-3cc7-58bb-bb82-0531c213431e
+  title: 迁界令迫使沿海居民内迁
+  brief: 清廷为切断郑氏海上力量的陆上供给，命多省沿海居民迁离海岸。失去田舍、渔场和贸易网络的代价由沿海家庭承担。
+  time: '1661'
+  people:
+  - 郑成功
+  places:
+  - 东南沿海
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%81%B7%E7%95%8C%E4%BB%A4
+  time_raw: 1661年
+  labels:
+    kind:
+    - event
+    code:
+    - Q021
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 3a552edf-9709-5a49-be00-ea290eb14a80
+- id: 525c6f95-77d8-523c-8ac2-acc90c86fde8
+  title: 郑成功取得台湾荷兰据点
+  brief: 荷兰东印度公司守军在热兰遮城投降。郑氏在台湾建立新的军政基地，与清廷隔海对峙。
+  time: '1662'
+  people:
+  - 郑成功
+  places:
+  - 台湾
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  related_events:
+  - 084f2fc2-3cc7-58bb-bb82-0531c213431e
+  time_raw: 1662年
+  labels:
+    kind:
+    - event
+    code:
+    - Q023
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 3a552edf-9709-5a49-be00-ea290eb14a80
+- id: d0f66268-4fb2-5777-aa78-1ad32db6e3ad
+  title: 永历帝在昆明遇害
+  brief: 缅甸方面交出永历帝后，吴三桂将其杀害。西南拥明力量失去共同奉立的皇帝。
+  time: '1662'
+  people:
+  - 吴三桂
+  places:
+  - 昆明
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 28b07a99-67dc-5432-836f-f11349768bed
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B8%89%E6%A1%82
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1662年
+  labels:
+    kind:
+    - event
+    code:
+    - Q024
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - e12ac43a-1199-54f5-bdaa-7b5d44569829
+- id: 48df5861-d241-5b56-b1c8-6e99764babe3
+  title: 庄氏明史案株连著述与刊刻者
+  brief: 私修明史涉及明清正统称谓，案件牵连作序、校阅、刻印和售书者。文字审查波及整条书籍流通链。
+  time: '1663'
+  places:
+  - 湖州
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%96%87%E5%AD%97%E7%8D%84
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1663年
+  labels:
+    kind:
+    - event
+    code:
+    - Q025
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+- id: 92a6f568-cf52-5a05-b149-c0419821e0b0
+  title: 部分沿海地区获准复界
+  brief: 居民开始获准返回部分旧村，复垦和恢复生计仍需时间。各地解禁不同步，后来还出现再次迁界。
+  time: '1669'
+  places:
+  - 广东
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%81%B7%E7%95%8C%E4%BB%A4
+  related_events:
+  - 084f2fc2-3cc7-58bb-bb82-0531c213431e
+  time_raw: 1669年
+  labels:
+    kind:
+    - event
+    code:
+    - Q026
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: fc6349b7-7f69-5ec8-bd0f-7df31db0fb10
+  title: 康熙帝拘捕鳌拜
+  brief: 皇帝除去势力最大的辅政大臣，收回对朝政和用人的主导权。
+  time: '1669'
+  people:
+  - 玄烨
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  related_events:
+  - 035ea24e-81d2-5f84-904e-86c5f64371e7
+  time_raw: 1669年
+  labels:
+    kind:
+    - event
+    code:
+    - Q027
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 2bd1cd92-8bbb-5cf3-8e04-f9c9f5e2f747
+  title: 三藩之战
+  brief: 撤藩引发吴三桂起兵，耿精忠、尚之信相继响应。清廷逐步收回由降将家族把持的军政资源。
+  time: 1673/1681
+  people:
+  - 吴三桂
+  - 玄烨
+  places:
+  - 云南
+  - 福建
+  - 广东
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%89%E8%97%A9%E4%B9%8B%E4%BA%82
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  time_raw: 1673年—1681年
+  labels:
+    kind:
+    - event
+    code:
+    - Q028
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - e12ac43a-1199-54f5-bdaa-7b5d44569829
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: bc755de0-2a78-5be4-9ca3-ac70e9d11c3a
+  title: 康熙朝集中整治黄河
+  brief: 清廷调集钱粮修筑堤防、整治河道。河工既关系沿河农田与聚落安危，也关系向北运送漕粮的通道。
+  time: 1677/1684
+  people:
+  - 玄烨
+  places:
+  - 黄河下游
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  time_raw: 1677年—1684年
+  labels:
+    kind:
+    - event
+    code:
+    - Q143
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 607360b2-502e-583e-8150-ef991c187d94
+  title: 吴三桂称帝后病逝
+  brief: 吴三桂建立周政权，同年去世。继任者吴世璠难以维持原有的军事联盟。
+  time: '1678'
+  people:
+  - 吴三桂
+  places:
+  - 衡州
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 2bd1cd92-8bbb-5cf3-8e04-f9c9f5e2f747
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%89%E8%97%A9%E4%B9%8B%E4%BA%82
+  - https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B8%89%E6%A1%82
+  time_raw: 1678年
+  labels:
+    kind:
+    - event
+    code:
+    - Q029
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - e12ac43a-1199-54f5-bdaa-7b5d44569829
+- id: 742fe4c9-a570-5f30-86d3-da44a28d1a4a
+  title: 清军攻入昆明
+  brief: 吴世璠自尽，周政权覆灭，持续多年的三藩战争结束。
+  time: '1681'
+  places:
+  - 昆明
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 2bd1cd92-8bbb-5cf3-8e04-f9c9f5e2f747
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%89%E8%97%A9%E4%B9%8B%E4%BA%82
+  time_raw: 1681年
+  labels:
+    kind:
+    - event
+    code:
+    - Q030
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+- id: 45112017-05a4-5c4f-93b0-d9bb4b8890ad
+  title: 澎湖海战与郑氏归降
+  brief: 施琅率水师击败郑氏舰队，郑克塽随后归降。军事胜利之后，清廷内部仍需决定是否留守台湾。
+  time: '1683'
+  people:
+  - 施琅
+  - 玄烨
+  places:
+  - 澎湖
+  - 台湾
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%96%BD%E7%90%85
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  related_events:
+  - 525c6f95-77d8-523c-8ac2-acc90c86fde8
+  time_raw: 1683年
+  labels:
+    kind:
+    - event
+    code:
+    - Q031
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 6654d9c7-872d-5787-94e1-47d253717d25
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: c735618e-7568-5ce1-85c3-5ce95a5d6521
+  title: 清廷设台湾府
+  brief: 清廷采纳留台意见，设台湾府隶福建。行政建制扩展与实际控制范围并不同步。
+  time: '1684'
+  people:
+  - 施琅
+  - 玄烨
+  places:
+  - 台湾
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%96%BD%E7%90%85
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - 45112017-05a4-5c4f-93b0-d9bb4b8890ad
+  time_raw: 1684年
+  labels:
+    kind:
+    - event
+    code:
+    - Q032
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 6654d9c7-872d-5787-94e1-47d253717d25
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 9f5a95a7-e305-5bd1-9fcc-ff2ae68bd8ca
+  title: 清廷开海
+  brief: 海上军事形势改变后，清廷允许民船出海贸易，随后设关征税。沿海家庭重新参与跨海商业。
+  time: '1684'
+  people:
+  - 玄烨
+  places:
+  - 东南沿海
+  tags:
+  - 主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://afe.easia.columbia.edu/qing/economy.html
+  related_events:
+  - 45112017-05a4-5c4f-93b0-d9bb4b8890ad
+  - 92a6f568-cf52-5a05-b149-c0419821e0b0
+  time_raw: 1684年
+  labels:
+    kind:
+    - event
+    code:
+    - Q033
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 经济
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 37ee8eea-f533-5d06-99b6-a828df378c9d
+  title: 雅克萨之战
+  brief: 清军两次围攻俄军据点，黑龙江流域的军事对峙转向边界交涉。
+  time: 1685/1686
+  people:
+  - 玄烨
+  places:
+  - 雅克萨
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://en.wikipedia.org/wiki/Timeline_of_the_Qing_dynasty
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  time_raw: 1685年—1686年
+  labels:
+    kind:
+    - event
+    code:
+    - Q034
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: d8c09a42-5691-515b-affd-212a7c4b33e6
+  title: 中俄订立尼布楚条约
+  brief: 双方通过谈判划定部分东段边界，并约定持有凭照者可以往来贸易。
+  time: '1689'
+  people:
+  - 玄烨
+  places:
+  - 尼布楚
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - 37ee8eea-f533-5d06-99b6-a828df378c9d
+  time_raw: 1689年
+  labels:
+    kind:
+    - event
+    code:
+    - Q035
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 1b4e89fd-64f4-5b0a-8eec-5c42b0b439cf
+  title: 多伦会盟
+  brief: 喀尔喀蒙古诸部在准噶尔压力下南迁，清廷通过会盟和编旗加强对漠北的统辖。
+  time: '1691'
+  people:
+  - 玄烨
+  places:
+  - 多伦诺尔
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E5%99%B6%E7%88%BE%E4%B8%B9
+  time_raw: 1691年
+  labels:
+    kind:
+    - event
+    code:
+    - Q036
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 536936b4-3a8f-52ea-abd2-55843dffd256
+  title: 昭莫多之战
+  brief: 清军西路部队击败噶尔丹主力，喀尔喀局势随之改变。准噶尔政权仍在伊犁延续。
+  time: '1696'
+  people:
+  - 玄烨
+  - 噶尔丹
+  places:
+  - 昭莫多
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E5%99%B6%E7%88%BE%E4%B8%B9
+  related_events:
+  - 1b4e89fd-64f4-5b0a-8eec-5c42b0b439cf
+  time_raw: 1696年
+  labels:
+    kind:
+    - event
+    code:
+    - Q037
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+    - 8529bde1-5f1a-5117-ac5c-c5d97eb33716
+- id: efae30c8-0e64-5fa1-a8a8-4aa242902358
+  title: 康熙帝首次废太子
+  brief: 胤礽被废后，皇子和大臣围绕继承人重新结盟。次年复立并未平息储位争夺。
+  time: '1708'
+  people:
+  - 玄烨
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  time_raw: 1708年
+  labels:
+    kind:
+    - event
+    code:
+    - Q156
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 73a35400-b3d3-5705-8f1f-9a5aba8e263a
+  title: 编纂康熙字典
+  brief: 奉敕编修者按部首汇集字形、读音和旧籍释义。成书后成为读书人与刻书者长期使用的检字工具。
+  time: 1710/1716
+  people:
+  - 玄烨
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8
+  time_raw: 1710年—1716年
+  labels:
+    kind:
+    - event
+    code:
+    - Q144
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 1b886997-8dfd-5882-8f5d-7ebb604e11d5
+  title: 康熙帝冻结丁银征收总额
+  brief: 以此前登记的丁数为征收基准，新增人丁不再相应增征丁银。既有丁银仍由地方征收，如何分摊成为下一步问题。
+  time: '1712'
+  people:
+  - 玄烨
+  places:
+  - 全国
+  tags:
+  - 主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E4%BA%BA%E5%8F%A3
+  - https://afe.easia.columbia.edu/qing/state.html
+  time_raw: 1712年
+  labels:
+    kind:
+    - event
+    code:
+    - Q038
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 经济
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 0287babf-237e-5c4a-9b58-e0389911b803
+  title: 康熙帝再废太子
+  brief: 再次废黜胤礽后，康熙帝没有公开另立储君。雍正继位后改用秘密建储。
+  time: '1712'
+  people:
+  - 玄烨
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  related_events:
+  - efae30c8-0e64-5fa1-a8a8-4aa242902358
+  time_raw: 1712年
+  labels:
+    kind:
+    - event
+    code:
+    - Q157
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 1cdf014a-b80e-5816-a9e5-ec1fa881f14a
+  title: 清军入藏驱逐准噶尔军
+  brief: 清军进入拉萨，准噶尔军撤出，七世达赖喇嘛入藏。清廷开始更经常地干预西藏军政事务。
+  time: '1720'
+  people:
+  - 玄烨
+  places:
+  - 拉萨
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1720年
+  labels:
+    kind:
+    - event
+    code:
+    - Q039
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+- id: 52c2f8b3-c875-5233-a961-3fdc369a35f9
+  title: 朱一贵起事
+  brief: 台湾南部民众反抗地方官府，起事者一度夺取台湾府城。内部裂痕和清军渡海反攻使局势逆转。
+  time: '1721'
+  places:
+  - 台湾
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9C%B1%E4%B8%80%E8%B2%B4%E4%BA%8B%E4%BB%B6
+  related_events:
+  - c735618e-7568-5ce1-85c3-5ce95a5d6521
+  time_raw: 1721年
+  labels:
+    kind:
+    - event
+    code:
+    - Q040
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: 9eea2e27-b045-5bb9-85ea-36416550c17b
+  title: 雍正帝即位
+  brief: 康熙帝晚年储位长期未定，胤禛继位后着手控制宗室竞争，并整顿财政与地方行政。
+  time: '1722'
+  people:
+  - 玄烨
+  - 胤禛
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1722年
+  labels:
+    kind:
+    - event
+    code:
+    - Q041
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 701e646f-0716-5027-8ebe-5067d88f568e
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: 57d69bc6-7f77-5093-aa01-3e688cb4fe0e
+  title: 各省推行摊丁入亩
+  brief: 雍正朝分省把原按人丁征收的丁银分摊到田赋中。地区差异很大，无地户和有地户的负担变化也不相同。
+  time: 1723/1735
+  people:
+  - 胤禛
+  places:
+  - 各省
+  tags:
+  - 主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E6%91%8A%E4%B8%81%E5%85%A5%E4%BA%A9
+  related_events:
+  - 1b886997-8dfd-5882-8f5d-7ebb604e11d5
+  time_raw: 1723年—1735年
+  labels:
+    kind:
+    - event
+    code:
+    - Q042
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 经济
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: be0bacad-34fc-51be-965b-b386573c5e0f
+  title: 耗羡归公开始推广
+  brief: 地方收税时加收的火耗逐步纳入公账，部分用作地方公费和养廉银。改革试图减少账外摊派。
+  time: '1724'
+  people:
+  - 胤禛
+  places:
+  - 山西
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1724年
+  labels:
+    kind:
+    - event
+    code:
+    - Q043
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: 66c199ae-64bd-5694-bd2c-60d04b910485
+  title: 鄂尔泰在西南扩大改土归流
+  brief: 清廷在多地撤换世袭土司、派遣流官，重新划分地方管辖。土地、赋役和权力关系随之改变，多处发生武装抵抗。
+  time: '1726'
+  people:
+  - 鄂尔泰
+  - 胤禛
+  places:
+  - 云南
+  - 贵州
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%82%E7%88%BE%E6%B3%B0
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1726年
+  labels:
+    kind:
+    - event
+    code:
+    - Q044
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - 21b56f44-fc29-5c3f-81bd-071ebd9ebe42
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: ab035628-d4d6-521b-8728-878c8d26fa04
+  title: 中俄议定北部边界和互市规则
+  brief: 恰克图等地成为中俄陆路贸易的重要节点。边界划分同时改变了边地往来和商队活动。
+  time: '1727'
+  people:
+  - 胤禛
+  places:
+  - 恰克图
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  related_events:
+  - d8c09a42-5691-515b-affd-212a7c4b33e6
+  time_raw: 1727年
+  labels:
+    kind:
+    - event
+    code:
+    - Q045
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: ba193d53-a61e-5c03-8f67-3ca31f08b924
+  title: 曾静投书案
+  brief: 曾静遣人游说岳钟琪反清，案件牵出吕留良等人的著述。雍正帝试图通过公开驳论回应有关统治正当性的质疑。
+  time: '1728'
+  people:
+  - 胤禛
+  places:
+  - 西安
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%96%87%E5%AD%97%E7%8D%84
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  time_raw: 1728年
+  labels:
+    kind:
+    - event
+    code:
+    - Q158
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: d527530f-507b-5855-97f5-581b5d559380
+  title: 西北用兵催生军机机构
+  brief: 为迅速保密地处理西北军务，内廷逐渐形成专办军机的班子，职掌后来扩展到日常政务。此处取常用的创设年，机构名称另有演变。
+  time: '1729'
+  people:
+  - 胤禛
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%BB%8D%E6%A9%9F%E8%99%95
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  time_raw: 1729年
+  labels:
+    kind:
+    - event
+    code:
+    - Q046
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+- id: a7dcf18d-8af0-5c55-96c6-fcf9678f1b1e
+  title: 弘历继位
+  brief: 雍正帝去世，弘历依密储安排继位，次年改元乾隆。
+  time: '1735'
+  people:
+  - 胤禛
+  - 弘历
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  time_raw: 1735年
+  labels:
+    kind:
+    - event
+    code:
+    - Q047
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 36a5cc38-a67f-5717-841d-f7f8d269f99a
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 51e7ef24-c6c0-50ba-a298-83ca5af51e87
+  title: 户部调整人口登记办法
+  brief: 朝廷要求更全面地登记户口，人口数字逐渐摆脱单纯的丁税用途。比较改革前后的数字时须考虑统计口径变化。
+  time: '1741'
+  people:
+  - 弘历
+  places:
+  - 全国
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E4%BA%BA%E5%8F%A3
+  related_events:
+  - 1b886997-8dfd-5882-8f5d-7ebb604e11d5
+  time_raw: 1741年
+  labels:
+    kind:
+    - event
+    code:
+    - Q048
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 3b9e2342-2263-545d-87e2-03100f931064
+  title: 人口增长与山地垦殖
+  brief: 以两次户口统计为观察端点。人口与土地压力下，玉米、甘薯等作物帮助农户利用坡地；各地垦殖节奏不同，统计增长也受登记办法影响。
+  time: 1741/1790
+  places:
+  - 各省
+  tags:
+  - 次主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E4%BA%BA%E5%8F%A3
+  - https://afe.easia.columbia.edu/qing/economy.html
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F
+  related_events:
+  - 51e7ef24-c6c0-50ba-a298-83ca5af51e87
+  time_raw: 1741年—1790年
+  labels:
+    kind:
+    - event
+    code:
+    - Q159
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 经济
+- id: 580e4dec-a875-58b8-a56a-40b2bb041f73
+  title: 清军攻灭准噶尔并进军南疆
+  brief: 清军攻入伊犁后又与阿睦尔撒纳交战，随后击败大小和卓势力。清廷需要在天山南北重建驻防和行政体系。
+  time: 1755/1759
+  people:
+  - 弘历
+  places:
+  - 伊犁
+  - 塔里木盆地
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E5%87%86%E5%99%B6%E5%B0%94%E7%81%AD%E6%97%8F
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  time_raw: 1755年—1759年
+  labels:
+    kind:
+    - event
+    code:
+    - Q049
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: aab3c49d-ece0-5f0e-93df-b6aa5322fb9f
+  title: 准噶尔社会遭遇毁灭性人口损失
+  brief: 清军的有组织杀戮与天花、饥馑、逃亡共同摧毁许多准噶尔社群。人口损失的分项比例难以核准，不能把全部减员等同于战场死亡。
+  time: 1755/1758
+  people:
+  - 弘历
+  places:
+  - 伊犁
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 580e4dec-a875-58b8-a56a-40b2bb041f73
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%87%86%E5%99%B6%E5%B0%94%E7%81%AD%E6%97%8F
+  time_raw: 1755年—1758年
+  labels:
+    kind:
+    - event
+    code:
+    - Q050
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 0172a041-f61b-54e4-bcbf-f2c89d5b9043
+  title: 清廷限制西洋商船赴浙江贸易
+  brief: 西洋商船来华贸易更加集中于广州。其他海关、沿海航运以及中国商人的海外活动并没有因此全部停止。
+  time: '1757'
+  people:
+  - 弘历
+  places:
+  - 广州
+  - 宁波
+  tags:
+  - 主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F
+  - https://afe.easia.columbia.edu/qing/economy.html
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - 9f5a95a7-e305-5bd1-9fcc-ff2ae68bd8ca
+  time_raw: 1757年
+  labels:
+    kind:
+    - event
+    code:
+    - Q051
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 经济
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 3e746c9e-3680-54a5-82fd-d9ada373d1f3
+  title: 第二次金川战争
+  brief: 清军长期围攻川西山地碉寨，军需运输和筑路给当地带来沉重负担。战后清廷调整土司与驻防安排。
+  time: 1771/1776
+  people:
+  - 弘历
+  places:
+  - 四川
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%B0%8F%E9%87%91%E5%B7%9D%E4%B9%8B%E5%BD%B9
+  related_events:
+  - 66c199ae-64bd-5694-bd2c-60d04b910485
+  time_raw: 1771年—1776年
+  labels:
+    kind:
+    - event
+    code:
+    - Q052
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 0e3c1cf3-2945-5747-98ce-3d0a35632f33
+  title: 开馆编纂四库全书
+  brief: 朝廷征集、校勘和抄录各地书籍。搜书也为审查、抽毁和禁毁书籍提供了条件，私人藏书者面对献书和避祸的双重压力。
+  time: '1773'
+  people:
+  - 弘历
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8
+  - https://zh.wikipedia.org/wiki/%E6%96%87%E5%AD%97%E7%8D%84
+  time_raw: 1773年
+  labels:
+    kind:
+    - event
+    code:
+    - Q053
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 文化
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: f6dcf55d-73a0-555a-92aa-b0a842b2e77e
+  title: 林爽文事件
+  brief: 乾隆五十一年十一月已在公历1787年1月。查禁天地会激起武装冲突，起事者占据彰化等地。不同地方社群分别加入起事和协助清军，战事并非简单的官民两方对立。
+  time: 1787/1788
+  people:
+  - 林爽文
+  - 弘历
+  places:
+  - 台湾
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E7%88%BD%E6%96%87%E4%BA%8B%E4%BB%B6
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E7%88%BD%E6%96%87
+  related_events:
+  - 52c2f8b3-c875-5233-a961-3fdc369a35f9
+  time_raw: 1787年—1788年
+  labels:
+    kind:
+    - event
+    code:
+    - Q054
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 59168365-441a-59ae-847a-0ef5d4dc4446
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 7d4c7c09-657f-5931-9eeb-3754a6d48c03
+  title: 徽班进京
+  brief: 三庆班等徽班从这一时期起陆续进京，在商业戏园中与其他戏曲声腔交流。京剧的形成还经历了此后数十年的演化。
+  time: '1790'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%A4%A7%E5%BE%BD%E7%8F%AD
+  - https://zh.wikipedia.org/wiki/%E4%BA%AC%E5%8A%87
+  time_raw: 1790年
+  labels:
+    kind:
+    - event
+    code:
+    - Q145
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: cd215b39-babb-5fac-a2c5-179569ac8304
+  title: 百二十回本红楼梦刊行
+  brief: 程伟元、高鹗整理刊印百二十回本，使此前主要依靠抄本传播的小说有了新的读者群。后四十回的写作归属仍有争议。
+  time: '1791'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%96%87%E5%AD%B8
+  time_raw: 1791年
+  labels:
+    kind:
+    - event
+    code:
+    - Q055
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+- id: 313a79b5-93bb-5550-b781-ea8b6f983195
+  title: 马戛尔尼使团觐见乾隆帝
+  brief: 英国使团希望扩展通商并改变交涉方式，主要要求未获接受。双方分歧涉及港口、驻使和礼仪。
+  time: '1793'
+  people:
+  - 弘历
+  places:
+  - 热河
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%88%9B%E7%88%BE%E5%B0%BC%E4%BD%BF%E5%9C%98
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%88%9B%E5%B0%94%E5%B0%BC
+  related_events:
+  - 0172a041-f61b-54e4-bcbf-f2c89d5b9043
+  time_raw: 1793年
+  labels:
+    kind:
+    - event
+    code:
+    - Q056
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 77788cda-fe45-5470-bdf5-b8377cd98278
+  title: 清廷推行金瓶掣签
+  brief: 廓尔喀入侵引发的战争结束后，清廷调整西藏治理制度，规定重要转世认定的抽签程序。不同个案的实际执行有差别。
+  time: '1793'
+  people:
+  - 弘历
+  places:
+  - 西藏
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%87%91%E7%93%B6%E6%8E%A3%E7%B0%BD
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - 1cdf014a-b80e-5816-a9e5-ec1fa881f14a
+  time_raw: 1793年
+  labels:
+    kind:
+    - event
+    code:
+    - Q057
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 60262231-fe9b-5b6d-94b9-b52ff6c30022
+  title: 乾隆帝传位嘉庆帝
+  brief: 弘历成为太上皇后仍掌握重要决策权。颙琰名义上即位与真正亲政之间相隔三年。
+  time: '1796'
+  people:
+  - 弘历
+  - 颙琰
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1796年
+  labels:
+    kind:
+    - event
+    code:
+    - Q058
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+    - 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+- id: f43866f0-b2d9-56f9-9d6d-5ca38018df80
+  title: 川楚陕白莲教起事
+  brief: 教门网络与流动人口中的不满相交织。清军追剿多年，地方筑寨、组织团练和迁徙安置深刻改变了山区社会。
+  time: 1796/1804
+  people:
+  - 颙琰
+  places:
+  - 湖北
+  - 四川
+  - 陕西
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%B7%9D%E6%A5%9A%E6%95%99%E4%BA%82
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1796年—1804年
+  labels:
+    kind:
+    - event
+    code:
+    - Q059
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+- id: a495eb66-f0a6-5861-a026-fa05ffdcb026
+  title: 王聪儿率教众转战
+  brief: 王聪儿等在襄阳组织起事，队伍跨省转移以应对围追。她去世后其他支队继续作战。
+  time: 1796/1798
+  people:
+  - 王聪儿
+  places:
+  - 襄阳
+  - 陕南
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - f43866f0-b2d9-56f9-9d6d-5ca38018df80
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%81%AA%E5%84%BF
+  - https://zh.wikipedia.org/wiki/%E5%B7%9D%E6%A5%9A%E6%95%99%E4%BA%82
+  time_raw: 1796年—1798年
+  labels:
+    kind:
+    - event
+    code:
+    - Q146
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 58f95a22-3b23-5b2d-893f-761c9e9a5821
+- id: 78f08d06-96e2-5cc3-aff6-d4e876b23413
+  title: 嘉庆亲政并查办和珅
+  brief: 太上皇去世后，嘉庆帝迅速拿下和珅，抄没财产并令其自尽，重新掌握朝廷用人和财政整顿的主动权。
+  time: '1799'
+  people:
+  - 颙琰
+  - 和珅
+  - 弘历
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%92%8C%E7%8F%85
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  related_events:
+  - 60262231-fe9b-5b6d-94b9-b52ff6c30022
+  time_raw: 1799年
+  labels:
+    kind:
+    - event
+    code:
+    - Q060
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+    - bf62ae9e-4e44-5d62-a400-7955620ea56b
+    - 6123fa53-2414-5c56-98f9-47ff999ca34a
+- id: 3b8fbe5a-0e9b-5dad-bdfe-3674e721dba1
+  title: 郑一嫂参与掌管海上武装
+  brief: 郑一死后，郑一嫂与张保仔合作掌握船队，在港湾与海岛之间组织补给、战斗和谈判，最后接受招抚。
+  time: 1807/1810
+  people:
+  - 郑一嫂
+  places:
+  - 珠江口
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%AD%E4%B8%80%E5%AB%82
+  - https://zh.wikipedia.org/wiki/%E8%8F%AF%E5%8D%97%E6%B5%B7%E7%9B%9C
+  related_events:
+  - c8111738-8b32-5531-9050-ed9f94a26bd9
+  time_raw: 1807年—1810年
+  labels:
+    kind:
+    - event
+    code:
+    - Q160
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 7a2090a4-c2a4-588c-b568-cb4be260d04d
+- id: c8111738-8b32-5531-9050-ed9f94a26bd9
+  title: 广东大股海盗接受招抚
+  brief: 沿海武装联盟分裂，张保仔等接受官府招抚。部分水手被编入水师，海上谋生与官府缉盗之间的界限随之变化。
+  time: '1810'
+  people:
+  - 郑一嫂
+  places:
+  - 广东
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%8F%AF%E5%8D%97%E6%B5%B7%E7%9B%9C
+  time_raw: 1810年
+  labels:
+    kind:
+    - event
+    code:
+    - Q061
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 7a2090a4-c2a4-588c-b568-cb4be260d04d
+- id: 90569fa1-19a3-5de5-b82a-9991f4506c80
+  title: 天理教起事与攻入紫禁城
+  brief: 教众在华北多地发动起事，一支队伍在内应帮助下闯入宫禁。事件暴露出地方控制与宫廷警卫两方面的漏洞。
+  time: '1813'
+  people:
+  - 颙琰
+  places:
+  - 华北
+  - 北京
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%90%86%E6%95%99_(%E4%B8%AD%E5%9B%BD)
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1813年
+  labels:
+    kind:
+    - event
+    code:
+    - Q062
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+- id: ed1a07d3-238f-59e5-9393-71efb291c093
+  title: 道光帝即位
+  brief: 旻宁继位。漕粮运输、盐政和鸦片输入都成为朝廷需要应对的财政与治理问题。
+  time: '1820'
+  people:
+  - 颙琰
+  - 旻宁
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1820年
+  labels:
+    kind:
+    - event
+    code:
+    - Q063
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+- id: f2b09bc7-386d-5247-9946-42c22741cd91
+  title: 张格尔进攻南疆
+  brief: 张格尔在南疆夺取多城，清军调集军队反攻并将其擒获。边地贸易和跨境政治联系成为清廷整顿的重点。
+  time: 1826/1828
+  people:
+  - 旻宁
+  places:
+  - 喀什噶尔
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%A0%BC%E7%88%BE%E4%B9%8B%E4%BA%82
+  time_raw: 1826年—1828年
+  labels:
+    kind:
+    - event
+    code:
+    - Q064
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+- id: 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  title: 虎门销烟
+  brief: 林则徐迫使外商交出鸦片并集中销毁。围绕禁烟、财产和管辖权的冲突迅速升级。
+  time: '1839'
+  people:
+  - 林则徐
+  - 旻宁
+  places:
+  - 虎门
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E5%89%87%E5%BE%90
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B4%89%E7%89%87%E6%88%B0%E7%88%AD
+  time_raw: 1839年
+  labels:
+    kind:
+    - event
+    code:
+    - Q065
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 3e6e88f1-0b34-5d65-89a4-09a4461f2e51
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+- id: 58fad424-9c5d-5c56-869f-26fc4679e71f
+  title: 第一次鸦片战争
+  brief: 英国远征舰队沿海北上并进入长江，威胁漕运和南京。此处以舰队大举来华为起点，1839年已发生交火。
+  time: 1840/1842
+  people:
+  - 旻宁
+  - 林则徐
+  places:
+  - 广东
+  - 浙江
+  - 长江下游
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B4%89%E7%89%87%E6%88%B0%E7%88%AD
+  - https://history.state.gov/milestones/1830-1860/china-1
+  related_events:
+  - 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  time_raw: 1840年—1842年
+  labels:
+    kind:
+    - event
+    code:
+    - Q066
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+    - 3e6e88f1-0b34-5d65-89a4-09a4461f2e51
+- id: 293093e5-8d3e-5bc5-bb5d-3710080414a8
+  title: 三元里一带乡民抵抗英军
+  brief: 英军进入广州城郊后，三元里及附近乡村动员乡勇围击英军。地方自卫行动与官府议和并不同步。
+  time: '1841'
+  places:
+  - 广州
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 58fad424-9c5d-5c56-869f-26fc4679e71f
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B4%89%E7%89%87%E6%88%B0%E7%88%AD
+  time_raw: 1841年
+  labels:
+    kind:
+    - event
+    code:
+    - Q067
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  title: 中英签订南京条约
+  brief: 清廷割让香港岛、支付赔款，开放广州、厦门、福州、宁波和上海。此后多国通过条约取得新的通商权利。
+  time: '1842'
+  people:
+  - 旻宁
+  places:
+  - 南京
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - 58fad424-9c5d-5c56-869f-26fc4679e71f
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E9%B4%89%E7%89%87%E6%88%B0%E7%88%AD
+  - https://history.state.gov/milestones/1830-1860/china-1
+  time_raw: 1842年
+  labels:
+    kind:
+    - event
+    code:
+    - Q068
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+- id: 1fca4f7e-3257-509a-a5a2-46a925af2f3c
+  title: 中美订立望厦条约
+  brief: 美国取得通商和领事裁判等权利，条约口岸的法律管辖开始按国籍分化。
+  time: '1844'
+  places:
+  - 澳门
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://history.state.gov/milestones/1830-1860/china-1
+  related_events:
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  time_raw: 1844年
+  labels:
+    kind:
+    - event
+    code:
+    - Q069
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+- id: b9f1c621-d39d-5426-af13-7bc92f16baa9
+  title: 咸丰帝即位
+  brief: 道光帝去世，奕詝继位。新朝很快需要同时调动财政和兵力处理南方战争与沿海外交危机。
+  time: '1850'
+  people:
+  - 旻宁
+  - 奕詝
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1850年
+  labels:
+    kind:
+    - event
+    code:
+    - Q070
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+    - c0c97154-c8c0-5da4-8423-084b83e9f69a
+- id: 92c6acde-defd-5ed8-9d22-241d01613233
+  title: 太平天国战争
+  brief: 从广西金田起事到天京陷落，太平军建立与清廷对峙的政权。战争使长江流域人口流离，也使地方督抚掌握越来越多军队与财源。
+  time: 1851/1864
+  people:
+  - 洪秀全
+  - 石达开
+  places:
+  - 广西
+  - 长江流域
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1851年—1864年
+  labels:
+    kind:
+    - event
+    code:
+    - Q071
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 09d1ac83-08ad-56ad-803e-f5b251968b09
+    - 3a6e94b4-3e52-5734-b189-c6854079a097
+- id: 25860270-2c4a-5e75-8e9e-72c0f9c115b5
+  title: 金田起义
+  brief: 拜上帝会信众在广西集结，原有宗教组织转化为携家属行动的军事队伍。
+  time: '1851'
+  people:
+  - 洪秀全
+  - 石达开
+  places:
+  - 金田
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E6%B4%AA%E7%A7%80%E5%85%A8
+  time_raw: 1851年
+  labels:
+    kind:
+    - event
+    code:
+    - Q072
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 09d1ac83-08ad-56ad-803e-f5b251968b09
+    - 3a6e94b4-3e52-5734-b189-c6854079a097
+- id: 13610838-90a3-546d-9118-331ce741c909
+  title: 捻军战争
+  brief: 淮北各地捻众从分散结伙发展成跨省流动作战的力量。部分太平军余部加入后，清军仍用数年才击败东西两支。
+  time: 1851/1868
+  people:
+  - 曾国藩
+  - 李鸿章
+  places:
+  - 淮北
+  - 华北
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%8D%BB%E8%BB%8D
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  time_raw: 1851年—1868年
+  labels:
+    kind:
+    - event
+    code:
+    - Q073
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: e58adc6c-70b6-5a1e-9d98-2652e780fcbd
+  title: 曾国藩在湖南筹办团练
+  brief: 曾国藩以乡里和师生网络募勇，逐步建立湘军。将领自行募兵、筹集军饷的做法改变了朝廷和地方之间的军权分配。
+  time: '1853'
+  people:
+  - 曾国藩
+  places:
+  - 湖南
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%9C%8B%E8%97%A9
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1853年
+  labels:
+    kind:
+    - event
+    code:
+    - Q075
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+- id: c7f58aa2-9cec-5e42-ab9a-a712db91770b
+  title: 太平军定都天京
+  brief: 太平军夺取南京，改称天京。固定首都既提供了征收和调度的中心，也使长江水路的得失格外重要。
+  time: '1853-03-19'
+  people:
+  - 洪秀全
+  places:
+  - 南京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E6%B4%AA%E7%A7%80%E5%85%A8
+  time_raw: 1853年3月19日
+  labels:
+    kind:
+    - event
+    code:
+    - Q074
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 09d1ac83-08ad-56ad-803e-f5b251968b09
+- id: c5fba7dd-f65d-50a3-a38d-c89ee76b09c7
+  title: 黄河决口改道北流
+  brief: 黄河在河南铜瓦厢决口，主流转经山东入渤海。新河道沿线的村庄、农田和运河交通长期承受改道影响。
+  time: '1855-08-01'
+  places:
+  - 铜瓦厢
+  - 山东
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%BB%83%E6%B2%B3
+  time_raw: 1855年8月1日
+  labels:
+    kind:
+    - event
+    code:
+    - Q076
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+- id: 4c193fa9-276b-509f-a57b-44d27102ba2b
+  title: 杜文秀起义与大理政权
+  brief: 云南各地的族群冲突与官府镇压扩大为战争。杜文秀在大理组织政权，大理失守后滇西其他据点仍抵抗至1873年。
+  time: 1856/1873
+  people:
+  - 杜文秀
+  places:
+  - 云南
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%96%87%E7%A7%80%E8%B5%B7%E4%B9%89
+  - https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%96%87%E7%A7%80
+  time_raw: 1856年—1873年
+  labels:
+    kind:
+    - event
+    code:
+    - Q078
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 40522c42-c1d5-548d-862e-4291cd505014
+- id: b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  title: 第二次鸦片战争
+  brief: 英法两国借亚罗号事件和西林教案扩大军事行动。战事从广东转到大沽、天津和北京，进一步改变清廷的通商与外交制度。
+  time: 1856/1860
+  people:
+  - 奕詝
+  - 奕訢
+  places:
+  - 广州
+  - 天津
+  - 北京
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1856年—1860年
+  labels:
+    kind:
+    - event
+    code:
+    - Q079
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - c0c97154-c8c0-5da4-8423-084b83e9f69a
+    - a554073f-4c00-54d5-a601-852321269595
+- id: b01340f7-8bc8-5f59-be7f-f032568aa936
+  title: 天京事变
+  brief: 从9月2日起，太平天国领导集团发生血腥内讧，杨秀清、韦昌辉先后被杀。石达开后来率部离开，首都与各路军队更难协调。
+  time: '1856-09-02'
+  people:
+  - 洪秀全
+  - 石达开
+  places:
+  - 天京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E7%9F%B3%E9%81%94%E9%96%8B
+  time_raw: 1856年9月2日
+  labels:
+    kind:
+    - event
+    code:
+    - Q077
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 09d1ac83-08ad-56ad-803e-f5b251968b09
+    - 3a6e94b4-3e52-5734-b189-c6854079a097
+- id: 8833187b-7fe6-5910-a776-633bce6ded30
+  title: 清廷与多国分别签订天津条约
+  brief: 新约扩大通商口岸，允许外国使节驻京等。进京换约和通行安排的争执使军事冲突再起。
+  time: '1858'
+  places:
+  - 天津
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89
+  time_raw: 1858年
+  labels:
+    kind:
+    - event
+    code:
+    - Q080
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+- id: 83618943-a1da-5407-a63a-b2ab3a99f729
+  title: 中俄签订瑷珲条约
+  brief: 俄方趁清廷面临多线战争之际迫使黑龙江将军奕山签约，黑龙江以北大片土地的归属发生变化。
+  time: '1858'
+  places:
+  - 瑷珲
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  time_raw: 1858年
+  labels:
+    kind:
+    - event
+    code:
+    - Q081
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+- id: 034325f4-403c-5964-ace7-0d6fada7900d
+  title: 英法联军入京与北京条约
+  brief: 咸丰帝北走热河，英法联军劫掠圆明园，英军继而焚园。奕訢留京议和，分别与英法订约。同年中俄另订北京条约。
+  time: '1860'
+  people:
+  - 奕訢
+  - 奕詝
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89
+  - https://zh.wikipedia.org/wiki/%E5%A5%95%E8%A8%A2
+  related_events:
+  - 8833187b-7fe6-5910-a776-633bce6ded30
+  - 83618943-a1da-5407-a63a-b2ab3a99f729
+  time_raw: 1860年
+  labels:
+    kind:
+    - event
+    code:
+    - Q082
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - a554073f-4c00-54d5-a601-852321269595
+    - c0c97154-c8c0-5da4-8423-084b83e9f69a
+- id: 35b3ba17-bd52-5def-9bc9-df29e5f972e7
+  title: 辛酉政变
+  brief: 咸丰帝去世后，两宫太后联合恭亲王奕訢清除顾命大臣集团。幼帝在位，两宫垂帘听政。
+  time: '1861'
+  people:
+  - 慈禧太后
+  - 奕訢
+  - 载淳
+  - 奕詝
+  places:
+  - 热河
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  - https://zh.wikipedia.org/wiki/%E5%A5%95%E8%A8%A2
+  time_raw: 1861年
+  labels:
+    kind:
+    - event
+    code:
+    - Q083
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+    - a554073f-4c00-54d5-a601-852321269595
+    - 74595fd3-f65d-5d40-8e4b-2e44dfa468b4
+    - c0c97154-c8c0-5da4-8423-084b83e9f69a
+- id: c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  title: 洋务运动
+  brief: 官员以军工、造船和翻译起步，继而经营航运、矿业和电报。以甲午战败作为本段观察终点，具体企业并未同时停办。
+  time: 1861/1895
+  people:
+  - 奕訢
+  - 曾国藩
+  - 李鸿章
+  - 左宗棠
+  - 张之洞
+  places:
+  - 北京
+  - 沿海各省
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - 034325f4-403c-5964-ace7-0d6fada7900d
+  time_raw: 1861年—1895年
+  labels:
+    kind:
+    - event
+    code:
+    - Q084
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - a554073f-4c00-54d5-a601-852321269595
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+- id: 838762e5-f251-5dec-8bb9-a1e981496e1e
+  title: 设总理各国事务衙门
+  brief: 恭亲王等奏设专门机构统筹对外交涉，新式语言教育和部分洋务事务也由此推动。
+  time: '1861'
+  people:
+  - 奕訢
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A5%95%E8%A8%A2
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  time_raw: 1861年
+  labels:
+    kind:
+    - event
+    code:
+    - Q085
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+    person_ids:
+    - a554073f-4c00-54d5-a601-852321269595
+- id: c57d2fae-4b19-5587-a864-8ed033b7049e
+  title: 京师同文馆开办
+  brief: 朝廷开始在专门学堂培养外语翻译，后来扩充算学、天文等课程。科举之外出现新的知识和职业途径。
+  time: '1862'
+  people:
+  - 奕訢
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E5%A5%95%E8%A8%A2
+  time_raw: 1862年
+  labels:
+    kind:
+    - event
+    code:
+    - Q086
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - a554073f-4c00-54d5-a601-852321269595
+- id: b553901e-7c16-5727-b140-76e47ef2bf42
+  title: 陕甘战乱与民众迁徙
+  brief: 陕西地方武装冲突扩大到甘肃，回汉聚落均遭到严重破坏。清军分区进剿和战后安置使许多幸存者迁离原居地。
+  time: 1862/1873
+  people:
+  - 左宗棠
+  places:
+  - 陕西
+  - 甘肃
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%99%9D%E7%94%98%E5%9B%9E%E8%AE%8A
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  time_raw: 1862年—1873年
+  labels:
+    kind:
+    - event
+    code:
+    - Q087
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+- id: 542cfaeb-16b5-5a6d-abb3-0c8a8809865f
+  title: 淮军赴沪
+  brief: 李鸿章率新募淮军抵达上海，参与抵御太平军。上海的财源和军火供应成为淮军发展的重要条件。
+  time: '1862'
+  people:
+  - 李鸿章
+  - 曾国藩
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B4%BB%E7%AB%A0
+  - https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%9C%8B%E8%97%A9
+  related_events:
+  - e58adc6c-70b6-5a1e-9d98-2652e780fcbd
+  time_raw: 1862年
+  labels:
+    kind:
+    - event
+    code:
+    - Q088
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+- id: da68c543-3cc2-5c42-9b67-4297877e2522
+  title: 戴潮春事件
+  brief: 台湾中部会党与地方武装起事，各地宗族、村庄各自选择结盟或抵抗。戴潮春身亡后，部分据点仍继续抵抗。
+  time: 1862/1865
+  places:
+  - 彰化
+  - 南投
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%88%B4%E6%BD%AE%E6%98%A5%E4%BA%8B%E4%BB%B6
+  related_events:
+  - f6dcf55d-73a0-555a-92aa-b0a842b2e77e
+  time_raw: 1862年—1865年
+  labels:
+    kind:
+    - event
+    code:
+    - Q147
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: d9317129-3a12-5f7f-9815-bd3df29e90a3
+  title: 湘军攻陷天京
+  brief: 曾国藩统辖的湘军中，曾国荃部破城，太平天国丧失都城。城内出现大规模杀戮和劫掠，各地余部并未同时停止作战。
+  time: '1864'
+  people:
+  - 曾国藩
+  places:
+  - 天京
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%9C%8B%E8%97%A9
+  related_events:
+  - c7f58aa2-9cec-5e42-ab9a-a712db91770b
+  - b01340f7-8bc8-5f59-be7f-f032568aa936
+  time_raw: 1864年
+  labels:
+    kind:
+    - event
+    code:
+    - Q089
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+- id: 08bdc922-a1cf-5b7a-bfba-3bc1739f6bbe
+  title: 江南制造总局创办
+  brief: 官办工厂集中购置机器、雇用工匠，生产枪炮和轮船。后来增设翻译机构，技术书籍也从这里流向民间。
+  time: '1865'
+  people:
+  - 李鸿章
+  - 曾国藩
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 经济
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97%E5%88%B6%E9%80%A0%E6%80%BB%E5%B1%80
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  time_raw: 1865年
+  labels:
+    kind:
+    - event
+    code:
+    - Q090
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 经济
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+- id: d1d593e8-e651-5189-b508-fe23b270dd58
+  title: 福州船政开办
+  brief: 左宗棠奏办船政，沈葆桢随后主持。造船厂和学堂并设，把建造轮船与培养驾驶、工程人才结合起来。
+  time: '1866'
+  people:
+  - 左宗棠
+  places:
+  - 福州
+  tags:
+  - 次主要
+  - 经济
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  time_raw: 1866年
+  labels:
+    kind:
+    - event
+    code:
+    - Q091
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 经济
+    person_ids:
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+- id: 8e6aaee5-28fd-5b5b-a295-18d4db7ff97e
+  title: 江南制造总局设翻译馆
+  brief: 徐寿等与外国译者合作，将化学、机械等知识译成中文。译名的选择影响了后来进入学堂的科学术语。
+  time: '1868'
+  people:
+  - 徐寿
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97%E5%88%B6%E9%80%A0%E6%80%BB%E5%B1%80
+  - https://zh.wikipedia.org/wiki/%E5%BE%90%E5%A3%BD
+  related_events:
+  - 08bdc922-a1cf-5b7a-bfba-3bc1739f6bbe
+  time_raw: 1868年
+  labels:
+    kind:
+    - event
+    code:
+    - Q148
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 83231c0f-63fa-5ee0-b3a9-999aa90a77f2
+- id: 2a0042fe-307f-5440-9c34-eb7b03c6fa37
+  title: 天津教案
+  brief: 围绕育婴堂的拐童传闻激起聚众，冲突中法国领事、修女及中国教民等被杀。曾国藩奉命查办，地方舆论和外交压力相互冲撞。
+  time: '1870'
+  people:
+  - 曾国藩
+  places:
+  - 天津
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%95%99%E6%A1%88
+  - https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%9C%8B%E8%97%A9
+  time_raw: 1870年
+  labels:
+    kind:
+    - event
+    code:
+    - Q092
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+    person_ids:
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+- id: 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  title: 首批留美幼童启程
+  brief: 容闳倡议、曾国藩和李鸿章推动。官费选派少年赴美接受教育。求学计划后来提前中断，但一批学生回国后投身铁路、电报和外交事务。
+  time: '1872'
+  people:
+  - 容闳
+  - 曾国藩
+  - 李鸿章
+  places:
+  - 上海
+  - 美国
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E5%AE%B9%E9%96%8E
+  time_raw: 1872年
+  labels:
+    kind:
+    - event
+    code:
+    - Q093
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 6c72f0e4-3bf2-5505-a921-f45da13524b7
+    - 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: 7f442957-08e0-5fb8-977c-dc23ac0f6da9
+  title: 轮船招商局筹建
+  brief: 李鸿章推动招集商股、购置轮船，次年投入营运。商人资本与官方漕运业务相结合，参与沿海和长江轮运竞争。
+  time: '1872'
+  people:
+  - 李鸿章
+  places:
+  - 上海
+  tags:
+  - 主要
+  - 经济
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B4%BB%E7%AB%A0
+  time_raw: 1872年
+  labels:
+    kind:
+    - event
+    code:
+    - Q094
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 经济
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: 7d69f768-73f5-5874-99c8-eee147ba8c41
+  title: 申报在上海创刊
+  brief: 这份中文商业报纸把新闻、地方见闻、读者来信和广告带到同一版面，地方争议有机会突破原有地域传播。
+  time: '1872'
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%94%B3%E5%A0%B1
+  time_raw: 1872年
+  labels:
+    kind:
+    - event
+    code:
+    - Q149
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: ef836412-c1ca-5147-b82e-a2435dcddd4c
+  title: 杨乃武与小白菜案
+  brief: 一起被判为谋杀的案件经家属申诉、官员介入和复验后平反。持续的报刊报道让读者得以跟踪审讯和翻案过程。
+  time: 1873/1877
+  places:
+  - 余杭
+  - 北京
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%A5%8A%E4%B9%83%E6%AD%A6%E8%88%87%E5%B0%8F%E7%99%BD%E8%8F%9C%E6%A1%88
+  - https://zh.wikipedia.org/wiki/%E7%94%B3%E5%A0%B1
+  related_events:
+  - 7d69f768-73f5-5874-99c8-eee147ba8c41
+  time_raw: 1873年—1877年
+  labels:
+    kind:
+    - event
+    code:
+    - Q150
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: ceb473c3-6f59-5bf8-ba66-7ae3ce40a79e
+  title: 光绪帝继位
+  brief: 同治帝无子去世，两宫太后选择同治帝的堂弟载湉入继，再次垂帘。
+  time: '1875'
+  people:
+  - 载淳
+  - 载湉
+  - 慈禧太后
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 1875年
+  labels:
+    kind:
+    - event
+    code:
+    - Q095
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 74595fd3-f65d-5d40-8e4b-2e44dfa468b4
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+- id: 729d024d-41de-5474-a2df-8e57debb550c
+  title: 丁戊奇荒
+  brief: 华北连续旱灾引发粮价上涨、逃荒和大量死亡，丁丑、戊寅两年尤其严重。起讫因所取地区而异，这里采用1876至1879年的观察范围。
+  time: 1876/1879
+  places:
+  - 山西
+  - 河南
+  - 陕西
+  - 直隶
+  - 山东
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%81%E6%88%8A%E5%A5%87%E8%8D%92
+  - https://en.wikipedia.org/wiki/Northern_Chinese_Famine_of_1876%E2%80%931879
+  time_raw: 1876年—1879年
+  labels:
+    kind:
+    - event
+    code:
+    - Q096
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+- id: 84791365-4078-5ef9-88dc-ac23a3c9eba7
+  title: 清军进军新疆
+  brief: 左宗棠筹粮运械，刘锦棠等先取北疆再向南推进，阿古柏政权瓦解。俄军占据的伊犁仍需另行交涉。
+  time: 1876/1878
+  people:
+  - 左宗棠
+  places:
+  - 新疆
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  related_events:
+  - b553901e-7c16-5727-b140-76e47ef2bf42
+  time_raw: 1876年—1878年
+  labels:
+    kind:
+    - event
+    code:
+    - Q098
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+- id: 36fde115-3d9e-565f-93d8-90a43e4408f0
+  title: 跨省募赈与灾情传播
+  brief: 江南商绅、善堂和李提摩太等传教士通过报刊与募捐网络传播灾情，向北方灾区输送救济。此处标出灾情高峰期的活动。
+  time: 1877/1878
+  people:
+  - 李提摩太
+  places:
+  - 上海
+  - 山西
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 729d024d-41de-5474-a2df-8e57debb550c
+  references:
+  - https://en.wikipedia.org/wiki/Northern_Chinese_Famine_of_1876%E2%80%931879
+  - https://zh.wikipedia.org/wiki/%E4%B8%81%E6%88%8A%E5%A5%87%E8%8D%92
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%8F%90%E6%91%A9%E5%A4%AA
+  time_raw: 1877年—1878年
+  labels:
+    kind:
+    - event
+    code:
+    - Q097
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 6bcbef88-74ea-5cce-919b-22e15ef896fd
+- id: b3ae2a97-23c7-5972-99fe-2636bd9c7f26
+  title: 中俄改订伊犁条约
+  brief: 左宗棠主张通过交涉收回伊犁。曾纪泽与俄方重新议约，清廷收回伊犁大部分地区，同时付出赔款并作出边界和通商让步。
+  time: '1881'
+  people:
+  - 左宗棠
+  places:
+  - 伊犁
+  tags:
+  - 次主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  related_events:
+  - 84791365-4078-5ef9-88dc-ac23a3c9eba7
+  time_raw: 1881年
+  labels:
+    kind:
+    - event
+    code:
+    - Q099
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 外交
+    person_ids:
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+- id: 2621ea5b-f8c7-56ef-b848-e87296083ab6
+  title: 新疆建省
+  brief: 清廷将新疆改设为省，置巡抚，扩大州县行政。战后屯垦和地方财政因而有了新的管理架构。
+  time: '1884'
+  people:
+  - 左宗棠
+  places:
+  - 新疆
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  related_events:
+  - b3ae2a97-23c7-5972-99fe-2636bd9c7f26
+  time_raw: 1884年
+  labels:
+    kind:
+    - event
+    code:
+    - Q100
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - a475a82e-93f1-56b1-bc3d-38d482694fd1
+- id: f411d2d5-e43c-51ec-93ac-25197aa8d25c
+  title: 中法战争
+  brief: 围绕越南的争端从陆上扩展到福建、台湾海面。清军在镇南关反攻，但战后清廷接受法国与越南所订条约。
+  time: 1884/1885
+  places:
+  - 越南
+  - 福建
+  - 台湾
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%B3%95%E6%88%B0%E7%88%AD
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  time_raw: 1884年—1885年
+  labels:
+    kind:
+    - event
+    code:
+    - Q101
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+- id: dd31b665-174c-5b58-bc5e-5d9c7bc51564
+  title: 马尾海战
+  brief: 法舰突袭闽江内的福建水师，舰船损失惨重，船政设施受损。福州船政的工业建设与实际海防能力经受考验。
+  time: '1884'
+  places:
+  - 马尾
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - f411d2d5-e43c-51ec-93ac-25197aa8d25c
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%B3%95%E6%88%B0%E7%88%AD
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  related_events:
+  - d1d593e8-e651-5189-b508-fe23b270dd58
+  time_raw: 1884年
+  labels:
+    kind:
+    - event
+    code:
+    - Q102
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+- id: b7baf871-a559-5fdc-aa8b-2f8edf27e182
+  title: 清廷决定台湾建省
+  brief: 战争暴露台湾防务的重要性，清廷决定将其从福建分出建省，随后逐步落实行政划分和交通建设。
+  time: '1885'
+  places:
+  - 台湾
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%B3%95%E6%88%B0%E7%88%AD
+  related_events:
+  - f411d2d5-e43c-51ec-93ac-25197aa8d25c
+  - c735618e-7568-5ce1-85c3-5ce95a5d6521
+  time_raw: 1885年
+  labels:
+    kind:
+    - event
+    code:
+    - Q103
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+- id: db85a9fa-9172-54d1-be98-1d66600527e9
+  title: 黄河在郑州附近决口
+  brief: 黄河决口后洪水淹没大片农田和村庄。1855年改道以后，在新河道沿线防洪仍是长期难题。
+  time: '1887'
+  places:
+  - 郑州
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%BB%83%E6%B2%B3
+  related_events:
+  - c5fba7dd-f65d-50a3-a38d-c89ee76b09c7
+  time_raw: 1887年
+  labels:
+    kind:
+    - event
+    code:
+    - Q151
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: e630017e-7560-5a58-b24f-83c1cdfe93cf
+  title: 北洋海军正式成军
+  brief: 清廷颁行章程，将此前购建的舰艇和受训人员纳入常设舰队。舰艇补充、训练和经费仍依赖多方协调。
+  time: '1888'
+  people:
+  - 李鸿章
+  - 邓世昌
+  places:
+  - 威海卫
+  - 旅顺
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E9%84%A7%E4%B8%96%E6%98%8C
+  time_raw: 1888年
+  labels:
+    kind:
+    - event
+    code:
+    - Q104
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+    - 26e7881c-ee02-5fe5-9e9b-616fddf3615f
+- id: f419ec8e-2c5b-512d-90bc-d254e763255f
+  title: 汉阳铁厂筹建
+  brief: 张之洞在湖北筹建近代钢铁厂，试图把矿山、炼铁与铁路用钢联系起来。燃料和运输成为长期经营难题。
+  time: '1890'
+  people:
+  - 张之洞
+  places:
+  - 汉阳
+  tags:
+  - 次主要
+  - 经济
+  part_of:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%8B%99%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E4%B9%8B%E6%B4%9E
+  time_raw: 1890年
+  labels:
+    kind:
+    - event
+    code:
+    - Q105
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 经济
+    person_ids:
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+- id: 85b9cb11-1327-585e-875b-97250284556e
+  title: 孙中山组织兴中会
+  brief: 孙中山在海外华人中招募会员、筹集经费，建立了策划反清行动的早期组织。
+  time: '1894'
+  people:
+  - 孙中山
+  places:
+  - 檀香山
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%AD%AB%E4%B8%AD%E5%B1%B1
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  time_raw: 1894年
+  labels:
+    kind:
+    - event
+    code:
+    - Q111
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+- id: 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  title: 甲午战争
+  brief: 朝鲜局势引发中日出兵，战事由朝鲜半岛扩展到黄海、辽东和山东。战败使以军工和舰队为中心的自强政策受到质疑。
+  time: 1894-07-25/1895-04-17
+  people:
+  - 李鸿章
+  - 载湉
+  places:
+  - 朝鲜
+  - 黄海
+  - 辽东
+  - 山东
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%B0%E7%88%AD
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  time_raw: 1894年7月25日—1895年4月17日
+  labels:
+    kind:
+    - event
+    code:
+    - Q106
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+- id: 557847eb-051f-53c0-b160-fb660f9ad27b
+  title: 黄海海战
+  brief: 北洋舰队与日本联合舰队交战，致远舰等沉没，邓世昌殉难。舰队随后失去在黄海主动出击的能力。
+  time: '1894-09-17'
+  people:
+  - 邓世昌
+  places:
+  - 黄海
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%B0%E7%88%AD
+  - https://zh.wikipedia.org/wiki/%E9%84%A7%E4%B8%96%E6%98%8C
+  related_events:
+  - e630017e-7560-5a58-b24f-83c1cdfe93cf
+  time_raw: 1894年9月17日
+  labels:
+    kind:
+    - event
+    code:
+    - Q107
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - 26e7881c-ee02-5fe5-9e9b-616fddf3615f
+- id: a0c214e1-d6a0-5184-917a-bda41652204d
+  title: 台湾民众与地方武装抗击日军
+  brief: 割台消息传来后，部分官绅成立台湾民主国。台北失守后，中南部地方武装继续抵抗，政权消亡也未终止所有反抗。
+  time: '1895'
+  places:
+  - 台湾
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E4%B8%BB%E5%9C%8B
+  - https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%B0%E7%88%AD
+  related_events:
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  time_raw: 1895年
+  labels:
+    kind:
+    - event
+    code:
+    - Q110
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+- id: cdb2d591-81dc-5a51-9259-22a1a0620a8b
+  title: 反对马关议和的举人上书
+  brief: 在京应试举人围绕和约组织联署，上书与救亡议论结合。后世所称公车上书包含多次行动，康梁所拟长书的递交经过有争议。
+  time: '1895'
+  people:
+  - 康有为
+  - 梁启超
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%9C%89%E7%82%BA
+  - https://zh.wikipedia.org/wiki/%E6%A2%81%E5%95%9F%E8%B6%85
+  - https://zh.wikipedia.org/wiki/%E6%88%8A%E6%88%8C%E5%8F%98%E6%B3%95
+  related_events:
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  time_raw: 1895年
+  labels:
+    kind:
+    - event
+    code:
+    - Q112
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 0a530e7c-86ca-5223-86ec-a046a7070623
+    - 91c4bf9f-638f-5946-9376-46aacdfdbe1f
+- id: a87ac9fd-feee-5e13-9549-6b940203b098
+  title: 威海卫陷落
+  brief: 日军夺取陆上炮台并从海上突入港内，北洋舰队残部投降。
+  time: 1895-02
+  places:
+  - 威海卫
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%B0%E7%88%AD
+  related_events:
+  - 557847eb-051f-53c0-b160-fb660f9ad27b
+  time_raw: 1895年2月
+  labels:
+    kind:
+    - event
+    code:
+    - Q108
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+- id: 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  title: 中日签订马关条约
+  brief: 清廷承认朝鲜独立，割让台湾、澎湖和辽东半岛，承担巨额赔款。辽东半岛后来经三国干涉另行赎回。
+  time: '1895-04-17'
+  people:
+  - 李鸿章
+  places:
+  - 马关
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%B0%E7%88%AD
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B4%BB%E7%AB%A0
+  time_raw: 1895年4月17日
+  labels:
+    kind:
+    - event
+    code:
+    - Q109
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: 80876780-9b3e-5236-8b87-19501ae88527
+  title: 时务报创刊
+  brief: 梁启超主持笔政，通过报刊谈论变法、教育和各国政制。维新主张由官员奏折和士人结社扩展到更广的读者群。
+  time: '1896'
+  people:
+  - 梁启超
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%A2%81%E5%95%9F%E8%B6%85
+  related_events:
+  - cdb2d591-81dc-5a51-9259-22a1a0620a8b
+  time_raw: 1896年
+  labels:
+    kind:
+    - event
+    code:
+    - Q113
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 91c4bf9f-638f-5946-9376-46aacdfdbe1f
+- id: 28ea6ab8-9721-5fda-924f-85f71b9c17f8
+  title: 张謇受命在通州设商务局
+  brief: 甲午战后张謇开始筹措棉纺事业，后来在唐闸办起大生纱厂。此条按人物资料所列设局之年，区别于此前的动议和后来的投产。
+  time: '1896'
+  people:
+  - 张謇
+  - 张之洞
+  places:
+  - 南通
+  tags:
+  - 次主要
+  - 经济
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E8%AC%87
+  related_events:
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  time_raw: 1896年
+  labels:
+    kind:
+    - event
+    code:
+    - Q152
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 经济
+    person_ids:
+    - 17e2880e-9b1d-5673-bef9-69790c0b39cf
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+- id: 2fa0c8ce-af93-548a-b500-2b89e1ea1311
+  title: 严复等创办国闻报
+  brief: 严复等人借报刊介绍域外知识，刊载《天演论》译稿，将竞争、生存和社会变化带入维新讨论。
+  time: '1897'
+  people:
+  - 严复
+  places:
+  - 天津
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%9A%B4%E5%BE%A9
+  related_events:
+  - 80876780-9b3e-5236-8b87-19501ae88527
+  time_raw: 1897年
+  labels:
+    kind:
+    - event
+    code:
+    - Q153
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - f916bdf7-ec77-59d5-8e53-482090f04aa8
+- id: 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  title: 戊戌变法
+  brief: 光绪帝连续颁布改革诏令，涉及学堂、官制、经济等领域。改革推进迅速，支持者却缺乏稳定的行政与军事保障。
+  time: 1898-06-11/1898-09-21
+  people:
+  - 载湉
+  - 康有为
+  - 梁启超
+  - 慈禧太后
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%88%8A%E6%88%8C%E5%8F%98%E6%B3%95
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - cdb2d591-81dc-5a51-9259-22a1a0620a8b
+  - 80876780-9b3e-5236-8b87-19501ae88527
+  time_raw: 1898年6月11日—1898年9月21日
+  labels:
+    kind:
+    - event
+    code:
+    - Q114
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+    - 0a530e7c-86ca-5223-86ec-a046a7070623
+    - 91c4bf9f-638f-5946-9376-46aacdfdbe1f
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+- id: 2f6ecdbd-b728-5dc0-b824-10d1f380ad1c
+  title: 戊戌政变
+  brief: 慈禧太后重新训政，光绪帝被限制自由，谭嗣同等六人遇害，康有为、梁启超出逃。多项新政被撤销，京师大学堂等得以保留。
+  time: '1898-09-21'
+  people:
+  - 慈禧太后
+  - 载湉
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%88%8A%E6%88%8C%E5%8F%98%E6%B3%95
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  time_raw: 1898年9月21日
+  labels:
+    kind:
+    - event
+    code:
+    - Q115
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+- id: 6c54efcd-038a-5d36-beac-335b5e14e9eb
+  title: 义和团运动
+  brief: 乡村拳会、地方教民纠纷和反洋情绪交织。拳民袭击教堂、教民和铁路，清廷在压制、借用与镇压之间反复转变。
+  time: 1899/1901
+  places:
+  - 山东
+  - 直隶
+  - 北京
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%92%8C%E5%9C%98%E9%81%8B%E5%8B%95
+  - https://history.state.gov/milestones/1899-1913/hay-and-china
+  related_events:
+  - 2a0042fe-307f-5440-9c34-eb7b03c6fa37
+  time_raw: 1899年—1901年
+  labels:
+    kind:
+    - event
+    code:
+    - Q116
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+- id: 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  title: 使馆区被围与八国联军占领北京
+  brief: 北京使馆区遭围攻，联军经天津进占北京，两宫西行。占领和随后各地的报复行动使平民遭受杀戮和劫掠。
+  time: '1900'
+  people:
+  - 慈禧太后
+  - 载湉
+  places:
+  - 天津
+  - 北京
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%92%8C%E5%9C%98%E9%81%8B%E5%8B%95
+  - https://history.state.gov/milestones/1899-1913/hay-and-china
+  related_events:
+  - 6c54efcd-038a-5d36-beac-335b5e14e9eb
+  time_raw: 1900年
+  labels:
+    kind:
+    - event
+    code:
+    - Q117
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+- id: 362ad40f-e95c-5aee-b4c0-0108a91855a7
+  title: 东南互保
+  brief: 部分督抚与外国领事达成地方保护安排，避免将北方战火扩大到长江流域和东南各省，显示中央与地方行动的分歧。
+  time: '1900'
+  people:
+  - 张之洞
+  - 李鸿章
+  places:
+  - 长江流域
+  - 华南
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%92%8C%E5%9C%98%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E4%B9%8B%E6%B4%9E
+  related_events:
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  time_raw: 1900年
+  labels:
+    kind:
+    - event
+    code:
+    - Q118
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: 1ca2a60e-d95f-5b7b-9f01-a993d28416a0
+  title: 红灯照女性参与天津拳民活动
+  brief: 女性结社和仪式活动进入天津的战时动员。有关林黑儿及成员的记述夹杂传说，具体战绩和个人结局仍待核实。
+  time: '1900'
+  people:
+  - 林黑儿
+  places:
+  - 天津
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 6c54efcd-038a-5d36-beac-335b5e14e9eb
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E9%BB%91%E5%85%92
+  - https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%92%8C%E5%9C%98%E9%81%8B%E5%8B%95
+  time_raw: 1900年
+  labels:
+    kind:
+    - event
+    code:
+    - Q154
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - 49779530-062f-552c-b7e5-54c3682e96f8
+- id: 93f46e2a-1ab7-5373-a9cb-a21dc60ffddc
+  title: 签订辛丑条约
+  brief: 清廷承担巨额赔款，接受使馆区与驻兵安排。赔款本息转化为各地长期的财政负担。
+  time: '1901'
+  people:
+  - 李鸿章
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 外交
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%92%8C%E5%9C%98%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B4%BB%E7%AB%A0
+  - https://history.state.gov/milestones/1899-1913/hay-and-china
+  related_events:
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  time_raw: 1901年
+  labels:
+    kind:
+    - event
+    code:
+    - Q119
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 外交
+    person_ids:
+    - 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+- id: 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  title: 清末新政
+  brief: 清廷在庚子危机后改组衙门、编练新军并推广新式学堂。新制度为地方议政和政治动员提供组织渠道，也带来筹款压力。
+  time: 1901/1911
+  people:
+  - 慈禧太后
+  - 张之洞
+  - 袁世凯
+  places:
+  - 各省
+  tags:
+  - 主要
+  - 制度
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  time_raw: 1901年—1911年
+  labels:
+    kind:
+    - event
+    code:
+    - Q120
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 制度
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+- id: ecd0140f-5f34-539c-9fd5-b011e07a8aee
+  title: 苏报案与租界审判
+  brief: 报刊鼓吹革命引发清廷追诉，章太炎、邹容在上海租界受审。围绕引渡、审判和刑期的争执显示出版活动面临多重司法权力。
+  time: 1903/1904
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%98%87%E5%A0%B1%E6%A1%88
+  related_events:
+  - 7d69f768-73f5-5874-99c8-eee147ba8c41
+  time_raw: 1903年—1904年
+  labels:
+    kind:
+    - event
+    code:
+    - Q155
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+- id: b4ac69d0-3d83-516a-aa77-218e82d3d248
+  title: 颁行癸卯学制
+  brief: 奏定学堂章程把不同层次学堂、课程和修业年限连成体系。地方需要筹集经费、培养教师和建设校舍。
+  time: '1904'
+  people:
+  - 张之洞
+  places:
+  - 北京
+  - 各省
+  tags:
+  - 次主要
+  - 文化
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E4%B9%8B%E6%B4%9E
+  time_raw: 1904年
+  labels:
+    kind:
+    - event
+    code:
+    - Q121
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 文化
+    person_ids:
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+- id: 8e66e205-ac1c-5a8c-8820-a9785e00e47c
+  title: 废除科举
+  brief: 清廷宣布自次年起停止乡试和会试等考试。士人家庭必须重新考虑入学、求职和进入政府的路径。
+  time: '1905'
+  people:
+  - 袁世凯
+  - 张之洞
+  places:
+  - 各省
+  tags:
+  - 主要
+  - 文化
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - b4ac69d0-3d83-516a-aa77-218e82d3d248
+  time_raw: 1905年
+  labels:
+    kind:
+    - event
+    code:
+    - Q122
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 文化
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    - 3b020cc6-99e1-59d8-abb9-c6afe794f633
+- id: 87ad83da-ffa0-506d-a1fe-be0d01b5a99b
+  title: 中国同盟会成立
+  brief: 多个革命团体的成员在东京联合，尝试用共同纲领和组织协调宣传、筹款与武装起义。
+  time: '1905'
+  people:
+  - 孙中山
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%AD%AB%E4%B8%AD%E5%B1%B1
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  related_events:
+  - 85b9cb11-1327-585e-875b-97250284556e
+  time_raw: 1905年
+  labels:
+    kind:
+    - event
+    code:
+    - Q123
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+- id: 14b5e3e8-6701-55b7-8daa-c88c7345de81
+  title: 清廷宣布预备立宪
+  brief: 出洋考察各国政制后，清廷宣布准备实行宪政，但正式开设国会仍无确定的近期安排。
+  time: '1906-09-01'
+  people:
+  - 慈禧太后
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  time_raw: 1906年9月1日
+  labels:
+    kind:
+    - event
+    code:
+    - Q124
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+- id: 3bde41d4-71d1-5e83-b0a9-b3f6e313cd39
+  title: 秋瑾创办中国女报
+  brief: 秋瑾以面向女性读者的刊物讨论女学、自立和社会责任。刊物只出版两期，留下女性参与公共讨论的直接线索。
+  time: 1907-01
+  people:
+  - 秋瑾
+  places:
+  - 上海
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%A7%8B%E7%91%BE
+  time_raw: 1907年1月
+  labels:
+    kind:
+    - event
+    code:
+    - Q125
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - a53c8eba-4036-5b16-8b05-f3f9b05bb86b
+- id: 6601e9bb-ccb2-5c8f-9cbe-f41daf4e9a7b
+  title: 秋瑾在绍兴遇害
+  brief: 皖浙革命行动受挫后，秋瑾在大通学堂被捕并被处决。学堂、社团和革命组织在此交汇。
+  time: '1907-07-15'
+  people:
+  - 秋瑾
+  places:
+  - 绍兴
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%A7%8B%E7%91%BE
+  related_events:
+  - 3bde41d4-71d1-5e83-b0a9-b3f6e313cd39
+  time_raw: 1907年7月15日
+  labels:
+    kind:
+    - event
+    code:
+    - Q126
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - a53c8eba-4036-5b16-8b05-f3f9b05bb86b
+- id: 061261de-18d9-5aed-ad65-ec7c60702926
+  title: 钦定宪法大纲公布
+  brief: 朝廷公布预备立宪的制度轮廓，保留广泛君权，并提出逐年筹备的时间表。立宪派随后要求缩短期限。
+  time: '1908'
+  people:
+  - 载湉
+  - 慈禧太后
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 制度
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  related_events:
+  - 14b5e3e8-6701-55b7-8daa-c88c7345de81
+  time_raw: 1908年
+  labels:
+    kind:
+    - event
+    code:
+    - Q127
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 制度
+    person_ids:
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+- id: ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
+  title: 光绪帝与慈禧太后相继去世
+  brief: 幼年溥仪继位，生父载沣监国摄政。皇室需要在立宪、军权和地方诉求之间重新安排权力。
+  time: '1908'
+  people:
+  - 慈禧太后
+  - 载湉
+  - 溥仪
+  - 隆裕太后
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  time_raw: 1908年
+  labels:
+    kind:
+    - event
+    code:
+    - Q128
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - a6227427-dc43-57c2-92e2-f54ffacae93d
+    - 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+    - 4f0086a5-4660-5420-8d63-2e4b84f746d1
+    - 714ef6f6-5c84-50a0-a521-9f19545a2e51
+- id: 427ff367-35e4-5cf9-9b4e-4c9f62e3ed0d
+  title: 各省咨议局开办
+  brief: 财产、教育和身份等门槛限制了选民范围，地方士绅和商人仍获得了公开审议地方事务与联合请愿的新场所。
+  time: '1909'
+  places:
+  - 各省
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  related_events:
+  - 061261de-18d9-5aed-ad65-ec7c60702926
+  time_raw: 1909年
+  labels:
+    kind:
+    - event
+    code:
+    - Q129
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+- id: e61f548f-0fa9-5f6c-a32f-763681690872
+  title: 资政院开院与国会请愿
+  brief: 资政院举行首次会议。各地请愿者要求尽早召开国会，朝廷同意缩短筹备年限，但双方的分歧没有消失。
+  time: '1910'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  related_events:
+  - 427ff367-35e4-5cf9-9b4e-4c9f62e3ed0d
+  time_raw: 1910年
+  labels:
+    kind:
+    - event
+    code:
+    - Q130
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+- id: e3cc8656-a4c5-5e7d-9162-704def08191f
+  title: 黄花岗起义
+  brief: 黄兴等组织革命党人进攻两广总督署，行动失败。收葬死难者和纪念烈士使这次失败成为革命宣传的重要题材。
+  time: '1911-04-27'
+  places:
+  - 广州
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%BB%83%E8%8A%B1%E5%B4%97%E8%B5%B7%E7%BE%A9
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  related_events:
+  - 87ad83da-ffa0-506d-a1fe-be0d01b5a99b
+  time_raw: 1911年4月27日
+  labels:
+    kind:
+    - event
+    code:
+    - Q131
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+- id: 4a993082-a680-5060-b6ae-3cf8d10d8fce
+  title: 铁路国有政策引发保路运动
+  brief: 清廷收归干线铁路并借用外债，各省股东和民众反对权益处置办法。四川租股涉及大量农户，争执超出普通商股纠纷。这里追踪到四川多地宣布独立。
+  time: 1911-05/1911-11
+  places:
+  - 四川
+  - 湖北
+  - 湖南
+  - 广东
+  tags:
+  - 主要
+  - 民间
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%BF%9D%E8%B7%AF%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  related_events:
+  - 427ff367-35e4-5cf9-9b4e-4c9f62e3ed0d
+  time_raw: 1911年5月—1911年11月
+  labels:
+    kind:
+    - event
+    code:
+    - Q133
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 民间
+- id: 091d298e-3672-58af-a3d0-9f4e3cae4aee
+  title: 皇族内阁成立
+  brief: 军机处撤销，新内阁成员中皇族占比引发批评。部分立宪派对朝廷能否真正分权失去信任。
+  time: '1911-05-08'
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%AB%E6%96%B0%E6%94%BF
+  - https://zh.wikipedia.org/wiki/%E8%BB%8D%E6%A9%9F%E8%99%95
+  related_events:
+  - e61f548f-0fa9-5f6c-a32f-763681690872
+  time_raw: 1911年5月8日
+  labels:
+    kind:
+    - event
+    code:
+    - Q132
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+- id: d33bafb6-b794-5758-86f9-9e2c909d83d7
+  title: 成都血案
+  brief: 9月7日，赵尔丰拘捕保路人士，请愿者遭到枪击。冲突向地方武装行动扩散，清廷从湖北调兵入川。
+  time: '1911-09-07'
+  people:
+  - 赵尔丰
+  places:
+  - 成都
+  tags:
+  - 次主要
+  - 民间
+  part_of:
+  - 4a993082-a680-5060-b6ae-3cf8d10d8fce
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%BF%9D%E8%B7%AF%E9%81%8B%E5%8B%95
+  - https://zh.wikipedia.org/wiki/%E8%B6%99%E7%88%BE%E8%B1%90
+  time_raw: 1911年9月7日
+  labels:
+    kind:
+    - event
+    code:
+    - Q134
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 民间
+    person_ids:
+    - eb2e07bb-c283-556c-a4c9-d2d97d3466a1
+- id: af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  title: 辛亥革命与清朝终结
+  brief: 从武昌起义到清帝退位，各省响应、南北战争和政治谈判交错进行。革命派、立宪派与北洋军人对新政体各有打算。
+  time: 1911-10-10/1912-02-12
+  people:
+  - 孙中山
+  - 袁世凯
+  - 隆裕太后
+  places:
+  - 武昌
+  - 南京
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - 4a993082-a680-5060-b6ae-3cf8d10d8fce
+  - 091d298e-3672-58af-a3d0-9f4e3cae4aee
+  - 87ad83da-ffa0-506d-a1fe-be0d01b5a99b
+  time_raw: 1911年10月10日—1912年2月12日
+  labels:
+    kind:
+    - event
+    code:
+    - Q135
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    - 714ef6f6-5c84-50a0-a521-9f19545a2e51
+- id: b2685a4f-109d-59c9-891d-fd9dbf8d3d41
+  title: 武昌起义
+  brief: 10月10日，湖北新军中的革命力量起事，次日湖北军政府成立。四川危机导致的调兵和武汉革命组织暴露，都影响了起事时机。
+  time: '1911-10-10'
+  places:
+  - 武昌
+  tags:
+  - 主要
+  - 军事
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - d33bafb6-b794-5758-86f9-9e2c909d83d7
+  time_raw: 1911年10月10日
+  labels:
+    kind:
+    - event
+    code:
+    - Q136
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 军事
+- id: 2e6c227b-1fe9-5f0b-9b2a-6ca2fd6cf057
+  title: 多省宣布脱离清廷
+  brief: 湖南、陕西等省相继响应，各省军政府的权力组合差异很大。清廷失去对大片地区财赋与军队的支配。
+  time: 1911-10-22/1911-11
+  places:
+  - 各省
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - b2685a4f-109d-59c9-891d-fd9dbf8d3d41
+  time_raw: 1911年10月22日—1911年11月
+  labels:
+    kind:
+    - event
+    code:
+    - Q137
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+- id: 304ef74c-e923-59ea-bb76-82b8159d71ec
+  title: 北洋军攻占汉口和汉阳
+  brief: 清廷重新起用袁世凯。北洋军夺回汉口、汉阳，但武昌仍由革命军控制，军事僵局增加了谈判的分量。
+  time: 1911-11
+  people:
+  - 袁世凯
+  places:
+  - 汉口
+  - 汉阳
+  tags:
+  - 次主要
+  - 军事
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%B1
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  related_events:
+  - b2685a4f-109d-59c9-891d-fd9dbf8d3d41
+  time_raw: 1911年11月
+  labels:
+    kind:
+    - event
+    code:
+    - Q138
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 军事
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+- id: 8a60690c-db02-5187-8229-385435e2c2ed
+  title: 南北议和
+  brief: 双方代表先在上海会谈，继而通过电报和多方交涉讨论共和、清室待遇及总统人选。退位与权力移交逐渐联系起来。本条以退位为观察终点。
+  time: 1911-12-18/1912-02-12
+  people:
+  - 袁世凯
+  - 孙中山
+  places:
+  - 上海
+  - 北京
+  tags:
+  - 次主要
+  - 政治
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - 304ef74c-e923-59ea-bb76-82b8159d71ec
+  time_raw: 1911年12月18日—1912年2月12日
+  labels:
+    kind:
+    - event
+    code:
+    - Q139
+    review:
+    - 待复核
+    importance:
+    - 次主要
+    topic:
+    - 政治
+    person_ids:
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+- id: 8d8555e8-d049-5118-9972-da59e270eade
+  title: 南京临时政府成立
+  brief: 1月1日，孙中山就任中华民国临时大总统。南京的共和政府与仍在北京的清廷并存了一个多月。
+  time: '1912-01-01'
+  people:
+  - 孙中山
+  places:
+  - 南京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%AD%AB%E4%B8%AD%E5%B1%B1
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - 2e6c227b-1fe9-5f0b-9b2a-6ca2fd6cf057
+  time_raw: 1912年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - Q140
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+- id: c25ab279-bff4-5f45-808a-8e24ad2d0541
+  title: 清帝退位
+  brief: 2月12日，隆裕太后以宣统帝名义颁布退位诏书，接受共和与清室优待安排。清朝统治结束，袁世凯随后获选临时大总统。
+  time: '1912-02-12'
+  people:
+  - 隆裕太后
+  - 溥仪
+  - 袁世凯
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 政治
+  part_of:
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E
+  - https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E9%9D%A9%E5%91%BD
+  - https://history.state.gov/milestones/1899-1913/chinese-rev
+  related_events:
+  - 8a60690c-db02-5187-8229-385435e2c2ed
+  - 8d8555e8-d049-5118-9972-da59e270eade
+  time_raw: 1912年2月12日
+  labels:
+    kind:
+    - event
+    code:
+    - Q141
+    review:
+    - 待复核
+    importance:
+    - 主要
+    topic:
+    - 政治
+    person_ids:
+    - 714ef6f6-5c84-50a0-a521-9f19545a2e51
+    - 4f0086a5-4660-5420-8d63-2e4b84f746d1
+    - cd658b52-e59d-56f5-a209-bd9939b0e1e4

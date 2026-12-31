@@ -1,4 +1,4 @@
-"""Checks for the migration fixture. Run from UniversalHistory alongside History."""
+"""Checks for the migration fixture. Run against the local depot and frozen evidence."""
 import json
 import unittest
 
@@ -13,8 +13,8 @@ class ExtractionTrialTests(unittest.TestCase):
         self.assertEqual(len({item["uuid"] for item in evidence}), 12)
         self.assertEqual(report["sample"]["person_pairs"], 28)
         self.assertEqual(report["sample"]["lexicon_hits"], 20)
-        self.assertEqual([item["title"] for item in report["chibi"] if item["comparison"]],
-                         ["西罗马帝国"])
+        from .trial import COMPARISON
+        self.assertEqual(len([x for x in evidence if "赤壁" in x["quote"] and COMPARISON.search(x["quote"])]), 1)
         self.assertTrue(review)
         self.assertTrue(all(item["end"] - item["start"] == len(item["quote"])
                             for item in review + evidence))

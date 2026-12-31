@@ -1,0 +1,57 @@
+import csv
+from pathlib import Path
+from unittest import TestCase
+
+from universal_history.adapters.yaml_adapter import load_yaml, yaml_bytes
+from universal_history.adapters.layout_adapter import read_layout
+from universal_history.chrono.projection import project
+from universal_history.service.file_library import AllowedFileLibrary
+
+ROOT = Path(__file__).resolve().parents[1] / "depot"
+
+
+class TestDepot(TestCase):
+    @classmethod
+    def setUpClass(cls):
+        library = AllowedFileLibrary([ROOT])
+        cls.files = {f.relative_path: load_yaml(library.resolve(f.id)) for f in library.list_files()}
+        cls.records = {e.uuid: e for events in cls.files.values() for e in events}
+
+    def test_inventory(self):
+        with (ROOT / "迁移索引.csv").open(encoding="utf8") as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual(len({r["原UUID"] for r in rows}), 731)
+        self.assertEqual(len(self.records), sum(map(len, self.files.values())))
+        migrated = {r["UUID"] for r in rows}
+        self.assertEqual(len(migrated), 727)
+        for r in rows:
+            event = self.records[r["UUID"]]
+            self.assertEqual(Path(event.source), ROOT / r["新文件"])
+            if event.uuid != r["原UUID"]:
+                self.assertIn(r["原UUID"], event.all_tags("legacy_ids"))
+        self.assertEqual(len(self.files["专题史/公共卫生史/COVID-19疫情.yaml"]), 10)
+        self.assertTrue(all(e.title() for e in self.records.values()))
+
+    def test_roundtrip_and_links(self):
+        for name, events in self.files.items():
+            path = ROOT / name
+            yaml_bytes(path.read_bytes(), path, events)
+            for event in events:
+                for label in ("related_events", "person_ids", "part_of"):
+                    for uid in event.all_tags(label):
+                        self.assertIn(uid, self.records)
+            layout = path.with_name(path.name + ".layout.yaml")
+            if layout.exists():
+                ids = {e.uuid for e in events}
+                for track in read_layout(layout)[0].tracks:
+                    for item in track.events:
+                        self.assertIn(item if isinstance(item, str) else item.id, ids)
+
+    def test_centuries(self):
+        self.assertGreater(sum(e.since is not None and e.since.year <= 0
+                               for e in self.records.values()), 50)
+        for raw, years in [("约前11世纪", (-1099, -1000)), ("11世纪", (1001, 1100)),
+                           ("公元前1700000年-公元前21世纪", (-1699999, -2000))]:
+            self.assertEqual(tuple(d.year for d in project(raw).bounds()), years)
+        for event in self.files["中国史/商周/商周战争.yaml"]:
+            self.assertLess(event.until.year, 0)

@@ -1,0 +1,99 @@
+version: 1
+document_id: 5fc91aae-9b3f-5e40-9181-2462564d2286
+events:
+- id: cbc19292-d0d8-405f-9456-7ab0331d00fc
+  title: 元谋人
+  brief: 约170万年前元谋人生活在云南元谋一带
+  time: '-1699999'
+  people:
+  - 元谋人
+  places:
+  - 云南元谋
+  time_raw: 前1700000年
+  focus: people
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 25892dcf-761b-4eaf-9c8d-714ed00afb55
+  title: 北京人
+  time: 史前700000年 - 史前200000年
+  people:
+  - 北京人
+  places:
+  - 北京周口店
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 91bdc207-e3d5-4a06-bf81-4d31f85e96c1
+  title: 山顶洞人
+  time: 史前3万年
+  people:
+  - 山顶洞人
+  places:
+  - 北京周口店
+  focus: people
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0f379c40-e562-4779-9bf5-b6a98b802bdb
+  title: 曹家嘴遗址
+  brief: 安特生发掘的甘肃彩陶遗址中最古老的曹家嘴遗址，根据放射性碳元素测定法得到的结果，误差在100年之内。
+  time: '-2539'
+  places:
+  - 甘肃曹家嘴
+  time_raw: 公元前2540年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 342dd58d-0c01-48c3-9557-044604660bae
+  title: 仰韶文化遗址
+  brief: 1952年，在西安发现的半坡村发现的仰韶文化遗址。该文化擅长在红陶的基础上创作造型，样式，制造彩纹陶器。
+  time: '-4079'
+  places:
+  - 西安半坡村
+  time_raw: 公元前4080年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7626ace9-3caf-448f-9466-d1ed36352af2
+  title: 龙山文化
+  brief: 龙山文化的遗址覆盖在仰韶文化之上，故其应为前后关系。
+  time: -2599/-1999
+  time_raw: 公元前2600-公元前2000年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4e109f5b-b259-4515-bb83-3717348fe2fe
+  title: 良渚文化
+  time: '-2699'
+  places:
+  - 浙江省
+  time_raw: 公元前2700年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: bfb90ef1-6a99-476d-b80d-aaceafa6e6b5
+  title: 青莲岗文化
+  time: '-3399'
+  places:
+  - 江苏省
+  time_raw: 公元前3400年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

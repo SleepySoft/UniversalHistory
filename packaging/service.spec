@@ -15,6 +15,7 @@ ROOT = Path.cwd()
 PKG = ROOT / "universal_history"
 
 datas = [
+    (str(ROOT / "depot"), "depot"),
     (str(ROOT / "SKILL"), "SKILL"),
     (str(PKG / "service" / "web"), "universal_history/service/web"),
 ]

@@ -1,0 +1,99 @@
+version: 1
+document_id: fa617ee6-0bf0-57d1-b89a-5bdb6a96bce3
+events:
+- id: c7060f2a-90db-4c39-8f69-2e6638e00e8f
+  title: 耶稣诞生，基督教建立
+  time: '0001'
+  people:
+  - 耶稣
+  organizations:
+  - 基督教
+  time_raw: 公元1年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 98617a2a-d6fb-4100-848b-95fd82c1ddd1
+  title: 旧约开始编写
+  time: 公元前1500年左右
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: ef59b988-a267-41b4-afdb-373e09b1594d
+  title: 犹太教产生
+  time: '-1999'
+  organizations:
+  - 犹太教
+  references:
+  - https://baike.baidu.com/item/%E7%8A%B9%E5%A4%AA%E6%95%99
+  time_raw: 公元前2000年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+- id: 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  title: 伊斯兰教建立
+  time: 7世纪~
+  organizations:
+  - 伊斯兰教
+  time_raw: 约7世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+    original_time:
+    - 七世纪初
+- id: 1dfb4205-58aa-4251-8b37-72f27f0f3571
+  title: 穆罕默德
+  time: 0570~/0632-06-08
+  people:
+  - 穆罕默德
+  time_raw: 约570年－632年6月8日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  title: 东正教创立
+  time: 11世纪
+  people:
+  - 东罗马
+  organizations:
+  - 东正教
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  title: 新教诞生
+  time: '1529'
+  organizations:
+  - 新教
+  time_raw: 1529年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 58468c42-0a06-4cd3-b3e1-abfd9f4c8fe2
+  title: 佛教创立
+  time: '-0564'
+  organizations:
+  - 佛教
+  time_raw: 公元前565年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

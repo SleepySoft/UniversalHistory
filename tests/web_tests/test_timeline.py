@@ -79,11 +79,9 @@ class TimelineTest(unittest.TestCase):
 
     def test_map_workspace_and_live_threads(self):
         from universal_history.service.__main__ import build_workspace
-        folder = Path(__file__).resolve().parents[3] / "History/depot/China_CN/清朝史"
-        if not folder.parents[1].is_dir():
-            self.skipTest("History depot not checked out")
+        folder = Path(__file__).resolve().parents[2] / "depot/中国史/清朝"
         self.assertTrue(folder.is_dir())
-        ws, _ = build_workspace([str(path) for path in folder.glob("*.json")])
+        ws, _ = build_workspace([str(path) for path in folder.glob("*.yaml") if not path.name.endswith(".layout.yaml")])
         self.run_browser(create_app(ws), self.check_map, locale="zh-CN", instrument=False)
 
     def check_map(self, page):
@@ -154,7 +152,7 @@ class TimelineTest(unittest.TestCase):
         count = page.evaluate("threads.find(t=>t.geo).events.length")
         self.assertGreater(count, 0)
         view = page.evaluate("timeline.getViewState()")
-        sample = {"source": "清朝纪事.json", "uuid": "geo-live", "focus_label": "event",
+        sample = {"source": page.evaluate("allEvents.find(e=>e.source.endsWith('清朝纪事.yaml')).source"), "uuid": "geo-live", "focus_label": "event",
                   "labels": {"location": ["天京"], "time": ["1853年"], "title": ["新增地名"]}}
         child_view = page.evaluate("child.getViewState()")
         initial_count = page.evaluate("parseInt(document.querySelector('#geo-count').textContent)")
@@ -879,9 +877,7 @@ class TimelineTest(unittest.TestCase):
         self.assertEqual(page.evaluate("fmtYear(-1699999)"), "1.7M BC")
 
     def test_dynasty_file_keeps_axis_ticks(self):
-        source = Path(__file__).resolve().parents[3] / "History/depot/China_CN/中国朝代表.his"
-        if not source.is_file():
-            self.skipTest("Legacy History depot not checked out")
+        source = Path(__file__).resolve().parents[2] / "depot/中国史/中国朝代表.yaml"
         with tempfile.TemporaryDirectory() as tmp:
             self.run_browser(create_app(library_dir=Path(tmp)),
                              lambda page: self.check_dynasty_ticks(page, source), locale="zh-CN")
@@ -1010,17 +1006,15 @@ class TimelineTest(unittest.TestCase):
     def test_legacy_leaders(self):
         from universal_history.service.file_library import read_events
 
-        depot = Path(__file__).resolve().parents[3] / "History/depot/China_CN"
-        if not depot.is_dir():
-            self.skipTest("Legacy History depot not checked out")
+        depot = Path(__file__).resolve().parents[2] / "depot/中国史"
         workspace = Workspace()
-        for name in ("三国时期事件", "中国朝代表", "三国时期人物"):
-            for event in read_events(depot / (name + ".his")):
+        for name in ("三国/三国时期事件", "中国朝代表", "三国/三国时期人物"):
+            for event in read_events(depot / (name + ".yaml")):
                 workspace.add(event)
         self.run_browser(create_app(workspace), self.check_legacy)
 
     def check_legacy(self, page):
-        page.wait_for_function("allEvents.length === 175 && !needsSnapshot && !refreshTimer")
+        page.wait_for_function("allEvents.length === 170 && !needsSnapshot && !refreshTimer")
         page.evaluate("""() => {
             window.snapshot = () => Object.fromEntries(layoutItems.filter(i => !i.group)
               .map(i => [i.event.uuid, [i.track, Math.round((i.t0-i.anchor)*100)/100, Math.round((i.t1-i.t0)*100)/100, i.dot]]));
@@ -1048,7 +1042,7 @@ class TimelineTest(unittest.TestCase):
                       i.thread !== j.thread || i.track !== j.track || i.t1 <= j.t0 || j.t1 <= i.t0)),
                       labels.length > 0, layoutItems.reduce((n,i)=>n+(i.group?.length||1),0)];
                 }""", scale)
-                self.assertEqual(result, [True, True, scale > 0.01, 175])
+                self.assertEqual(result, [True, True, scale > 0.01, 161])
                 current = page.evaluate("""Object.fromEntries(layoutItems.filter(i => !i.point && !i.group)
                     .map(i => [TimelineLayout.key(i.event), i.track]))""")
                 self.assertTrue(current)
@@ -1086,7 +1080,7 @@ class TimelineTest(unittest.TestCase):
                 self.assertEqual(value, current[key])
             self.check_repaint(page, tolerance=2)
             self.assertTrue(page.request.delete(url + "/" + uid).ok)
-            page.wait_for_function("allEvents.length===175")
+            page.wait_for_function("allEvents.length===170")
             self.assertEqual(old, page.evaluate("snapshot()"))
             self.check_repaint(page, tolerance=2)
 

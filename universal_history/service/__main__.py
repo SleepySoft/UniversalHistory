@@ -54,12 +54,12 @@ def main(argv: list[str] | None = None) -> int:
                         default=None,
                         help="Directory for new files and editable imports")
     args = parser.parse_args(argv)
-    # Only the paired local source checkout has an implicit data directory.
-    if (not getattr(sys, "frozen", False) and args.host == "127.0.0.1"
+    # A local checkout or installed distribution can supply its own data library.
+    if (args.host == "127.0.0.1"
             and not args.allow_root and not args.files and args.library_dir is None):
-        project = Path(__file__).resolve().parents[3]
-        depot = project / "History" / "depot"
-        if (project / ".gitmodules").is_file() and depot.is_dir() and depot.resolve() == depot:
+        project = Path(sys._MEIPASS) if getattr(sys, "frozen", False) else Path(__file__).resolve().parents[2]
+        depot = project / "depot"
+        if depot.is_dir() and depot.resolve() == depot:
             args.allow_root.append(str(depot))
     library_dir = (args.library_dir or Path.home() / ".universal-history" / "files").expanduser().resolve()
     library_dir.mkdir(parents=True, exist_ok=True)

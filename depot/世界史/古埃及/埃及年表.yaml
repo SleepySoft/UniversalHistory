@@ -1,0 +1,667 @@
+version: 1
+document_id: 4dd0db36-95bd-5c21-8d76-6fa484a07c4b
+events:
+- id: 8b19a9a3-1fd9-4827-ba88-5d8022792cce
+  title: 阿姆拉特城邦时期
+  time: -3999~/-3499
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 约公元前4000—前3500年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 8d448e20-04d5-4807-9d7b-44fdf47befd6
+  title: 格尔塞城邦时期
+  time: -3499~/-3099
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 约公元前3500—前3100年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d8873f86-f97b-4475-8b55-92e2797c8818
+  title: 埃及第零王朝
+  brief: 埃及第零王朝：公元前3300年—3100年。阿拜多斯发现的描述蝎子王战胜敌人的铭文，可能是迄今发现的最早的历史文献。根据对其墓葬的最新发现，最早时期的文字可能产生于他统治的时期。 据推测蝎王可能比那尔迈更早统一埃及。
+  time: -3299/-3099
+  people:
+  - 蝎子王
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前3300年—公元前3100年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: a37f1e5b-346b-41f0-b951-b599c2be95ec
+  title: 埃及第一王朝
+  time: -3199/-2849
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前3200年—公元前2850年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: bc412ebc-d485-4f83-9603-4dde5fbb3577
+  title: 埃及第二王朝
+  time: -2849/-2685
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2850—公元前2686年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: e787147b-00c4-43a3-bc85-40ef99e51a57
+  title: 埃及第三王朝
+  time: -2685/-2612
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2686—前2613年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 47b159ed-6f2a-4680-82a5-0036cf92924b
+  title: 埃及第四王朝
+  time: -2612/-2493
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2613—前2494年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: bbd1b391-c256-4671-b301-6cfd8b111566
+  title: 埃及第五王朝
+  brief: 埃及第五王朝：公元前2494—前2345年。从乌斯卡夫（Ouser）到乌纳斯（Ounas），共有九位国王。最著名的是萨胡蕾（Sahoure）和吉德卡雷—伊塞西（Djedkare—Isesi）。
+  time: -2493/-2344
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2494—前2345年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0c2f80e2-bc43-4707-8e46-cb4234b63a26
+  title: 埃及第六王朝
+  time: -2344/-2180
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2345—前2181年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d2f91cb2-3022-4825-9497-cae87ae27ab3
+  title: 第一中间期
+  time: -2180/-2039
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2181—前2040年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 1caf8658-5e2d-4156-8803-dab626bbbfe8
+  title: 埃及第七王朝
+  brief: 埃及第七王朝：第一过渡时期的第一个混乱王朝，只统治了七十天。
+  time: '-2180'
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2181年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7386df01-8dc1-421e-8d5b-60cd77d219b7
+  title: 埃及第八王朝
+  brief: 埃及第八王朝：公元前2181—前2130年。共有八到二十七位国王
+  time: -2180/-2129
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2181—前2130年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: b3af6df9-664a-48bb-bbe2-68c22bc3e250
+  title: 埃及第九第十王朝
+  time: -2129/-2039
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2130—前2040年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 25be8f85-aa99-465e-8c3d-59733ef445b9
+  title: 埃及第十一王朝
+  brief: 埃及第十一王朝：统治上埃及，南方，公元前2130—前2040年。共有三位国王。
+  time: -2129/-2039
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  references:
+  - https://zh.wikipedia.org/wiki/埃及第十一王朝
+  time_raw: 公元前2130—前2040年
+  labels:
+    kind:
+    - event
+    review:
+    - 同名分期待核，链接为补充阅读
+- id: cfae93b8-ff38-4125-ba8a-a36165935122
+  title: 中王国时期
+  time: -2039/-1785
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2040—前1786年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: f3ea0f4f-e122-4308-8932-99784d45c422
+  title: 埃及第十一王朝
+  brief: 埃及第十一王朝末期：公元前2060—前2000年。三位蒙图霍特普法老，第一位在公元前约2050年统一埃及。
+  time: -2049/-1999
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  references:
+  - https://zh.wikipedia.org/wiki/埃及第十一王朝
+  time_raw: 公元前2050—前2000年
+  labels:
+    kind:
+    - event
+    review:
+    - 同名分期待核，链接为补充阅读
+- id: 6423306c-593b-4573-8836-b66a8660da16
+  title: 埃及第十二王朝
+  brief: 埃及第十二王朝：公元前2000—前1786年。七位国王名阿门埃玛特（Amenhemat）或塞索斯特里斯，最后一位统治者是女王塞贝克内菲卢雷（Sebekneferoure）。
+  time: -1999/-1785
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前2000—前1786
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 814e25a5-7cb8-40f2-98cd-0f3ffc8c8dd6
+  title: 埃及第十三王朝
+  brief: 埃及第十三王朝：公元前1786—前1674年。约有四十位国王，其中有几位名叫塞贝霍特普。一些国王同时在北部、中部、南部统治。从公元前1730年开始，这些国王只不过是西克索国王的封臣。
+  time: -1785/-1673
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1786—前1674年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d52490c5-70fb-4b02-be29-5128e4083cb3
+  title: 埃及第十四王朝
+  brief: 资料缺失
+  time: '-1673'
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前1674年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 5f82eef8-8439-4b41-9550-107893d691d4
+  title: 第二中间期
+  time: -1785/-1566
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1786—前1567年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: ae68473e-290f-4dd2-b33b-dc020833a91c
+  title: 埃及第十五王朝
+  time: -1673/-1566
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1674 - 前1567
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 201f7045-a926-496d-a23c-d274a006726a
+  title: 埃及第十六王朝
+  brief: 埃及第十六王朝：公元前1674—前1567年。第十六王朝被称为“小希克索”王朝，只存于三角洲东部。“大希克索”王朝有五位国王，包括一位基安（Khyan）和两位阿拉比（Apopi）。
+  time: -1673/-1566
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1674—前1567年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c5214f33-00a9-4a84-ab6d-1412e9c40201
+  title: 埃及第十七王朝
+  brief: 埃及第十七王朝：公元前1674—前1567年。十位国王统治底比斯及周围地区。他们是希克索的封臣。最后三位国王塔阿（Taa）一世、二世和卡莫西斯（Kamosis），开始和北方的希克索人斗争。
+  time: -1673/-1566
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1674—前1567年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 1549e085-ade0-40f4-9359-9b896c017023
+  title: 新王国时期
+  time: -1566/-1084
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前1567—前1085年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 896c98cf-20c0-4b90-a641-b96b4ebae676
+  title: 埃及第十八王朝
+  time: -1574~/-1307~
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 约前1575年－约前1308年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 78496d93-7a91-4d9b-b782-7569d8904d63
+  title: 埃及第十九王朝
+  time: -1294/-1188
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前1295—前1189
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 79bba3c0-d117-4e31-a401-7732b44c44d1
+  title: 埃及第二十王朝
+  time: -1199/-1084
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前1200—前1085
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 769c0ca5-0969-4ef0-b11a-7e02b6d66720
+  title: 埃及第二十一王朝
+  brief: 埃及第二十一王朝：（前1085—前945）赫里荷尔自行宣布为埃及国王，同时又保留阿芒神僧侣长的职位。这样的措施无疑是要遇到一些抵抗的。与此同时，在塔尼斯城有一个名叫斯门提斯的国王，势力及于整个三角洲和中埃及的大部分。
+  time: -1084/-0944
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前1085—前945
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 615ad90f-9971-4c90-b09d-17608a6f8302
+  title: 埃及第二十二王朝
+  brief: 埃及第二十二王朝：（前945—前712）由布巴斯梯斯的9王组成（据阿夫利坎努斯），其中保留的塞松契斯，奥索尔通和塔凯罗提斯3王名，显然相当于舍尚克，奥索尔康和塔凯罗特，其余6王名没有保存下来。曼尼托记载第二十二王朝总计230年。
+  time: -0944/-0711
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前945—前712
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 441993ec-b390-44f4-96b5-503f14da6d3e
+  title: 埃及第二十三王朝
+  brief: 埃及第二十三王朝：（前818—前715）年开国法老为帕杜巴斯一世，也称为帕图巴特斯，他在第二十二王朝舍尚克三世统治的第八年，在三角洲地区自立为王，在三角洲莱翁特坡里斯建立了一个新的王朝，曼尼托称它为塔尼斯王朝。这样再度出现了南北朝的局面。
+  time: -0817/-0714
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前818—前715
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 7ecf35e3-5468-48f8-9032-fb7c94546f85
+  title: 埃及第二十四王朝
+  brief: 埃及第二十四王朝：（前8世纪）是古代埃及在前8世纪时期的一个短暂王朝，历时只有十余年，定都于西部的塞易斯，统治尼罗河三角洲一带，最后被南方的第二十五王朝所灭。
+  time: 前8世纪
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 22046130-9d68-4d89-8cee-87baac4d5360
+  title: 埃及第二十五王朝
+  time: -0751/-0655
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前752—前656
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: dfaaeaec-8194-446a-a3fb-a40fe761bf64
+  title: 埃及第二十六王朝
+  time: -0663/-0524
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前664—前525
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 94c50912-8078-449f-a0c6-8a8c2e9a0b8e
+  title: 埃及第二十七王朝
+  time: -0524/-0401
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前525—前402
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d1e6324c-f8fc-4f0c-83bf-5c42b46927c1
+  title: 埃及第二十八王朝
+  time: -0403/-0398
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前404—前399
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: ba30903a-7514-4149-b9de-34d2b6275587
+  title: 埃及第二十九王朝
+  time: -0398/-0379
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前399—前380
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: be3f19cf-71d7-4c6d-a3f4-4f121e7b1cf8
+  title: 埃及第三十王朝
+  time: -0379/-0342
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前380—前343
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: fad073f7-c5f2-43c1-bbcc-5c4c7c9c92c4
+  title: 埃及第三十一王朝
+  time: -0342/-0331
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前343 - 前332
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 4069ae34-ee6c-46df-8661-c73608ce70e5
+  title: 埃及第三十二王朝（托勒密王朝）
+  time: -0304/-0029
+  places:
+  - 埃及
+  - 亚历山大港
+  organizations:
+  - 托勒密王朝
+  - 埃及
+  time_raw: 公元前305-公元前30年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: d4b82987-e278-479e-8c0d-8fc885debdb7
+  title: 埃及成为罗马行省，古埃及亡国
+  time: -0029/0642
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 前30—公元642
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: b3275ee8-8308-4558-94f8-a3d5842d47f3
+  title: 被阿拉伯统治，古埃及文明中断
+  time: '0642'
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元642
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: b964731d-1160-407e-b580-4b8c79f39acf
+  title: 埃及艳后登上王位
+  brief: 公元前51年，克利奥帕特拉七世（埃及艳后）勾结凯撒谋害了自己弟弟法老托勒密十三世后，登上王位。
+  time: '-0050'
+  people:
+  - 凯撒
+  - 克利奥帕特拉七世
+  places:
+  - 埃及
+  organizations:
+  - 埃及
+  time_raw: 公元前51年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6e116977-9ffa-4687-bd7b-1895c1f584e3
+  title: 阿克提姆海战爆发
+  brief: 公元前31年9月2日，阿克提姆海战爆发。罗马统帅阿格里帕率领400艘战船，在希腊西海岸迎战埃及的500艘战舰。由于安东尼和埃及女王克里奥佩特拉弃军而逃，导致埃及的舰队几乎全军覆没。此次海战成为安东尼与屋大维斗争的决定性战役。
+  time: -0030-09-02
+  people:
+  - 安东尼
+  - 阿格里帕
+  - 克里奥佩特拉
+  places:
+  - 希腊西海岸
+  organizations:
+  - 罗马
+  - 埃及
+  time_raw: 公元前31年9月2日
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 0eb6afd3-11fd-4a4c-b605-de7cb0b5c9c8
+  title: 下埃及-法尤姆A文化
+  time: -5449~/-4399
+  time_raw: 约公元前5450年—前4400年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 6e29f622-0257-4705-a5bd-55d8ce3322e4
+  title: 下埃及-迈瑞姆达文化
+  time: -4999~/-4099
+  time_raw: 约公元前5000年—前4100年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: cf5537bb-9623-4e64-aa00-3d323be0f53e
+  title: 下埃及-奥玛瑞文化
+  time: -4599~/-4349
+  time_raw: 约公元前4600年—前4350年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: cc090132-bc62-4a6e-b4dc-4c45e8b726ee
+  title: 下埃及-马阿迪文化
+  time: -3999~/-3199
+  time_raw: 约公元前4000年—前3200年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: f59ccaa2-8034-4824-a6f8-ace203db0c9f
+  title: 上埃及-塔斯亚巴达里文化
+  time: -4499~/-3999
+  time_raw: 约公元前4500年—前4000年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 13fef51d-596d-45d8-b0ff-381f8d559652
+  title: 上埃及-涅伽达一期阿姆拉特文化
+  time: -4499~/-3999
+  time_raw: 约公元前4500年—前4000年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: 79cfafdb-c16f-4b95-8c29-ca576bf540d6
+  title: 上埃及-涅伽达二期格尔塞文化
+  time: -3499~/-3299
+  time_raw: 约公元前3500年—前3300年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核
+- id: c68e6f10-0b20-4f4c-b955-ac680615f321
+  title: 上埃及-涅伽达三期塞梅尼文化或前王朝时期
+  time: -3299~/-3099
+  time_raw: 约公元前3300年—前3100年
+  labels:
+    kind:
+    - event
+    review:
+    - 出处待核

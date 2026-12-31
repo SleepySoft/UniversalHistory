@@ -6,7 +6,7 @@
 
 跨平台桌面应用（Python 3.10+ / PyQt6），`python -m universal_history` 启动。主窗口中央为无限时间轴，两侧可放置多条 Thread 对照；数据为本地 `.his` 纯文本文件（与旧版 History 完全兼容）。
 
-启动时自动加载 `History/depot/example/example.his`（若存在）作为演示数据。
+启动时自动加载 `tests/fixtures/example.his`（若存在）作为演示数据。
 
 ## 功能域清单
 

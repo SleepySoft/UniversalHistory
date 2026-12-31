@@ -3,16 +3,14 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from contextlib import redirect_stdout
 import json
 from pathlib import Path
 import re
-import sys
 
-from universal_history.adapters import HisFileAdapter
+from universal_history.adapters.yaml_adapter import load_yaml
 
 HERE = Path(__file__).resolve().parent
-DEPOT = HERE.parents[2] / "History" / "depot"
+DEPOT = HERE.parents[1] / "depot"
 # Surface markers for finding review passages, not an ontology or asserted facts.
 TRIGGER = re.compile("出使|结盟|组成|联合|南下|出征|奇袭|火攻|击败|大败|溃败|北撤|北归|退守|三分|"
                      "攻占|攻打|进攻|发动|建立|自称|即位|称帝|灭亡|战死|病逝|去世|平定|"
@@ -95,14 +93,12 @@ def trial(root, cases):
     records = {}
     review = []
     chibi = []
-    adapter = HisFileAdapter()
-    for path in sorted(root.glob("*_CN/*.his")):
+    for path in sorted(root.rglob("*.yaml")):
+        if path.name.endswith(".layout.yaml"):
+            continue
         stats["files"] += 1
         source = path.relative_to(root).as_posix()
-        # Check ID provenance only. All event decoding belongs to the adapter.
-        original = path.read_text(encoding="utf-8-sig")
-        with redirect_stdout(sys.stderr):
-            events = adapter.load_file(str(path))
+        events = load_yaml(path)
         for event in events:
             stats["parsed"] += 1
             if not event.title():
@@ -112,9 +108,6 @@ def trial(root, cases):
             fields = {f for f, _, _ in passages(event)}
             stats["+".join(sorted(fields - {"title"})) or "title_only"] += 1
             stats["joined_people"] += any("，" in s for s in event.labels.get("people", []))
-            if event.uuid not in original:
-                stats["unanchored"] += 1
-                continue
             if event.uuid in records:
                 raise ValueError(f"Duplicate UUID: {event.uuid}")
             records[event.uuid] = source, event
@@ -131,7 +124,18 @@ def trial(root, cases):
                 if "赤壁" in sentence:
                     chibi.append({"source": source, "title": event.title(), "field": field,
                                   "quote": sentence, "comparison": bool(COMPARISON.search(sentence))})
-    metrics, evidence = evaluate(records, cases, lexicon)
+    # Annotated passages refer to the archived long texts, not the new summaries.
+    # Evaluate their offsets against the frozen excerpts only.
+    from copy import deepcopy
+    samples = {}
+    excerpts = json.loads((HERE / "excerpts.json").read_text(encoding="utf8"))
+    for case in cases:
+        uid = case["uuid"]
+        source, event = records[uid]
+        item = deepcopy(event)
+        item.labels[case["field"]] = [excerpts[uid]]
+        samples[uid] = ("excerpts.json#" + uid, item)
+    metrics, evidence = evaluate(samples, cases, lexicon)
     return {"corpus": dict(stats), "sample": metrics, "chibi": chibi}, evidence, review
 
 

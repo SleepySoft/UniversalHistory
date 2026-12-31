@@ -1,6 +1,6 @@
 # UniversalHistory
 
-在迁移仓库中，本机默认启动时，**打开文件** 会列出 `../History/depot` 下的资料，不自动加载。指定文件、`--library-dir`、`--allow-root` 或其他监听地址时，仅使用显式配置和个人资料库。
+UniversalHistory 可独立运行。本机默认启动时，**打开文件** 会列出 `depot/` 下的资料，不自动加载。指定文件、`--library-dir`、`--allow-root` 或其他监听地址时，仅使用显式配置和个人资料库。
 
 点击地图上的单个地点即可查看该地在全部已加载时段内的独立时间轴。横轴在下，竖轴在右，拖动分隔线调整大小。
 
@@ -12,9 +12,9 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 [地理视图](docs/spec/how/23-history-map.md)支持浮动、并排、仅地图和仅时间轴。可按准星年份查看地名与历史图层，框选或绘制区域建立地域线索。默认离线地形，现代街道需联网。自建图层保存在当前站点的浏览器中，可导出 GeoJSON。内置清代地名与示意路线，精确历史疆域需要另行导入。
 
-[清朝史阅读框架](https://github.com/SleepySoft/History/tree/master/depot/China_CN/清朝史/)从 1583 年建州起兵至 1912 年清帝退位，分为 160 条事件和 47 位人物两个 JSON 文件。可按主次和主题筛选，也可直接阅读[带来源和人物关联的编年表](https://github.com/SleepySoft/History/blob/master/depot/China_CN/清朝史/阅读表.md)。本批尚待原典复核。
+[清朝史阅读框架](depot/中国史/清朝/)从 1583 年建州起兵至 1912 年清帝退位，分为 160 条事件和 47 位人物两个 YAML 文件。可按主次和主题筛选，也可直接阅读[带来源和人物关联的编年表](depot/中国史/清朝/阅读表.md)。本批尚待原典复核。
 
-[明朝史试编](examples/ming/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)从一个事件或年代出发，先梳理有出处的主线和转折，再按节点编号展开支线。默认交付阅读草稿，保留未决问题和续查入口。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
+[明朝史](depot/中国史/明朝/)含 50 条待复核记录，可用于检查单点挂靠和多线对照。[递归研究技能](SKILL/history-research/SKILL.md)从一个事件或年代出发，先梳理有出处的主线和转折，再按节点编号展开支线。默认交付阅读草稿，保留未决问题和续查入口。[历史对象模型](docs/spec/how/18-object-model.md)区分现有记录、已支持的阶段挂靠与规划中的证据和实体关系。
 
 [正文与 YAML 标注方案](docs/spec/how/19-document-yaml.md)已支持独立 YAML、Markdown 或 TXT 正文与同名 YAML 配对。原文和事件分别保存，一篇文章可标注多条事件。
 
@@ -26,11 +26,11 @@ Python 3.10+ 历史时间轴。FastAPI 提供 REST 和 WebSocket，浏览器使�
 
 ## 安装与运行
 
-在本目录激活虚拟环境后运行。独立使用时请将示例路径替换为自己的数据目录。
+在本目录激活虚拟环境后运行。
 
 ```bash
 python -m pip install -e ".[test]"
-python -m universal_history --allow-root ../History/depot
+python -m universal_history
 ```
 
 打开 [本地工作台](http://127.0.0.1:8000/)，通过 **打开文件** 加载后自动定位主要时段。按 **Home** 回到主要时段，按 **Ctrl+0** 或点 **全部时段** 查看包括远古记录在内的全景。命令行也可直接传入文件路径。`python -m universal_history.service` 使用同一入口。
@@ -66,7 +66,7 @@ python -m universal_history --allow-root ../History/depot
 
 ## Agent 录入与即时刷新
 
-在已打开工作台的服务上使用 `$universal-history-entry`。例如，“将这份材料中的事件录入已加载的 中国史.his，保留出处”。技能通过 `GET /api/agent/skill` 提供，仓库副本见 [SKILL.md](SKILL/universal-history-entry/SKILL.md)。
+在已打开工作台的服务上使用 `$universal-history-entry`。例如，“将这份材料中的事件录入已加载的 中国史.yaml，保留出处”。技能通过 `GET /api/agent/skill` 提供，仓库副本见 [SKILL.md](SKILL/universal-history-entry/SKILL.md)。
 
 Browse 支持全文检索、无日期筛选和同标签查找。Write 可以只写 Markdown。AI 分析由用户手动触发，需配置 UH_AI_URL、UH_AI_MODEL 和可选的 UH_AI_KEY。详见[资料与复合事件设计](docs/spec/how/17-historical-evidence.md)。
 
@@ -79,7 +79,7 @@ Browse 支持全文检索、无日期筛选和同标签查找。Write 可以只�
 ```bash
 python SKILL/universal-history-entry/scripts/uh.py sources
 python SKILL/universal-history-entry/scripts/uh.py search 赤壁 --start 200年 --end 220年
-python SKILL/universal-history-entry/scripts/uh.py batch --source 中国史.his events.json
+python SKILL/universal-history-entry/scripts/uh.py batch --source 中国史.yaml events.json
 ```
 
 `add` 和 `batch` 默认只预览。核对实际路径、日期与重复项后加 `--commit` 保存。

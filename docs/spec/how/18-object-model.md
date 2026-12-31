@@ -5,7 +5,7 @@
 ## 现有接口与边界
 
 - 文件由 Adapter 加载。每个 Event 有一个写入来源和稳定 UUID。EventIndex 按需带出 part_of UUID 列表，REST 与 Live 共用。画布只接收时间、摘要、来源、标识和该可选关联。详情按需取。
-- [明朝样例](../../../examples/ming/)使用 v1 JSON。kind、references、related_events、review 是可保存的标签约定。网页只对 part_of 做专用投影。现阶段没有实体合并、自动验环、跨文件级联或关系编辑器。
+- [明朝样例](../../../depot/中国史/明朝/)使用 v1 YAML。kind、references、related_events、review 是可保存的标签约定。网页只对 part_of 做专用投影。现阶段没有实体合并、自动验环、跨文件级联或关系编辑器。
 - 旧 .his 记录无需转换。读到重复 UUID 时先按来源隔离并报告冲突。不能单凭标题、路径、年份或一次 AI 输出替换身份。下述独立关系索引为后续设计。
 
 ## 对象和约束

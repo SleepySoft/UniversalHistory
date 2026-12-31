@@ -1,0 +1,328 @@
+version: 1
+document_id: 3570bebf-4e3f-5404-b095-2e2e48e2ac1b
+events:
+- id: 05632484-3b9c-4e0a-8bd9-b288d5319251
+  title: 商中丁攻蓝夷之战
+  time: 前16世纪~
+  people:
+  - 中丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前16世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 73de2ccb-424e-4b5e-9c2c-69627999df76
+  title: 商河亶甲攻蓝夷班方之战
+  time: 前14世纪~
+  people:
+  - 河亶甲
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前14世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: e01ebc74-6848-4cb5-a9e7-1a19d9e57b74
+  title: 商阳甲西征之战
+  time: 前14世纪~
+  people:
+  - 阳甲
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前14世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 约前14世纪末
+- id: 698fc556-d4ec-47f4-83e6-5a97b8a92683
+  title: 武丁攻周边各国的战争
+  time: 前13世纪~
+  people:
+  - 武丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前13世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 9e74ed3a-3155-4f3a-860c-f952905536ab
+  title: 武丁对西北游牧民族的战争
+  time: 前13世纪~
+  people:
+  - 武丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前13世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 6f3f89f9-ecd3-4133-8289-8ea6c46d2906
+  title: 廪辛、康丁攻危方之战
+  time: 前12世纪~
+  people:
+  - 廪辛康丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 1665830f-2742-4a74-8b12-2f16110e8f03
+  title: 廪辛、康丁抗击羌方之战
+  time: 前12世纪~
+  people:
+  - 廪辛康丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: d3ee6830-0d93-4050-9588-866ae021bd38
+  title: 武乙攻召方之战
+  time: 前12世纪~
+  people:
+  - 武乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 0577ff52-129f-4d87-b698-eb2078ac2980
+  title: 武乙攻人方之战
+  time: 前12世纪~
+  people:
+  - 武乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 87f93fb3-b369-4d3a-aab2-fa7e105ef95f
+  title: 周季历攻西落鬼戎之战
+  time: 前12世纪~
+  people:
+  - 武乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 4304b0d9-1cab-4096-9ea2-e503ff89768b
+  title: 周季历灭程之战
+  time: 前12世纪~
+  people:
+  - 武乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 约前12世纪(武乙二十四年)
+- id: 25fe9d9c-ebf2-4411-8083-bc7df5a6c7c6
+  title: 周季历攻燕京戎之战
+  time: 前12世纪~
+  people:
+  - 文丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: e6f39333-1405-4a6b-a179-8651eb6e4498
+  title: 周季历攻余无戎之战
+  time: 前12世纪~
+  people:
+  - 文丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: ed8dab41-05c0-4f4c-9abd-5841bf13140b
+  title: 周季历攻翳徒戎之战
+  time: 前12世纪~
+  people:
+  - 文丁
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前12世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 35371176-0bff-4414-979e-1b906df05279
+  title: 周文王攻商之战
+  time: 前11世纪
+  people:
+  - 帝乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 前11世纪初
+- id: c8ac064c-9bfe-4c67-80bf-61a8c3a92943
+  title: 帝乙帝辛攻盂方之战
+  time: 前11世纪
+  people:
+  - 帝乙
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 前11世纪初
+- id: 50500fba-3808-4e7a-8a36-3e68d62b5013
+  title: 帝辛十祀征夷方
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 约前11世纪（帝辛九年至十年）
+- id: 2be32aec-16f9-4b82-81dd-0b0e5e3061de
+  title: 帝辛十五祀征夷方
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+    original_time:
+    - 约前11世纪（帝辛十四年至十五年）
+- id: abeabe2f-a781-4bec-8fe4-c574d0c1df19
+  title: 周文王攻犬戎之战
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 86de9568-66bb-4141-a026-e625c60d71f8
+  title: 周灭崇之战
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 47976d0a-df18-4939-ac3f-7cb6aa57b164
+  title: 商王周文王灭密须之战
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 7a49c318-9cfd-4228-994f-263c0348f0ac
+  title: 商王周文王攻耆之战
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: bcc3d409-5706-41d0-a50c-f0e34e0d6a7e
+  title: 周文王灭邗之战
+  time: 前11世纪~
+  people:
+  - 帝辛
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处
+- id: 613a9333-1adf-4b7c-bd64-77a69a44fafc
+  title: 牧野之战
+  time: 前11世纪~
+  people:
+  - 周武王
+  - 帝辛
+  places:
+  - 孟津
+  references:
+  - https://zh.wikipedia.org/wiki/中国战争列表
+  time_raw: 约前11世纪
+  labels:
+    kind:
+    - event
+    review:
+    - 存疑，末条为战争目录，非原始出处

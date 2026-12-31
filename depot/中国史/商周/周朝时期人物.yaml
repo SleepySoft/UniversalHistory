@@ -1,0 +1,54 @@
+version: 1
+document_id: 44d06e68-a987-5f74-9ec6-2d338db7994e
+events:
+- id: 39723905-aeec-4370-ae11-d94a3436abc4
+  title: 周携王
+  brief: 周携王（约前790年—前750年），《清华简·系年》作携惠王、惠王，姬姓，名余臣，一作余，西周末年及东周初年君主，周幽王之弟。
+  time: -0789~/-0749
+  people:
+  - 姬余臣
+  time_raw: 约前790年—前750年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 8fdd8b98-7b02-4cae-b23a-bd79b2dccae2
+  title: 周幽王
+  time: -0794/-0770
+  people:
+  - 姬宫湦
+  time_raw: 前795年―前771年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 64239e03-4099-42b3-bbea-c16b98e890e1
+  title: 周宣王
+  brief: 周宣王（？－前783年），姬姓，名静，一作靖，周厉王姬胡之子，西周第十一代君主，前828年—前783年在位。
+  time: -0839?/-0782
+  people:
+  - 姬静
+  time_raw: 前840年（？）－前783年
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核
+- id: 25615c6a-0c9e-464d-87d2-5abfddf39ee4
+  title: 齐桓公
+  brief: 齐桓公（？～前643年9月12日），姜姓，吕氏，名小白，春秋五霸之首，上古五霸之一，与晋文公并称“齐桓晋文”，公元前685～前643年在位，春秋时齐国第十五位国君。
+  time: -0699/-0642
+  people:
+  - 齐桓公
+  time_raw: 前700～前643
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 出处待核

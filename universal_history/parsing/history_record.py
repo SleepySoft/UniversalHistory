@@ -17,9 +17,7 @@ Fixes vs legacy:
   indistinguishable from an empty file); it now raises ``OSError``.
 - #9: directory loading now filters by the ``.his`` suffix by default.
 
-The depot data still lives in the sibling legacy ``History/depot`` directory;
-``get_local_depot_root()`` resolves that as a pure data path — there is no
-code dependency on the History repository anymore.
+Relative paths resolve against the local UniversalHistory depot.
 """
 
 from __future__ import annotations
@@ -426,14 +424,8 @@ class HistoryRecordLoader:
 
     @staticmethod
     def get_local_depot_root() -> str:
-        # The depot is a data directory in the sibling legacy History
-        # repository: <repo root>/History/depot. Pure path resolution —
-        # no code is imported from History.
-        # .../UniversalHistory/universal_history/parsing/history_record.py
-        # -> parents: parsing / universal_history / UniversalHistory / <repo root>
-        repo_root = path.dirname(path.dirname(path.dirname(path.dirname(path.abspath(__file__)))))
-        depot_path = path.join(repo_root, 'History', 'depot')
-        return path.normpath(depot_path)
+        project = path.dirname(path.dirname(path.dirname(path.abspath(__file__))))
+        return path.join(project, 'depot')
 
     @staticmethod
     def join_local_depot_path(depot: str) -> str:

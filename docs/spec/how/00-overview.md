@@ -53,13 +53,13 @@ universal_history/
 - `lunar_python`（农历桥接）；
 - `fastapi` + `uvicorn`（可选，`pip install -e .[service]`；Agent API 服务端，`service/` 层）；
 - `requests`（可选，仅 `parsing` 包加载 Web source 时惰性 import）；
-- ~~同级 `History/` 仓库代码~~：P4 起解析器已移植进 `universal_history/parsing/`，无代码级依赖；`History/depot` 仍按路径作为默认数据目录（可注入其他 depot root）。
+- ~~同级 `History/` 仓库代码~~：P4 起解析器已移植进 `universal_history/parsing/`，无代码级依赖；`depot` 仍按路径作为默认数据目录（可注入其他 depot root）。
 
 ## 运行与测试
 
 ```bash
-python -m universal_history                       # 启动（自动加载 History/depot/example/example.his）
-python -m universal_history.service example.his   # Agent API + Web 前端（默认 127.0.0.1:8000）
+python -m universal_history  # 列出本项目 depot 中的文件，按需加载
+python -m universal_history.service tests/fixtures/example.his   # Agent API + Web 前端（默认 127.0.0.1:8000）
 python -m unittest discover -s tests -v           # 全部测试
 QT_QPA_PLATFORM=offscreen python -m unittest discover -s tests -v   # 无显示环境
 ```

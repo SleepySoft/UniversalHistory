@@ -1,5 +1,7 @@
 # 旧库事件提取试验
 
+当前版本扫描本项目 depot 的 YAML。旧长文只保留 12 条记录的研究片段 excerpts.json，29 条引文的偏移相对于片段。以下旧库统计为归档基线。
+
 基于 History 版本 608ea31，读取 China_CN 和 World_CN，不含 example。全程离线。原文中的日期和叙述均按资料记录，未经外部史实考证。
 
 在 UniversalHistory 目录执行，使用仓库的 Python 环境。省略 --out 时只打印统计和赤壁检索结果。输出目录必须是新目录。

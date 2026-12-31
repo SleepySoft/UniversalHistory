@@ -1,0 +1,1272 @@
+version: 1
+document_id: 811d71f0-dac6-582f-bb53-a0e80833ad4d
+events:
+- id: 7ce814f6-adc1-561b-8a18-c9cd754fcd92
+  title: 努尔哈赤
+  brief: 从建州起兵的女真首领，编组八旗、建立后金，把统一各部的战争转向辽东。
+  time: 1559/1626
+  people:
+  - 努尔哈赤
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E5%85%AB%E6%97%97%E5%88%B6%E5%BA%A6
+  related_events:
+  - 2f1601f1-e8b5-5871-825c-6947ccf48b2a
+  - 2c43a8e3-82fa-55d2-9589-74ee6584ffa6
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  - 5c2246d6-8249-5658-9df3-545806cf5ea7
+  - bd8297c4-831f-5b97-bade-43faf75c441b
+  - 34eca032-491f-5973-8708-07dc574db570
+  - 953defca-26c7-556e-82e4-7061bc513981
+  - 94d5b144-dac0-500e-bb98-62a9b07d0301
+  time_raw: 1559年—1626年
+  labels:
+    kind:
+    - person
+    code:
+    - P001
+    review:
+    - 待复核
+    alias:
+    - 清太祖
+    time_basis:
+    - 生卒年
+- id: 3dd1c058-9b86-5fb1-88a8-fc4e80ed615f
+  title: 皇太极
+  brief: 后金汗、清朝开国皇帝。吸纳蒙古与汉军力量，改变汗廷制度，在盛京称帝。
+  time: 1592/1643
+  people:
+  - 皇太极
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E5%85%AB%E6%97%97%E5%88%B6%E5%BA%A6
+  related_events:
+  - 4a7fd9bc-305a-5c82-8d2d-bf732711e9d5
+  - 94d5b144-dac0-500e-bb98-62a9b07d0301
+  - 9063edcf-1160-57e5-9d7b-3d96f650d372
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  - b0051be4-fb13-5111-bdf6-553ecabfde89
+  - a5716049-a3e1-59cc-87a6-c7c5d30f6b81
+  - 169ad2fc-6dda-538a-9242-a5453b2000c8
+  time_raw: 1592年—1643年
+  labels:
+    kind:
+    - person
+    code:
+    - P002
+    review:
+    - 待复核
+    alias:
+    - 清太宗
+    time_basis:
+    - 生卒年
+- id: 35eb470c-48c8-5804-a631-ad1315a821c5
+  title: 史可法
+  brief: 南明督师，率部守扬州。城破后遇难，成为后人纪念明清易代的重要人物。
+  time: 1602/1645
+  people:
+  - 史可法
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%8F%B2%E5%8F%AF%E6%B3%95
+  related_events:
+  - 5f9c26cc-d2ad-5bee-a1d6-0169d32ab15b
+  time_raw: 1602年—1645年
+  labels:
+    kind:
+    - person
+    code:
+    - P015
+    review:
+    - 待复核
+    alias:
+    - 史道邻
+    time_basis:
+    - 生卒年
+- id: 2a9c5a3f-bf2d-5156-9b72-7336cb03e91a
+  title: 多尔衮
+  brief: 清初摄政王，主持入关、迁都和征服政策。去世后政治评价几经改变。
+  time: 1612/1650
+  people:
+  - 多尔衮
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  related_events:
+  - 169ad2fc-6dda-538a-9242-a5453b2000c8
+  - ed28d0e5-6b7b-595f-bab0-1548bfffb4d7
+  - 8c4b793b-37e9-58c5-b6c7-b9d589a112d7
+  - 28b07a99-67dc-5432-836f-f11349768bed
+  - 92f76334-3123-5807-845c-1fd9d94c7fe7
+  - 5d299353-a905-506f-9142-4db9482c15ad
+  time_raw: 1612年—1650年
+  labels:
+    kind:
+    - person
+    code:
+    - P013
+    review:
+    - 待复核
+    alias:
+    - 睿亲王
+    time_basis:
+    - 生卒年
+- id: e12ac43a-1199-54f5-bdaa-7b5d44569829
+  title: 吴三桂
+  brief: 明朝边将，山海关战后为清廷征战西南，成为掌握云南军政的藩王，撤藩时举兵反清。
+  time: 1612/1678
+  people:
+  - 吴三桂
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%90%B3%E4%B8%89%E6%A1%82
+  related_events:
+  - ed28d0e5-6b7b-595f-bab0-1548bfffb4d7
+  - 28b07a99-67dc-5432-836f-f11349768bed
+  - d0f66268-4fb2-5777-aa78-1ad32db6e3ad
+  - 2bd1cd92-8bbb-5cf3-8e04-f9c9f5e2f747
+  - 607360b2-502e-583e-8150-ef991c187d94
+  time_raw: 1612年—1678年
+  labels:
+    kind:
+    - person
+    code:
+    - P014
+    review:
+    - 待复核
+    alias:
+    - 平西王
+    time_basis:
+    - 生卒年
+- id: 6654d9c7-872d-5787-94e1-47d253717d25
+  title: 施琅
+  brief: 曾在郑氏军中任职，后任清朝福建水师提督。攻取澎湖后主张驻守台湾。
+  time: 1621/1696
+  people:
+  - 施琅
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%96%BD%E7%90%85
+  related_events:
+  - 45112017-05a4-5c4f-93b0-d9bb4b8890ad
+  - c735618e-7568-5ce1-85c3-5ce95a5d6521
+  time_raw: 1621年—1696年
+  labels:
+    kind:
+    - person
+    code:
+    - P017
+    review:
+    - 待复核
+    alias:
+    - 靖海侯
+    time_basis:
+    - 生卒年
+- id: 3a552edf-9709-5a49-be00-ea290eb14a80
+  title: 郑成功
+  brief: 奉南明正朔，在东南沿海经营水师与海上贸易，击败荷兰东印度公司驻台势力。
+  time: 1624/1662
+  people:
+  - 郑成功
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F
+  related_events:
+  - 084f2fc2-3cc7-58bb-bb82-0531c213431e
+  - 525c6f95-77d8-523c-8ac2-acc90c86fde8
+  time_raw: 1624年—1662年
+  labels:
+    kind:
+    - person
+    code:
+    - P016
+    review:
+    - 待复核
+    alias:
+    - 国姓爷
+    time_basis:
+    - 生卒年
+- id: 729d337e-1f08-58aa-aae6-098836ee1364
+  title: 福临
+  brief: 清世祖。幼年在盛京即位，随清廷迁入北京；亲政后继续应对南明各地的抵抗。
+  time: 1638/1661
+  people:
+  - 福临
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%88%BE%E8%A2%9E
+  related_events:
+  - 169ad2fc-6dda-538a-9242-a5453b2000c8
+  - 8c4b793b-37e9-58c5-b6c7-b9d589a112d7
+  - 5d299353-a905-506f-9142-4db9482c15ad
+  - 035ea24e-81d2-5f84-904e-86c5f64371e7
+  time_raw: 1638年—1661年
+  labels:
+    kind:
+    - person
+    code:
+    - P003
+    review:
+    - 待复核
+    alias:
+    - 顺治帝
+    time_basis:
+    - 生卒年
+- id: 8529bde1-5f1a-5117-ac5c-c5d97eb33716
+  title: 噶尔丹
+  brief: 准噶尔首领，向喀尔喀扩张并与清军多次交锋，昭莫多战败后势力瓦解。
+  time: 1644/1697
+  people:
+  - 噶尔丹
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%99%B6%E7%88%BE%E4%B8%B9
+  related_events:
+  - 536936b4-3a8f-52ea-abd2-55843dffd256
+  time_raw: 1644年—1697年
+  labels:
+    kind:
+    - person
+    code:
+    - P018
+    review:
+    - 待复核
+    alias:
+    - 博硕克图汗
+    time_basis:
+    - 生卒年
+- id: 701e646f-0716-5027-8ebe-5067d88f568e
+  title: 玄烨
+  brief: 清圣祖。亲政后处理三藩、郑氏与漠北事务，晚年固定丁银征收基数。
+  time: 1654/1722
+  people:
+  - 玄烨
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E7%86%99%E5%B8%9D
+  related_events:
+  - 035ea24e-81d2-5f84-904e-86c5f64371e7
+  - fc6349b7-7f69-5ec8-bd0f-7df31db0fb10
+  - 2bd1cd92-8bbb-5cf3-8e04-f9c9f5e2f747
+  - 45112017-05a4-5c4f-93b0-d9bb4b8890ad
+  - c735618e-7568-5ce1-85c3-5ce95a5d6521
+  - 9f5a95a7-e305-5bd1-9fcc-ff2ae68bd8ca
+  - 37ee8eea-f533-5d06-99b6-a828df378c9d
+  - d8c09a42-5691-515b-affd-212a7c4b33e6
+  - 1b4e89fd-64f4-5b0a-8eec-5c42b0b439cf
+  - 536936b4-3a8f-52ea-abd2-55843dffd256
+  - 1b886997-8dfd-5882-8f5d-7ebb604e11d5
+  - 1cdf014a-b80e-5816-a9e5-ec1fa881f14a
+  - 9eea2e27-b045-5bb9-85ea-36416550c17b
+  - bc755de0-2a78-5be4-9ca3-ac70e9d11c3a
+  - 73a35400-b3d3-5705-8f1f-9a5aba8e263a
+  - efae30c8-0e64-5fa1-a8a8-4aa242902358
+  - 0287babf-237e-5c4a-9b58-e0389911b803
+  time_raw: 1654年—1722年
+  labels:
+    kind:
+    - person
+    code:
+    - P004
+    review:
+    - 待复核
+    alias:
+    - 康熙帝
+    time_basis:
+    - 生卒年
+- id: 21b56f44-fc29-5c3f-81bd-071ebd9ebe42
+  title: 鄂尔泰
+  brief: 雍正朝主持西南地方行政的重臣，推动改土归流，后进入中枢。
+  time: 1677/1745
+  people:
+  - 鄂尔泰
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%82%E7%88%BE%E6%B3%B0
+  related_events:
+  - 66c199ae-64bd-5694-bd2c-60d04b910485
+  time_raw: 1677年—1745年
+  labels:
+    kind:
+    - person
+    code:
+    - P019
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 36a5cc38-a67f-5717-841d-f7f8d269f99a
+  title: 胤禛
+  brief: 清世宗。推行地方财政整顿，加强内廷与督抚之间的直接联系，扩大西南改土归流。
+  time: 1678/1735
+  people:
+  - 胤禛
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9B%8D%E6%AD%A3%E5%B8%9D
+  related_events:
+  - 9eea2e27-b045-5bb9-85ea-36416550c17b
+  - 57d69bc6-7f77-5093-aa01-3e688cb4fe0e
+  - be0bacad-34fc-51be-965b-b386573c5e0f
+  - 66c199ae-64bd-5694-bd2c-60d04b910485
+  - ab035628-d4d6-521b-8728-878c8d26fa04
+  - d527530f-507b-5855-97f5-581b5d559380
+  - a7dcf18d-8af0-5c55-96c6-fcf9678f1b1e
+  - ba193d53-a61e-5c03-8f67-3ca31f08b924
+  time_raw: 1678年—1735年
+  labels:
+    kind:
+    - person
+    code:
+    - P005
+    review:
+    - 待复核
+    alias:
+    - 雍正帝
+    time_basis:
+    - 生卒年
+- id: 6123fa53-2414-5c56-98f9-47ff999ca34a
+  title: 弘历
+  brief: 清高宗。统治期间清朝疆域扩展，宫廷主持大规模典籍整理，也加紧审查。禅位后继续掌权。
+  time: 1711/1799
+  people:
+  - 弘历
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B9%BE%E9%9A%86%E5%B8%9D
+  related_events:
+  - a7dcf18d-8af0-5c55-96c6-fcf9678f1b1e
+  - 51e7ef24-c6c0-50ba-a298-83ca5af51e87
+  - 580e4dec-a875-58b8-a56a-40b2bb041f73
+  - aab3c49d-ece0-5f0e-93df-b6aa5322fb9f
+  - 0172a041-f61b-54e4-bcbf-f2c89d5b9043
+  - 3e746c9e-3680-54a5-82fd-d9ada373d1f3
+  - 0e3c1cf3-2945-5747-98ce-3d0a35632f33
+  - f6dcf55d-73a0-555a-92aa-b0a842b2e77e
+  - 313a79b5-93bb-5550-b781-ea8b6f983195
+  - 77788cda-fe45-5470-bdf5-b8377cd98278
+  - 60262231-fe9b-5b6d-94b9-b52ff6c30022
+  - 78f08d06-96e2-5cc3-aff6-d4e876b23413
+  time_raw: 1711年—1799年
+  labels:
+    kind:
+    - person
+    code:
+    - P006
+    review:
+    - 待复核
+    alias:
+    - 乾隆帝
+    time_basis:
+    - 生卒年
+- id: bf62ae9e-4e44-5d62-a400-7955620ea56b
+  title: 和珅
+  brief: 乾隆晚年权臣，兼掌多项政务和财务。嘉庆帝亲政后被查抄并赐死。
+  time: 1750/1799
+  people:
+  - 和珅
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%92%8C%E7%8F%85
+  related_events:
+  - 78f08d06-96e2-5cc3-aff6-d4e876b23413
+  time_raw: 1750年—1799年
+  labels:
+    kind:
+    - person
+    code:
+    - P021
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 59168365-441a-59ae-847a-0ef5d4dc4446
+  title: 林爽文
+  brief: 台湾天地会首领。查禁会党引发起事后，率众攻占彰化，后被清军俘获。
+  time: 1756/1788
+  people:
+  - 林爽文
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E7%88%BD%E6%96%87
+  related_events:
+  - f6dcf55d-73a0-555a-92aa-b0a842b2e77e
+  time_raw: 1756年—1788年
+  labels:
+    kind:
+    - person
+    code:
+    - P020
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 878a9dbf-69c7-55ec-9f89-dbd4e856e8c9
+  title: 颙琰
+  brief: 清仁宗。亲政之初查办和珅，面对山区教门战争、海上武装和宫禁危机。
+  time: 1760/1820
+  people:
+  - 颙琰
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E5%92%8C%E7%8F%85
+  - https://zh.wikipedia.org/wiki/%E5%B7%9D%E6%A5%9A%E6%95%99%E4%BA%82
+  related_events:
+  - 60262231-fe9b-5b6d-94b9-b52ff6c30022
+  - f43866f0-b2d9-56f9-9d6d-5ca38018df80
+  - 78f08d06-96e2-5cc3-aff6-d4e876b23413
+  - 90569fa1-19a3-5de5-b82a-9991f4506c80
+  - ed1a07d3-238f-59e5-9393-71efb291c093
+  time_raw: 1760年—1820年
+  labels:
+    kind:
+    - person
+    code:
+    - P007
+    review:
+    - 待复核
+    alias:
+    - 嘉庆帝
+    time_basis:
+    - 生卒年
+- id: 7a2090a4-c2a4-588c-b568-cb4be260d04d
+  title: 郑一嫂
+  brief: 广东沿海武装首领之一，郑一去世后参与统领船队并与官府议降。
+  time: 1775/1844
+  people:
+  - 郑一嫂
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%AD%E4%B8%80%E5%AB%82
+  related_events:
+  - c8111738-8b32-5531-9050-ed9f94a26bd9
+  - 3b8fbe5a-0e9b-5dad-bdfe-3674e721dba1
+  time_raw: 1775年—1844年
+  labels:
+    kind:
+    - person
+    code:
+    - P041
+    review:
+    - 待复核
+    alias:
+    - 石香姑
+    time_basis:
+    - 生卒年
+- id: 58f95a22-3b23-5b2d-893f-761c9e9a5821
+  title: 王聪儿
+  brief: 湖北襄阳人，白莲教起事领袖，率部在川楚陕交界转战。
+  time: 1777/1798
+  people:
+  - 王聪儿
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%81%AA%E5%84%BF
+  related_events:
+  - a495eb66-f0a6-5861-a026-fa05ffdcb026
+  time_raw: 1777年—1798年
+  labels:
+    kind:
+    - person
+    code:
+    - P040
+    review:
+    - 待复核
+    alias:
+    - 齐王氏
+    time_basis:
+    - 生卒年
+- id: f8d6401c-60f6-5acd-92b6-5f45bf0d86ab
+  title: 旻宁
+  brief: 清宣宗。起用林则徐禁烟，第一次鸦片战争失利后批准议和，通商格局改变。
+  time: 1782/1850
+  people:
+  - 旻宁
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E5%89%87%E5%BE%90
+  related_events:
+  - ed1a07d3-238f-59e5-9393-71efb291c093
+  - f2b09bc7-386d-5247-9946-42c22741cd91
+  - 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  - 58fad424-9c5d-5c56-869f-26fc4679e71f
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  - b9f1c621-d39d-5426-af13-7bc92f16baa9
+  time_raw: 1782年—1850年
+  labels:
+    kind:
+    - person
+    code:
+    - P008
+    review:
+    - 待复核
+    alias:
+    - 道光帝
+    time_basis:
+    - 生卒年
+- id: 3e6e88f1-0b34-5d65-89a4-09a4461f2e51
+  title: 林则徐
+  brief: 道光朝钦差大臣，在广东主持收缴和销毁鸦片，战争初期遭革职，后遣戍伊犁。
+  time: 1785/1850
+  people:
+  - 林则徐
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E5%89%87%E5%BE%90
+  related_events:
+  - 49974f2a-c51e-5439-9b2d-489a39bd1e6c
+  - 58fad424-9c5d-5c56-869f-26fc4679e71f
+  time_raw: 1785年—1850年
+  labels:
+    kind:
+    - person
+    code:
+    - P022
+    review:
+    - 待复核
+    alias:
+    - 林少穆
+    time_basis:
+    - 生卒年
+- id: 4eee03a7-9725-5c5a-ac8c-bdfaa00250e4
+  title: 曾国藩
+  brief: 湖南籍官员，组织湘军攻打太平天国，参与军工、留学等事务，并奉命处理天津教案。
+  time: 1811/1872
+  people:
+  - 曾国藩
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%9C%8B%E8%97%A9
+  related_events:
+  - 13610838-90a3-546d-9118-331ce741c909
+  - e58adc6c-70b6-5a1e-9d98-2652e780fcbd
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  - 542cfaeb-16b5-5a6d-abb3-0c8a8809865f
+  - d9317129-3a12-5f7f-9815-bd3df29e90a3
+  - 08bdc922-a1cf-5b7a-bfba-3bc1739f6bbe
+  - 2a0042fe-307f-5440-9c34-eb7b03c6fa37
+  - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  time_raw: 1811年—1872年
+  labels:
+    kind:
+    - person
+    code:
+    - P026
+    review:
+    - 待复核
+    alias:
+    - 曾涤生
+    time_basis:
+    - 生卒年
+- id: a475a82e-93f1-56b1-bc3d-38d482694fd1
+  title: 左宗棠
+  brief: 督办福州船政，后主持西北军事、筹饷和粮运，主张新疆建省。
+  time: 1812/1885
+  people:
+  - 左宗棠
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%B7%A6%E5%AE%97%E6%A3%A0
+  related_events:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  - b553901e-7c16-5727-b140-76e47ef2bf42
+  - d1d593e8-e651-5189-b508-fe23b270dd58
+  - 84791365-4078-5ef9-88dc-ac23a3c9eba7
+  - b3ae2a97-23c7-5972-99fe-2636bd9c7f26
+  - 2621ea5b-f8c7-56ef-b848-e87296083ab6
+  time_raw: 1812年—1885年
+  labels:
+    kind:
+    - person
+    code:
+    - P028
+    review:
+    - 待复核
+    alias:
+    - 左季高
+    time_basis:
+    - 生卒年
+- id: 09d1ac83-08ad-56ad-803e-f5b251968b09
+  title: 洪秀全
+  brief: 拜上帝会与太平天国的核心人物，在天京建立政权，以宗教权威维系政治秩序。
+  time: 1814/1864
+  people:
+  - 洪秀全
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B4%AA%E7%A7%80%E5%85%A8
+  related_events:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  - 25860270-2c4a-5e75-8e9e-72c0f9c115b5
+  - c7f58aa2-9cec-5e42-ab9a-a712db91770b
+  - b01340f7-8bc8-5f59-be7f-f032568aa936
+  time_raw: 1814年—1864年
+  labels:
+    kind:
+    - person
+    code:
+    - P023
+    review:
+    - 待复核
+    alias:
+    - 天王
+    time_basis:
+    - 生卒年
+- id: 83231c0f-63fa-5ee0-b3a9-999aa90a77f2
+  title: 徐寿
+  brief: 近代技术实践者和译者，参与造船试验、翻译西方科技著作，推动化学名词的汉译。
+  time: 1818/1884
+  people:
+  - 徐寿
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BE%90%E5%A3%BD
+  related_events:
+  - 8e6aaee5-28fd-5b5b-a295-18d4db7ff97e
+  time_raw: 1818年—1884年
+  labels:
+    kind:
+    - person
+    code:
+    - P043
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 337b4bc8-9665-56cb-b800-35b4ac47ffd0
+  title: 李鸿章
+  brief: 淮军创建者，长期主持北洋军务、外交和洋务企业，参与马关与辛丑议和。
+  time: 1823/1901
+  people:
+  - 李鸿章
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B4%BB%E7%AB%A0
+  related_events:
+  - 13610838-90a3-546d-9118-331ce741c909
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  - 542cfaeb-16b5-5a6d-abb3-0c8a8809865f
+  - 08bdc922-a1cf-5b7a-bfba-3bc1739f6bbe
+  - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  - 7f442957-08e0-5fb8-977c-dc23ac0f6da9
+  - e630017e-7560-5a58-b24f-83c1cdfe93cf
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  - 362ad40f-e95c-5aee-b4c0-0108a91855a7
+  - 93f46e2a-1ab7-5373-a9cb-a21dc60ffddc
+  time_raw: 1823年—1901年
+  labels:
+    kind:
+    - person
+    code:
+    - P027
+    review:
+    - 待复核
+    alias:
+    - 李少荃
+    time_basis:
+    - 生卒年
+- id: 40522c42-c1d5-548d-862e-4291cd505014
+  title: 杜文秀
+  brief: 云南回民起义领袖，在大理建立军政机构，组织不同族群的力量对抗清军。生卒年按所引人物条目。
+  time: 1827/1872
+  people:
+  - 杜文秀
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%96%87%E7%A7%80
+  related_events:
+  - 4c193fa9-276b-509f-a57b-44d27102ba2b
+  time_raw: 1827年—1872年
+  labels:
+    kind:
+    - person
+    code:
+    - P025
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 6c72f0e4-3bf2-5505-a921-f45da13524b7
+  title: 容闳
+  brief: 赴美求学后回国，参与采购机器，推动官费派遣幼童留美并参与管理。
+  time: 1828/1912
+  people:
+  - 容闳
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%AE%B9%E9%96%8E
+  related_events:
+  - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  time_raw: 1828年—1912年
+  labels:
+    kind:
+    - person
+    code:
+    - P042
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: c0c97154-c8c0-5da4-8423-084b83e9f69a
+  title: 奕詝
+  brief: 清文宗。内战和英法军事压力同时升级期间在位，离京赴热河后未再返回北京。
+  time: 1831/1861
+  people:
+  - 奕詝
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89
+  related_events:
+  - b9f1c621-d39d-5426-af13-7bc92f16baa9
+  - b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  - 034325f4-403c-5964-ace7-0d6fada7900d
+  - 35b3ba17-bd52-5def-9bc9-df29e5f972e7
+  time_raw: 1831年—1861年
+  labels:
+    kind:
+    - person
+    code:
+    - P009
+    review:
+    - 待复核
+    alias:
+    - 咸丰帝
+    time_basis:
+    - 生卒年
+- id: 3a6e94b4-3e52-5734-b189-c6854079a097
+  title: 石达开
+  brief: 太平天国早期军事领袖，天京事变后离开都城独立作战，在大渡河一带受困后遇害。
+  time: 1831/1863
+  people:
+  - 石达开
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%9F%B3%E9%81%94%E9%96%8B
+  related_events:
+  - 92c6acde-defd-5ed8-9d22-241d01613233
+  - 25860270-2c4a-5e75-8e9e-72c0f9c115b5
+  - b01340f7-8bc8-5f59-be7f-f032568aa936
+  time_raw: 1831年—1863年
+  labels:
+    kind:
+    - person
+    code:
+    - P024
+    review:
+    - 待复核
+    alias:
+    - 翼王
+    time_basis:
+    - 生卒年
+- id: a554073f-4c00-54d5-a601-852321269595
+  title: 奕訢
+  brief: 咸丰帝之弟，英法联军入京时留守议和，随后主持总理衙门，参与辛酉政变。
+  time: 1833/1898
+  people:
+  - 奕訢
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A5%95%E8%A8%A2
+  related_events:
+  - b5e584fd-f6c6-5eae-9886-d0ea7e680f8c
+  - 034325f4-403c-5964-ace7-0d6fada7900d
+  - 35b3ba17-bd52-5def-9bc9-df29e5f972e7
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  - 838762e5-f251-5dec-8bb9-a1e981496e1e
+  - c57d2fae-4b19-5587-a864-8ed033b7049e
+  time_raw: 1833年—1898年
+  labels:
+    kind:
+    - person
+    code:
+    - P030
+    review:
+    - 待复核
+    alias:
+    - 恭亲王
+    time_basis:
+    - 生卒年
+- id: a6227427-dc43-57c2-92e2-f54ffacae93d
+  title: 慈禧太后
+  brief: 咸丰帝妃、同治帝生母。通过垂帘与训政长期参与最高决策，晚年支持清末新政。
+  time: 1835/1908
+  people:
+  - 慈禧太后
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  related_events:
+  - 35b3ba17-bd52-5def-9bc9-df29e5f972e7
+  - ceb473c3-6f59-5bf8-ba66-7ae3ce40a79e
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  - 2f6ecdbd-b728-5dc0-b824-10d1f380ad1c
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  - 14b5e3e8-6701-55b7-8daa-c88c7345de81
+  - 061261de-18d9-5aed-ad65-ec7c60702926
+  - ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
+  time_raw: 1835年—1908年
+  labels:
+    kind:
+    - person
+    code:
+    - P029
+    review:
+    - 待复核
+    alias:
+    - 叶赫那拉氏
+    time_basis:
+    - 生卒年
+- id: 3b020cc6-99e1-59d8-abb9-c6afe794f633
+  title: 张之洞
+  brief: 晚清督抚，任内推动湖北工业和学校建设，参与学制改革与废科举建议。
+  time: 1837/1909
+  people:
+  - 张之洞
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E4%B9%8B%E6%B4%9E
+  related_events:
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  - f419ec8e-2c5b-512d-90bc-d254e763255f
+  - 362ad40f-e95c-5aee-b4c0-0108a91855a7
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  - b4ac69d0-3d83-516a-aa77-218e82d3d248
+  - 8e66e205-ac1c-5a8c-8820-a9785e00e47c
+  - 28ea6ab8-9721-5fda-924f-85f71b9c17f8
+  time_raw: 1837年—1909年
+  labels:
+    kind:
+    - person
+    code:
+    - P031
+    review:
+    - 待复核
+    alias:
+    - 张香涛
+    time_basis:
+    - 生卒年
+- id: eb2e07bb-c283-556c-a4c9-d2d97d3466a1
+  title: 赵尔丰
+  brief: 曾经营川边，署理四川总督时拘捕保路人士，成都血案后四川局势迅速恶化。
+  time: 1845/1911
+  people:
+  - 赵尔丰
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%B6%99%E7%88%BE%E8%B1%90
+  related_events:
+  - d33bafb6-b794-5758-86f9-9e2c909d83d7
+  time_raw: 1845年—1911年
+  labels:
+    kind:
+    - person
+    code:
+    - P037
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 6bcbef88-74ea-5cce-919b-22e15ef896fd
+  title: 李提摩太
+  brief: 英国传教士，华北旱灾时在山东、山西调查灾情并参与跨国筹赈。
+  time: 1845/1919
+  people:
+  - 李提摩太
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%8F%90%E6%91%A9%E5%A4%AA
+  related_events:
+  - 36fde115-3d9e-565f-93d8-90a43e4408f0
+  time_raw: 1845年—1919年
+  labels:
+    kind:
+    - person
+    code:
+    - P044
+    review:
+    - 待复核
+    alias:
+    - Timothy Richard
+    time_basis:
+    - 生卒年
+- id: 26e7881c-ee02-5fe5-9e9b-616fddf3615f
+  title: 邓世昌
+  brief: 出身船政学堂，任北洋海军致远舰管带，在黄海海战中与舰同沉。
+  time: 1849/1894
+  people:
+  - 邓世昌
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%84%A7%E4%B8%96%E6%98%8C
+  related_events:
+  - e630017e-7560-5a58-b24f-83c1cdfe93cf
+  - 557847eb-051f-53c0-b160-fb660f9ad27b
+  time_raw: 1849年—1894年
+  labels:
+    kind:
+    - person
+    code:
+    - P032
+    review:
+    - 待复核
+    time_basis:
+    - 生卒年
+- id: 17e2880e-9b1d-5673-bef9-69790c0b39cf
+  title: 张謇
+  brief: 科举出身的实业家，在南通经营纺织企业，并将实业与地方教育、公益事业结合。
+  time: 1853/1926
+  people:
+  - 张謇
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BC%B5%E8%AC%87
+  related_events:
+  - 28ea6ab8-9721-5fda-924f-85f71b9c17f8
+  time_raw: 1853年—1926年
+  labels:
+    kind:
+    - person
+    code:
+    - P045
+    review:
+    - 待复核
+    alias:
+    - 张季直
+    time_basis:
+    - 生卒年
+- id: f916bdf7-ec77-59d5-8e53-482090f04aa8
+  title: 严复
+  brief: 船政学堂出身的译者和报人，以《天演论》等译作参与晚清变法论争。
+  time: 1854/1921
+  people:
+  - 严复
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%9A%B4%E5%BE%A9
+  related_events:
+  - 2fa0c8ce-af93-548a-b500-2b89e1ea1311
+  time_raw: 1854年—1921年
+  labels:
+    kind:
+    - person
+    code:
+    - P046
+    review:
+    - 待复核
+    alias:
+    - 严几道
+    time_basis:
+    - 生卒年
+- id: 74595fd3-f65d-5d40-8e4b-2e44dfa468b4
+  title: 载淳
+  brief: 清穆宗。幼年继位，两宫太后垂帘。其在位时期湘淮军兴起，朝廷与督抚展开洋务建设。
+  time: 1856/1875
+  people:
+  - 载淳
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E6%85%88%E7%A6%A7%E5%A4%AA%E5%90%8E
+  related_events:
+  - 35b3ba17-bd52-5def-9bc9-df29e5f972e7
+  - ceb473c3-6f59-5bf8-ba66-7ae3ce40a79e
+  time_raw: 1856年—1875年
+  labels:
+    kind:
+    - person
+    code:
+    - P010
+    review:
+    - 待复核
+    alias:
+    - 同治帝
+    time_basis:
+    - 生卒年
+- id: 0a530e7c-86ca-5223-86ec-a046a7070623
+  title: 康有为
+  brief: 以经学和制度变革论说推动维新，戊戌年参与改革，政变后流亡海外。
+  time: 1858/1927
+  people:
+  - 康有为
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%9C%89%E7%82%BA
+  related_events:
+  - cdb2d591-81dc-5a51-9259-22a1a0620a8b
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  time_raw: 1858年—1927年
+  labels:
+    kind:
+    - person
+    code:
+    - P033
+    review:
+    - 待复核
+    alias:
+    - 康南海
+    time_basis:
+    - 生卒年
+- id: cd658b52-e59d-56f5-a209-bd9939b0e1e4
+  title: 袁世凯
+  brief: 以训练新军和统率北洋力量崛起。辛亥革命时重新掌兵，参与清帝退位和政权移交。
+  time: 1859/1916
+  people:
+  - 袁世凯
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%B1
+  related_events:
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  - 8e66e205-ac1c-5a8c-8820-a9785e00e47c
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  - 304ef74c-e923-59ea-bb76-82b8159d71ec
+  - 8a60690c-db02-5187-8229-385435e2c2ed
+  - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  time_raw: 1859年—1916年
+  labels:
+    kind:
+    - person
+    code:
+    - P036
+    review:
+    - 待复核
+    alias:
+    - 袁慰亭
+    time_basis:
+    - 生卒年
+- id: af8518e4-d76d-53ad-a8fb-b3b2cac31ef6
+  title: 孙中山
+  brief: 组织兴中会，参与成立同盟会，1912年在南京出任临时大总统。
+  time: 1866/1925
+  people:
+  - 孙中山
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%AD%AB%E4%B8%AD%E5%B1%B1
+  - https://afe.easia.columbia.edu/special/china_1750_reform.htm
+  related_events:
+  - 85b9cb11-1327-585e-875b-97250284556e
+  - 87ad83da-ffa0-506d-a1fe-be0d01b5a99b
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  - 8a60690c-db02-5187-8229-385435e2c2ed
+  - 8d8555e8-d049-5118-9972-da59e270eade
+  time_raw: 1866年—1925年
+  labels:
+    kind:
+    - person
+    code:
+    - P035
+    review:
+    - 待复核
+    alias:
+    - 孙文
+    time_basis:
+    - 生卒年
+- id: 714ef6f6-5c84-50a0-a521-9f19545a2e51
+  title: 隆裕太后
+  brief: 光绪帝皇后，宣统年间为皇太后，在清廷与革命力量议和的最后阶段同意退位。
+  time: 1868/1913
+  people:
+  - 隆裕太后
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E
+  related_events:
+  - ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
+  - af5080fd-d419-5740-a3a5-5f53fef5f3c9
+  - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  time_raw: 1868年—1913年
+  labels:
+    kind:
+    - person
+    code:
+    - P039
+    review:
+    - 待复核
+    alias:
+    - 静芬
+    time_basis:
+    - 生卒年
+- id: 439ba7c1-2f2f-5de2-845d-b9bdf18b2f7b
+  title: 载湉
+  brief: 清德宗。甲午战后支持维新，戊戌政变后失去实际决策权。
+  time: 1871/1908
+  people:
+  - 载湉
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E6%88%8A%E6%88%8C%E5%8F%98%E6%B3%95
+  related_events:
+  - ceb473c3-6f59-5bf8-ba66-7ae3ce40a79e
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  - 2f6ecdbd-b728-5dc0-b824-10d1f380ad1c
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  - 061261de-18d9-5aed-ad65-ec7c60702926
+  - ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
+  time_raw: 1871年—1908年
+  labels:
+    kind:
+    - person
+    code:
+    - P011
+    review:
+    - 待复核
+    alias:
+    - 光绪帝
+    time_basis:
+    - 生卒年
+- id: 91c4bf9f-638f-5946-9376-46aacdfdbe1f
+  title: 梁启超
+  brief: 维新派报人和思想家，参与办报与变法，流亡后继续讨论国家、国民和宪政。
+  time: 1873/1929
+  people:
+  - 梁启超
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%A2%81%E5%95%9F%E8%B6%85
+  related_events:
+  - cdb2d591-81dc-5a51-9259-22a1a0620a8b
+  - 80876780-9b3e-5236-8b87-19501ae88527
+  - 262c2452-48cc-56d9-b21f-f1d3ebe521f6
+  time_raw: 1873年—1929年
+  labels:
+    kind:
+    - person
+    code:
+    - P034
+    review:
+    - 待复核
+    alias:
+    - 梁任公
+    time_basis:
+    - 生卒年
+- id: a53c8eba-4036-5b16-8b05-f3f9b05bb86b
+  title: 秋瑾
+  brief: 曾赴日本求学，回国后办报、提倡女学并参与革命组织，在绍兴被捕遇害。
+  time: 1875/1907
+  people:
+  - 秋瑾
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E7%A7%8B%E7%91%BE
+  related_events:
+  - 3bde41d4-71d1-5e83-b0a9-b3f6e313cd39
+  - 6601e9bb-ccb2-5c8f-9cbe-f41daf4e9a7b
+  time_raw: 1875年—1907年
+  labels:
+    kind:
+    - person
+    code:
+    - P038
+    review:
+    - 待复核
+    alias:
+    - 鉴湖女侠
+    time_basis:
+    - 生卒年
+- id: 49779530-062f-552c-b7e5-54c3682e96f8
+  title: 林黑儿
+  brief: 天津红灯照首领。所引条目标生年1871年，卒年存疑，1900年之后的去向有不同说法。人物时间只标有记录的活动年。
+  time: '1900'
+  people:
+  - 林黑儿
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%9E%97%E9%BB%91%E5%85%92
+  related_events:
+  - 1ca2a60e-d95f-5b7b-9f01-a993d28416a0
+  time_raw: 1900年
+  labels:
+    kind:
+    - person
+    code:
+    - P047
+    review:
+    - 待复核
+    alias:
+    - 黄莲圣母
+    time_basis:
+    - 活动年
+- id: 4f0086a5-4660-5420-8d63-2e4b84f746d1
+  title: 溥仪
+  brief: 清朝末代皇帝，幼年即位，由父亲载沣摄政。退位诏书由隆裕太后以其名义发出；生平延伸至清朝以后。
+  time: 1906/1967
+  people:
+  - 溥仪
+  tags:
+  - 人物
+  references:
+  - https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E
+  related_events:
+  - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
+  - ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
+  - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  time_raw: 1906年—1967年
+  labels:
+    kind:
+    - person
+    code:
+    - P012
+    review:
+    - 待复核
+    alias:
+    - 宣统帝
+    time_basis:
+    - 生卒年
