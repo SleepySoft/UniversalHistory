@@ -9,7 +9,11 @@ FOLDER = Path(__file__).resolve().parents[1] / "depot/中国史/皇帝"
 class TestEmperorRecords(TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.files = {p.name: load_yaml(p) for p in sorted(FOLDER.glob("*.yaml"))}
+        cls.files = {
+            p.name: load_yaml(p)
+            for p in sorted(FOLDER.glob("*.yaml"))
+            if not p.name.endswith(".layout.yaml")
+        }
         cls.events = [e for events in cls.files.values() for e in events]
         cls.by_code = {e.first_tag("code"): e for e in cls.events}
 
