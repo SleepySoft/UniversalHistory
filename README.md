@@ -1,5 +1,6 @@
 # UniversalHistory
 
+[English](README.en.md) | 中文
 
 ## 我的说明
 
@@ -68,8 +69,6 @@
 
 
 ## 以下是AI的说明
-
-[English](README.en.md) | 中文
 
 ## 部署与运行
 
