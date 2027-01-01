@@ -480,12 +480,13 @@ events:
     - 待复核
 - id: 83443c25-aa21-4d78-8c3d-c34bf709078f
   title: 波旁王朝
-  time: 1589/1860
+  brief: 法国波旁王朝，1589年至1792年统治；1792年君主制被废，1814年复辟，1830年七月革命后结束。
+  time: 1589/1830
   organizations:
   - 波旁王朝
   references:
   - https://baike.baidu.com/item/%E6%B3%A2%E6%97%81%E7%8E%8B%E6%9C%9D
-  time_raw: 1589年-1860年
+  time_raw: 1589年-1830年
   labels:
     kind:
     - event

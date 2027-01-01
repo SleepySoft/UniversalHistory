@@ -72,7 +72,8 @@ events:
   title: 廪辛、康丁攻危方之战
   time: 前12世纪~
   people:
-  - 廪辛康丁
+  - 廪辛
+  - 康丁
   references:
   - https://zh.wikipedia.org/wiki/中国战争列表
   time_raw: 约前12世纪
@@ -85,7 +86,8 @@ events:
   title: 廪辛、康丁抗击羌方之战
   time: 前12世纪~
   people:
-  - 廪辛康丁
+  - 廪辛
+  - 康丁
   references:
   - https://zh.wikipedia.org/wiki/中国战争列表
   time_raw: 约前12世纪
@@ -399,8 +401,8 @@ events:
     - 出处待核
 - id: dd2ce4e8-049b-42cc-9808-253675823ca8
   title: 犬戎之祸
-  brief: 幽王三年（公元前779年），伐六济之戎失败；同时天灾频仍，周朝统治内外交困。幽王废正后申侯之女及太子宜臼，改以嬖宠美人褒姒为后，其子伯服为太子。宜臼逃奔申国，申侯联合缯国与犬戎攻入镐京（今陕西西安）。周幽王与伯服均被犬戎杀死于戏。
-  time: -0778
+  brief: 幽王废申后及太子宜臼，改以褒姒为后、其子伯服为太子。宜臼逃奔申国，申侯联合缯国与犬戎攻入镐京（今陕西西安）。周幽王与伯服均被犬戎杀死于戏，西周结束。
+  time: -0770
   people:
   - 周幽王
   - 褒姒
@@ -408,7 +410,7 @@ events:
   - 宜臼
   organizations:
   - 周朝
-  time_raw: 公元前779年
+  time_raw: 公元前771年
   labels:
     kind:
     - event
@@ -445,12 +447,13 @@ events:
     - 出处待核
 - id: 8b114a07-6edf-4244-a6d0-cb462556e302
   title: 秦灭赵
-  time: -0231/-0229
+  brief: 秦王政十八年至十九年，秦军攻赵；前228年破邯郸，俘赵王迁，赵国灭亡。公子嘉逃至代称王，前222年秦灭代。
+  time: -0228/-0227
   organizations:
   - 李牧
   - 王翦
   - 郭开
-  time_raw: 公元前232年-公元前230年
+  time_raw: 公元前229年-公元前228年
   labels:
     kind:
     - event

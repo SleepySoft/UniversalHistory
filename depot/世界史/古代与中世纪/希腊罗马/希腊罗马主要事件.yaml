@@ -3,6 +3,7 @@ document_id: 36e56215-1092-5d2c-963c-cec3d8f0eb74
 events:
 - id: fab8321b-5523-47c9-88e0-53fe76b77a1b
   title: 罗马帝国
+  brief: 通常指公元前27年至公元476年的罗马帝国；395年分裂后，东罗马（拜占廷帝国）延续至1453年。
   time: -0026/1453
   organizations:
   - 罗马帝国
@@ -450,8 +451,8 @@ events:
     - 出处待核
 - id: dd5e20ab-e807-4dd7-8fa8-7ceba12fc122
   title: 底比斯毁灭，希腊臣服亚历山大
-  time: '-0336'
-  time_raw: 公元前337年
+  time: '-0334'
+  time_raw: 公元前335年
   labels:
     kind:
     - event
@@ -513,11 +514,11 @@ events:
 - id: 6868003e-d7a6-47e1-8fa3-cc25010c7d12
   title: 第二次马其顿战争
   brief: 罗马大获全胜
-  time: -0213/-0204
+  time: -0199/-0196
   organizations:
   - 罗马
   - 马其顿
-  time_raw: 前214~前205
+  time_raw: 前200~前197
   labels:
     kind:
     - event
@@ -573,11 +574,11 @@ events:
     - 出处待核
 - id: aa04a525-7f24-4f29-9991-7bc227213425
   title: 罗马占领帕加马地区
-  brief: 塞琉古帝国把帝国西部的帕加马地区割让给罗马
+  brief: 帕加马国王阿塔罗斯三世去世，遗嘱将王国遗赠给罗马；罗马随后镇压阿里斯托尼库斯起事。
   time: '-0132'
   organizations:
   - 罗马
-  - 塞琉古帝国
+  - 帕加马
   time_raw: 公元前133年
   labels:
     kind:
@@ -779,7 +780,9 @@ events:
     - 出处待核
 - id: 3c8170a5-855b-4a04-9ccf-c593bae6e0da
   title: 斯巴达克斯起义
-  time: 公元前73-元前72年秋
+  brief: 色雷斯角斗士斯巴达克斯率奴隶起义，前71年被克拉苏镇压。
+  time: -0072/-0070
+  time_raw: 公元前73年-公元前71年
   references:
   - https://zh.wikipedia.org/wiki/%E6%96%AF%E5%B7%B4%E8%BE%BE%E5%85%8B%E6%96%AF%E8%B5%B7%E4%B9%89
   labels:

@@ -3,12 +3,13 @@ document_id: fa617ee6-0bf0-57d1-b89a-5bdb6a96bce3
 events:
 - id: c7060f2a-90db-4c39-8f69-2e6638e00e8f
   title: 耶稣诞生，基督教建立
-  time: '0001'
+  brief: 现代学界一般认为耶稣生于约公元前4年，具体年份尚有争议；公元纪年以传统推定的耶稣诞生年为公元1年，不存在公元0年。
+  time: '-0003'
   people:
   - 耶稣
   organizations:
   - 基督教
-  time_raw: 公元1年
+  time_raw: 约公元前4年
   labels:
     kind:
     - event
@@ -75,10 +76,11 @@ events:
     - 出处待核
 - id: 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
   title: 新教诞生
-  time: '1529'
+  brief: 通常以1517年马丁·路德发表《九十五条论纲》为宗教改革和新教兴起的起点；1529年施派尔帝国议会的抗议者得名“Protestant”。
+  time: '1517'
   organizations:
   - 新教
-  time_raw: 1529年
+  time_raw: 1517年
   focus: organization
   labels:
     kind:

@@ -37,7 +37,7 @@ events:
     - 待复核
 - id: e3b2b7d8-fc6d-4219-bef4-1d2b49e2e855
   title: 西周
-  brief: 西周 约前1070～771 文王昌（姬姓） 前1070年称王，前1051年武王发灭商
+  brief: 西周 前1046～前771 文王昌（姬姓） 前1046年武王发灭商，西周建立
   time: -1045/-0770
   people:
   - 周文王-姬昌
@@ -221,12 +221,12 @@ events:
     - 出处待核
 - id: 4c819dd4-7900-41b2-a242-8c98ea3baf65
   title: 隋朝
-  time: 0581/0619
+  time: 0581/0618
   organizations:
   - 隋朝
   references:
   - https://baike.baidu.com/item/%E9%9A%8B%E6%9C%9D
-  time_raw: 581-619
+  time_raw: 581-618
   focus: organization
   labels:
     kind:
@@ -369,7 +369,7 @@ events:
     - 出处待核
 - id: 51b16df5-5756-4000-bbd3-3d4ec6667ce2
   title: 吴
-  brief: 280年东晋灭吴
+  brief: 280年西晋灭吴
   time: 0222/0280
   organizations:
   - 吴
