@@ -3,7 +3,7 @@
 在 UniversalHistory 目录中运行以下命令即可打开[清朝史](../../../depot/中国史/清朝/)。
 
 ```bash
-python -m universal_history depot/中国史/清朝/清朝纪事.yaml depot/中国史/清朝/清代人物.yaml
+python -m universal_history depot/中国史/历代史/11-清朝-事件.yaml depot/中国史/历代史/11-清朝-人物.yaml
 ```
 
 [并排阅读](http://127.0.0.1:8000/?map=split&year=1853&years=30) · [浮动地图](http://127.0.0.1:8000/?map=mini&year=1644&years=30) · [仅地图](http://127.0.0.1:8000/?map=map&year=1911&years=5) · [仅时间轴](http://127.0.0.1:8000/?map=off)

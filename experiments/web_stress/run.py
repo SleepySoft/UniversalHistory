@@ -29,8 +29,8 @@ DEPOT = HERE.parents[1] / "depot/中国史"
 
 def prepare(root, size, kind, sources, inside=None):
     if size == 0:
-        for title in ("三国时期事件", "中国朝代表", "三国时期人物"):
-            source = DEPOT / ("三国" if title.startswith("三国") else "") / (title + ".yaml")
+        for title in ("历代史/03-三国-事件", "历代脉络/中国朝代表", "历代史/03-三国-人物"):
+            source = DEPOT / (title + ".yaml")
             shutil.copyfile(source, root / source.name)
         return
     rng = random.Random(1097)

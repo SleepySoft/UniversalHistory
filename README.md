@@ -1,6 +1,6 @@
 # UniversalHistory
 
-The [Chinese history guide](depot/中国史/README.md) connects dynastic timelines with modern China before and after 1949. Load the separate conflict chronology alongside domestic history. The 285 new records are research drafts.
+The [Chinese history guide](depot/中国史/README.md) connects dynastic timelines with modern China before and after 1949. Load the separate conflict chronology alongside domestic history. The 232 new records are research drafts.
 
 UniversalHistory runs independently. The default local server lists its [YAML collections](depot/) without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
 

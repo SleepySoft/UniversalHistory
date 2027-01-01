@@ -17,8 +17,8 @@ class ResearchTests(unittest.TestCase):
             sources = {row["url"]: row["records"].split() for row in csv.DictReader(file)}
         workspace = Workspace()
         ids, codes = set(), set()
-        for filename, kind in (("清朝纪事.yaml", "event"), ("清代人物.yaml", "person")):
-            records = load_yaml(folder / filename)
+        for filename, kind in (("11-清朝-事件.yaml", "event"), ("11-清朝-人物.yaml", "person")):
+            records = load_yaml(folder.parent / "历代史" / filename)
             self.assertTrue(records)
             for record in records:
                 self.assertEqual((Path(record.source).name, record.first_tag("kind")), (filename, kind))
@@ -92,7 +92,7 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(len(sources), len({s["canonical"] for s in sources}))
         urls = {s["url"] for s in sources}
         records = {}
-        for file in folder.glob("*.yaml"):
+        for file in [*(folder.parent / "历代史").glob("10-明朝-*.yaml"), folder.parent / "实体资料/历史地名.yaml"]:
             if file.name.endswith(".layout.yaml"):
                 continue
             for event in load_yaml(file):

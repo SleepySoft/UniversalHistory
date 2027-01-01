@@ -5,7 +5,7 @@
 在 UniversalHistory 目录中运行以下命令。编辑资料前请先复制文件。
 
 ```bash
-python -m universal_history depot/中国史/明朝/明朝纪事.yaml depot/中国史/明朝/明代人物.yaml depot/中国史/明朝/制度与文化.yaml depot/中国史/明朝/历史地名.yaml
+python -m universal_history depot/中国史/历代史/10-明朝-事件.yaml depot/中国史/历代史/10-明朝-人物.yaml depot/中国史/实体资料/历史地名.yaml
 ```
 
 打开 [全景](http://127.0.0.1:8000/?year=1506&years=315) 或 [明初](http://127.0.0.1:8000/?year=1415&years=46)。历史地名作为地点资料载入，不占时间轴。可在“浏览记录”中选择历史地名文件，打开北京并转到已加载的相关事件。试查“北京”和“于谦”，比较同年两条不同事件。放大靖难之役，查看两个挂靠单点。

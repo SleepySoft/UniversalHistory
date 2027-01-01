@@ -16,10 +16,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 14fc12cf-a93d-507a-82ab-a4d1a4c6802b
-  - 4084c2c7-384b-5e84-9755-f3ab3021a6c7
-  - 450e3f33-37c4-51bb-ab2a-74e590b26937
   time_raw: 公元前202年—公元9年
   labels:
     kind:
@@ -48,7 +44,6 @@ events:
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
   related_events:
-  - 450e3f33-37c4-51bb-ab2a-74e590b26937
   - d21f144e-1be6-42c4-be18-c1fdde66a9a1
   time_raw: 9年—23年
   labels:
@@ -78,10 +73,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 0ccaa6f9-cf57-5421-8d75-48cf54694f04
-  - 0f289d1c-c03f-54cd-af1f-777bda61bf3c
-  - 69c3d298-5158-58db-870d-aa26750da112
   time_raw: 304年—439年
   labels:
     kind:
@@ -109,8 +100,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 0f289d1c-c03f-54cd-af1f-777bda61bf3c
   time_raw: 351年—394年
   labels:
     kind:
@@ -139,11 +128,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 69c3d298-5158-58db-870d-aa26750da112
-  - d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
-  - b8460e99-0ebe-55e9-962f-c93679379148
-  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
   time_raw: 386年—534年
   labels:
     kind:
@@ -171,9 +155,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 2bc138ff-b00d-57de-9f8c-9a480a12252a
-  - 69c3d298-5158-58db-870d-aa26750da112
   time_raw: 420年—479年
   labels:
     kind:
@@ -201,8 +182,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - d0bd4eda-c3d6-561a-91ac-fbbe3eb35d1e
   time_raw: 479年—502年
   labels:
     kind:
@@ -231,8 +210,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
   time_raw: 502年—557年
   labels:
     kind:
@@ -260,8 +237,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
   time_raw: 534年—550年
   labels:
     kind:
@@ -289,8 +264,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 3bad8dbc-c9b2-5865-a411-fcb49da37206
   time_raw: 535年—557年
   labels:
     kind:
@@ -318,8 +291,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 2b86d20f-6445-54c8-8530-586b780708a5
   time_raw: 550年—577年
   labels:
     kind:
@@ -347,8 +318,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
   time_raw: 557年—589年
   labels:
     kind:
@@ -376,9 +345,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 2b86d20f-6445-54c8-8530-586b780708a5
-  - 9d9801eb-2fb9-5b59-866d-e726a5f3df8f
   time_raw: 557年—581年
   labels:
     kind:
@@ -405,9 +371,6 @@ events:
   - https://ro.china-embassy.gov.cn/chn/ljzg/zgxz/xzjj/200402/t20040213_2908105.htm
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
-  related_events:
-  - 9a5485ee-1d0a-561a-bf1a-2cd30125ccf8
-  - be425ae5-2a27-5046-9c1b-a8e1e53cf73c
   time_raw: 7世纪—842年
   labels:
     kind:
@@ -435,8 +398,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - ee096a33-30d8-50c6-b8cc-1b8e97c889e3
   time_raw: 690年—705年
   labels:
     kind:
@@ -465,7 +426,6 @@ events:
   - https://zh.wikipedia.org/wiki/中国历史
   related_events:
   - 140d8195-9fba-5795-bd3f-116d492c7fc8
-  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
   time_raw: 902年—937年
   labels:
     kind:
@@ -494,8 +454,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
   time_raw: 907年—923年
   labels:
     kind:
@@ -523,8 +481,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
   time_raw: 907年—978年
   labels:
     kind:
@@ -553,7 +509,6 @@ events:
   - https://zh.wikipedia.org/wiki/中国历史
   related_events:
   - 8f3fc78f-e6a4-5a0f-970d-6c21e170cff9
-  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
   time_raw: 907年—925年
   labels:
     kind:
@@ -639,10 +594,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
-  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
-  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
   time_raw: 916年—1125年
   labels:
     kind:
@@ -670,7 +621,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
   - 930d2f32-0d88-5fa2-8403-1b91d28b1843
   time_raw: 917年—971年
   labels:
@@ -699,9 +649,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c6ff2506-7dc4-5599-a634-708a4bc31cb2
-  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
   time_raw: 923年—936年
   labels:
     kind:
@@ -729,7 +676,6 @@ events:
   - https://zh.wikipedia.org/wiki/中国历史
   related_events:
   - ca163c27-922a-522c-8d0b-cd0b3fa161ca
-  - c743497b-2861-570c-9136-6a24499bd3f3
   time_raw: 924年—963年
   labels:
     kind:
@@ -758,7 +704,6 @@ events:
   - https://zh.wikipedia.org/wiki/中国历史
   related_events:
   - 871e0287-6e47-54b6-9ccb-63a8fc00b644
-  - c743497b-2861-570c-9136-6a24499bd3f3
   time_raw: 934年—965年
   labels:
     kind:
@@ -786,9 +731,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
-  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
   time_raw: 936年—947年
   labels:
     kind:
@@ -816,8 +758,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
   time_raw: 937年—975年
   labels:
     kind:
@@ -845,9 +785,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 5ddf64f3-0b02-5bb2-b945-040265aa803b
-  - 73ac374e-d898-523e-8f79-c8591809b6db
   time_raw: 937年—1253年
   labels:
     kind:
@@ -875,8 +812,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - efef7941-6b7b-594e-be5a-0eaeb5903ba1
   time_raw: 947年—951年
   labels:
     kind:
@@ -904,8 +839,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
   time_raw: 951年—960年
   labels:
     kind:
@@ -933,9 +866,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
-  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
   time_raw: 951年—979年
   labels:
     kind:
@@ -963,12 +893,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - c743497b-2861-570c-9136-6a24499bd3f3
-  - 47fd971a-093c-5e8c-b19f-b0e227d8183f
-  - 43a3f55d-1e3e-52f3-a3fc-6f0c3df6b782
-  - 9a7a8d78-8fea-500b-a3c2-2bb3dfcb050d
-  - 7345c12c-2554-5dd1-9e1e-41c30244644c
   time_raw: 960年—1127年
   labels:
     kind:
@@ -996,9 +920,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 0f5395d2-1cd6-5489-8f37-bc9d37a7d310
-  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
   time_raw: 1038年—1227年
   labels:
     kind:
@@ -1028,10 +949,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - eb173f2a-a6b9-5f0d-a335-32b661aba3be
-  - 7345c12c-2554-5dd1-9e1e-41c30244644c
-  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
   time_raw: 1115年—1234年
   labels:
     kind:
@@ -1059,9 +976,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 7345c12c-2554-5dd1-9e1e-41c30244644c
-  - 73ac374e-d898-523e-8f79-c8591809b6db
   time_raw: 1127年—1279年
   labels:
     kind:
@@ -1089,10 +1003,6 @@ events:
   - https://zh.wikipedia.org/wiki/中國歷史年表
   - https://zh.wikipedia.org/wiki/中国历史
   - https://ztc.zzedu.net.cn/bkzn/05/22405999.shtml
-  related_events:
-  - 5ddf64f3-0b02-5bb2-b945-040265aa803b
-  - 9531f993-930f-5e0a-8a8c-c8c8a96acc4b
-  - 73ac374e-d898-523e-8f79-c8591809b6db
   time_raw: 1206年—1271年
   labels:
     kind:

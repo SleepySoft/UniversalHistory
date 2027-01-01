@@ -149,9 +149,9 @@ class TimelineTest(unittest.TestCase):
 
     def test_map_workspace_and_live_threads(self):
         from universal_history.service.__main__ import build_workspace
-        folder = Path(__file__).resolve().parents[2] / "depot/中国史/清朝"
+        folder = Path(__file__).resolve().parents[2] / "depot/中国史/历代史"
         self.assertTrue(folder.is_dir())
-        ws, _ = build_workspace([str(path) for path in folder.glob("*.yaml") if not path.name.endswith(".layout.yaml")])
+        ws, _ = build_workspace([str(path) for path in folder.glob("11-清朝-*.yaml") if not path.name.endswith(".layout.yaml")])
         self.run_browser(create_app(ws), self.check_map, locale="zh-CN", instrument=False)
 
     def check_map(self, page):
@@ -222,7 +222,7 @@ class TimelineTest(unittest.TestCase):
         count = page.evaluate("threads.find(t=>t.geo).events.length")
         self.assertGreater(count, 0)
         view = page.evaluate("timeline.getViewState()")
-        sample = {"source": page.evaluate("allEvents.find(e=>e.source.endsWith('清朝纪事.yaml')).source"), "uuid": "geo-live", "focus_label": "event",
+        sample = {"source": page.evaluate("allEvents.find(e=>e.source.endsWith('11-清朝-事件.yaml')).source"), "uuid": "geo-live", "focus_label": "event",
                   "labels": {"location": ["天京"], "time": ["1853年"], "title": ["新增地名"]}}
         child_view = page.evaluate("child.getViewState()")
         initial_count = page.evaluate("parseInt(document.querySelector('#geo-count').textContent)")
@@ -952,7 +952,7 @@ class TimelineTest(unittest.TestCase):
         self.assertEqual(page.evaluate("fmtYear(-1699999)"), "1.7M BC")
 
     def test_dynasty_file_keeps_axis_ticks(self):
-        source = Path(__file__).resolve().parents[2] / "depot/中国史/中国朝代表.yaml"
+        source = Path(__file__).resolve().parents[2] / "depot/中国史/历代脉络/中国朝代表.yaml"
         with tempfile.TemporaryDirectory() as tmp:
             self.run_browser(create_app(library_dir=Path(tmp)),
                              lambda page: self.check_dynasty_ticks(page, source), locale="zh-CN")
@@ -1083,7 +1083,7 @@ class TimelineTest(unittest.TestCase):
 
         depot = Path(__file__).resolve().parents[2] / "depot/中国史"
         workspace = Workspace()
-        for name in ("三国/三国时期事件", "中国朝代表", "三国/三国时期人物"):
+        for name in ("历代史/03-三国-事件", "历代脉络/中国朝代表", "历代史/03-三国-人物"):
             for event in read_events(depot / (name + ".yaml")):
                 workspace.add(event)
         self.run_browser(create_app(workspace), self.check_legacy)

@@ -47,10 +47,19 @@ class TestDepot(TestCase):
                     for item in track.events:
                         self.assertIn(item if isinstance(item, str) else item.id, ids)
 
+    def test_dynasty_files(self):
+        self.assertIn("中国史/历代脉络/中国朝代表.yaml", self.files)
+        self.assertNotIn("中国史/历代脉络/历代转折.yaml", self.files)
+        for path, records in self.files.items():
+            if path.startswith("中国史/历代史/"):
+                self.assertRegex(Path(path).name, r"^[0-9]{2}-.+-(事件|人物)\.yaml$")
+                kind = "person" if path.endswith("-人物.yaml") else "event"
+                self.assertEqual({e.first_tag("kind") for e in records}, {kind})
+
     def test_china_reading_paths(self):
         by_code = {}
         for name, events in self.files.items():
-            if not name.startswith(("中国史/历代脉络/", "中国史/近现代史/")):
+            if name != "中国史/历代脉络/并行政权.yaml" and not name.startswith("中国史/近现代史/"):
                 continue
             for event in events:
                 code = event.first_tag("code")
@@ -71,7 +80,7 @@ class TestDepot(TestCase):
 
         for event in by_code.values():
             visit(event.uuid, set())
-        for code in ("A01", "D24", "R30", "N23", "W05", "W26"):
+        for code in ("D24", "R30", "N23", "W05", "W26"):
             self.assertIn(code, by_code)
         self.assertIn(by_code["N23"].uuid, by_code["W22"].all_tags("related_events"))
         self.assertEqual([self.records[u].title() for u in by_code["W05"].all_tags("part_of")],
@@ -83,5 +92,5 @@ class TestDepot(TestCase):
         for raw, years in [("约前11世纪", (-1099, -1000)), ("11世纪", (1001, 1100)),
                            ("公元前1700000年-公元前21世纪", (-1699999, -2000))]:
             self.assertEqual(tuple(d.year for d in project(raw).bounds()), years)
-        for event in self.files["中国史/商周/商周战争.yaml"]:
+        for event in self.files["中国史/历代史/01-商周-事件.yaml"]:
             self.assertLess(event.until.year, 0)
