@@ -1,0 +1,2590 @@
+version: 1
+document_id: a8e972b3-5f14-585a-9f3a-3db73d00a564
+events:
+- id: 582f50bf-cacf-5caf-9e0d-9cfb2b608996
+  title: 杨坚
+  brief: 杨坚，隋朝皇帝（庙号高祖，谥号文皇帝，又称隋文帝），公元581年—公元604年在位，年号开皇、仁寿。 代周建隋，589年灭陈统一全国。
+  time: 0581/0604
+  places:
+  - 大兴
+  - 洛阳
+  people:
+  - 杨坚
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 隋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1b2f8ec4-1736-57ec-bb24-27d6b91f69c4
+  time_raw: 公元581年—公元604年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE171
+    regime:
+    - 隋
+    group:
+    - 隋唐
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 隋文帝
+    temple:
+    - 高祖
+    posthumous:
+    - 文皇帝
+    era:
+    - 开皇、仁寿
+- id: 1b2f8ec4-1736-57ec-bb24-27d6b91f69c4
+  title: 杨广
+  brief: 杨广，隋朝皇帝（庙号世祖，谥号明皇帝，又称隋炀帝），公元604年—公元618年在位，年号大业。 开凿大运河，三征高句丽，隋末天下大乱。
+  time: 0604/0618
+  places:
+  - 大兴
+  - 洛阳
+  people:
+  - 杨广
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 隋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 582f50bf-cacf-5caf-9e0d-9cfb2b608996
+  - 8eb1d188-2a4b-513b-bc03-1efe7dc02de4
+  time_raw: 公元604年—公元618年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE172
+    regime:
+    - 隋
+    group:
+    - 隋唐
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 隋炀帝
+    temple:
+    - 世祖
+    posthumous:
+    - 明皇帝
+    era:
+    - 大业
+- id: 8eb1d188-2a4b-513b-bc03-1efe7dc02de4
+  title: 杨侑
+  brief: 杨侑，隋朝皇帝（谥号恭皇帝，又称隋恭帝），公元617年—公元618年在位，年号义宁。
+  time: 0617/0618
+  places:
+  - 大兴
+  - 洛阳
+  people:
+  - 杨侑
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 隋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1b2f8ec4-1736-57ec-bb24-27d6b91f69c4
+  - 8d46aa55-fe12-52f1-acb1-d26f05da58f2
+  time_raw: 公元617年—公元618年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE173
+    regime:
+    - 隋
+    group:
+    - 隋唐
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 隋恭帝
+    posthumous:
+    - 恭皇帝
+    era:
+    - 义宁
+- id: 8d46aa55-fe12-52f1-acb1-d26f05da58f2
+  title: 杨侗
+  brief: 杨侗，隋朝皇帝（谥号皇泰主，又称皇泰帝），公元618年—公元619年在位，年号皇泰。
+  time: 0618/0619
+  places:
+  - 大兴
+  - 洛阳
+  people:
+  - 杨侗
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 隋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8eb1d188-2a4b-513b-bc03-1efe7dc02de4
+  time_raw: 公元618年—公元619年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE174
+    regime:
+    - 隋
+    group:
+    - 隋唐
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 皇泰帝
+    posthumous:
+    - 皇泰主
+    era:
+    - 皇泰
+- id: 464700b3-a0d5-544d-92e4-af3d2c8416fd
+  title: 李渊
+  brief: 李渊，唐朝皇帝（庙号高祖，谥号神尧大圣大光孝皇帝，又称唐高祖），公元618年—公元626年在位，年号武德。 晋阳起兵，建立唐朝。
+  time: 0618/0626
+  places:
+  - 长安
+  people:
+  - 李渊
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5b6a8a81-6c19-5d2d-b8aa-5881e3ffc361
+  time_raw: 公元618年—公元626年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE175
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐高祖
+    temple:
+    - 高祖
+    posthumous:
+    - 神尧大圣大光孝皇帝
+    era:
+    - 武德
+- id: 5b6a8a81-6c19-5d2d-b8aa-5881e3ffc361
+  title: 李世民
+  brief: 李世民，唐朝皇帝（庙号太宗，谥号文武大圣大广孝皇帝，又称唐太宗），公元626年—公元649年在位，年号贞观。 玄武门之变后即位，开创贞观之治。
+  time: 0626/0649
+  places:
+  - 长安
+  people:
+  - 李世民
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 464700b3-a0d5-544d-92e4-af3d2c8416fd
+  - 61e42425-f0c9-52f3-91da-1dc7c17ce6e4
+  time_raw: 公元626年—公元649年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE176
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐太宗
+    temple:
+    - 太宗
+    posthumous:
+    - 文武大圣大广孝皇帝
+    era:
+    - 贞观
+- id: 61e42425-f0c9-52f3-91da-1dc7c17ce6e4
+  title: 李治
+  brief: 李治，唐朝皇帝（庙号高宗，谥号天皇大圣大弘孝皇帝，又称唐高宗），公元649年—公元683年在位，年号永徽、显庆、龙朔、麟德、乾封、总章、咸亨、上元、仪凤、调露、永隆、开耀、永淳、弘道。
+  time: 0649/0683
+  places:
+  - 长安
+  people:
+  - 李治
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5b6a8a81-6c19-5d2d-b8aa-5881e3ffc361
+  - 8b74448e-fe9c-5e75-8227-6c18e7996532
+  time_raw: 公元649年—公元683年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE177
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐高宗
+    temple:
+    - 高宗
+    posthumous:
+    - 天皇大圣大弘孝皇帝
+    era:
+    - 永徽、显庆、龙朔、麟德、乾封、总章、咸亨、上元、仪凤、调露、永隆、开耀、永淳、弘道
+- id: 8b74448e-fe9c-5e75-8227-6c18e7996532
+  title: 李显
+  brief: 李显，唐朝皇帝（庙号中宗，谥号大和大圣大昭孝皇帝，又称唐中宗），公元683年—公元684年、公元705年—公元710年在位，年号嗣圣、神龙、景龙。
+  time: 0683/0710
+  places:
+  - 长安
+  people:
+  - 李显
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 61e42425-f0c9-52f3-91da-1dc7c17ce6e4
+  - 1cd9625c-1814-5cf1-a7ec-1e2b2f673131
+  time_raw: 公元683年—公元684年、公元705年—公元710年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE178
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐中宗
+    temple:
+    - 中宗
+    posthumous:
+    - 大和大圣大昭孝皇帝
+    era:
+    - 嗣圣、神龙、景龙
+    reign_periods:
+    - 0683/0684
+    - 0705/0710
+- id: 1cd9625c-1814-5cf1-a7ec-1e2b2f673131
+  title: 李旦
+  brief: 李旦，唐朝皇帝（庙号睿宗，谥号玄真大圣大兴孝皇帝，又称唐睿宗），公元684年—公元690年、公元710年—公元712年在位，年号文明、光宅、永昌、载初、景云、太极、延和。
+  time: 0684/0712
+  places:
+  - 长安
+  people:
+  - 李旦
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8b74448e-fe9c-5e75-8227-6c18e7996532
+  - 491486f0-0d0d-5d7b-a44e-db626c028f35
+  time_raw: 公元684年—公元690年、公元710年—公元712年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE179
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐睿宗
+    temple:
+    - 睿宗
+    posthumous:
+    - 玄真大圣大兴孝皇帝
+    era:
+    - 文明、光宅、永昌、载初、景云、太极、延和
+    reign_periods:
+    - 0684/0690
+    - 0710/0712
+- id: 491486f0-0d0d-5d7b-a44e-db626c028f35
+  title: 李重茂
+  brief: 李重茂，唐朝皇帝（谥号殇皇帝，又称唐殇帝），公元710年在位，年号唐隆。
+  time: '0710'
+  places:
+  - 长安
+  people:
+  - 李重茂
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1cd9625c-1814-5cf1-a7ec-1e2b2f673131
+  - af79717c-81c3-575c-bd78-05c5b3311314
+  time_raw: 公元710年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE180
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐殇帝
+    posthumous:
+    - 殇皇帝
+    era:
+    - 唐隆
+- id: af79717c-81c3-575c-bd78-05c5b3311314
+  title: 李隆基
+  brief: 李隆基，唐朝皇帝（庙号玄宗，谥号至道大圣大明孝皇帝，又称唐玄宗），公元712年—公元756年在位，年号先天、开元、天宝。 前期开创开元盛世，安史之乱后唐朝由盛转衰。
+  time: 0712/0756
+  places:
+  - 长安
+  people:
+  - 李隆基
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 491486f0-0d0d-5d7b-a44e-db626c028f35
+  - f1101bab-7fed-5064-b1cc-0c1069b64f82
+  time_raw: 公元712年—公元756年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE181
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐玄宗
+    temple:
+    - 玄宗
+    posthumous:
+    - 至道大圣大明孝皇帝
+    era:
+    - 先天、开元、天宝
+- id: f1101bab-7fed-5064-b1cc-0c1069b64f82
+  title: 李亨
+  brief: 李亨，唐朝皇帝（庙号肃宗，谥号文明武德大圣大宣孝皇帝，又称唐肃宗），公元756年—公元762年在位，年号至德、乾元、上元。
+  time: 0756/0762
+  places:
+  - 长安
+  people:
+  - 李亨
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - af79717c-81c3-575c-bd78-05c5b3311314
+  - fca9173a-23d5-5ad1-b309-ca155ec1fe52
+  time_raw: 公元756年—公元762年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE182
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐肃宗
+    temple:
+    - 肃宗
+    posthumous:
+    - 文明武德大圣大宣孝皇帝
+    era:
+    - 至德、乾元、上元
+- id: fca9173a-23d5-5ad1-b309-ca155ec1fe52
+  title: 李豫
+  brief: 李豫，唐朝皇帝（庙号代宗，谥号睿文孝武皇帝，又称唐代宗），公元762年—公元779年在位，年号宝应、广德、永泰、大历。
+  time: 0762/0779
+  places:
+  - 长安
+  people:
+  - 李豫
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f1101bab-7fed-5064-b1cc-0c1069b64f82
+  - e101795a-484c-5cb8-a6e9-c6eeb636de66
+  time_raw: 公元762年—公元779年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE183
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐代宗
+    temple:
+    - 代宗
+    posthumous:
+    - 睿文孝武皇帝
+    era:
+    - 宝应、广德、永泰、大历
+- id: e101795a-484c-5cb8-a6e9-c6eeb636de66
+  title: 李适
+  brief: 李适，唐朝皇帝（庙号德宗，谥号神武孝文皇帝，又称唐德宗），公元779年—公元805年在位，年号建中、兴元、贞元。
+  time: 0779/0805
+  places:
+  - 长安
+  people:
+  - 李适
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fca9173a-23d5-5ad1-b309-ca155ec1fe52
+  - 0075c2fd-dd50-5478-93e6-489da327504c
+  time_raw: 公元779年—公元805年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE184
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐德宗
+    temple:
+    - 德宗
+    posthumous:
+    - 神武孝文皇帝
+    era:
+    - 建中、兴元、贞元
+- id: 0075c2fd-dd50-5478-93e6-489da327504c
+  title: 李诵
+  brief: 李诵，唐朝皇帝（庙号顺宗，谥号至德弘道大圣大安孝皇帝，又称唐顺宗），公元805年在位，年号永贞。
+  time: 0805
+  places:
+  - 长安
+  people:
+  - 李诵
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e101795a-484c-5cb8-a6e9-c6eeb636de66
+  - 32ed5f54-6775-5c8c-aad8-0a714dc9e825
+  time_raw: 公元805年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE185
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐顺宗
+    temple:
+    - 顺宗
+    posthumous:
+    - 至德弘道大圣大安孝皇帝
+    era:
+    - 永贞
+- id: 32ed5f54-6775-5c8c-aad8-0a714dc9e825
+  title: 李纯
+  brief: 李纯，唐朝皇帝（庙号宪宗，谥号昭文章武大圣至神孝皇帝，又称唐宪宗），公元805年—公元820年在位，年号元和。
+  time: 0805/0820
+  places:
+  - 长安
+  people:
+  - 李纯
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0075c2fd-dd50-5478-93e6-489da327504c
+  - bca88e43-8df0-5248-8c83-828fb013bb8c
+  time_raw: 公元805年—公元820年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE186
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐宪宗
+    temple:
+    - 宪宗
+    posthumous:
+    - 昭文章武大圣至神孝皇帝
+    era:
+    - 元和
+- id: bca88e43-8df0-5248-8c83-828fb013bb8c
+  title: 李恒
+  brief: 李恒，唐朝皇帝（庙号穆宗，谥号睿圣文惠孝皇帝，又称唐穆宗），公元820年—公元824年在位，年号长庆。
+  time: 0820/0824
+  places:
+  - 长安
+  people:
+  - 李恒
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 32ed5f54-6775-5c8c-aad8-0a714dc9e825
+  - cbde703e-48c9-5af3-af00-275cb8869170
+  time_raw: 公元820年—公元824年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE187
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐穆宗
+    temple:
+    - 穆宗
+    posthumous:
+    - 睿圣文惠孝皇帝
+    era:
+    - 长庆
+- id: cbde703e-48c9-5af3-af00-275cb8869170
+  title: 李湛
+  brief: 李湛，唐朝皇帝（庙号敬宗，谥号睿武昭愍孝皇帝，又称唐敬宗），公元824年—公元826年在位，年号宝历。
+  time: 0824/0826
+  places:
+  - 长安
+  people:
+  - 李湛
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bca88e43-8df0-5248-8c83-828fb013bb8c
+  - 2513df3d-258f-5cb2-8c52-d8abc5a70ef9
+  time_raw: 公元824年—公元826年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE188
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐敬宗
+    temple:
+    - 敬宗
+    posthumous:
+    - 睿武昭愍孝皇帝
+    era:
+    - 宝历
+- id: 2513df3d-258f-5cb2-8c52-d8abc5a70ef9
+  title: 李昂
+  brief: 李昂，唐朝皇帝（庙号文宗，谥号元圣昭献孝皇帝，又称唐文宗），公元826年—公元840年在位，年号宝历、大和、开成。
+  time: 0826/0840
+  places:
+  - 长安
+  people:
+  - 李昂
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cbde703e-48c9-5af3-af00-275cb8869170
+  - b7bf9ee6-62ba-51e5-8806-0026fca455d1
+  time_raw: 公元826年—公元840年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE189
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '15'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐文宗
+    temple:
+    - 文宗
+    posthumous:
+    - 元圣昭献孝皇帝
+    era:
+    - 宝历、大和、开成
+- id: b7bf9ee6-62ba-51e5-8806-0026fca455d1
+  title: 李炎
+  brief: 李炎，唐朝皇帝（庙号武宗，谥号至道昭肃孝皇帝，又称唐武宗），公元840年—公元846年在位，年号会昌。
+  time: 0840/0846
+  places:
+  - 长安
+  people:
+  - 李炎
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2513df3d-258f-5cb2-8c52-d8abc5a70ef9
+  - bb6267a9-42f4-5219-9e05-8ccb55e13354
+  time_raw: 公元840年—公元846年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE190
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '16'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐武宗
+    temple:
+    - 武宗
+    posthumous:
+    - 至道昭肃孝皇帝
+    era:
+    - 会昌
+- id: bb6267a9-42f4-5219-9e05-8ccb55e13354
+  title: 李忱
+  brief: 李忱，唐朝皇帝（庙号宣宗，又称唐宣宗），公元846年—公元859年在位，年号大中。
+  time: 0846/0859
+  places:
+  - 长安
+  people:
+  - 李忱
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b7bf9ee6-62ba-51e5-8806-0026fca455d1
+  - fc159c60-32a0-5884-aa26-45d0ac65da4d
+  time_raw: 公元846年—公元859年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE191
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '17'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐宣宗
+    temple:
+    - 宣宗
+    posthumous:
+    - 元圣至明成武献文睿智章仁神聪懿道大孝皇帝
+    era:
+    - 大中
+- id: fc159c60-32a0-5884-aa26-45d0ac65da4d
+  title: 李漼
+  brief: 李漼，唐朝皇帝（庙号懿宗，谥号昭圣恭惠孝皇帝，又称唐懿宗），公元859年—公元873年在位，年号大中、咸通。
+  time: 0859/0873
+  places:
+  - 长安
+  people:
+  - 李漼
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bb6267a9-42f4-5219-9e05-8ccb55e13354
+  - 1ced93c0-8005-5697-91ec-b2b3f9585053
+  time_raw: 公元859年—公元873年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE192
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '18'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐懿宗
+    temple:
+    - 懿宗
+    posthumous:
+    - 昭圣恭惠孝皇帝
+    era:
+    - 大中、咸通
+- id: 1ced93c0-8005-5697-91ec-b2b3f9585053
+  title: 李儇
+  brief: 李儇，唐朝皇帝（庙号僖宗，谥号惠圣恭定孝皇帝，又称唐僖宗），公元873年—公元888年在位，年号咸通、乾符、广明、中和、光启、文德。
+  time: 0873/0888
+  places:
+  - 长安
+  people:
+  - 李儇
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fc159c60-32a0-5884-aa26-45d0ac65da4d
+  - 142ae713-b5de-5523-b1fa-bba19bf92a67
+  time_raw: 公元873年—公元888年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE193
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '19'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐僖宗
+    temple:
+    - 僖宗
+    posthumous:
+    - 惠圣恭定孝皇帝
+    era:
+    - 咸通、乾符、广明、中和、光启、文德
+- id: 142ae713-b5de-5523-b1fa-bba19bf92a67
+  title: 李晔
+  brief: 李晔，唐朝皇帝（庙号昭宗，谥号圣穆景文孝皇帝，又称唐昭宗），公元888年—公元900年、公元901年—公元904年在位，年号龙纪、大顺、景福、乾宁、光化、天复、天祐。
+  time: 0888/0904
+  places:
+  - 长安
+  people:
+  - 李晔
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1ced93c0-8005-5697-91ec-b2b3f9585053
+  - 6993e917-16ad-5678-b5c8-8626a3935aa2
+  time_raw: 公元888年—公元900年、公元901年—公元904年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE194
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '20'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐昭宗
+    temple:
+    - 昭宗
+    posthumous:
+    - 圣穆景文孝皇帝
+    era:
+    - 龙纪、大顺、景福、乾宁、光化、天复、天祐
+    reign_periods:
+    - 0888/0900
+    - 0901/0904
+- id: 6993e917-16ad-5678-b5c8-8626a3935aa2
+  title: 李柷
+  brief: 李柷，唐朝皇帝（庙号景宗(后唐明宗追尊)，谥号昭宣光烈孝皇帝，又称唐哀帝），公元904年—公元907年在位，年号天祐。
+  time: 0904/0907
+  places:
+  - 长安
+  people:
+  - 李柷
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 142ae713-b5de-5523-b1fa-bba19bf92a67
+  time_raw: 公元904年—公元907年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE195
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '21'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 唐哀帝
+    temple:
+    - 景宗(后唐明宗追尊)
+    posthumous:
+    - 昭宣光烈孝皇帝
+    era:
+    - 天祐
+- id: 5d54c3bc-5d3b-5d86-8c5b-f4782aeb2272
+  title: 武曌
+  brief: 武曌，武周皇帝（谥号则天顺圣皇后，又称武则天、武瞾），公元690年—公元705年在位，年号光宅、垂拱、永昌、载初、天授、如意、长寿、延载、证圣、天册万岁、万岁登封、万岁通天、神功、圣历、久视、大足、长安、神龙。
+  time: 0690/0705
+  places:
+  - 洛阳
+  people:
+  - 武曌
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 武周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元690年—公元705年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE196
+    regime:
+    - 武周
+    group:
+    - 隋唐
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 武则天
+    - 武瞾
+    posthumous:
+    - 则天顺圣皇后
+    era:
+    - 光宅、垂拱、永昌、载初、天授、如意、长寿、延载、证圣、天册万岁、万岁登封、万岁通天、神功、圣历、久视、大足、长安、神龙
+- id: a6a265fa-dfe7-5d7c-aa03-880a19cb21fc
+  title: 朱晃
+  brief: 朱晃，后梁皇帝（庙号太祖，谥号神武元圣孝皇帝），公元907年—公元912年在位，年号开平、乾化。
+  time: 0907/0912
+  places:
+  - 开封
+  - 洛阳
+  people:
+  - 朱晃
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0672d8b8-b4a2-58f8-8521-6ea9545d9908
+  time_raw: 公元907年—公元912年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE197
+    regime:
+    - 后梁
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 神武元圣孝皇帝
+    era:
+    - 开平、乾化
+- id: 0672d8b8-b4a2-58f8-8521-6ea9545d9908
+  title: 朱友珪
+  brief: 朱友珪，后梁皇帝，公元912年—公元913年在位，年号凤历。
+  time: 0912/0913
+  places:
+  - 开封
+  - 洛阳
+  people:
+  - 朱友珪
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a6a265fa-dfe7-5d7c-aa03-880a19cb21fc
+  - 0a611ef6-f3ab-55b5-bb9e-52ac11e9db1b
+  time_raw: 公元912年—公元913年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE198
+    regime:
+    - 后梁
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 凤历
+- id: 0a611ef6-f3ab-55b5-bb9e-52ac11e9db1b
+  title: 朱瑱
+  brief: 朱瑱，后梁皇帝，公元913年—公元923年在位，年号乾化、贞明、龙德。
+  time: 0913/0923
+  places:
+  - 开封
+  - 洛阳
+  people:
+  - 朱瑱
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0672d8b8-b4a2-58f8-8521-6ea9545d9908
+  time_raw: 公元913年—公元923年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE199
+    regime:
+    - 后梁
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 乾化、贞明、龙德
+- id: 1062de0b-697a-567a-8fe5-16a2bd92d0a7
+  title: 李存勗
+  brief: 李存勗，后唐皇帝（庙号庄宗，谥号光圣神闵孝皇帝，又称后唐庄宗），公元923年—公元926年在位，年号同光。 灭后梁建后唐。
+  time: 0923/0926
+  places:
+  - 洛阳
+  people:
+  - 李存勗
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1f6f2491-3458-55a9-8d6b-d2cbc096e310
+  time_raw: 公元923年—公元926年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE200
+    regime:
+    - 后唐
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后唐庄宗
+    temple:
+    - 庄宗
+    posthumous:
+    - 光圣神闵孝皇帝
+    era:
+    - 同光
+- id: 1f6f2491-3458-55a9-8d6b-d2cbc096e310
+  title: 李亶
+  brief: 李亶，后唐皇帝（庙号明宗，谥号圣德和武钦孝皇帝），公元926年—公元933年在位，年号天成、长兴。
+  time: 0926/0933
+  places:
+  - 洛阳
+  people:
+  - 李亶
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1062de0b-697a-567a-8fe5-16a2bd92d0a7
+  - 5f33c695-7816-5892-be19-3e23c830218f
+  time_raw: 公元926年—公元933年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE201
+    regime:
+    - 后唐
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 明宗
+    posthumous:
+    - 圣德和武钦孝皇帝
+    era:
+    - 天成、长兴
+- id: 5f33c695-7816-5892-be19-3e23c830218f
+  title: 李从厚
+  brief: 李从厚，后唐皇帝（庙号闵宗，谥号闵皇帝），公元933年—公元934年在位，年号应顺。
+  time: 0933/0934
+  places:
+  - 洛阳
+  people:
+  - 李从厚
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1f6f2491-3458-55a9-8d6b-d2cbc096e310
+  - ffd817a6-7ed1-52e6-b67f-73dcc9107725
+  time_raw: 公元933年—公元934年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE202
+    regime:
+    - 后唐
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 闵宗
+    posthumous:
+    - 闵皇帝
+    era:
+    - 应顺
+- id: ffd817a6-7ed1-52e6-b67f-73dcc9107725
+  title: 李从珂
+  brief: 李从珂，后唐皇帝，公元934年—公元936年在位，年号清泰。
+  time: 0934/0936
+  places:
+  - 洛阳
+  people:
+  - 李从珂
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5f33c695-7816-5892-be19-3e23c830218f
+  time_raw: 公元934年—公元936年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE203
+    regime:
+    - 后唐
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 清泰
+- id: edb4aea8-b984-523d-adf1-76762f235143
+  title: 石敬瑭
+  brief: 石敬瑭，后晋皇帝（庙号高祖，谥号圣文章武明德孝皇帝，又称后晋高祖），公元936年—公元942年在位，年号天福。 割燕云十六州给契丹，建后晋。
+  time: 0936/0942
+  places:
+  - 开封
+  people:
+  - 石敬瑭
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1735bd0b-0bc3-5e50-989f-b030c8c2d166
+  time_raw: 公元936年—公元942年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE204
+    regime:
+    - 后晋
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后晋高祖
+    temple:
+    - 高祖
+    posthumous:
+    - 圣文章武明德孝皇帝
+    era:
+    - 天福
+- id: 1735bd0b-0bc3-5e50-989f-b030c8c2d166
+  title: 石重贵
+  brief: 石重贵，后晋皇帝（又称后晋出帝），公元942年—公元946年在位，年号天福、开运。
+  time: 0942/0946
+  places:
+  - 开封
+  people:
+  - 石重贵
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - edb4aea8-b984-523d-adf1-76762f235143
+  time_raw: 公元942年—公元946年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE205
+    regime:
+    - 后晋
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后晋出帝
+    era:
+    - 天福、开运
+- id: 191e87c7-3c54-592c-a011-f6f590c7a294
+  title: 刘暠
+  brief: 刘暠，后汉皇帝（庙号高祖，谥号睿文圣武昭肃孝皇帝），公元947年—公元948年在位，年号天福、乾祐。
+  time: 0947/0948
+  places:
+  - 开封
+  people:
+  - 刘暠
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bb446cbd-3e16-5d40-977f-d9ab3d807db2
+  time_raw: 公元947年—公元948年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE206
+    regime:
+    - 后汉
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 睿文圣武昭肃孝皇帝
+    era:
+    - 天福、乾祐
+- id: bb446cbd-3e16-5d40-977f-d9ab3d807db2
+  title: 刘承祐
+  brief: 刘承祐，后汉皇帝（谥号隐皇帝，又称后汉隐帝），公元948年—公元950年在位，年号乾祐。
+  time: 0948/0950
+  places:
+  - 开封
+  people:
+  - 刘承祐
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 191e87c7-3c54-592c-a011-f6f590c7a294
+  time_raw: 公元948年—公元950年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE207
+    regime:
+    - 后汉
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后汉隐帝
+    posthumous:
+    - 隐皇帝
+    era:
+    - 乾祐
+- id: eca7d79a-8eaf-5007-9491-024d153c265a
+  title: 刘旻
+  brief: 刘旻，北汉皇帝（庙号世祖，谥号神武皇帝），公元951年—公元954年在位，年号乾祐。
+  time: 0951/0954
+  places:
+  - 太原
+  people:
+  - 刘旻
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 北汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f89a463e-747a-5f23-8304-fba5e9a90ac3
+  time_raw: 公元951年—公元954年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE208
+    regime:
+    - 北汉
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 神武皇帝
+    era:
+    - 乾祐
+- id: f89a463e-747a-5f23-8304-fba5e9a90ac3
+  title: 刘钧
+  brief: 刘钧，北汉皇帝（庙号睿宗，谥号孝和皇帝），公元954年—公元968年在位，年号乾祐、天会。
+  time: 0954/0968
+  places:
+  - 太原
+  people:
+  - 刘钧
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 北汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - eca7d79a-8eaf-5007-9491-024d153c265a
+  - bd198491-ba36-51ce-b931-390e04ae7c73
+  time_raw: 公元954年—公元968年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE209
+    regime:
+    - 北汉
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 睿宗
+    posthumous:
+    - 孝和皇帝
+    era:
+    - 乾祐、天会
+- id: bd198491-ba36-51ce-b931-390e04ae7c73
+  title: 刘继恩
+  brief: 刘继恩，北汉皇帝，公元968年在位，年号天会。
+  time: 0968
+  places:
+  - 太原
+  people:
+  - 刘继恩
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 北汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f89a463e-747a-5f23-8304-fba5e9a90ac3
+  - 8c661c8d-7b02-5a2c-9691-f3c555178fa4
+  time_raw: 公元968年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE210
+    regime:
+    - 北汉
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 天会
+- id: 8c661c8d-7b02-5a2c-9691-f3c555178fa4
+  title: 刘继元
+  brief: 刘继元，北汉皇帝，公元968年—公元979年在位，年号天会、广运。
+  time: 0968/0979
+  places:
+  - 太原
+  people:
+  - 刘继元
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 北汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bd198491-ba36-51ce-b931-390e04ae7c73
+  time_raw: 公元968年—公元979年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE211
+    regime:
+    - 北汉
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 天会、广运
+- id: a8b39ebb-436a-50a5-84dd-1d67a8cdfe47
+  title: 郭威
+  brief: 郭威，后周皇帝（庙号太祖，谥号圣神恭肃文武孝皇帝，又称后周太祖），公元951年—公元954年在位，年号广顺、显德。 后周建立者。
+  time: 0951/0954
+  places:
+  - 开封
+  people:
+  - 郭威
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7df8f28f-683e-5944-be75-53508783b314
+  time_raw: 公元951年—公元954年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE212
+    regime:
+    - 后周
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后周太祖
+    temple:
+    - 太祖
+    posthumous:
+    - 圣神恭肃文武孝皇帝
+    era:
+    - 广顺、显德
+- id: 7df8f28f-683e-5944-be75-53508783b314
+  title: 郭荣
+  brief: 郭荣，后周皇帝（庙号世宗，谥号睿武孝文皇帝），公元954年—公元959年在位，年号显德。
+  time: 0954/0959
+  places:
+  - 开封
+  people:
+  - 郭荣
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a8b39ebb-436a-50a5-84dd-1d67a8cdfe47
+  - 9c042455-8b2f-54f7-932f-a180e963c536
+  time_raw: 公元954年—公元959年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE213
+    regime:
+    - 后周
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 睿武孝文皇帝
+    era:
+    - 显德
+- id: 9c042455-8b2f-54f7-932f-a180e963c536
+  title: 柴宗训
+  brief: 柴宗训，后周皇帝（谥号恭皇帝，又称后周恭帝），公元959年—公元960年在位，年号显德。
+  time: 0959/0960
+  places:
+  - 开封
+  people:
+  - 柴宗训
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7df8f28f-683e-5944-be75-53508783b314
+  time_raw: 公元959年—公元960年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE214
+    regime:
+    - 后周
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后周恭帝
+    posthumous:
+    - 恭皇帝
+    era:
+    - 显德
+- id: 6a249fef-f13c-58bf-affc-46fe62760e95
+  title: 杨溥
+  brief: 杨溥，吴皇帝（谥号睿皇帝），公元927年—公元937年在位，年号顺义、乾贞、大和、天祚。 927年称帝，吴国由王改称皇帝。
+  time: 0927/0937
+  places:
+  - 扬州
+  people:
+  - 杨溥
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元927年—公元937年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE215
+    regime:
+    - 吴
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 睿皇帝
+    era:
+    - 顺义、乾贞、大和、天祚
+- id: 7f2f49d4-a81b-5aab-a727-7b84c77fd9cb
+  title: 王建
+  brief: 王建，前蜀皇帝（庙号高祖，谥号神武圣文孝德明惠皇帝，又称前蜀高祖），公元907年—公元918年在位，年号天复、武成、永平、通正、天汉、光天。 907年称帝，建立前蜀。
+  time: 0907/0918
+  places:
+  - 成都
+  people:
+  - 王建
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 前蜀
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fbec522b-419a-5510-a5e3-73f67fdfc186
+  time_raw: 公元907年—公元918年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE216
+    regime:
+    - 前蜀
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 前蜀高祖
+    temple:
+    - 高祖
+    posthumous:
+    - 神武圣文孝德明惠皇帝
+    era:
+    - 天复、武成、永平、通正、天汉、光天
+- id: fbec522b-419a-5510-a5e3-73f67fdfc186
+  title: 王衍
+  brief: 王衍，前蜀皇帝（又称前蜀后主），公元918年—公元925年在位，年号乾德、咸康。
+  time: 0918/0925
+  places:
+  - 成都
+  people:
+  - 王衍
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 前蜀
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7f2f49d4-a81b-5aab-a727-7b84c77fd9cb
+  time_raw: 公元918年—公元925年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE217
+    regime:
+    - 前蜀
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 前蜀后主
+    era:
+    - 乾德、咸康
+- id: a022163e-a2e8-5ecc-b544-30fb07f36288
+  title: 王延钧
+  brief: 王延钧，闽皇帝（庙号惠宗，谥号齐肃明孝皇帝），公元933年—公元936年在位，年号龙启、永和。
+  time: 0933/0936
+  places:
+  - 福州
+  people:
+  - 王延钧
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 81247626-3108-54f8-b84e-4ac6e5d55ffe
+  time_raw: 公元933年—公元936年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE218
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 惠宗
+    posthumous:
+    - 齐肃明孝皇帝
+    era:
+    - 龙启、永和
+- id: 81247626-3108-54f8-b84e-4ac6e5d55ffe
+  title: 王昶
+  brief: 王昶，闽皇帝（庙号康宗），公元936年—公元939年在位，年号通文。
+  time: 0936/0939
+  places:
+  - 福州
+  people:
+  - 王昶
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a022163e-a2e8-5ecc-b544-30fb07f36288
+  - 54786567-1c5c-5ad2-ab86-ae47142c8422
+  time_raw: 公元936年—公元939年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE219
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 康宗
+    posthumous:
+    - 圣神英睿文明广武应道大弘孝皇帝
+    era:
+    - 通文
+- id: 54786567-1c5c-5ad2-ab86-ae47142c8422
+  title: 王曦
+  brief: 王曦，闽皇帝（庙号景宗），公元939年—公元944年在位，年号永隆。
+  time: 0939/0944
+  places:
+  - 福州
+  people:
+  - 王曦
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 81247626-3108-54f8-b84e-4ac6e5d55ffe
+  - c94194f0-8d6a-584b-b1e0-a8bcfe72eb7d
+  time_raw: 公元939年—公元944年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE220
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 景宗
+    posthumous:
+    - 睿文广武明圣元德隆道大孝皇帝
+    era:
+    - 永隆
+- id: c94194f0-8d6a-584b-b1e0-a8bcfe72eb7d
+  title: 王延政
+  brief: 王延政，闽皇帝，公元945年在位，年号天德。
+  time: 0945
+  places:
+  - 福州
+  people:
+  - 王延政
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 54786567-1c5c-5ad2-ab86-ae47142c8422
+  time_raw: 公元945年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE221
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 天德
+- id: 4a242ae3-3847-5849-a08f-262a6a3f372c
+  title: 刘龑
+  brief: 刘龑，南汉皇帝（庙号高祖，谥号天皇大帝），公元917年—公元942年在位，年号乾亨、白龙、大有。
+  time: 0917/0942
+  places:
+  - 广州
+  people:
+  - 刘龑
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 733f8370-348a-51da-a9ad-d8d720bb1edd
+  time_raw: 公元917年—公元942年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE222
+    regime:
+    - 南汉
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 天皇大帝
+    era:
+    - 乾亨、白龙、大有
+- id: 733f8370-348a-51da-a9ad-d8d720bb1edd
+  title: 刘玢
+  brief: 刘玢，南汉皇帝（谥号殇皇帝），公元942年—公元943年在位，年号光天。
+  time: 0942/0943
+  places:
+  - 广州
+  people:
+  - 刘玢
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4a242ae3-3847-5849-a08f-262a6a3f372c
+  - ce86df65-fc84-59cd-970f-229388b3f164
+  time_raw: 公元942年—公元943年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE223
+    regime:
+    - 南汉
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 殇皇帝
+    era:
+    - 光天
+- id: ce86df65-fc84-59cd-970f-229388b3f164
+  title: 刘晟
+  brief: 刘晟，南汉皇帝（庙号中宗，谥号文武光圣明孝皇帝），公元943年—公元958年在位，年号应干、乾和。
+  time: 0943/0958
+  places:
+  - 广州
+  people:
+  - 刘晟
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 733f8370-348a-51da-a9ad-d8d720bb1edd
+  - 6a1a0bb5-ec87-5bfe-ba17-2fdc46890304
+  time_raw: 公元943年—公元958年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE224
+    regime:
+    - 南汉
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 中宗
+    posthumous:
+    - 文武光圣明孝皇帝
+    era:
+    - 应干、乾和
+- id: 6a1a0bb5-ec87-5bfe-ba17-2fdc46890304
+  title: 刘鋹
+  brief: 刘鋹，南汉皇帝，公元958年—公元971年在位，年号大宝。
+  time: 0958/0971
+  places:
+  - 广州
+  people:
+  - 刘鋹
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ce86df65-fc84-59cd-970f-229388b3f164
+  time_raw: 公元958年—公元971年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE225
+    regime:
+    - 南汉
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 大宝
+- id: b0440f0d-13d7-58de-b38f-90f255f3c3fe
+  title: 孟知祥
+  brief: 孟知祥，后蜀皇帝（庙号高祖，谥号文武圣德英烈明孝皇帝，又称后蜀高祖），公元934年在位，年号明德。 建立后蜀。
+  time: 0934
+  places:
+  - 成都
+  people:
+  - 孟知祥
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后蜀
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b4558911-6b31-595c-a53b-09e42fa70d1d
+  time_raw: 公元934年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE226
+    regime:
+    - 后蜀
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后蜀高祖
+    temple:
+    - 高祖
+    posthumous:
+    - 文武圣德英烈明孝皇帝
+    era:
+    - 明德
+- id: b4558911-6b31-595c-a53b-09e42fa70d1d
+  title: 孟昶
+  brief: 孟昶，后蜀皇帝（谥号睿恭孝皇帝，又称后蜀后主），公元934年—公元965年在位，年号明德、广政。
+  time: 0934/0965
+  places:
+  - 成都
+  people:
+  - 孟昶
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 后蜀
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b0440f0d-13d7-58de-b38f-90f255f3c3fe
+  time_raw: 公元934年—公元965年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE227
+    regime:
+    - 后蜀
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 后蜀后主
+    posthumous:
+    - 睿恭孝皇帝
+    era:
+    - 明德、广政
+- id: af44e4ff-c6df-5cf2-8618-40862ff58712
+  title: 李昪
+  brief: 李昪，南唐皇帝（庙号烈祖，谥号光文肃武孝高皇帝，又称南唐烈祖），公元937年—公元943年在位，年号升元。 代吴建南唐。
+  time: 0937/0943
+  places:
+  - 金陵
+  people:
+  - 李昪
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 77eb41c0-8dd7-5a72-b92d-e32f31593bab
+  time_raw: 公元937年—公元943年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE228
+    regime:
+    - 南唐
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 南唐烈祖
+    temple:
+    - 烈祖
+    posthumous:
+    - 光文肃武孝高皇帝
+    era:
+    - 升元
+- id: 77eb41c0-8dd7-5a72-b92d-e32f31593bab
+  title: 李璟
+  brief: 李璟，南唐皇帝（庙号元宗，谥号明道崇德文宣孝皇帝，又称南唐元宗），公元943年—公元961年在位，年号保大、中兴、交泰。
+  time: 0943/0961
+  places:
+  - 金陵
+  people:
+  - 李璟
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - af44e4ff-c6df-5cf2-8618-40862ff58712
+  - 24d18a23-5d84-501b-bad7-e8ba0e09341d
+  time_raw: 公元943年—公元961年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE229
+    regime:
+    - 南唐
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 南唐元宗
+    temple:
+    - 元宗
+    posthumous:
+    - 明道崇德文宣孝皇帝
+    era:
+    - 保大、中兴、交泰
+- id: 24d18a23-5d84-501b-bad7-e8ba0e09341d
+  title: 李煜
+  brief: 李煜，南唐皇帝（谥号文宣，又称南唐后主），公元961年—公元975年在位，年号建隆、乾德、开宝。
+  time: 0961/0975
+  places:
+  - 金陵
+  people:
+  - 李煜
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 77eb41c0-8dd7-5a72-b92d-e32f31593bab
+  time_raw: 公元961年—公元975年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE230
+    regime:
+    - 南唐
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 南唐后主
+    posthumous:
+    - 文宣
+    era:
+    - 建隆、乾德、开宝

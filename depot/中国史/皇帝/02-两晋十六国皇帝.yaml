@@ -1,0 +1,2571 @@
+version: 1
+document_id: d0549ee4-53d2-5161-8bc0-dab265386cab
+events:
+- id: 8086ca96-000f-56b9-8c32-aa1a551fb530
+  title: 司马炎
+  brief: 司马炎，西晋皇帝（庙号世祖，谥号武皇帝，又称晋武帝），公元265年—公元290年在位，年号泰始、咸宁、太康、太熙。 代魏称帝，灭吴统一全国。
+  time: 0265/0290
+  places:
+  - 洛阳
+  people:
+  - 司马炎
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a7192211-fe9e-58af-b3b7-9917e7edd50a
+  time_raw: 公元265年—公元290年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE045
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋武帝
+    temple:
+    - 世祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 泰始、咸宁、太康、太熙
+- id: a7192211-fe9e-58af-b3b7-9917e7edd50a
+  title: 司马衷
+  brief: 司马衷，西晋皇帝（谥号孝惠皇帝，又称晋惠帝），公元290年—公元306年在位，年号永平、元康、永康、永宁、太安、永安、建武、永兴、光熙。
+  time: 0290/0306
+  places:
+  - 洛阳
+  people:
+  - 司马衷
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8086ca96-000f-56b9-8c32-aa1a551fb530
+  - b660637d-45d2-5df3-8307-8770af76e9f1
+  time_raw: 公元290年—公元306年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE046
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋惠帝
+    posthumous:
+    - 孝惠皇帝
+    era:
+    - 永平、元康、永康、永宁、太安、永安、建武、永兴、光熙
+- id: b660637d-45d2-5df3-8307-8770af76e9f1
+  title: 司马伦
+  brief: 司马伦，西晋皇帝，公元301年在位，年号建始。
+  time: '0301'
+  places:
+  - 洛阳
+  people:
+  - 司马伦
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a7192211-fe9e-58af-b3b7-9917e7edd50a
+  - 9af3db98-b0eb-52bf-9f9d-d14f3653da5a
+  time_raw: 公元301年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE047
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 建始
+- id: 9af3db98-b0eb-52bf-9f9d-d14f3653da5a
+  title: 司马炽
+  brief: 司马炽，西晋皇帝（谥号孝怀皇帝，又称晋怀帝），公元306年—公元311年在位，年号永嘉。
+  time: 0306/0311
+  places:
+  - 洛阳
+  people:
+  - 司马炽
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b660637d-45d2-5df3-8307-8770af76e9f1
+  - 8ec665e9-fa25-5925-9e6f-a49b68a9fc3d
+  time_raw: 公元306年—公元311年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE048
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋怀帝
+    posthumous:
+    - 孝怀皇帝
+    era:
+    - 永嘉
+- id: 8ec665e9-fa25-5925-9e6f-a49b68a9fc3d
+  title: 司马邺
+  brief: 司马邺，西晋皇帝（谥号孝愍皇帝，又称晋愍帝），公元313年—公元316年在位，年号建兴。
+  time: 0313/0316
+  places:
+  - 洛阳
+  people:
+  - 司马邺
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9af3db98-b0eb-52bf-9f9d-d14f3653da5a
+  time_raw: 公元313年—公元316年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE049
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋愍帝
+    posthumous:
+    - 孝愍皇帝
+    era:
+    - 建兴
+- id: cfce5f3a-e253-5ac7-a8eb-cf72ad78ef29
+  title: 司马睿
+  brief: 司马睿，东晋皇帝（庙号中宗，谥号元皇帝，又称晋元帝），公元317年—公元322年在位，年号建武、太兴、永昌。 东晋开国皇帝，定都建康。
+  time: 0317/0322
+  places:
+  - 建康
+  people:
+  - 司马睿
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1400bbd8-a517-58b5-8007-dcfb88ad6519
+  time_raw: 公元317年—公元322年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE050
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋元帝
+    temple:
+    - 中宗
+    posthumous:
+    - 元皇帝
+    era:
+    - 建武、太兴、永昌
+- id: 1400bbd8-a517-58b5-8007-dcfb88ad6519
+  title: 司马绍
+  brief: 司马绍，东晋皇帝（庙号肃祖，谥号明皇帝，又称晋明帝），公元322年—公元325年在位，年号太宁。
+  time: 0322/0325
+  places:
+  - 建康
+  people:
+  - 司马绍
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cfce5f3a-e253-5ac7-a8eb-cf72ad78ef29
+  - e1026baf-4839-534e-b1f8-38512bc3f29c
+  time_raw: 公元322年—公元325年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE051
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋明帝
+    temple:
+    - 肃祖
+    posthumous:
+    - 明皇帝
+    era:
+    - 太宁
+- id: e1026baf-4839-534e-b1f8-38512bc3f29c
+  title: 司马衍
+  brief: 司马衍，东晋皇帝（庙号显宗，谥号成皇帝，又称晋成帝），公元325年—公元342年在位，年号咸和、咸康。
+  time: 0325/0342
+  places:
+  - 建康
+  people:
+  - 司马衍
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1400bbd8-a517-58b5-8007-dcfb88ad6519
+  - 02e6e035-b1a3-574c-bb86-1481bcafb367
+  time_raw: 公元325年—公元342年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE052
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋成帝
+    temple:
+    - 显宗
+    posthumous:
+    - 成皇帝
+    era:
+    - 咸和、咸康
+- id: 02e6e035-b1a3-574c-bb86-1481bcafb367
+  title: 司马岳
+  brief: 司马岳，东晋皇帝（谥号康皇帝，又称晋康帝），公元342年—公元344年在位，年号建元。
+  time: 0342/0344
+  places:
+  - 建康
+  people:
+  - 司马岳
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e1026baf-4839-534e-b1f8-38512bc3f29c
+  - 93333d7e-c634-55a3-9da2-991daa338cb9
+  time_raw: 公元342年—公元344年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE053
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋康帝
+    posthumous:
+    - 康皇帝
+    era:
+    - 建元
+- id: 93333d7e-c634-55a3-9da2-991daa338cb9
+  title: 司马聃
+  brief: 司马聃，东晋皇帝（庙号孝宗，谥号穆皇帝，又称晋穆帝），公元344年—公元361年在位，年号永和、升平。
+  time: 0344/0361
+  places:
+  - 建康
+  people:
+  - 司马聃
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 02e6e035-b1a3-574c-bb86-1481bcafb367
+  - 39981ccd-beb9-582a-8d8b-cc88bb724d2d
+  time_raw: 公元344年—公元361年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE054
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋穆帝
+    temple:
+    - 孝宗
+    posthumous:
+    - 穆皇帝
+    era:
+    - 永和、升平
+- id: 39981ccd-beb9-582a-8d8b-cc88bb724d2d
+  title: 司马丕
+  brief: 司马丕，东晋皇帝（谥号哀皇帝，又称晋哀帝），公元361年—公元365年在位，年号隆和、兴宁。
+  time: 0361/0365
+  places:
+  - 建康
+  people:
+  - 司马丕
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 93333d7e-c634-55a3-9da2-991daa338cb9
+  - 0a1bd7bb-a3af-5957-ae9c-b8f956c24a39
+  time_raw: 公元361年—公元365年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE055
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋哀帝
+    posthumous:
+    - 哀皇帝
+    era:
+    - 隆和、兴宁
+- id: 0a1bd7bb-a3af-5957-ae9c-b8f956c24a39
+  title: 司马奕
+  brief: 司马奕，东晋皇帝（谥号废帝，又称晋废帝），公元365年—公元371年在位，年号太和。
+  time: 0365/0371
+  places:
+  - 建康
+  people:
+  - 司马奕
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 39981ccd-beb9-582a-8d8b-cc88bb724d2d
+  - 9d87051c-f7ae-5265-aaff-2414c5e18354
+  time_raw: 公元365年—公元371年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE056
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋废帝
+    posthumous:
+    - 废帝
+    era:
+    - 太和
+- id: 9d87051c-f7ae-5265-aaff-2414c5e18354
+  title: 司马昱
+  brief: 司马昱，东晋皇帝（庙号太宗，谥号简文皇帝，又称晋简文帝），公元371年—公元372年在位，年号咸安。
+  time: 0371/0372
+  places:
+  - 建康
+  people:
+  - 司马昱
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0a1bd7bb-a3af-5957-ae9c-b8f956c24a39
+  - 3bc32945-2106-5409-ae87-1d47b252903d
+  time_raw: 公元371年—公元372年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE057
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋简文帝
+    temple:
+    - 太宗
+    posthumous:
+    - 简文皇帝
+    era:
+    - 咸安
+- id: 3bc32945-2106-5409-ae87-1d47b252903d
+  title: 司马曜
+  brief: 司马曜，东晋皇帝（庙号烈宗，谥号孝武皇帝，又称晋孝武帝），公元372年—公元396年在位，年号宁康、太元。
+  time: 0372/0396
+  places:
+  - 建康
+  people:
+  - 司马曜
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9d87051c-f7ae-5265-aaff-2414c5e18354
+  - 389b1df9-473a-58cb-a473-c96c4cfe0250
+  time_raw: 公元372年—公元396年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE058
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋孝武帝
+    temple:
+    - 烈宗
+    posthumous:
+    - 孝武皇帝
+    era:
+    - 宁康、太元
+- id: 389b1df9-473a-58cb-a473-c96c4cfe0250
+  title: 司马德宗
+  brief: 司马德宗，东晋皇帝（谥号安皇帝，又称晋安帝），公元396年—公元418年在位，年号隆安、元兴、义熙。
+  time: 0396/0418
+  places:
+  - 建康
+  people:
+  - 司马德宗
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3bc32945-2106-5409-ae87-1d47b252903d
+  - 7d19f768-275c-558f-a300-70fd62ca6bd7
+  time_raw: 公元396年—公元418年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE059
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋安帝
+    posthumous:
+    - 安皇帝
+    era:
+    - 隆安、元兴、义熙
+- id: 7d19f768-275c-558f-a300-70fd62ca6bd7
+  title: 司马德文
+  brief: 司马德文，东晋皇帝（谥号恭皇帝，又称晋恭帝），公元418年—公元420年在位，年号元熙。
+  time: 0418/0420
+  places:
+  - 建康
+  people:
+  - 司马德文
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 东晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 389b1df9-473a-58cb-a473-c96c4cfe0250
+  time_raw: 公元418年—公元420年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE060
+    regime:
+    - 东晋
+    group:
+    - 晋
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 晋恭帝
+    posthumous:
+    - 恭皇帝
+    era:
+    - 元熙
+- id: c484478c-713d-58b6-920a-166aa949e9ac
+  title: 李雄
+  brief: 李雄，成汉皇帝（庙号太宗，谥号武皇帝），公元304年—公元334年在位，年号建兴、玉衡、晏平。 成汉建立者，304年称成都王，306年称帝。
+  time: 0304/0334
+  places:
+  - 成都
+  people:
+  - 李雄
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 成汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 33a27652-9c60-5592-9dec-a755610741ef
+  time_raw: 公元304年—公元334年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE061
+    regime:
+    - 成汉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 武皇帝
+    era:
+    - 建兴、玉衡、晏平
+- id: 33a27652-9c60-5592-9dec-a755610741ef
+  title: 李班
+  brief: 李班，成汉皇帝（谥号哀皇帝），公元334年在位，年号玉衡。
+  time: '0334'
+  places:
+  - 成都
+  people:
+  - 李班
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 成汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c484478c-713d-58b6-920a-166aa949e9ac
+  - a6ed5e20-0022-5bf0-960f-d5e62baef391
+  time_raw: 公元334年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE062
+    regime:
+    - 成汉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 哀皇帝
+    era:
+    - 玉衡
+- id: a6ed5e20-0022-5bf0-960f-d5e62baef391
+  title: 李期
+  brief: 李期，成汉皇帝（谥号幽公），公元334年—公元338年在位，年号玉恒。
+  time: 0334/0338
+  places:
+  - 成都
+  people:
+  - 李期
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 成汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 33a27652-9c60-5592-9dec-a755610741ef
+  - cf93ef80-dee5-5dd1-b4b8-86ab1a55371b
+  time_raw: 公元334年—公元338年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE063
+    regime:
+    - 成汉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 幽公
+    era:
+    - 玉恒
+- id: cf93ef80-dee5-5dd1-b4b8-86ab1a55371b
+  title: 李寿
+  brief: 李寿，成汉皇帝（庙号中宗，谥号昭文皇帝），公元338年—公元343年在位，年号汉兴。
+  time: 0338/0343
+  places:
+  - 成都
+  people:
+  - 李寿
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 成汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a6ed5e20-0022-5bf0-960f-d5e62baef391
+  - 866b24be-c480-50a9-ad05-02acac6c012d
+  time_raw: 公元338年—公元343年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE064
+    regime:
+    - 成汉
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 中宗
+    posthumous:
+    - 昭文皇帝
+    era:
+    - 汉兴
+- id: 866b24be-c480-50a9-ad05-02acac6c012d
+  title: 李势
+  brief: 李势，成汉皇帝（谥号归义候），公元343年—公元347年在位，年号太和、嘉宁。
+  time: 0343/0347
+  places:
+  - 成都
+  people:
+  - 李势
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 成汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cf93ef80-dee5-5dd1-b4b8-86ab1a55371b
+  time_raw: 公元343年—公元347年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE065
+    regime:
+    - 成汉
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 归义候
+    era:
+    - 太和、嘉宁
+- id: 474ad047-d2d8-5291-8a09-608557d80afd
+  title: 刘渊
+  brief: 刘渊，汉赵皇帝（庙号高祖，谥号光文皇帝），公元304年—公元310年在位，年号元熙、元凤、河瑞。 汉赵建立者，304年称汉王，308年称帝。
+  time: 0304/0310
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘渊
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1ae30500-69c5-5f18-ad2e-d7cfa01be1fd
+  time_raw: 公元304年—公元310年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE066
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 光文皇帝
+    era:
+    - 元熙、元凤、河瑞
+- id: 1ae30500-69c5-5f18-ad2e-d7cfa01be1fd
+  title: 刘和
+  brief: 刘和，汉赵皇帝，公元310年在位，年号河瑞。
+  time: '0310'
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘和
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 474ad047-d2d8-5291-8a09-608557d80afd
+  - 30348c81-71a0-5245-981e-bc88b14b50d8
+  time_raw: 公元310年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE067
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 河瑞
+- id: 30348c81-71a0-5245-981e-bc88b14b50d8
+  title: 刘聪
+  brief: 刘聪，汉赵皇帝（庙号烈宗，谥号昭武皇帝），公元310年—公元318年在位，年号光兴、嘉平、建元、麟嘉。
+  time: 0310/0318
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘聪
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1ae30500-69c5-5f18-ad2e-d7cfa01be1fd
+  - 342da95a-caf3-5f69-805a-1dcb0644e8ba
+  time_raw: 公元310年—公元318年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE068
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈宗
+    posthumous:
+    - 昭武皇帝
+    era:
+    - 光兴、嘉平、建元、麟嘉
+- id: 342da95a-caf3-5f69-805a-1dcb0644e8ba
+  title: 刘粲
+  brief: 刘粲，汉赵皇帝（谥号隐皇帝），公元318年在位，年号汉昌。
+  time: 0318
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘粲
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 30348c81-71a0-5245-981e-bc88b14b50d8
+  - 6a6c02f2-0327-5d45-a7c2-5d69164dc878
+  time_raw: 公元318年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE069
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 隐皇帝
+    era:
+    - 汉昌
+- id: 6a6c02f2-0327-5d45-a7c2-5d69164dc878
+  title: 靳准
+  brief: 靳准，汉赵天王，公元318年在位。 杀刘粲后自称汉天王，不久被杀。
+  time: 0318
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 靳准
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 342da95a-caf3-5f69-805a-1dcb0644e8ba
+  - ca2346ea-90f1-58c9-9648-0ef0d402747b
+  time_raw: 公元318年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE070
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 天王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 天王
+- id: ca2346ea-90f1-58c9-9648-0ef0d402747b
+  title: 刘曜
+  brief: 刘曜，汉赵皇帝，公元318年—公元328年在位，年号光初。 319年改国号为赵，史称前赵。
+  time: 0318/0328
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘曜
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6a6c02f2-0327-5d45-a7c2-5d69164dc878
+  - a1cedcc1-9868-51a0-9d3e-842d3c3bb30d
+  time_raw: 公元318年—公元328年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE071
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 光初
+- id: a1cedcc1-9868-51a0-9d3e-842d3c3bb30d
+  title: 刘熙
+  brief: 刘熙，汉赵皇帝，公元329年在位，年号光初。
+  time: 0329
+  places:
+  - 平阳
+  - 长安
+  people:
+  - 刘熙
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 汉赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ca2346ea-90f1-58c9-9648-0ef0d402747b
+  time_raw: 公元329年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE072
+    regime:
+    - 汉赵
+    group:
+    - 十六国
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 光初
+- id: 5cee8f88-a74c-5d56-929b-9f7d2b5e8ec9
+  title: 石勒
+  brief: 石勒，后赵皇帝（庙号高祖，谥号明皇帝），公元319年—公元333年在位，年号建平。 后赵建立者。
+  time: 0319/0333
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石勒
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - adc8c367-b2c7-5918-8afe-0b57c6166791
+  time_raw: 公元319年—公元333年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE073
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 明皇帝
+    era:
+    - 建平
+- id: adc8c367-b2c7-5918-8afe-0b57c6166791
+  title: 石弘
+  brief: 石弘，后赵皇帝，公元333年—公元334年在位，年号建平、延熙。
+  time: 0333/0334
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石弘
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5cee8f88-a74c-5d56-929b-9f7d2b5e8ec9
+  - 1ee27aab-5980-523c-9dfc-8acce691e07b
+  time_raw: 公元333年—公元334年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE074
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 建平、延熙
+- id: 1ee27aab-5980-523c-9dfc-8acce691e07b
+  title: 石虎
+  brief: 石虎，后赵皇帝（庙号太祖，谥号武皇帝），公元334年—公元349年在位，年号延熙、建武、太宁。
+  time: 0334/0349
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石虎
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - adc8c367-b2c7-5918-8afe-0b57c6166791
+  - 04b0d108-4f92-5f0c-b19d-99739fcddbd7
+  time_raw: 公元334年—公元349年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE075
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 延熙、建武、太宁
+- id: 04b0d108-4f92-5f0c-b19d-99739fcddbd7
+  title: 石世
+  brief: 石世，后赵皇帝，公元349年在位，年号太宁。
+  time: 0349
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石世
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1ee27aab-5980-523c-9dfc-8acce691e07b
+  - 739dcd7d-a446-56bd-a7c4-48fab77eb022
+  time_raw: 公元349年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE076
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 太宁
+- id: 739dcd7d-a446-56bd-a7c4-48fab77eb022
+  title: 石遵
+  brief: 石遵，后赵皇帝，公元349年在位，年号太宁。
+  time: 0349
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石遵
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 04b0d108-4f92-5f0c-b19d-99739fcddbd7
+  - 6774fddd-fe3d-5b81-9eb7-2ce93296fe83
+  time_raw: 公元349年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE077
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 太宁
+- id: 6774fddd-fe3d-5b81-9eb7-2ce93296fe83
+  title: 石鉴
+  brief: 石鉴，后赵皇帝，公元349年—公元350年在位，年号太宁、青龙。
+  time: 0349/0350
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石鉴
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 739dcd7d-a446-56bd-a7c4-48fab77eb022
+  - ce3c50c8-96ec-5203-bf94-2922e23add59
+  time_raw: 公元349年—公元350年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE078
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 太宁、青龙
+- id: ce3c50c8-96ec-5203-bf94-2922e23add59
+  title: 石袛
+  brief: 石袛，后赵皇帝，公元350年—公元351年在位，年号永宁。
+  time: 0350/0351
+  places:
+  - 襄国
+  - 邺
+  people:
+  - 石袛
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后赵
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6774fddd-fe3d-5b81-9eb7-2ce93296fe83
+  time_raw: 公元350年—公元351年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE079
+    regime:
+    - 后赵
+    group:
+    - 十六国
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 永宁
+- id: d2adf87e-7223-5c26-8d0c-52f8b982a2f8
+  title: 慕容俊
+  brief: 慕容俊，前燕皇帝（庙号烈祖，谥号景明皇帝），公元348年—公元360年在位，年号元玺、光寿。 352年称帝，前燕入主中原。
+  time: 0348/0360
+  places:
+  - 邺
+  people:
+  - 慕容俊
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0563cdce-5a9d-5de2-92da-92e9973a56c9
+  time_raw: 公元348年—公元360年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE080
+    regime:
+    - 前燕
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈祖
+    posthumous:
+    - 景明皇帝
+    era:
+    - 元玺、光寿
+- id: 0563cdce-5a9d-5de2-92da-92e9973a56c9
+  title: 慕容暐
+  brief: 慕容暐，前燕皇帝（谥号幽皇帝，又称慕容𬀩），公元360年—公元370年在位，年号建熙。
+  time: 0360/0370
+  places:
+  - 邺
+  people:
+  - 慕容暐
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d2adf87e-7223-5c26-8d0c-52f8b982a2f8
+  time_raw: 公元360年—公元370年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE081
+    regime:
+    - 前燕
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 慕容𬀩
+    posthumous:
+    - 幽皇帝
+    era:
+    - 建熙
+- id: a3355458-c30b-5897-900a-165af4b3b576
+  title: 苻健
+  brief: 苻健，前秦皇帝（庙号高祖，谥号景明皇帝），公元351年—公元355年在位，年号皇始。
+  time: 0351/0355
+  places:
+  - 长安
+  people:
+  - 苻健
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 07a881dd-f181-519b-a2fb-222477008c8f
+  time_raw: 公元351年—公元355年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE082
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 景明皇帝
+    era:
+    - 皇始
+- id: 07a881dd-f181-519b-a2fb-222477008c8f
+  title: 苻生
+  brief: 苻生，前秦皇帝，公元355年—公元357年在位，年号寿光。
+  time: 0355/0357
+  places:
+  - 长安
+  people:
+  - 苻生
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a3355458-c30b-5897-900a-165af4b3b576
+  - 9c40c627-6429-5496-9693-7d2654a3bd84
+  time_raw: 公元355年—公元357年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE083
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 寿光
+- id: 9c40c627-6429-5496-9693-7d2654a3bd84
+  title: 苻坚
+  brief: 苻坚，前秦皇帝（庙号世祖，谥号宣昭皇帝），公元357年—公元385年在位，年号永兴、甘露、建元。 任用王猛，一度统一北方，淝水之战败于东晋。
+  time: 0357/0385
+  places:
+  - 长安
+  people:
+  - 苻坚
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 07a881dd-f181-519b-a2fb-222477008c8f
+  - 73ffb3d3-f311-5ea4-9c14-ed99206672df
+  time_raw: 公元357年—公元385年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE084
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 宣昭皇帝
+    era:
+    - 永兴、甘露、建元
+- id: 73ffb3d3-f311-5ea4-9c14-ed99206672df
+  title: 苻丕
+  brief: 苻丕，前秦皇帝（谥号哀平皇帝），公元385年—公元386年在位，年号太安。
+  time: 0385/0386
+  places:
+  - 长安
+  people:
+  - 苻丕
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9c40c627-6429-5496-9693-7d2654a3bd84
+  - fd8a501c-5dad-5e8c-bb36-3bc66070453d
+  time_raw: 公元385年—公元386年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE085
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 哀平皇帝
+    era:
+    - 太安
+- id: fd8a501c-5dad-5e8c-bb36-3bc66070453d
+  title: 苻登
+  brief: 苻登，前秦皇帝（庙号太宗，谥号高皇帝），公元386年—公元394年在位，年号太初。
+  time: 0386/0394
+  places:
+  - 长安
+  people:
+  - 苻登
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 73ffb3d3-f311-5ea4-9c14-ed99206672df
+  - d34e78c2-99c7-5e90-b538-1640fe8363d0
+  time_raw: 公元386年—公元394年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE086
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 高皇帝
+    era:
+    - 太初
+- id: d34e78c2-99c7-5e90-b538-1640fe8363d0
+  title: 苻崇
+  brief: 苻崇，前秦皇帝，公元394年在位，年号延初。
+  time: 0394
+  places:
+  - 长安
+  people:
+  - 苻崇
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fd8a501c-5dad-5e8c-bb36-3bc66070453d
+  time_raw: 公元394年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE087
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 延初
+- id: 7a098967-58bf-546a-8b3f-c12695594753
+  title: 慕容垂
+  brief: 慕容垂，后燕皇帝（庙号世祖，谥号成武皇帝），公元384年—公元396年在位，年号燕元、建兴。
+  time: 0384/0396
+  places:
+  - 中山
+  people:
+  - 慕容垂
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 630d4931-563d-56d3-a695-11378fd58e97
+  time_raw: 公元384年—公元396年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE088
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 成武皇帝
+    era:
+    - 燕元、建兴
+- id: 630d4931-563d-56d3-a695-11378fd58e97
+  title: 慕容宝
+  brief: 慕容宝，后燕皇帝（庙号烈宗，谥号惠愍皇帝），公元396年—公元398年在位，年号永康。
+  time: 0396/0398
+  places:
+  - 中山
+  people:
+  - 慕容宝
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7a098967-58bf-546a-8b3f-c12695594753
+  - 65067090-de79-59d7-905c-d37e3558cd9b
+  time_raw: 公元396年—公元398年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE089
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈宗
+    posthumous:
+    - 惠愍皇帝
+    era:
+    - 永康
+- id: 65067090-de79-59d7-905c-d37e3558cd9b
+  title: 慕容详
+  brief: 慕容详，后燕皇帝，公元397年在位，年号建始。
+  time: 0397
+  places:
+  - 中山
+  people:
+  - 慕容详
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 630d4931-563d-56d3-a695-11378fd58e97
+  - d8812551-efa0-5a7d-9f5f-694f9517bdbf
+  time_raw: 公元397年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE090
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 建始
+- id: d8812551-efa0-5a7d-9f5f-694f9517bdbf
+  title: 慕容麟
+  brief: 慕容麟，后燕皇帝，公元397年在位，年号延平。
+  time: 0397
+  places:
+  - 中山
+  people:
+  - 慕容麟
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 65067090-de79-59d7-905c-d37e3558cd9b
+  - 9476ba5d-565e-5292-a54c-f47e903332af
+  time_raw: 公元397年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE091
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 延平
+- id: 9476ba5d-565e-5292-a54c-f47e903332af
+  title: 慕容盛
+  brief: 慕容盛，后燕皇帝（庙号中宗，谥号昭武皇帝），公元398年—公元401年在位，年号建平、长乐。
+  time: 0398/0401
+  places:
+  - 中山
+  people:
+  - 慕容盛
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d8812551-efa0-5a7d-9f5f-694f9517bdbf
+  - 8981b03a-5de6-5339-893e-fd7b44b67fe5
+  time_raw: 公元398年—公元401年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE092
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 中宗
+    posthumous:
+    - 昭武皇帝
+    era:
+    - 建平、长乐
+- id: 8981b03a-5de6-5339-893e-fd7b44b67fe5
+  title: 慕容熙
+  brief: 慕容熙，后燕皇帝（谥号昭文皇帝），公元401年—公元407年在位，年号光始、建始。
+  time: 0401/0407
+  places:
+  - 中山
+  people:
+  - 慕容熙
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9476ba5d-565e-5292-a54c-f47e903332af
+  time_raw: 公元401年—公元407年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE093
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 昭文皇帝
+    era:
+    - 光始、建始
+- id: a847a0de-d9b0-5bd7-9d52-c2c662f52d53
+  title: 高云
+  brief: 高云，北燕皇帝（谥号惠懿皇帝），公元407年—公元409年在位，年号正始。
+  time: 0407/0409
+  places:
+  - 龙城
+  people:
+  - 高云
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3b13487a-7998-5867-a720-2d95e3f2fb7c
+  time_raw: 公元407年—公元409年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE094
+    regime:
+    - 北燕
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 惠懿皇帝
+    era:
+    - 正始
+- id: 3b13487a-7998-5867-a720-2d95e3f2fb7c
+  title: 冯跋
+  brief: 冯跋，北燕皇帝（庙号太祖，谥号文成皇帝），公元409年—公元430年在位，年号太平。
+  time: 0409/0430
+  places:
+  - 龙城
+  people:
+  - 冯跋
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a847a0de-d9b0-5bd7-9d52-c2c662f52d53
+  - 2899ee6d-9207-5a16-ab85-1d3ad97ecae0
+  time_raw: 公元409年—公元430年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE095
+    regime:
+    - 北燕
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 文成皇帝
+    era:
+    - 太平
+- id: 2899ee6d-9207-5a16-ab85-1d3ad97ecae0
+  title: 冯弘
+  brief: 冯弘，北燕皇帝（谥号昭文皇帝），公元430年—公元436年在位，年号太兴。
+  time: 0430/0436
+  places:
+  - 龙城
+  people:
+  - 冯弘
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3b13487a-7998-5867-a720-2d95e3f2fb7c
+  time_raw: 公元430年—公元436年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE096
+    regime:
+    - 北燕
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 昭文皇帝
+    era:
+    - 太兴
+- id: 9d903c1d-6cbd-5791-bec2-f696dd6db1b2
+  title: 慕容德
+  brief: 慕容德，南燕皇帝（庙号世宗，谥号献武皇帝），公元398年—公元405年在位，年号建平。
+  time: 0398/0405
+  places:
+  - 广固
+  people:
+  - 慕容德
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 南燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 45b2d6a0-f03f-524b-b10e-464aad4f2760
+  time_raw: 公元398年—公元405年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE097
+    regime:
+    - 南燕
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 献武皇帝
+    era:
+    - 建平
+- id: 45b2d6a0-f03f-524b-b10e-464aad4f2760
+  title: 慕容超
+  brief: 慕容超，南燕皇帝，公元405年—公元410年在位，年号太上。
+  time: 0405/0410
+  places:
+  - 广固
+  people:
+  - 慕容超
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 南燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9d903c1d-6cbd-5791-bec2-f696dd6db1b2
+  time_raw: 公元405年—公元410年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE098
+    regime:
+    - 南燕
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 太上
+- id: 829aeb13-816d-5aa5-a3f4-c0856d9431bd
+  title: 姚苌
+  brief: 姚苌，后秦皇帝（庙号太祖，谥号武昭皇帝），公元384年—公元394年在位，年号白雀、建初。 后秦建立者。
+  time: 0384/0394
+  places:
+  - 长安
+  people:
+  - 姚苌
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1e6028d1-97d4-588b-b081-9a87b5171322
+  time_raw: 公元384年—公元394年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE099
+    regime:
+    - 后秦
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武昭皇帝
+    era:
+    - 白雀、建初
+- id: 1e6028d1-97d4-588b-b081-9a87b5171322
+  title: 姚兴
+  brief: 姚兴，后秦皇帝（庙号高祖，谥号文桓皇帝），公元394年—公元416年在位，年号皇初、弘始。
+  time: 0394/0416
+  places:
+  - 长安
+  people:
+  - 姚兴
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 829aeb13-816d-5aa5-a3f4-c0856d9431bd
+  - 1bbaa95d-759f-5e16-9e34-83c002bb2b50
+  time_raw: 公元394年—公元416年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE100
+    regime:
+    - 后秦
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 文桓皇帝
+    era:
+    - 皇初、弘始
+- id: 1bbaa95d-759f-5e16-9e34-83c002bb2b50
+  title: 姚泓
+  brief: 姚泓，后秦皇帝，公元416年—公元417年在位，年号永和。
+  time: 0416/0417
+  places:
+  - 长安
+  people:
+  - 姚泓
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1e6028d1-97d4-588b-b081-9a87b5171322
+  time_raw: 公元416年—公元417年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE101
+    regime:
+    - 后秦
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 永和
+- id: c350d6b0-db87-5b9f-b918-ae2c344e1c20
+  title: 赫连勃勃
+  brief: 赫连勃勃，夏皇帝（庙号世祖，谥号武烈皇帝），公元407年—公元425年在位，年号龙升、凤翔、昌武、真兴。 胡夏建立者，建统万城。
+  time: 0407/0425
+  places:
+  - 统万城
+  people:
+  - 赫连勃勃
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7b0d06f7-27b0-5b3b-8eb6-fede85e5c0b3
+  time_raw: 公元407年—公元425年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE102
+    regime:
+    - 夏
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 武烈皇帝
+    era:
+    - 龙升、凤翔、昌武、真兴
+- id: 7b0d06f7-27b0-5b3b-8eb6-fede85e5c0b3
+  title: 赫连昌
+  brief: 赫连昌，夏皇帝，公元425年—公元428年在位，年号承光。
+  time: 0425/0428
+  places:
+  - 统万城
+  people:
+  - 赫连昌
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c350d6b0-db87-5b9f-b918-ae2c344e1c20
+  - 45befbcd-cfc3-5586-8457-bf61d504fcb2
+  time_raw: 公元425年—公元428年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE103
+    regime:
+    - 夏
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 承光
+- id: 45befbcd-cfc3-5586-8457-bf61d504fcb2
+  title: 赫连定
+  brief: 赫连定，夏皇帝，公元428年—公元431年在位，年号胜光。
+  time: 0428/0431
+  places:
+  - 统万城
+  people:
+  - 赫连定
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7b0d06f7-27b0-5b3b-8eb6-fede85e5c0b3
+  time_raw: 公元428年—公元431年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE104
+    regime:
+    - 夏
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 胜光
+- id: 9dd609fe-0cc6-5930-9215-b8b07258885d
+  title: 冉闵
+  brief: 冉闵，冉魏皇帝（又称冉魏武悼天王），公元350年—公元352年在位。 冉魏建立者，称帝，都邺。 冉魏建立者，颁布杀胡令。
+  time: 0350/0352
+  places:
+  - 邺
+  people:
+  - 冉闵
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 冉魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元350年—公元352年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE105
+    regime:
+    - 冉魏
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 冉魏武悼天王
+- id: 4dfb9678-301c-5217-a6d2-b6a2a235d4d6
+  title: 桓玄
+  brief: 桓玄，桓楚皇帝（又称楚帝），公元403年—公元404年在位。 东晋权臣，403年逼晋安帝禅位称帝，国号楚，次年被讨平。 东晋权臣，403年逼晋安帝禅位称帝，国号楚。
+  time: 0403/0404
+  places:
+  - 建康
+  people:
+  - 桓玄
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 桓楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元403年—公元404年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE106
+    regime:
+    - 桓楚
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 楚帝

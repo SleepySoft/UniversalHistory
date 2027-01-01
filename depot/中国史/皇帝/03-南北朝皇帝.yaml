@@ -1,0 +1,2657 @@
+version: 1
+document_id: a5f279de-dd05-5f55-94a2-d488c8423b7b
+events:
+- id: 67cc6d03-24bf-5ebc-ad17-ea941a0b5bde
+  title: 刘裕
+  brief: 刘裕，刘宋皇帝（庙号高祖，谥号武皇帝），公元420年—公元422年在位，年号永初。 代晋建宋，开始南朝。
+  time: 0420/0422
+  places:
+  - 建康
+  people:
+  - 刘裕
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 46f5c030-7004-5432-b6ab-0a9588f5810e
+  time_raw: 公元420年—公元422年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE107
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 永初
+- id: 46f5c030-7004-5432-b6ab-0a9588f5810e
+  title: 刘义符
+  brief: 刘义符，刘宋皇帝（谥号少帝），公元422年—公元424年在位，年号景平。
+  time: 0422/0424
+  places:
+  - 建康
+  people:
+  - 刘义符
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 67cc6d03-24bf-5ebc-ad17-ea941a0b5bde
+  - b1062f14-2ec5-569e-a84d-6bca9c3ec8b9
+  time_raw: 公元422年—公元424年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE108
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 少帝
+    era:
+    - 景平
+- id: b1062f14-2ec5-569e-a84d-6bca9c3ec8b9
+  title: 刘义隆
+  brief: 刘义隆，刘宋皇帝（庙号太祖，谥号文皇帝），公元424年—公元453年在位，年号元嘉。
+  time: 0424/0453
+  places:
+  - 建康
+  people:
+  - 刘义隆
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 46f5c030-7004-5432-b6ab-0a9588f5810e
+  - 5ce5876a-8d94-5ae9-8d42-bbbe9deb5cac
+  time_raw: 公元424年—公元453年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE109
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 文皇帝
+    era:
+    - 元嘉
+- id: 5ce5876a-8d94-5ae9-8d42-bbbe9deb5cac
+  title: 刘劭
+  brief: 刘劭，刘宋皇帝（谥号元凶劭），公元453年在位，年号太初。
+  time: '0453'
+  places:
+  - 建康
+  people:
+  - 刘劭
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b1062f14-2ec5-569e-a84d-6bca9c3ec8b9
+  - 5a73eca8-173b-5726-9286-41712b7c2a7a
+  time_raw: 公元453年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE110
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 元凶劭
+    era:
+    - 太初
+- id: 5a73eca8-173b-5726-9286-41712b7c2a7a
+  title: 刘骏
+  brief: 刘骏，刘宋皇帝（庙号世祖，谥号孝武皇帝），公元453年—公元464年在位，年号孝建、大明。
+  time: 0453/0464
+  places:
+  - 建康
+  people:
+  - 刘骏
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5ce5876a-8d94-5ae9-8d42-bbbe9deb5cac
+  - 0504cf3b-5ba4-5815-b2bf-f24b50dbb720
+  time_raw: 公元453年—公元464年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE111
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 孝武皇帝
+    era:
+    - 孝建、大明
+- id: 0504cf3b-5ba4-5815-b2bf-f24b50dbb720
+  title: 刘子业
+  brief: 刘子业，刘宋皇帝（谥号前废帝），公元464年—公元465年在位，年号永光、景和。
+  time: 0464/0465
+  places:
+  - 建康
+  people:
+  - 刘子业
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5a73eca8-173b-5726-9286-41712b7c2a7a
+  - e5cb2ff0-d7d7-5eac-b741-009ab97198d8
+  time_raw: 公元464年—公元465年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE112
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 前废帝
+    era:
+    - 永光、景和
+- id: e5cb2ff0-d7d7-5eac-b741-009ab97198d8
+  title: 刘彧
+  brief: 刘彧，刘宋皇帝（庙号太宗，谥号明皇帝），公元465年—公元472年在位，年号泰始、泰豫。
+  time: 0465/0472
+  places:
+  - 建康
+  people:
+  - 刘彧
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0504cf3b-5ba4-5815-b2bf-f24b50dbb720
+  - 173033b3-5701-5321-9856-d07e8e611643
+  time_raw: 公元465年—公元472年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE113
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 明皇帝
+    era:
+    - 泰始、泰豫
+- id: 173033b3-5701-5321-9856-d07e8e611643
+  title: 刘昱
+  brief: 刘昱，刘宋皇帝（谥号后废帝），公元472年—公元476年在位，年号元徽。
+  time: 0472/0476
+  places:
+  - 建康
+  people:
+  - 刘昱
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e5cb2ff0-d7d7-5eac-b741-009ab97198d8
+  - abeac892-d78e-5427-a211-424e14c6a2c6
+  time_raw: 公元472年—公元476年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE114
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 后废帝
+    era:
+    - 元徽
+- id: abeac892-d78e-5427-a211-424e14c6a2c6
+  title: 刘准
+  brief: 刘准，刘宋皇帝（谥号顺皇帝），公元476年—公元479年在位，年号升明。
+  time: 0476/0479
+  places:
+  - 建康
+  people:
+  - 刘准
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 刘宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 173033b3-5701-5321-9856-d07e8e611643
+  time_raw: 公元476年—公元479年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE115
+    regime:
+    - 刘宋
+    group:
+    - 南北朝
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 顺皇帝
+    era:
+    - 升明
+- id: 057fded1-8178-5908-ba8a-d2c89f2bb5b1
+  title: 萧道成
+  brief: 萧道成，南齐皇帝（庙号太祖，谥号高皇帝），公元479年—公元482年在位，年号建元。 代宋建齐。
+  time: 0479/0482
+  places:
+  - 建康
+  people:
+  - 萧道成
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 886d3d41-3c68-5e66-ae3a-54b77dc0c7b7
+  time_raw: 公元479年—公元482年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE116
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 高皇帝
+    era:
+    - 建元
+- id: 886d3d41-3c68-5e66-ae3a-54b77dc0c7b7
+  title: 萧赜
+  brief: 萧赜，南齐皇帝（庙号世祖，谥号武皇帝），公元482年—公元493年在位，年号永明。
+  time: 0482/0493
+  places:
+  - 建康
+  people:
+  - 萧赜
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 057fded1-8178-5908-ba8a-d2c89f2bb5b1
+  - 61cc17d3-c1e9-5ed2-a24f-7e1389ca6951
+  time_raw: 公元482年—公元493年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE117
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 永明
+- id: 61cc17d3-c1e9-5ed2-a24f-7e1389ca6951
+  title: 萧昭业
+  brief: 萧昭业，南齐皇帝（谥号郁林王），公元493年—公元494年在位，年号隆昌。
+  time: 0493/0494
+  places:
+  - 建康
+  people:
+  - 萧昭业
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 886d3d41-3c68-5e66-ae3a-54b77dc0c7b7
+  - 8f97373c-d24b-5bcc-a14b-006042ea9746
+  time_raw: 公元493年—公元494年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE118
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 郁林王
+    era:
+    - 隆昌
+- id: 8f97373c-d24b-5bcc-a14b-006042ea9746
+  title: 萧昭文
+  brief: 萧昭文，南齐皇帝（谥号海陵恭王），公元494年在位，年号延兴。
+  time: 0494
+  places:
+  - 建康
+  people:
+  - 萧昭文
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 61cc17d3-c1e9-5ed2-a24f-7e1389ca6951
+  - a35bf486-eac4-535c-be8a-e344cbc10cb2
+  time_raw: 公元494年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE119
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 海陵恭王
+    era:
+    - 延兴
+- id: a35bf486-eac4-535c-be8a-e344cbc10cb2
+  title: 萧鸾
+  brief: 萧鸾，南齐皇帝（庙号高宗，谥号明皇帝），公元494年—公元498年在位，年号建武、永泰。
+  time: 0494/0498
+  places:
+  - 建康
+  people:
+  - 萧鸾
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8f97373c-d24b-5bcc-a14b-006042ea9746
+  - 62be98a1-9708-58f5-abb8-bf1d0e5ea141
+  time_raw: 公元494年—公元498年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE120
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高宗
+    posthumous:
+    - 明皇帝
+    era:
+    - 建武、永泰
+- id: 62be98a1-9708-58f5-abb8-bf1d0e5ea141
+  title: 萧宝卷
+  brief: 萧宝卷，南齐皇帝（谥号东昏侯），公元498年—公元501年在位，年号永元。
+  time: 0498/0501
+  places:
+  - 建康
+  people:
+  - 萧宝卷
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a35bf486-eac4-535c-be8a-e344cbc10cb2
+  - 2ec3994d-a2ce-5176-841e-caa08b53872f
+  time_raw: 公元498年—公元501年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE121
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 东昏侯
+    era:
+    - 永元
+- id: 2ec3994d-a2ce-5176-841e-caa08b53872f
+  title: 萧宝融
+  brief: 萧宝融，南齐皇帝（谥号和皇帝），公元501年—公元502年在位，年号中兴。
+  time: 0501/0502
+  places:
+  - 建康
+  people:
+  - 萧宝融
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 南齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 62be98a1-9708-58f5-abb8-bf1d0e5ea141
+  time_raw: 公元501年—公元502年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE122
+    regime:
+    - 南齐
+    group:
+    - 南北朝
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 和皇帝
+    era:
+    - 中兴
+- id: 711ea3bc-56e7-50e0-8927-a509b33680aa
+  title: 萧衍
+  brief: 萧衍，梁皇帝（庙号高祖，谥号武皇帝），公元502年—公元549年在位，年号天监、普通、大通、中大通、大同、中大同、太清。 代齐建梁，晚年经历侯景之乱。
+  time: 0502/0549
+  places:
+  - 建康
+  people:
+  - 萧衍
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 56dd8caf-18ce-54fb-80a6-2d0eafd8636e
+  time_raw: 公元502年—公元549年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE123
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 天监、普通、大通、中大通、大同、中大同、太清
+- id: 56dd8caf-18ce-54fb-80a6-2d0eafd8636e
+  title: 萧正德
+  brief: 萧正德，梁皇帝，公元549年在位，年号正平。
+  time: 0549
+  places:
+  - 建康
+  people:
+  - 萧正德
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 711ea3bc-56e7-50e0-8927-a509b33680aa
+  - e4cef588-96cc-5a11-a378-2c28f84c5d79
+  time_raw: 公元549年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE124
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 正平
+- id: e4cef588-96cc-5a11-a378-2c28f84c5d79
+  title: 萧纲
+  brief: 萧纲，梁皇帝（庙号太宗，谥号简文皇帝），公元549年—公元551年在位，年号大宝。
+  time: 0549/0551
+  places:
+  - 建康
+  people:
+  - 萧纲
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 56dd8caf-18ce-54fb-80a6-2d0eafd8636e
+  - d5be6b4f-faa9-5f7c-bc4b-8b5911f90e9b
+  time_raw: 公元549年—公元551年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE125
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 简文皇帝
+    era:
+    - 大宝
+- id: d5be6b4f-faa9-5f7c-bc4b-8b5911f90e9b
+  title: 萧栋
+  brief: 萧栋，梁皇帝，公元551年在位，年号天正。
+  time: '0551'
+  places:
+  - 建康
+  people:
+  - 萧栋
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e4cef588-96cc-5a11-a378-2c28f84c5d79
+  - cbc8e7b1-3daa-566c-b722-d3f9fae00cab
+  time_raw: 公元551年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE126
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 天正
+- id: cbc8e7b1-3daa-566c-b722-d3f9fae00cab
+  title: 萧绎
+  brief: 萧绎，梁皇帝（庙号世祖，谥号元皇帝），公元552年—公元554年在位，年号天正、承圣。
+  time: 0552/0554
+  places:
+  - 建康
+  people:
+  - 萧绎
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d5be6b4f-faa9-5f7c-bc4b-8b5911f90e9b
+  - 2b46a5d5-2cce-553e-a3e0-27e9edc2390a
+  time_raw: 公元552年—公元554年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE127
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 元皇帝
+    era:
+    - 天正、承圣
+- id: 2b46a5d5-2cce-553e-a3e0-27e9edc2390a
+  title: 萧渊明
+  brief: 萧渊明，梁皇帝（谥号闵皇帝），公元555年在位，年号天成。
+  time: '0555'
+  places:
+  - 建康
+  people:
+  - 萧渊明
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cbc8e7b1-3daa-566c-b722-d3f9fae00cab
+  - 80fef283-64e2-5493-a8f4-5101f0bf4bdd
+  time_raw: 公元555年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE128
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 闵皇帝
+    era:
+    - 天成
+- id: 80fef283-64e2-5493-a8f4-5101f0bf4bdd
+  title: 萧方智
+  brief: 萧方智，梁皇帝（谥号敬皇帝），公元555年—公元557年在位，年号绍泰、太平。
+  time: 0555/0557
+  places:
+  - 建康
+  people:
+  - 萧方智
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2b46a5d5-2cce-553e-a3e0-27e9edc2390a
+  - f3579b61-b796-598c-95d1-4d860406b91c
+  time_raw: 公元555年—公元557年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE129
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 敬皇帝
+    era:
+    - 绍泰、太平
+- id: f3579b61-b796-598c-95d1-4d860406b91c
+  title: 萧庄
+  brief: 萧庄，梁皇帝，公元557年—公元560年在位。
+  time: 0557/0560
+  places:
+  - 建康
+  people:
+  - 萧庄
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 80fef283-64e2-5493-a8f4-5101f0bf4bdd
+  time_raw: 公元557年—公元560年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE130
+    regime:
+    - 梁
+    group:
+    - 南北朝
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+- id: 41467e84-a315-598c-ae88-ee6957a90267
+  title: 萧詧
+  brief: 萧詧，西梁皇帝（庙号中宗，谥号宣皇帝），公元555年—公元562年在位，年号大定。
+  time: 0555/0562
+  places:
+  - 江陵
+  people:
+  - 萧詧
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 433c54b2-4d83-55d6-a820-35f13137344b
+  time_raw: 公元555年—公元562年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE131
+    regime:
+    - 西梁
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 中宗
+    posthumous:
+    - 宣皇帝
+    era:
+    - 大定
+- id: 433c54b2-4d83-55d6-a820-35f13137344b
+  title: 萧岿
+  brief: 萧岿，西梁皇帝（庙号世宗，谥号孝明皇帝），公元562年—公元585年在位，年号天保。
+  time: 0562/0585
+  places:
+  - 江陵
+  people:
+  - 萧岿
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 41467e84-a315-598c-ae88-ee6957a90267
+  - 12fb2c3c-0d6a-59dc-875b-3b33aa230cd6
+  time_raw: 公元562年—公元585年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE132
+    regime:
+    - 西梁
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 孝明皇帝
+    era:
+    - 天保
+- id: 12fb2c3c-0d6a-59dc-875b-3b33aa230cd6
+  title: 萧琮
+  brief: 萧琮，西梁皇帝，公元586年—公元587年在位，年号广运。
+  time: 0586/0587
+  places:
+  - 江陵
+  people:
+  - 萧琮
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西梁
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 433c54b2-4d83-55d6-a820-35f13137344b
+  time_raw: 公元586年—公元587年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE133
+    regime:
+    - 西梁
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 广运
+- id: 2e06a7ff-9fd6-505e-aa6b-2a1c0318395f
+  title: 陈霸先
+  brief: 陈霸先，陈皇帝（庙号高祖，谥号武皇帝），公元557年—公元559年在位，年号永定。 代梁建陈。
+  time: 0557/0559
+  places:
+  - 建康
+  people:
+  - 陈霸先
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 陈
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b2755322-6acc-5e7e-a418-6eae4b247e93
+  time_raw: 公元557年—公元559年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE134
+    regime:
+    - 陈
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 永定
+- id: b2755322-6acc-5e7e-a418-6eae4b247e93
+  title: 陈蒨
+  brief: 陈蒨，陈皇帝（庙号世祖，谥号文皇帝），公元559年—公元566年在位，年号天嘉、天康。
+  time: 0559/0566
+  places:
+  - 建康
+  people:
+  - 陈蒨
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 陈
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2e06a7ff-9fd6-505e-aa6b-2a1c0318395f
+  - 34c9292a-bdf6-565a-9e4e-3614c2787953
+  time_raw: 公元559年—公元566年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE135
+    regime:
+    - 陈
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 文皇帝
+    era:
+    - 天嘉、天康
+- id: 34c9292a-bdf6-565a-9e4e-3614c2787953
+  title: 陈伯宗
+  brief: 陈伯宗，陈皇帝（谥号废帝），公元566年—公元568年在位，年号光大。
+  time: 0566/0568
+  places:
+  - 建康
+  people:
+  - 陈伯宗
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 陈
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b2755322-6acc-5e7e-a418-6eae4b247e93
+  - c4cdf1f8-df44-56fa-870d-f07faa2c9da9
+  time_raw: 公元566年—公元568年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE136
+    regime:
+    - 陈
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 废帝
+    era:
+    - 光大
+- id: c4cdf1f8-df44-56fa-870d-f07faa2c9da9
+  title: 陈顼
+  brief: 陈顼，陈皇帝（庙号高宗，谥号宣皇帝），公元568年—公元582年在位，年号太建。
+  time: 0568/0582
+  places:
+  - 建康
+  people:
+  - 陈顼
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 陈
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 34c9292a-bdf6-565a-9e4e-3614c2787953
+  - 3e22dc40-d837-5e4b-817a-89613cb5dbb2
+  time_raw: 公元568年—公元582年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE137
+    regime:
+    - 陈
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高宗
+    posthumous:
+    - 宣皇帝
+    era:
+    - 太建
+- id: 3e22dc40-d837-5e4b-817a-89613cb5dbb2
+  title: 陈叔宝
+  brief: 陈叔宝，陈皇帝（谥号后主），公元582年—公元589年在位，年号至德、祯明。
+  time: 0582/0589
+  places:
+  - 建康
+  people:
+  - 陈叔宝
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 陈
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c4cdf1f8-df44-56fa-870d-f07faa2c9da9
+  time_raw: 公元582年—公元589年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE138
+    regime:
+    - 陈
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 后主
+    era:
+    - 至德、祯明
+- id: c9185de5-b47a-5c9f-8ce1-18e668c29296
+  title: 拓跋珪
+  brief: 拓跋珪，北魏皇帝（庙号烈祖，谥号道武皇帝），公元386年—公元409年在位，年号登国、皇始、天兴、天赐。 重建代国后改称魏，北魏道武帝。
+  time: 0386/0409
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋珪
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 32839304-6480-5df6-a461-07c6cbe63f9f
+  time_raw: 公元386年—公元409年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE139
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈祖
+    posthumous:
+    - 道武皇帝
+    era:
+    - 登国、皇始、天兴、天赐
+- id: 32839304-6480-5df6-a461-07c6cbe63f9f
+  title: 拓跋嗣
+  brief: 拓跋嗣，北魏皇帝（庙号太宗，谥号明元皇帝），公元409年—公元423年在位，年号永兴、神瑞、泰常。
+  time: 0409/0423
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋嗣
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c9185de5-b47a-5c9f-8ce1-18e668c29296
+  - 85aef4af-51f3-5576-a699-79f0bca38578
+  time_raw: 公元409年—公元423年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE140
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 明元皇帝
+    era:
+    - 永兴、神瑞、泰常
+- id: 85aef4af-51f3-5576-a699-79f0bca38578
+  title: 拓跋焘
+  brief: 拓跋焘，北魏皇帝（庙号世祖，谥号太武皇帝），公元423年—公元452年在位，年号始光、神麚、延和、太延、太平真君、正平。
+  time: 0423/0452
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋焘
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 32839304-6480-5df6-a461-07c6cbe63f9f
+  - ab0cf561-b41f-56ce-b47f-3f53ae9b4453
+  time_raw: 公元423年—公元452年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE141
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 太武皇帝
+    era:
+    - 始光、神麚、延和、太延、太平真君、正平
+- id: ab0cf561-b41f-56ce-b47f-3f53ae9b4453
+  title: 拓跋余
+  brief: 拓跋余，北魏皇帝，公元452年在位，年号承平。
+  time: '0452'
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋余
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 85aef4af-51f3-5576-a699-79f0bca38578
+  - d0bddd83-06ca-5af8-8311-3a7a0b1c19ed
+  time_raw: 公元452年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE142
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 承平
+- id: d0bddd83-06ca-5af8-8311-3a7a0b1c19ed
+  title: 拓跋濬
+  brief: 拓跋濬，北魏皇帝（庙号高宗，谥号文成皇帝），公元452年—公元465年在位，年号兴安、兴光、太安、和平。
+  time: 0452/0465
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋濬
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ab0cf561-b41f-56ce-b47f-3f53ae9b4453
+  - eb745328-1b7b-5b18-8350-180495083fab
+  time_raw: 公元452年—公元465年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE143
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高宗
+    posthumous:
+    - 文成皇帝
+    era:
+    - 兴安、兴光、太安、和平
+- id: eb745328-1b7b-5b18-8350-180495083fab
+  title: 拓跋弘
+  brief: 拓跋弘，北魏皇帝（庙号显祖，谥号献文皇帝），公元465年—公元471年在位，年号天安、皇兴。
+  time: 0465/0471
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 拓跋弘
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d0bddd83-06ca-5af8-8311-3a7a0b1c19ed
+  - 59d261df-221c-5c6e-b28b-a8722ac8590d
+  time_raw: 公元465年—公元471年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE144
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 显祖
+    posthumous:
+    - 献文皇帝
+    era:
+    - 天安、皇兴
+- id: 59d261df-221c-5c6e-b28b-a8722ac8590d
+  title: 元宏
+  brief: 元宏，北魏皇帝（庙号高祖，谥号孝文皇帝），公元471年—公元499年在位，年号延兴、承明、太和。 北魏孝文帝，迁都洛阳，推行汉化改革。
+  time: 0471/0499
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元宏
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - eb745328-1b7b-5b18-8350-180495083fab
+  - 5ca6bd22-aba9-5aa9-b6d0-4890f5ae9174
+  time_raw: 公元471年—公元499年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE145
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 孝文皇帝
+    era:
+    - 延兴、承明、太和
+- id: 5ca6bd22-aba9-5aa9-b6d0-4890f5ae9174
+  title: 元恪
+  brief: 元恪，北魏皇帝（庙号世宗，谥号宣武皇帝），公元499年—公元515年在位，年号景明、正始、永平、延昌。
+  time: 0499/0515
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元恪
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 59d261df-221c-5c6e-b28b-a8722ac8590d
+  - 142c366f-9693-51ea-a938-2615ec466dd9
+  time_raw: 公元499年—公元515年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE146
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 宣武皇帝
+    era:
+    - 景明、正始、永平、延昌
+- id: 142c366f-9693-51ea-a938-2615ec466dd9
+  title: 元诩
+  brief: 元诩，北魏皇帝（庙号肃宗，谥号孝明皇帝），公元515年—公元528年在位，年号熙平、神龟、正光、孝昌、武泰。
+  time: 0515/0528
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元诩
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5ca6bd22-aba9-5aa9-b6d0-4890f5ae9174
+  - 13c179ef-6e2f-5f33-bbee-346518ee3636
+  time_raw: 公元515年—公元528年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE147
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 肃宗
+    posthumous:
+    - 孝明皇帝
+    era:
+    - 熙平、神龟、正光、孝昌、武泰
+- id: 13c179ef-6e2f-5f33-bbee-346518ee3636
+  title: 元钊
+  brief: 元钊，北魏皇帝，公元528年在位，年号武泰。
+  time: 0528
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元钊
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 142c366f-9693-51ea-a938-2615ec466dd9
+  - b6043c65-09a4-5f50-a726-2da1d5cf3e8d
+  time_raw: 公元528年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE148
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 武泰
+- id: b6043c65-09a4-5f50-a726-2da1d5cf3e8d
+  title: 元子攸
+  brief: 元子攸，北魏皇帝（庙号敬宗，谥号孝庄皇帝），公元528年—公元530年在位，年号建义、永安。
+  time: 0528/0530
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元子攸
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 13c179ef-6e2f-5f33-bbee-346518ee3636
+  - fbce4e3b-6b84-5ca2-803a-6309d5c521b5
+  time_raw: 公元528年—公元530年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE149
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 敬宗
+    posthumous:
+    - 孝庄皇帝
+    era:
+    - 建义、永安
+- id: fbce4e3b-6b84-5ca2-803a-6309d5c521b5
+  title: 元晔
+  brief: 元晔，北魏皇帝（谥号东海王），公元530年—公元531年在位，年号建明。
+  time: 0530/0531
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元晔
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b6043c65-09a4-5f50-a726-2da1d5cf3e8d
+  - 0577cb89-f866-55e0-b5a0-640b98cbad63
+  time_raw: 公元530年—公元531年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE150
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 东海王
+    era:
+    - 建明
+- id: 0577cb89-f866-55e0-b5a0-640b98cbad63
+  title: 元恭
+  brief: 元恭，北魏皇帝（谥号节闵皇帝），公元531年—公元532年在位，年号普泰。
+  time: 0531/0532
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元恭
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fbce4e3b-6b84-5ca2-803a-6309d5c521b5
+  - 19589af3-4841-59ab-8009-d8b5781cdecc
+  time_raw: 公元531年—公元532年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE151
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 节闵皇帝
+    era:
+    - 普泰
+- id: 19589af3-4841-59ab-8009-d8b5781cdecc
+  title: 元朗
+  brief: 元朗，北魏皇帝（谥号废帝），公元531年—公元532年在位，年号中兴。
+  time: 0531/0532
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元朗
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0577cb89-f866-55e0-b5a0-640b98cbad63
+  - fb74f64c-9beb-5d56-8875-1a64a7d7dfb3
+  time_raw: 公元531年—公元532年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE152
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 废帝
+    era:
+    - 中兴
+- id: fb74f64c-9beb-5d56-8875-1a64a7d7dfb3
+  title: 元修
+  brief: 元修，北魏皇帝（谥号孝武皇帝），公元532年—公元534年在位，年号太昌、永兴、永熙。
+  time: 0532/0534
+  places:
+  - 平城
+  - 洛阳
+  people:
+  - 元修
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 19589af3-4841-59ab-8009-d8b5781cdecc
+  time_raw: 公元532年—公元534年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE153
+    regime:
+    - 北魏
+    group:
+    - 南北朝
+    sequence:
+    - '15'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 孝武皇帝
+    era:
+    - 太昌、永兴、永熙
+- id: ac18cb78-3ab3-5336-842d-5fe7eae9b6b0
+  title: 元善见
+  brief: 元善见，东魏皇帝（谥号孝静皇帝），公元534年—公元550年在位，年号天平、元象、兴和、武定。
+  time: 0534/0550
+  places:
+  - 邺
+  people:
+  - 元善见
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 东魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元534年—公元550年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE154
+    regime:
+    - 东魏
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 孝静皇帝
+    era:
+    - 天平、元象、兴和、武定
+- id: b688c9ff-ffdb-53e2-86a1-d28ea0067dc4
+  title: 元宝炬
+  brief: 元宝炬，西魏皇帝（谥号文皇帝），公元535年—公元551年在位，年号大统。
+  time: 0535/0551
+  places:
+  - 长安
+  people:
+  - 元宝炬
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 367d555c-385d-53ca-9005-3dc05fea1a88
+  time_raw: 公元535年—公元551年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE155
+    regime:
+    - 西魏
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 文皇帝
+    era:
+    - 大统
+- id: 367d555c-385d-53ca-9005-3dc05fea1a88
+  title: 元钦
+  brief: 元钦，西魏皇帝（谥号废帝），公元551年—公元554年在位。
+  time: 0551/0554
+  places:
+  - 长安
+  people:
+  - 元钦
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b688c9ff-ffdb-53e2-86a1-d28ea0067dc4
+  - cf6790eb-307a-5508-a937-c569fa83f8ad
+  time_raw: 公元551年—公元554年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE156
+    regime:
+    - 西魏
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 废帝
+- id: cf6790eb-307a-5508-a937-c569fa83f8ad
+  title: 拓跋廓
+  brief: 拓跋廓，西魏皇帝（谥号恭皇帝），公元554年—公元556年在位。
+  time: 0554/0556
+  places:
+  - 长安
+  people:
+  - 拓跋廓
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 西魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 367d555c-385d-53ca-9005-3dc05fea1a88
+  time_raw: 公元554年—公元556年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE157
+    regime:
+    - 西魏
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 恭皇帝
+- id: eb5e0c72-5d21-5a47-9dce-e9599d600f7c
+  title: 高洋
+  brief: 高洋，北齐皇帝（庙号显祖，谥号文宣皇帝），公元550年—公元559年在位，年号天保。 代东魏建北齐。
+  time: 0550/0559
+  places:
+  - 邺
+  people:
+  - 高洋
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6a5d7e0b-eee8-5a83-85ee-66729ac0173d
+  time_raw: 公元550年—公元559年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE158
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 显祖
+    posthumous:
+    - 文宣皇帝
+    era:
+    - 天保
+- id: 6a5d7e0b-eee8-5a83-85ee-66729ac0173d
+  title: 高殷
+  brief: 高殷，北齐皇帝（谥号废帝），公元559年—公元560年在位，年号乾明。
+  time: 0559/0560
+  places:
+  - 邺
+  people:
+  - 高殷
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - eb5e0c72-5d21-5a47-9dce-e9599d600f7c
+  - 8bf02c2b-cc92-5914-908e-5b08ca7f372d
+  time_raw: 公元559年—公元560年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE159
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 废帝
+    era:
+    - 乾明
+- id: 8bf02c2b-cc92-5914-908e-5b08ca7f372d
+  title: 高演
+  brief: 高演，北齐皇帝（庙号肃宗，谥号孝昭皇帝），公元560年—公元561年在位，年号皇健。
+  time: 0560/0561
+  places:
+  - 邺
+  people:
+  - 高演
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6a5d7e0b-eee8-5a83-85ee-66729ac0173d
+  - 1942d6fb-259a-59fc-b90c-1ff3e0460978
+  time_raw: 公元560年—公元561年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE160
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 肃宗
+    posthumous:
+    - 孝昭皇帝
+    era:
+    - 皇健
+- id: 1942d6fb-259a-59fc-b90c-1ff3e0460978
+  title: 高湛
+  brief: 高湛，北齐皇帝（庙号世祖，谥号武成皇帝），公元561年—公元565年在位，年号大宁、河清。
+  time: 0561/0565
+  places:
+  - 邺
+  people:
+  - 高湛
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8bf02c2b-cc92-5914-908e-5b08ca7f372d
+  - dde1acb1-195e-5743-98b5-2c719d11f051
+  time_raw: 公元561年—公元565年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE161
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 武成皇帝
+    era:
+    - 大宁、河清
+- id: dde1acb1-195e-5743-98b5-2c719d11f051
+  title: 高纬
+  brief: 高纬，北齐皇帝（谥号后主），公元565年—公元577年在位，年号天统、武平、隆化。
+  time: 0565/0577
+  places:
+  - 邺
+  people:
+  - 高纬
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1942d6fb-259a-59fc-b90c-1ff3e0460978
+  - 90ecf390-3035-5dd1-a91f-42a22d7450bc
+  time_raw: 公元565年—公元577年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE162
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 后主
+    era:
+    - 天统、武平、隆化
+- id: 90ecf390-3035-5dd1-a91f-42a22d7450bc
+  title: 高延宗
+  brief: 高延宗，北齐皇帝（谥号安德王），公元576年在位，年号德昌。
+  time: '0576'
+  places:
+  - 邺
+  people:
+  - 高延宗
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - dde1acb1-195e-5743-98b5-2c719d11f051
+  - 9ecfc312-6605-57a1-a355-b425667387fa
+  time_raw: 公元576年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE163
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 安德王
+    era:
+    - 德昌
+- id: 9ecfc312-6605-57a1-a355-b425667387fa
+  title: 高恒
+  brief: 高恒，北齐皇帝（谥号幼主），公元577年在位，年号承光。
+  time: '0577'
+  places:
+  - 邺
+  people:
+  - 高恒
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 90ecf390-3035-5dd1-a91f-42a22d7450bc
+  - 3aa5245f-1147-5f11-b107-82eb532a9b06
+  time_raw: 公元577年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE164
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 幼主
+    era:
+    - 承光
+- id: 3aa5245f-1147-5f11-b107-82eb532a9b06
+  title: 高湝
+  brief: 高湝，北齐皇帝（谥号任城王），公元577年在位。
+  time: '0577'
+  places:
+  - 邺
+  people:
+  - 高湝
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9ecfc312-6605-57a1-a355-b425667387fa
+  time_raw: 公元577年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE165
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 任城王
+- id: 8a9497cd-98e7-5c2a-a37c-5da668b71a4c
+  title: 宇文觉
+  brief: 宇文觉，北周皇帝（谥号孝闵皇帝），公元557年在位。 代西魏建北周。
+  time: '0557'
+  places:
+  - 长安
+  people:
+  - 宇文觉
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c4993242-2583-5fb4-8298-abb0d4d9cb12
+  time_raw: 公元557年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE166
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 孝闵皇帝
+- id: c4993242-2583-5fb4-8298-abb0d4d9cb12
+  title: 宇文毓
+  brief: 宇文毓，北周皇帝（庙号世宗，谥号明皇帝），公元557年—公元560年在位，年号武成。
+  time: 0557/0560
+  places:
+  - 长安
+  people:
+  - 宇文毓
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8a9497cd-98e7-5c2a-a37c-5da668b71a4c
+  - 0e770498-d55d-5c50-a368-0bad205c3e1c
+  time_raw: 公元557年—公元560年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE167
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 明皇帝
+    era:
+    - 武成
+- id: 0e770498-d55d-5c50-a368-0bad205c3e1c
+  title: 宇文邕
+  brief: 宇文邕，北周皇帝（庙号高祖，谥号武皇帝），公元560年—公元578年在位，年号保定、天和、建德、宣政。
+  time: 0560/0578
+  places:
+  - 长安
+  people:
+  - 宇文邕
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c4993242-2583-5fb4-8298-abb0d4d9cb12
+  - e10693f4-3a3f-5c45-903c-f4d35223073d
+  time_raw: 公元560年—公元578年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE168
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 武皇帝
+    era:
+    - 保定、天和、建德、宣政
+- id: e10693f4-3a3f-5c45-903c-f4d35223073d
+  title: 宇文赟
+  brief: 宇文赟，北周皇帝（谥号宣皇帝），公元578年—公元579年在位，年号大成。
+  time: 0578/0579
+  places:
+  - 长安
+  people:
+  - 宇文赟
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0e770498-d55d-5c50-a368-0bad205c3e1c
+  - bb5bb615-86f8-5e1d-9a27-96678ee583fe
+  time_raw: 公元578年—公元579年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE169
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 宣皇帝
+    era:
+    - 大成
+- id: bb5bb615-86f8-5e1d-9a27-96678ee583fe
+  title: 宇文阐
+  brief: 宇文阐，北周皇帝（谥号静皇帝），公元579年—公元581年在位，年号大象、大定。
+  time: 0579/0581
+  places:
+  - 长安
+  people:
+  - 宇文阐
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e10693f4-3a3f-5c45-903c-f4d35223073d
+  time_raw: 公元579年—公元581年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE170
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 静皇帝
+    era:
+    - 大象、大定

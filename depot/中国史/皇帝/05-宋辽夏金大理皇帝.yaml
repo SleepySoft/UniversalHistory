@@ -1,0 +1,3389 @@
+version: 1
+document_id: b8be1931-8db4-5175-bfcd-ffec2f69c014
+events:
+- id: 1186aaae-ad5f-556b-9a70-377d492db8b5
+  title: 耶律阿保机
+  brief: 耶律阿保机，辽朝皇帝（庙号太祖，谥号大圣大明天皇帝，又称辽太祖、阿保机、耶律亿），公元916年—公元926年在位，年号神册、天赞、天显。 907年为契丹可汗，916年称帝建国号大契丹。
+  time: 0916/0926
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律阿保机
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c6982ba3-a263-526f-923c-1e883091f2af
+  time_raw: 公元916年—公元926年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE231
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽太祖
+    - 阿保机
+    - 耶律亿
+    temple:
+    - 太祖
+    posthumous:
+    - 大圣大明天皇帝
+    era:
+    - 神册、天赞、天显
+- id: c6982ba3-a263-526f-923c-1e883091f2af
+  title: 耶律德光
+  brief: 耶律德光，辽朝皇帝（庙号太宗，谥号孝武惠文皇帝，又称辽太宗、耶律尧骨），公元927年—公元947年在位，年号天显、会同、大同。 947年改国号大辽，灭后晋，北归途中去世。
+  time: 0927/0947
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律德光
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1186aaae-ad5f-556b-9a70-377d492db8b5
+  - d5bb5adf-99fb-59f8-94f2-65fd924f57dd
+  time_raw: 公元927年—公元947年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE232
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽太宗
+    - 耶律尧骨
+    temple:
+    - 太宗
+    posthumous:
+    - 孝武惠文皇帝
+    era:
+    - 天显、会同、大同
+- id: d5bb5adf-99fb-59f8-94f2-65fd924f57dd
+  title: 耶律阮
+  brief: 耶律阮，辽朝皇帝（庙号世宗，谥号孝和庄宪皇帝，又称辽世宗、耶律兀欲），公元947年—公元951年在位，年号天禄。
+  time: 0947/0951
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律阮
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c6982ba3-a263-526f-923c-1e883091f2af
+  - 293ce49c-f0ab-5b93-9017-e63a6f002609
+  time_raw: 公元947年—公元951年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE233
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽世宗
+    - 耶律兀欲
+    temple:
+    - 世宗
+    posthumous:
+    - 孝和庄宪皇帝
+    era:
+    - 天禄
+- id: 293ce49c-f0ab-5b93-9017-e63a6f002609
+  title: 耶律璟
+  brief: 耶律璟，辽朝皇帝（庙号穆宗，谥号孝安敬正皇帝，又称辽穆宗、耶律述律），公元951年—公元969年在位，年号应历。
+  time: 0951/0969
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律璟
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d5bb5adf-99fb-59f8-94f2-65fd924f57dd
+  - c5683de6-2814-5908-a33e-7db5f2c7c87e
+  time_raw: 公元951年—公元969年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE234
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽穆宗
+    - 耶律述律
+    temple:
+    - 穆宗
+    posthumous:
+    - 孝安敬正皇帝
+    era:
+    - 应历
+- id: c5683de6-2814-5908-a33e-7db5f2c7c87e
+  title: 耶律贤
+  brief: 耶律贤，辽朝皇帝（庙号景宗，谥号孝成康靖皇帝，又称辽景宗、耶律明扆），公元969年—公元982年在位，年号保宁、乾亨。
+  time: 0969/0982
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律贤
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 293ce49c-f0ab-5b93-9017-e63a6f002609
+  - 46975262-98bc-5c64-b36e-c5f93b397dba
+  time_raw: 公元969年—公元982年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE235
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽景宗
+    - 耶律明扆
+    temple:
+    - 景宗
+    posthumous:
+    - 孝成康靖皇帝
+    era:
+    - 保宁、乾亨
+- id: 46975262-98bc-5c64-b36e-c5f93b397dba
+  title: 耶律隆绪
+  brief: 耶律隆绪，辽朝皇帝（庙号圣宗，谥号文武大孝宣皇帝，又称辽圣宗、耶律文殊奴），公元982年—公元1031年在位，年号乾亨、统和、开泰、太平。
+  time: 0982/1031
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律隆绪
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c5683de6-2814-5908-a33e-7db5f2c7c87e
+  - 344581a1-5ddb-5335-8db0-758a363eaaac
+  time_raw: 公元982年—公元1031年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE236
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽圣宗
+    - 耶律文殊奴
+    temple:
+    - 圣宗
+    posthumous:
+    - 文武大孝宣皇帝
+    era:
+    - 乾亨、统和、开泰、太平
+- id: 344581a1-5ddb-5335-8db0-758a363eaaac
+  title: 耶律宗真
+  brief: 耶律宗真，辽朝皇帝（庙号兴宗，谥号文成神圣孝章皇帝，又称辽兴宗、耶律只骨），公元1031年—公元1055年在位，年号景福、重熙。
+  time: 1031/1055
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律宗真
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 46975262-98bc-5c64-b36e-c5f93b397dba
+  - e88edc17-e20c-564a-9093-c3dcf907a7e3
+  time_raw: 公元1031年—公元1055年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE237
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽兴宗
+    - 耶律只骨
+    temple:
+    - 兴宗
+    posthumous:
+    - 文成神圣孝章皇帝
+    era:
+    - 景福、重熙
+- id: e88edc17-e20c-564a-9093-c3dcf907a7e3
+  title: 耶律洪基
+  brief: 耶律洪基，辽朝皇帝（庙号道宗，谥号仁圣大孝文皇帝，又称辽道宗、耶律查剌），公元1055年—公元1101年在位，年号清宁、咸雍、大康、大安、寿昌、寿隆。
+  time: 1055/1101
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律洪基
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 344581a1-5ddb-5335-8db0-758a363eaaac
+  - c05d2172-beb3-5a0c-950c-28adc53c11fc
+  time_raw: 公元1055年—公元1101年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE238
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽道宗
+    - 耶律查剌
+    temple:
+    - 道宗
+    posthumous:
+    - 仁圣大孝文皇帝
+    era:
+    - 清宁、咸雍、大康、大安、寿昌、寿隆
+- id: c05d2172-beb3-5a0c-950c-28adc53c11fc
+  title: 耶律延禧
+  brief: 耶律延禧，辽朝皇帝（又称辽天祚帝、耶律阿果），公元1101年—公元1125年在位，年号乾统、天庆、保大。 辽朝末帝，被金军俘获。
+  time: 1101/1125
+  places:
+  - 上京
+  - 中京
+  people:
+  - 耶律延禧
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e88edc17-e20c-564a-9093-c3dcf907a7e3
+  time_raw: 公元1101年—公元1125年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE239
+    regime:
+    - 辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 辽天祚帝
+    - 耶律阿果
+    era:
+    - 乾统、天庆、保大
+- id: d9d371be-ca61-549e-b8e0-b487586c414c
+  title: 耶律大石
+  brief: 耶律大石，西辽皇帝（庙号德宗，又称西辽德宗、大石），公元1124年—公元1143年在位，年号延庆、康国。 辽朝宗室，西迁中亚建立西辽。
+  time: 1124/1143
+  places:
+  - 虎思斡耳朵
+  people:
+  - 耶律大石
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0e98540a-a8f2-5554-a9f9-2a0960000af9
+  time_raw: 公元1124年—公元1143年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE240
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽德宗
+    - 大石
+    temple:
+    - 德宗
+    era:
+    - 延庆、康国
+- id: 0e98540a-a8f2-5554-a9f9-2a0960000af9
+  title: 塔不烟
+  brief: 塔不烟，西辽皇帝（又称西辽感天皇后），公元1143年—公元1150年在位，年号咸清。 耶律大石皇后，摄政称制。
+  time: 1143/1150
+  places:
+  - 虎思斡耳朵
+  people:
+  - 塔不烟
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d9d371be-ca61-549e-b8e0-b487586c414c
+  - 13485d79-8169-57de-af3a-65cee5e1847a
+  time_raw: 公元1143年—公元1150年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE241
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽感天皇后
+    era:
+    - 咸清
+- id: 13485d79-8169-57de-af3a-65cee5e1847a
+  title: 耶律夷列
+  brief: 耶律夷列，西辽皇帝（庙号仁宗，又称西辽仁宗、夷列），公元1150年—公元1163年在位，年号绍兴。
+  time: 1150/1163
+  places:
+  - 虎思斡耳朵
+  people:
+  - 耶律夷列
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0e98540a-a8f2-5554-a9f9-2a0960000af9
+  - 5db02f24-023f-5b2c-9ba4-b2e739c0488c
+  time_raw: 公元1150年—公元1163年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE242
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽仁宗
+    - 夷列
+    temple:
+    - 仁宗
+    era:
+    - 绍兴
+- id: 5db02f24-023f-5b2c-9ba4-b2e739c0488c
+  title: 耶律普速完
+  brief: 耶律普速完，西辽皇帝（又称西辽承天后、普速完），公元1163年—公元1177年在位，年号崇福。 耶律夷列之妹，称制执政。
+  time: 1163/1177
+  places:
+  - 虎思斡耳朵
+  people:
+  - 耶律普速完
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 13485d79-8169-57de-af3a-65cee5e1847a
+  - e7dfa81b-7352-5208-81f0-d728a0723162
+  time_raw: 公元1163年—公元1177年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE243
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽承天后
+    - 普速完
+    era:
+    - 崇福
+- id: e7dfa81b-7352-5208-81f0-d728a0723162
+  title: 耶律直鲁古
+  brief: 耶律直鲁古，西辽皇帝（又称西辽末帝、直鲁古），公元1177年—公元1211年在位，年号天禧。
+  time: 1177/1211
+  places:
+  - 虎思斡耳朵
+  people:
+  - 耶律直鲁古
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5db02f24-023f-5b2c-9ba4-b2e739c0488c
+  - 9cb0f10c-0a2c-5f08-a578-2aef216bc23f
+  time_raw: 公元1177年—公元1211年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE244
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽末帝
+    - 直鲁古
+    era:
+    - 天禧
+- id: 9cb0f10c-0a2c-5f08-a578-2aef216bc23f
+  title: 屈出律
+  brief: 屈出律，西辽皇帝（又称西辽末主），公元1211年—公元1218年在位，年号天禧。 乃蛮王子，篡西辽自立，1218年为蒙古所灭。
+  time: 1211/1218
+  places:
+  - 虎思斡耳朵
+  people:
+  - 屈出律
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西辽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e7dfa81b-7352-5208-81f0-d728a0723162
+  time_raw: 公元1211年—公元1218年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE245
+    regime:
+    - 西辽
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 西辽末主
+    era:
+    - 天禧
+- id: 0bae4d1f-87c7-5cab-92ea-ffcded9cca00
+  title: 赵匡胤
+  brief: 赵匡胤，北宋皇帝（庙号太祖，又称宋太祖），公元960年—公元976年在位，年号建隆、乾德、开宝。 陈桥兵变建立宋朝，结束五代十国分裂。
+  time: 0960/0976
+  places:
+  - 开封
+  people:
+  - 赵匡胤
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9d1bdd31-d967-56f9-a236-156a5822ad63
+  time_raw: 公元960年—公元976年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE246
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋太祖
+    temple:
+    - 太祖
+    posthumous:
+    - 启运立极英武睿文神德圣功至明大孝皇帝
+    era:
+    - 建隆、乾德、开宝
+- id: 9d1bdd31-d967-56f9-a236-156a5822ad63
+  title: 赵炅
+  brief: 赵炅，北宋皇帝（庙号太宗，又称宋太宗、赵光义），公元976年—公元997年在位，年号太平兴国、雍熙、端拱、淳化、至道。
+  time: 0976/0997
+  places:
+  - 开封
+  people:
+  - 赵炅
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0bae4d1f-87c7-5cab-92ea-ffcded9cca00
+  - 9fcb13a8-b5b0-5760-8bb3-9f0c570f7dc1
+  time_raw: 公元976年—公元997年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE247
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋太宗
+    - 赵光义
+    temple:
+    - 太宗
+    posthumous:
+    - 至仁应道神功圣德文武睿烈大明广孝皇帝
+    era:
+    - 太平兴国、雍熙、端拱、淳化、至道
+- id: 9fcb13a8-b5b0-5760-8bb3-9f0c570f7dc1
+  title: 赵恒
+  brief: 赵恒，北宋皇帝（庙号真宗，又称宋真宗），公元997年—公元1022年在位，年号咸平、景德、大中祥符、天禧、乾兴。
+  time: 0997/1022
+  places:
+  - 开封
+  people:
+  - 赵恒
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9d1bdd31-d967-56f9-a236-156a5822ad63
+  - e704cc1b-8a6c-51b1-bedf-99ce421bf773
+  time_raw: 公元997年—公元1022年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE248
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋真宗
+    temple:
+    - 真宗
+    posthumous:
+    - 应符稽古神功让德文明武定章圣元孝皇帝
+    era:
+    - 咸平、景德、大中祥符、天禧、乾兴
+- id: e704cc1b-8a6c-51b1-bedf-99ce421bf773
+  title: 赵祯
+  brief: 赵祯，北宋皇帝（庙号仁宗，又称宋仁宗），公元1022年—公元1063年在位，年号天圣、明道、景祐、宝元、康定、庆历、皇祐、至和、嘉祐。
+  time: 1022/1063
+  places:
+  - 开封
+  people:
+  - 赵祯
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9fcb13a8-b5b0-5760-8bb3-9f0c570f7dc1
+  - 4e9e28a9-6d1b-5008-ac99-608e8f773f44
+  time_raw: 公元1022年—公元1063年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE249
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋仁宗
+    temple:
+    - 仁宗
+    posthumous:
+    - 体天法道极功全德神文圣武睿哲明孝皇帝
+    era:
+    - 天圣、明道、景祐、宝元、康定、庆历、皇祐、至和、嘉祐
+- id: 4e9e28a9-6d1b-5008-ac99-608e8f773f44
+  title: 赵曙
+  brief: 赵曙，北宋皇帝（庙号英宗，又称宋英宗），公元1063年—公元1067年在位，年号治平。
+  time: 1063/1067
+  places:
+  - 开封
+  people:
+  - 赵曙
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e704cc1b-8a6c-51b1-bedf-99ce421bf773
+  - ca18cf2c-4737-599d-b0e3-4012b9b72c91
+  time_raw: 公元1063年—公元1067年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE250
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋英宗
+    temple:
+    - 英宗
+    posthumous:
+    - 体干应历隆功盛德宪文肃武睿圣宣孝皇帝
+    era:
+    - 治平
+- id: ca18cf2c-4737-599d-b0e3-4012b9b72c91
+  title: 赵顼
+  brief: 赵顼，北宋皇帝（庙号神宗，又称宋神宗），公元1067年—公元1085年在位，年号熙宁、元丰。 任用王安石推行熙宁变法。
+  time: 1067/1085
+  places:
+  - 开封
+  people:
+  - 赵顼
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4e9e28a9-6d1b-5008-ac99-608e8f773f44
+  - 90c2fc30-74a4-530e-8962-bcd43d033124
+  time_raw: 公元1067年—公元1085年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE251
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋神宗
+    temple:
+    - 神宗
+    posthumous:
+    - 体元显道法古立宪帝德王功英文烈武钦仁圣孝皇帝
+    era:
+    - 熙宁、元丰
+- id: 90c2fc30-74a4-530e-8962-bcd43d033124
+  title: 赵煦
+  brief: 赵煦，北宋皇帝（庙号哲宗，又称宋哲宗），公元1085年—公元1100年在位，年号元祐、绍圣、元符。
+  time: 1085/1100
+  places:
+  - 开封
+  people:
+  - 赵煦
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ca18cf2c-4737-599d-b0e3-4012b9b72c91
+  - 091e6d07-c745-5ae4-83cf-f01f0ca845c3
+  time_raw: 公元1085年—公元1100年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE252
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋哲宗
+    temple:
+    - 哲宗
+    posthumous:
+    - 宪元继道世德扬功钦文睿武齐圣昭孝皇帝
+    era:
+    - 元祐、绍圣、元符
+- id: 091e6d07-c745-5ae4-83cf-f01f0ca845c3
+  title: 赵佶
+  brief: 赵佶，北宋皇帝（庙号徽宗，又称宋徽宗），公元1100年—公元1126年在位，年号建中靖国、崇宁、大观、政和、重和、宣和。 靖康之变中被金军俘获。
+  time: 1100/1126
+  places:
+  - 开封
+  people:
+  - 赵佶
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 90c2fc30-74a4-530e-8962-bcd43d033124
+  - 099a7a76-8125-5a9d-8145-b7beba7cb466
+  time_raw: 公元1100年—公元1126年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE253
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋徽宗
+    temple:
+    - 徽宗
+    posthumous:
+    - 体神合道骏烈逊功圣文仁德慈宪显孝皇帝
+    era:
+    - 建中靖国、崇宁、大观、政和、重和、宣和
+- id: 099a7a76-8125-5a9d-8145-b7beba7cb466
+  title: 赵桓
+  brief: 赵桓，北宋皇帝（庙号钦宗，谥号恭文顺德仁孝皇帝，又称宋钦宗），公元1126年—公元1127年在位，年号靖康。 靖康之变中与徽宗同被金军俘获，北宋灭亡。
+  time: 1126/1127
+  places:
+  - 开封
+  people:
+  - 赵桓
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 091e6d07-c745-5ae4-83cf-f01f0ca845c3
+  time_raw: 公元1126年—公元1127年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE254
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋钦宗
+    temple:
+    - 钦宗
+    posthumous:
+    - 恭文顺德仁孝皇帝
+    era:
+    - 靖康
+- id: fe74eaaf-9844-5d84-ac0b-ef39a4727ffa
+  title: 赵构
+  brief: 赵构，南宋皇帝（庙号高宗，又称宋高宗），公元1127年—公元1162年在位，年号建炎、绍兴。 南宋开国皇帝，后禅位于孝宗。
+  time: 1127/1162
+  places:
+  - 临安
+  people:
+  - 赵构
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - af5d7ff5-a70a-5c3a-8a85-377a64c724a1
+  time_raw: 公元1127年—公元1162年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE255
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋高宗
+    temple:
+    - 高宗
+    posthumous:
+    - 受命中兴全功至德圣神武文昭仁宪孝皇帝
+    era:
+    - 建炎、绍兴
+- id: af5d7ff5-a70a-5c3a-8a85-377a64c724a1
+  title: 赵昚
+  brief: 赵昚，南宋皇帝（庙号孝宗，又称宋孝宗），公元1162年—公元1189年在位，年号隆兴、乾道、淳熙。
+  time: 1162/1189
+  places:
+  - 临安
+  people:
+  - 赵昚
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fe74eaaf-9844-5d84-ac0b-ef39a4727ffa
+  - fb5583e9-4ee8-5ae0-9229-9a0a0f4cfb29
+  time_raw: 公元1162年—公元1189年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE256
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋孝宗
+    temple:
+    - 孝宗
+    posthumous:
+    - 绍统同道冠德昭功哲文神武明圣成孝皇帝
+    era:
+    - 隆兴、乾道、淳熙
+- id: fb5583e9-4ee8-5ae0-9229-9a0a0f4cfb29
+  title: 赵惇
+  brief: 赵惇，南宋皇帝（庙号光宗，又称宋光宗），公元1189年—公元1194年在位，年号绍熙。
+  time: 1189/1194
+  places:
+  - 临安
+  people:
+  - 赵惇
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - af5d7ff5-a70a-5c3a-8a85-377a64c724a1
+  - 54174d9a-e76a-5ad6-aff2-8731dc568099
+  time_raw: 公元1189年—公元1194年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE257
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋光宗
+    temple:
+    - 光宗
+    posthumous:
+    - 循道宪仁明功茂德温文顺武圣哲慈孝皇帝
+    era:
+    - 绍熙
+- id: 54174d9a-e76a-5ad6-aff2-8731dc568099
+  title: 赵扩
+  brief: 赵扩，南宋皇帝（庙号宁宗，又称宋宁宗），公元1194年—公元1224年在位，年号庆元、嘉泰、开禧、嘉定。
+  time: 1194/1224
+  places:
+  - 临安
+  people:
+  - 赵扩
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fb5583e9-4ee8-5ae0-9229-9a0a0f4cfb29
+  - e860423a-8d3f-5cf1-8a63-36c0a3c02df6
+  time_raw: 公元1194年—公元1224年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE258
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋宁宗
+    temple:
+    - 宁宗
+    posthumous:
+    - 法天备道纯德茂功仁文哲武圣睿恭孝皇帝
+    era:
+    - 庆元、嘉泰、开禧、嘉定
+- id: e860423a-8d3f-5cf1-8a63-36c0a3c02df6
+  title: 赵昀
+  brief: 赵昀，南宋皇帝（庙号理宗，又称宋理宗），公元1224年—公元1264年在位，年号宝庆、绍定、端平、嘉熙、淳祐、宝祐、开庆、景定。
+  time: 1224/1264
+  places:
+  - 临安
+  people:
+  - 赵昀
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 54174d9a-e76a-5ad6-aff2-8731dc568099
+  - e969db0d-fde6-50c3-a3cb-f07dc7b3c133
+  time_raw: 公元1224年—公元1264年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE259
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋理宗
+    temple:
+    - 理宗
+    posthumous:
+    - 建道备德大功复兴烈文仁武圣明安孝皇帝
+    era:
+    - 宝庆、绍定、端平、嘉熙、淳祐、宝祐、开庆、景定
+- id: e969db0d-fde6-50c3-a3cb-f07dc7b3c133
+  title: 赵禥
+  brief: 赵禥，南宋皇帝（庙号度宗，谥号端文明武景孝皇帝，又称宋度宗），公元1264年—公元1274年在位，年号咸淳。
+  time: 1264/1274
+  places:
+  - 临安
+  people:
+  - 赵禥
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e860423a-8d3f-5cf1-8a63-36c0a3c02df6
+  - cbcbfe34-248d-5c6c-9567-f1a22c6f8687
+  time_raw: 公元1264年—公元1274年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE260
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋度宗
+    temple:
+    - 度宗
+    posthumous:
+    - 端文明武景孝皇帝
+    era:
+    - 咸淳
+- id: cbcbfe34-248d-5c6c-9567-f1a22c6f8687
+  title: 赵显
+  brief: 赵显，南宋皇帝（谥号孝恭懿圣皇帝，又称宋恭帝、赵㬎），公元1274年—公元1276年在位，年号德祐。 临安陷落时降元。
+  time: 1274/1276
+  places:
+  - 临安
+  people:
+  - 赵显
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e969db0d-fde6-50c3-a3cb-f07dc7b3c133
+  - 0827a0bb-bc28-5b3c-96b9-b1e7e02cd85b
+  time_raw: 公元1274年—公元1276年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE261
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋恭帝
+    - 赵㬎
+    posthumous:
+    - 孝恭懿圣皇帝
+    era:
+    - 德祐
+- id: 0827a0bb-bc28-5b3c-96b9-b1e7e02cd85b
+  title: 赵昰
+  brief: 赵昰，南宋皇帝（庙号端宗，谥号裕文昭武愍孝皇帝，又称宋端宗），公元1276年—公元1278年在位，年号景炎。 南宋流亡政权皇帝。
+  time: 1276/1278
+  places:
+  - 临安
+  people:
+  - 赵昰
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cbcbfe34-248d-5c6c-9567-f1a22c6f8687
+  - 523c66e7-9dd0-57bf-942e-65b33c2a81b8
+  time_raw: 公元1276年—公元1278年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE262
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋端宗
+    temple:
+    - 端宗
+    posthumous:
+    - 裕文昭武愍孝皇帝
+    era:
+    - 景炎
+- id: 523c66e7-9dd0-57bf-942e-65b33c2a81b8
+  title: 赵昺
+  brief: 赵昺，南宋皇帝（又称宋末帝、宋少帝），公元1278年—公元1279年在位，年号祥兴。 崖山海战后南宋灭亡。
+  time: 1278/1279
+  places:
+  - 临安
+  people:
+  - 赵昺
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0827a0bb-bc28-5b3c-96b9-b1e7e02cd85b
+  time_raw: 公元1278年—公元1279年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE263
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋末帝
+    - 宋少帝
+    era:
+    - 祥兴
+- id: 0861cdae-74d0-5eec-b814-05efafd28b02
+  title: 李元昊
+  brief: 李元昊，西夏皇帝（庙号景宗，谥号武烈皇帝，又称夏景宗、嵬名曩霄），公元1038年—公元1048年在位，年号显道、开运、广运、大庆、天授礼法延祚。 1038年称帝，建立西夏。
+  time: 1038/1048
+  places:
+  - 兴庆府
+  people:
+  - 李元昊
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7c4d0f3d-f0f0-5661-b1ad-46557a43ef43
+  time_raw: 公元1038年—公元1048年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE264
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏景宗
+    - 嵬名曩霄
+    temple:
+    - 景宗
+    posthumous:
+    - 武烈皇帝
+    era:
+    - 显道、开运、广运、大庆、天授礼法延祚
+- id: 7c4d0f3d-f0f0-5661-b1ad-46557a43ef43
+  title: 李谅祚
+  brief: 李谅祚，西夏皇帝（庙号毅宗，谥号昭英皇帝，又称夏毅宗、嵬名凉祚），公元1048年—公元1068年在位，年号延嗣宁国、天祐垂圣、福圣承道、奲都、拱化。
+  time: 1048/1068
+  places:
+  - 兴庆府
+  people:
+  - 李谅祚
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0861cdae-74d0-5eec-b814-05efafd28b02
+  - 3c02053f-4781-5d9c-80e9-6b2c55afaa6e
+  time_raw: 公元1048年—公元1068年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE265
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏毅宗
+    - 嵬名凉祚
+    temple:
+    - 毅宗
+    posthumous:
+    - 昭英皇帝
+    era:
+    - 延嗣宁国、天祐垂圣、福圣承道、奲都、拱化
+- id: 3c02053f-4781-5d9c-80e9-6b2c55afaa6e
+  title: 李秉常
+  brief: 李秉常，西夏皇帝（庙号惠宗，谥号康靖皇帝，又称夏惠宗），公元1068年—公元1086年在位，年号乾道、天赐礼盛国庆、大安、天安礼定。
+  time: 1068/1086
+  places:
+  - 兴庆府
+  people:
+  - 李秉常
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7c4d0f3d-f0f0-5661-b1ad-46557a43ef43
+  - 24c520bf-384b-5a83-a33b-e8dbf6b0c9ed
+  time_raw: 公元1068年—公元1086年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE266
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏惠宗
+    temple:
+    - 惠宗
+    posthumous:
+    - 康靖皇帝
+    era:
+    - 乾道、天赐礼盛国庆、大安、天安礼定
+- id: 24c520bf-384b-5a83-a33b-e8dbf6b0c9ed
+  title: 李乾顺
+  brief: 李乾顺，西夏皇帝（庙号崇宗，谥号圣文皇帝，又称夏崇宗），公元1086年—公元1139年在位，年号天仪治平、天祐民安、永安、贞观、雍宁、元德、正德、大德。
+  time: 1086/1139
+  places:
+  - 兴庆府
+  people:
+  - 李乾顺
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3c02053f-4781-5d9c-80e9-6b2c55afaa6e
+  - 66465406-4fcd-5222-b822-6e50950a6d11
+  time_raw: 公元1086年—公元1139年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE267
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏崇宗
+    temple:
+    - 崇宗
+    posthumous:
+    - 圣文皇帝
+    era:
+    - 天仪治平、天祐民安、永安、贞观、雍宁、元德、正德、大德
+- id: 66465406-4fcd-5222-b822-6e50950a6d11
+  title: 李仁孝
+  brief: 李仁孝，西夏皇帝（庙号仁宗，谥号圣德皇帝，又称夏仁宗），公元1139年—公元1193年在位，年号大庆、人庆、天盛、乾祐。
+  time: 1139/1193
+  places:
+  - 兴庆府
+  people:
+  - 李仁孝
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 24c520bf-384b-5a83-a33b-e8dbf6b0c9ed
+  - 07707f85-169b-5165-8af0-ee2375a981b3
+  time_raw: 公元1139年—公元1193年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE268
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏仁宗
+    temple:
+    - 仁宗
+    posthumous:
+    - 圣德皇帝
+    era:
+    - 大庆、人庆、天盛、乾祐
+- id: 07707f85-169b-5165-8af0-ee2375a981b3
+  title: 李纯祐
+  brief: 李纯祐，西夏皇帝（庙号桓宗，谥号昭简皇帝，又称夏桓宗），公元1193年—公元1206年在位，年号天庆。
+  time: 1193/1206
+  places:
+  - 兴庆府
+  people:
+  - 李纯祐
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 66465406-4fcd-5222-b822-6e50950a6d11
+  - 5ff27330-f9d6-5c1d-beb1-6e99f1acd45c
+  time_raw: 公元1193年—公元1206年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE269
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏桓宗
+    temple:
+    - 桓宗
+    posthumous:
+    - 昭简皇帝
+    era:
+    - 天庆
+- id: 5ff27330-f9d6-5c1d-beb1-6e99f1acd45c
+  title: 李安全
+  brief: 李安全，西夏皇帝（庙号襄宗，谥号敬穆皇帝，又称夏襄宗），公元1206年—公元1211年在位，年号应天、皇建。
+  time: 1206/1211
+  places:
+  - 兴庆府
+  people:
+  - 李安全
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 07707f85-169b-5165-8af0-ee2375a981b3
+  - abd4f9d5-1dff-5f10-a507-d0847fe0f936
+  time_raw: 公元1206年—公元1211年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE270
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏襄宗
+    temple:
+    - 襄宗
+    posthumous:
+    - 敬穆皇帝
+    era:
+    - 应天、皇建
+- id: abd4f9d5-1dff-5f10-a507-d0847fe0f936
+  title: 李遵顼
+  brief: 李遵顼，西夏皇帝（庙号神宗，谥号英文皇帝，又称夏神宗），公元1211年—公元1223年在位，年号光定。
+  time: 1211/1223
+  places:
+  - 兴庆府
+  people:
+  - 李遵顼
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5ff27330-f9d6-5c1d-beb1-6e99f1acd45c
+  - 07f9e947-0780-58a8-9770-d2f3adccd76e
+  time_raw: 公元1211年—公元1223年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE271
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏神宗
+    temple:
+    - 神宗
+    posthumous:
+    - 英文皇帝
+    era:
+    - 光定
+- id: 07f9e947-0780-58a8-9770-d2f3adccd76e
+  title: 李德旺
+  brief: 李德旺，西夏皇帝（庙号献宗，谥号孝哀皇帝，又称夏献宗），公元1223年—公元1226年在位，年号乾定。
+  time: 1223/1226
+  places:
+  - 兴庆府
+  people:
+  - 李德旺
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - abd4f9d5-1dff-5f10-a507-d0847fe0f936
+  - cf292c7e-e780-57b9-88b0-351090e4ce40
+  time_raw: 公元1223年—公元1226年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE272
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏献宗
+    temple:
+    - 献宗
+    posthumous:
+    - 孝哀皇帝
+    era:
+    - 乾定
+- id: cf292c7e-e780-57b9-88b0-351090e4ce40
+  title: 李睍
+  brief: 李睍，西夏皇帝（又称夏末帝、李𪾢），公元1226年—公元1227年在位，年号宝义。 蒙古灭西夏时被俘杀。
+  time: 1226/1227
+  places:
+  - 兴庆府
+  people:
+  - 李睍
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 07f9e947-0780-58a8-9770-d2f3adccd76e
+  time_raw: 公元1226年—公元1227年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE273
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏末帝
+    - 李𪾢
+    era:
+    - 宝义
+- id: fff6f79a-039c-5015-83bf-2e1862cf5428
+  title: 完颜阿骨打
+  brief: 完颜阿骨打，金朝皇帝（庙号太祖，又称金太祖、完颜旻），公元1115年—公元1123年在位，年号收国、天辅。 1115年称帝建立金朝。
+  time: 1115/1123
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜阿骨打
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - afb89e7f-780e-5a7c-88ce-09fc716116cb
+  time_raw: 公元1115年—公元1123年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE274
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金太祖
+    - 完颜旻
+    temple:
+    - 太祖
+    posthumous:
+    - 应乾兴运昭德定功仁明庄孝大圣武元皇帝
+    era:
+    - 收国、天辅
+- id: afb89e7f-780e-5a7c-88ce-09fc716116cb
+  title: 完颜吴乞买
+  brief: 完颜吴乞买，金朝皇帝（庙号太宗，又称金太宗、完颜晟），公元1123年—公元1135年在位，年号天会。
+  time: 1123/1135
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜吴乞买
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fff6f79a-039c-5015-83bf-2e1862cf5428
+  - 7cf7c7db-0f9a-570c-8508-53c1576312c3
+  time_raw: 公元1123年—公元1135年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE275
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金太宗
+    - 完颜晟
+    temple:
+    - 太宗
+    posthumous:
+    - 体元应运世德昭功哲惠仁圣文烈皇帝
+    era:
+    - 天会
+- id: 7cf7c7db-0f9a-570c-8508-53c1576312c3
+  title: 完颜合剌
+  brief: 完颜合剌，金朝皇帝（庙号熙宗，谥号弘基缵武庄靖孝成皇帝，又称金熙宗），公元1135年—公元1150年在位，年号天会、天眷、皇统。
+  time: 1135/1150
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜合剌
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - afb89e7f-780e-5a7c-88ce-09fc716116cb
+  - 11769aea-7143-5666-895b-b5ec5cb0f686
+  time_raw: 公元1135年—公元1150年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE276
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金熙宗
+    temple:
+    - 熙宗
+    posthumous:
+    - 弘基缵武庄靖孝成皇帝
+    era:
+    - 天会、天眷、皇统
+- id: 11769aea-7143-5666-895b-b5ec5cb0f686
+  title: 完颜亮
+  brief: 完颜亮，金朝皇帝（又称海陵王、完颜迪古乃），公元1150年—公元1161年在位，年号天德、贞元、正隆。 弑熙宗即位，后遭世宗废为海陵庶人。
+  time: 1150/1161
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜亮
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7cf7c7db-0f9a-570c-8508-53c1576312c3
+  - 4b3bf1ea-f466-55af-a6de-2d0aa4974ffc
+  time_raw: 公元1150年—公元1161年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE277
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 海陵王
+    - 完颜迪古乃
+    era:
+    - 天德、贞元、正隆
+- id: 4b3bf1ea-f466-55af-a6de-2d0aa4974ffc
+  title: 完颜乌禄
+  brief: 完颜乌禄，金朝皇帝（庙号世宗，又称金世宗、完颜雍），公元1161年—公元1189年在位，年号大定。
+  time: 1161/1189
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜乌禄
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 11769aea-7143-5666-895b-b5ec5cb0f686
+  - fa5d6bff-5720-57b6-9572-faa79dab715a
+  time_raw: 公元1161年—公元1189年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE278
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金世宗
+    - 完颜雍
+    temple:
+    - 世宗
+    posthumous:
+    - 光天兴运文德武功圣明仁孝皇帝
+    era:
+    - 大定
+- id: fa5d6bff-5720-57b6-9572-faa79dab715a
+  title: 完颜麻达葛
+  brief: 完颜麻达葛，金朝皇帝（庙号章宗，又称金章宗、完颜璟），公元1189年—公元1208年在位，年号明昌、承安、泰和。
+  time: 1189/1208
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜麻达葛
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4b3bf1ea-f466-55af-a6de-2d0aa4974ffc
+  - 7b8ed900-93ae-5b90-b231-14370ce122d0
+  time_raw: 公元1189年—公元1208年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE279
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金章宗
+    - 完颜璟
+    temple:
+    - 章宗
+    posthumous:
+    - 宪天光运仁文义武神圣英孝皇帝
+    era:
+    - 明昌、承安、泰和
+- id: 7b8ed900-93ae-5b90-b231-14370ce122d0
+  title: 完颜永济
+  brief: 完颜永济，金朝皇帝（又称卫绍王、完颜允济），公元1208年—公元1213年在位，年号泰和、大安、崇庆、至宁。
+  time: 1208/1213
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜永济
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fa5d6bff-5720-57b6-9572-faa79dab715a
+  - 51c55eea-7f2b-5615-abcc-a38aba176661
+  time_raw: 公元1208年—公元1213年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE280
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 卫绍王
+    - 完颜允济
+    era:
+    - 泰和、大安、崇庆、至宁
+- id: 51c55eea-7f2b-5615-abcc-a38aba176661
+  title: 完颜珣
+  brief: 完颜珣，金朝皇帝（庙号宣宗，又称金宣宗），公元1213年—公元1224年在位，年号贞祐、兴定、元光。
+  time: 1213/1224
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜珣
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7b8ed900-93ae-5b90-b231-14370ce122d0
+  - 611c1822-f218-5003-b284-a8ea90a1718c
+  time_raw: 公元1213年—公元1224年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE281
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金宣宗
+    temple:
+    - 宣宗
+    posthumous:
+    - 继天兴统述道勤仁英武圣孝皇帝
+    era:
+    - 贞祐、兴定、元光
+- id: 611c1822-f218-5003-b284-a8ea90a1718c
+  title: 完颜守绪
+  brief: 完颜守绪，金朝皇帝（庙号哀宗，谥号敬昭义武圣孝皇帝，又称金哀宗），公元1224年—公元1234年在位，年号正大、开兴、天兴。
+  time: 1224/1234
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜守绪
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 51c55eea-7f2b-5615-abcc-a38aba176661
+  - b220f067-b473-593d-b6c4-b886852aefc4
+  time_raw: 公元1224年—公元1234年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE282
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金哀宗
+    temple:
+    - 哀宗
+    posthumous:
+    - 敬昭义武圣孝皇帝
+    era:
+    - 正大、开兴、天兴
+- id: b220f067-b473-593d-b6c4-b886852aefc4
+  title: 完颜承麟
+  brief: 完颜承麟，金朝皇帝（又称金末帝），公元1234年在位，年号盛昌。 金哀宗传位，在位仅一日左右。
+  time: '1234'
+  places:
+  - 会宁
+  - 中都
+  people:
+  - 完颜承麟
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 611c1822-f218-5003-b284-a8ea90a1718c
+  time_raw: 公元1234年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE283
+    regime:
+    - 金
+    group:
+    - 宋辽夏金
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 金末帝
+    era:
+    - 盛昌
+- id: 8cfdd23c-4d3c-57a0-a3e9-39c05d058e00
+  title: 段思平
+  brief: 段思平，大理皇帝（庙号太祖，谥号圣神文武皇帝，又称大理太祖），公元937年—公元944年在位，年号文德。 建立大理国。
+  time: 0937/0944
+  places:
+  - 大理
+  people:
+  - 段思平
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fe47270a-d684-5909-9540-6cc19249a256
+  time_raw: 公元937年—公元944年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE284
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理太祖
+    temple:
+    - 太祖
+    posthumous:
+    - 圣神文武皇帝
+    era:
+    - 文德
+- id: fe47270a-d684-5909-9540-6cc19249a256
+  title: 段思英
+  brief: 段思英，大理皇帝（又称大理文经帝），公元944年—公元945年在位，年号文经。
+  time: 0944/0945
+  places:
+  - 大理
+  people:
+  - 段思英
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8cfdd23c-4d3c-57a0-a3e9-39c05d058e00
+  - 484295d3-b511-5738-a96c-5ff4f97472a9
+  time_raw: 公元944年—公元945年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE285
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理文经帝
+    era:
+    - 文经
+- id: 484295d3-b511-5738-a96c-5ff4f97472a9
+  title: 段思良
+  brief: 段思良，大理皇帝（谥号圣慈文武皇帝，又称大理圣慈帝），公元945年—公元952年在位，年号至治。
+  time: 0945/0952
+  places:
+  - 大理
+  people:
+  - 段思良
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fe47270a-d684-5909-9540-6cc19249a256
+  - f0b7fe9d-58c7-567f-b333-859b8b93e345
+  time_raw: 公元945年—公元952年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE286
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理圣慈帝
+    posthumous:
+    - 圣慈文武皇帝
+    era:
+    - 至治
+- id: f0b7fe9d-58c7-567f-b333-859b8b93e345
+  title: 段思聪
+  brief: 段思聪，大理皇帝（谥号至道广慈皇帝，又称大理广慈帝），公元952年—公元968年在位，年号明德、广德、顺德。
+  time: 0952/0968
+  places:
+  - 大理
+  people:
+  - 段思聪
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 484295d3-b511-5738-a96c-5ff4f97472a9
+  - e242f940-d9f7-5b66-830a-776082d22b94
+  time_raw: 公元952年—公元968年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE287
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理广慈帝
+    posthumous:
+    - 至道广慈皇帝
+    era:
+    - 明德、广德、顺德
+- id: e242f940-d9f7-5b66-830a-776082d22b94
+  title: 段素顺
+  brief: 段素顺，大理皇帝（谥号应道皇帝，又称大理应道帝），公元968年—公元985年在位，年号明政。
+  time: 0968/0985
+  places:
+  - 大理
+  people:
+  - 段素顺
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f0b7fe9d-58c7-567f-b333-859b8b93e345
+  - 31c91c20-f0a0-5d2f-838c-2ebb11c4efc0
+  time_raw: 公元968年—公元985年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE288
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理应道帝
+    posthumous:
+    - 应道皇帝
+    era:
+    - 明政
+- id: 31c91c20-f0a0-5d2f-838c-2ebb11c4efc0
+  title: 段素英
+  brief: 段素英，大理皇帝（谥号昭明皇帝，又称大理昭明帝），公元985年—公元1009年在位，年号广明、明圣、明统、明治、明应。
+  time: 0985/1009
+  places:
+  - 大理
+  people:
+  - 段素英
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e242f940-d9f7-5b66-830a-776082d22b94
+  - 80f8731a-e262-5afc-ba54-e415d37bcdae
+  time_raw: 公元985年—公元1009年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE289
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理昭明帝
+    posthumous:
+    - 昭明皇帝
+    era:
+    - 广明、明圣、明统、明治、明应
+- id: 80f8731a-e262-5afc-ba54-e415d37bcdae
+  title: 段素廉
+  brief: 段素廉，大理皇帝（谥号宣肃皇帝，又称大理宣肃帝），公元1009年—公元1022年在位，年号明启。
+  time: 1009/1022
+  places:
+  - 大理
+  people:
+  - 段素廉
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 31c91c20-f0a0-5d2f-838c-2ebb11c4efc0
+  - c812102a-f5e4-5cd1-bac4-9ceb0c597cd7
+  time_raw: 公元1009年—公元1022年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE290
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理宣肃帝
+    posthumous:
+    - 宣肃皇帝
+    era:
+    - 明启
+- id: c812102a-f5e4-5cd1-bac4-9ceb0c597cd7
+  title: 段素隆
+  brief: 段素隆，大理皇帝（谥号秉义皇帝，又称大理秉义帝），公元1022年—公元1026年在位，年号明通。
+  time: 1022/1026
+  places:
+  - 大理
+  people:
+  - 段素隆
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 80f8731a-e262-5afc-ba54-e415d37bcdae
+  - 06818de8-f661-5a38-88fe-d1aaa026aa8b
+  time_raw: 公元1022年—公元1026年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE291
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理秉义帝
+    posthumous:
+    - 秉义皇帝
+    era:
+    - 明通
+- id: 06818de8-f661-5a38-88fe-d1aaa026aa8b
+  title: 段素真
+  brief: 段素真，大理皇帝（谥号圣德皇帝，又称大理圣德帝），公元1026年—公元1041年在位，年号正治。
+  time: 1026/1041
+  places:
+  - 大理
+  people:
+  - 段素真
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c812102a-f5e4-5cd1-bac4-9ceb0c597cd7
+  - c6be8d84-694b-5ef0-987c-e301bdbe1119
+  time_raw: 公元1026年—公元1041年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE292
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理圣德帝
+    posthumous:
+    - 圣德皇帝
+    era:
+    - 正治
+- id: c6be8d84-694b-5ef0-987c-e301bdbe1119
+  title: 段素兴
+  brief: 段素兴，大理皇帝（谥号天明皇帝，又称大理天明帝），公元1041年—公元1044年在位，年号圣明、天明。
+  time: 1041/1044
+  places:
+  - 大理
+  people:
+  - 段素兴
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 06818de8-f661-5a38-88fe-d1aaa026aa8b
+  - 6b87d0ef-4470-5304-b678-be4e4b594aea
+  time_raw: 公元1041年—公元1044年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE293
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理天明帝
+    posthumous:
+    - 天明皇帝
+    era:
+    - 圣明、天明
+- id: 6b87d0ef-4470-5304-b678-be4e4b594aea
+  title: 段思廉
+  brief: 段思廉，大理皇帝（庙号世宗，谥号孝德皇帝，又称大理孝德帝），公元1044年—公元1075年在位，年号保安、政安、正德、保德。
+  time: 1044/1075
+  places:
+  - 大理
+  people:
+  - 段思廉
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c6be8d84-694b-5ef0-987c-e301bdbe1119
+  - f95896b7-1592-59a0-b35f-7e6730fd47d5
+  time_raw: 公元1044年—公元1075年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE294
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理孝德帝
+    temple:
+    - 世宗
+    posthumous:
+    - 孝德皇帝
+    era:
+    - 保安、政安、正德、保德
+- id: f95896b7-1592-59a0-b35f-7e6730fd47d5
+  title: 段廉义
+  brief: 段廉义，大理皇帝（谥号上德皇帝，又称大理上德帝），公元1075年—公元1080年在位，年号上德、广安。
+  time: 1075/1080
+  places:
+  - 大理
+  people:
+  - 段廉义
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6b87d0ef-4470-5304-b678-be4e4b594aea
+  - 97f1b32f-31a5-5536-9eb8-395f14c819c6
+  time_raw: 公元1075年—公元1080年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE295
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理上德帝
+    posthumous:
+    - 上德皇帝
+    era:
+    - 上德、广安
+- id: 97f1b32f-31a5-5536-9eb8-395f14c819c6
+  title: 段寿辉
+  brief: 段寿辉，大理皇帝（谥号上明皇帝，又称大理上明帝），公元1080年—公元1081年在位，年号上明。
+  time: 1080/1081
+  places:
+  - 大理
+  people:
+  - 段寿辉
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f95896b7-1592-59a0-b35f-7e6730fd47d5
+  - d3deff8d-937f-57ed-9ab6-8868c5ef3091
+  time_raw: 公元1080年—公元1081年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE296
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理上明帝
+    posthumous:
+    - 上明皇帝
+    era:
+    - 上明
+- id: d3deff8d-937f-57ed-9ab6-8868c5ef3091
+  title: 段正明
+  brief: 段正明，大理皇帝（谥号保定皇帝，又称大理保定帝），公元1081年—公元1094年在位，年号保立、建安、天祐。 后让位于高升泰。
+  time: 1081/1094
+  places:
+  - 大理
+  people:
+  - 段正明
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 97f1b32f-31a5-5536-9eb8-395f14c819c6
+  time_raw: 公元1081年—公元1094年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE297
+    regime:
+    - 大理
+    group:
+    - 大理
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理保定帝
+    posthumous:
+    - 保定皇帝
+    era:
+    - 保立、建安、天祐
+- id: ceddb1d3-d0b1-5393-b37b-68b1448d5b21
+  title: 段正淳
+  brief: 段正淳，后大理皇帝（庙号中宗，谥号文安皇帝，又称大理文安帝），公元1096年—公元1108年在位，年号天授、明开、天政、文安。
+  time: 1096/1108
+  places:
+  - 大理
+  people:
+  - 段正淳
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ebecdec7-19f6-5b88-ba08-6950ddb765b1
+  time_raw: 公元1096年—公元1108年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE298
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理文安帝
+    temple:
+    - 中宗
+    posthumous:
+    - 文安皇帝
+    era:
+    - 天授、明开、天政、文安
+- id: ebecdec7-19f6-5b88-ba08-6950ddb765b1
+  title: 段正严
+  brief: 段正严，后大理皇帝（庙号宪宗，谥号宣仁皇帝，又称大理宣仁帝、段和誉），公元1108年—公元1147年在位，年号日新、文治、嘉永、保天、广运。
+  time: 1108/1147
+  places:
+  - 大理
+  people:
+  - 段正严
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ceddb1d3-d0b1-5393-b37b-68b1448d5b21
+  - 988fa782-c70d-5a08-8032-220c48a391ee
+  time_raw: 公元1108年—公元1147年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE299
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理宣仁帝
+    - 段和誉
+    temple:
+    - 宪宗
+    posthumous:
+    - 宣仁皇帝
+    era:
+    - 日新、文治、嘉永、保天、广运
+- id: 988fa782-c70d-5a08-8032-220c48a391ee
+  title: 段正兴
+  brief: 段正兴，后大理皇帝（庙号景宗，谥号正康皇帝，又称大理正康帝），公元1147年—公元1171年在位，年号永贞、大宝、龙兴、盛明、建德。
+  time: 1147/1171
+  places:
+  - 大理
+  people:
+  - 段正兴
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ebecdec7-19f6-5b88-ba08-6950ddb765b1
+  - 7fa1a326-0d1c-50e0-8e1a-cccfe805a169
+  time_raw: 公元1147年—公元1171年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE300
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理正康帝
+    temple:
+    - 景宗
+    posthumous:
+    - 正康皇帝
+    era:
+    - 永贞、大宝、龙兴、盛明、建德
+- id: 7fa1a326-0d1c-50e0-8e1a-cccfe805a169
+  title: 段智兴
+  brief: 段智兴，后大理皇帝（庙号宣宗，谥号功极皇帝，又称大理功极帝），公元1171年—公元1200年在位，年号利贞、盛德、嘉会、元亨、定安。
+  time: 1171/1200
+  places:
+  - 大理
+  people:
+  - 段智兴
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 988fa782-c70d-5a08-8032-220c48a391ee
+  - 0d36f03e-2c95-535f-adad-a276ed7c35b6
+  time_raw: 公元1171年—公元1200年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE301
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理功极帝
+    temple:
+    - 宣宗
+    posthumous:
+    - 功极皇帝
+    era:
+    - 利贞、盛德、嘉会、元亨、定安
+- id: 0d36f03e-2c95-535f-adad-a276ed7c35b6
+  title: 段智廉
+  brief: 段智廉，后大理皇帝（谥号亨天皇帝，又称大理亨天帝），公元1200年—公元1204年在位，年号凤历、元寿。
+  time: 1200/1204
+  places:
+  - 大理
+  people:
+  - 段智廉
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7fa1a326-0d1c-50e0-8e1a-cccfe805a169
+  - 2674bc63-8ed5-5729-87df-f25826d4d529
+  time_raw: 公元1200年—公元1204年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE302
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理亨天帝
+    posthumous:
+    - 亨天皇帝
+    era:
+    - 凤历、元寿
+- id: 2674bc63-8ed5-5729-87df-f25826d4d529
+  title: 段智祥
+  brief: 段智祥，后大理皇帝（庙号神宗，又称大理神宗），公元1204年—公元1238年在位，年号天开、天辅、仁寿。
+  time: 1204/1238
+  places:
+  - 大理
+  people:
+  - 段智祥
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0d36f03e-2c95-535f-adad-a276ed7c35b6
+  - d0dd7e28-4731-56de-979b-23756b2bfacc
+  time_raw: 公元1204年—公元1238年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE303
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理神宗
+    temple:
+    - 神宗
+    era:
+    - 天开、天辅、仁寿
+- id: d0dd7e28-4731-56de-979b-23756b2bfacc
+  title: 段祥兴
+  brief: 段祥兴，后大理皇帝（谥号孝义皇帝，又称大理孝义帝），公元1238年—公元1251年在位，年号道隆。
+  time: 1238/1251
+  places:
+  - 大理
+  people:
+  - 段祥兴
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2674bc63-8ed5-5729-87df-f25826d4d529
+  - c5ab8b94-b0f9-5eb8-bf7e-17903972083b
+  time_raw: 公元1238年—公元1251年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE304
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理孝义帝
+    posthumous:
+    - 孝义皇帝
+    era:
+    - 道隆
+- id: c5ab8b94-b0f9-5eb8-bf7e-17903972083b
+  title: 段兴智
+  brief: 段兴智，后大理皇帝（又称大理天定帝），公元1251年—公元1254年在位，年号天定。 大理末帝，被蒙古军俘获。
+  time: 1251/1254
+  places:
+  - 大理
+  people:
+  - 段兴智
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 后大理
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d0dd7e28-4731-56de-979b-23756b2bfacc
+  time_raw: 公元1251年—公元1254年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE305
+    regime:
+    - 后大理
+    group:
+    - 大理
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大理天定帝
+    era:
+    - 天定
+- id: a7791295-d6fb-5d22-a045-de4560f66dfb
+  title: 高升泰
+  brief: 高升泰，大中皇帝（谥号富有圣德表正皇帝，又称大中表正帝），公元1094年—公元1096年在位，年号上治。 取代段氏建立大中，死后段氏复国。
+  time: 1094/1096
+  places:
+  - 大理
+  people:
+  - 高升泰
+  tags:
+  - 人物
+  - 皇帝
+  - 大理
+  - 大中
+  references:
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%90%86%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1094年—公元1096年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE306
+    regime:
+    - 大中
+    group:
+    - 大理
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 大中表正帝
+    posthumous:
+    - 富有圣德表正皇帝
+    era:
+    - 上治

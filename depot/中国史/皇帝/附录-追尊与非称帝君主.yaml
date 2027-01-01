@@ -1,0 +1,3560 @@
+version: 1
+document_id: f7aba35f-8be8-539b-b4d8-38de5e313d20
+events:
+- id: a789bfca-f6c6-57f5-b6b8-61efcac4194d
+  title: 嬴异人
+  brief: 嬴异人，秦追尊（又称秦庄襄王、子楚），公元前249年—公元前247年在位。 秦始皇称帝后追尊其父庄襄王为太上皇。
+  time: -0248/-0246
+  places:
+  - 咸阳
+  people:
+  - 嬴异人
+  tags:
+  - 人物
+  - 皇帝
+  - 秦
+  - 秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元前249年—公元前247年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX001
+    regime:
+    - 秦
+    group:
+    - 秦
+    sequence:
+    - '3'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 秦庄襄王
+    - 子楚
+    scope:
+    - 追尊
+- id: 8132d98c-fcd1-5d30-b259-2aa0cf07ec00
+  title: 曹操
+  brief: 曹操，曹魏追尊（庙号太祖，谥号武皇帝，又称魏武帝），公元155年—公元220年在世。 曹魏建立后追尊魏武帝，生前为东汉末权臣。
+  time: 0155/0220
+  places:
+  - 洛阳
+  people:
+  - 曹操
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元155年—公元220年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX002
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '6'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 魏武帝
+    temple:
+    - 太祖
+    posthumous:
+    - 武皇帝
+    scope:
+    - 追尊
+- id: 36e0d3f2-5e67-582f-aa35-7306776e5665
+  title: 孙坚
+  brief: 孙坚，孙吴追尊（庙号始祖，谥号武烈皇帝，又称吴武烈帝），公元155年—公元191年在世。 孙吴建立后追尊武烈帝。
+  time: 0155/0191
+  places:
+  - 建业
+  people:
+  - 孙坚
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 42c378e8-6115-521a-b02c-30cc074e95c0
+  time_raw: 公元155年—公元191年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX003
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '5'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 吴武烈帝
+    temple:
+    - 始祖
+    posthumous:
+    - 武烈皇帝
+    scope:
+    - 追尊
+- id: 42c378e8-6115-521a-b02c-30cc074e95c0
+  title: 孙策
+  brief: 孙策，孙吴追尊（谥号长沙桓王，又称长沙桓王），公元175年—公元200年在世。 孙权称帝后追封兄长孙策为长沙桓王。
+  time: 0175/0200
+  places:
+  - 建业
+  people:
+  - 孙策
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 36e0d3f2-5e67-582f-aa35-7306776e5665
+  time_raw: 公元175年—公元200年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX004
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '6'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 长沙桓王
+    posthumous:
+    - 长沙桓王
+    scope:
+    - 追尊
+- id: 943846f8-ccd8-5f6f-b048-6c5672dfb686
+  title: 司马懿
+  brief: 司马懿，西晋追尊（庙号高祖，谥号宣皇帝，又称晋宣帝），公元179年—公元251年在世。 西晋建立后追尊宣帝。
+  time: 0179/0251
+  places:
+  - 洛阳
+  people:
+  - 司马懿
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b1a0a55a-ef8b-5670-a819-d680dc95e812
+  time_raw: 公元179年—公元251年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX005
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '6'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 晋宣帝
+    temple:
+    - 高祖
+    posthumous:
+    - 宣皇帝
+    scope:
+    - 追尊
+- id: b1a0a55a-ef8b-5670-a819-d680dc95e812
+  title: 司马师
+  brief: 司马师，西晋追尊（庙号世宗，谥号景皇帝，又称晋景帝），公元208年—公元255年在世。 西晋建立后追尊景帝。
+  time: 0208/0255
+  places:
+  - 洛阳
+  people:
+  - 司马师
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 943846f8-ccd8-5f6f-b048-6c5672dfb686
+  - df727f39-f3d9-582d-9497-0eea45c38721
+  time_raw: 公元208年—公元255年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX006
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '7'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 晋景帝
+    temple:
+    - 世宗
+    posthumous:
+    - 景皇帝
+    scope:
+    - 追尊
+- id: df727f39-f3d9-582d-9497-0eea45c38721
+  title: 司马昭
+  brief: 司马昭，西晋追尊（庙号太祖，谥号文皇帝，又称晋文帝），公元211年—公元265年在世。 西晋建立后追尊文帝。
+  time: 0211/0265
+  places:
+  - 洛阳
+  people:
+  - 司马昭
+  tags:
+  - 人物
+  - 皇帝
+  - 晋
+  - 西晋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b1a0a55a-ef8b-5670-a819-d680dc95e812
+  time_raw: 公元211年—公元265年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX007
+    regime:
+    - 西晋
+    group:
+    - 晋
+    sequence:
+    - '8'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 晋文帝
+    temple:
+    - 太祖
+    posthumous:
+    - 文皇帝
+    scope:
+    - 追尊
+- id: 65a18242-3258-5fea-b773-ef5bed0bd858
+  title: 慕容皝
+  brief: 慕容皝，前燕追尊/王（庙号太祖，谥号文明皇帝），公元337年—公元348年在位。
+  time: 0337/0348
+  places:
+  - 邺
+  people:
+  - 慕容皝
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元337年—公元348年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX008
+    regime:
+    - 前燕
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 追尊/王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 文明皇帝
+    scope:
+    - 追尊/王
+- id: 49840bed-a309-5679-a0f3-53ad246570d3
+  title: 苻洪
+  brief: 苻洪，前秦追尊/王（庙号太祖，谥号惠武皇帝），公元350年在位。
+  time: '0350'
+  places:
+  - 长安
+  people:
+  - 苻洪
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元350年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX009
+    regime:
+    - 前秦
+    group:
+    - 十六国
+    sequence:
+    - '7'
+    title_type:
+    - 追尊/王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 惠武皇帝
+    scope:
+    - 追尊/王
+- id: cc25cdf5-cc92-5f05-9179-b1b87eb06c72
+  title: 兰汗
+  brief: 兰汗，后燕追尊/王，公元398年在位，年号青龙。
+  time: 0398
+  places:
+  - 中山
+  people:
+  - 兰汗
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后燕
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元398年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX010
+    regime:
+    - 后燕
+    group:
+    - 十六国
+    sequence:
+    - '7'
+    title_type:
+    - 追尊/王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 青龙
+    scope:
+    - 追尊/王
+- id: 4ec5417c-421e-5d58-bae2-fb8dcd5e48cc
+  title: 高欢
+  brief: 高欢，北齐追尊（庙号高祖，谥号神武皇帝，又称北齐神武帝），公元496年—公元547年在世。 北齐建立后追尊神武帝。
+  time: 0496/0547
+  places:
+  - 邺
+  people:
+  - 高欢
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元496年—公元547年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX011
+    regime:
+    - 北齐
+    group:
+    - 南北朝
+    sequence:
+    - '9'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 北齐神武帝
+    temple:
+    - 高祖
+    posthumous:
+    - 神武皇帝
+    scope:
+    - 追尊
+- id: 3dd75da6-2f8f-5260-9789-183d296c4848
+  title: 宇文泰
+  brief: 宇文泰，北周追尊（庙号太祖，谥号文皇帝，又称北周文帝），公元507年—公元556年在世。 北周建立后追尊文帝。
+  time: 0507/0556
+  places:
+  - 长安
+  people:
+  - 宇文泰
+  tags:
+  - 人物
+  - 皇帝
+  - 南北朝
+  - 北周
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元507年—公元556年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX012
+    regime:
+    - 北周
+    group:
+    - 南北朝
+    sequence:
+    - '6'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 北周文帝
+    temple:
+    - 太祖
+    posthumous:
+    - 文皇帝
+    scope:
+    - 追尊
+- id: 133e754b-6784-5706-b68a-be91624f48fb
+  title: 杨忠
+  brief: 杨忠，隋追尊（庙号太祖，谥号武元皇帝，又称隋武元帝），公元507年—公元568年在世。 隋朝建立后追尊武元帝。
+  time: 0507/0568
+  places:
+  - 大兴
+  - 洛阳
+  people:
+  - 杨忠
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 隋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元507年—公元568年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX013
+    regime:
+    - 隋
+    group:
+    - 隋唐
+    sequence:
+    - '5'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 隋武元帝
+    temple:
+    - 太祖
+    posthumous:
+    - 武元皇帝
+    scope:
+    - 追尊
+- id: a274b5c9-dcf4-5137-b87d-68675fcdb0b6
+  title: 李重福
+  brief: 李重福，唐短暂称帝（谥号谯王），公元710年在位，年号中元克复。 短暂称帝或权臣拥立，传统唐帝世系不列入正编。
+  time: '0710'
+  places:
+  - 长安
+  people:
+  - 李重福
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5f2ae671-68f0-5f4a-9fac-33c967b4e6f6
+  time_raw: 公元710年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX014
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '22'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 谯王
+    era:
+    - 中元克复
+    scope:
+    - 短暂称帝
+- id: 5f2ae671-68f0-5f4a-9fac-33c967b4e6f6
+  title: 李承宏
+  brief: 李承宏，唐短暂称帝（谥号广武王），公元763年在位。 短暂称帝或权臣拥立，传统唐帝世系不列入正编。
+  time: '0763'
+  places:
+  - 长安
+  people:
+  - 李承宏
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a274b5c9-dcf4-5137-b87d-68675fcdb0b6
+  - 5a7973ba-8f4f-58c9-b89f-d25d783eab6d
+  time_raw: 公元763年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX015
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '23'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 广武王
+    scope:
+    - 短暂称帝
+- id: 5a7973ba-8f4f-58c9-b89f-d25d783eab6d
+  title: 李煴
+  brief: 李煴，唐短暂称帝（谥号襄王），公元886年在位，年号建贞。 短暂称帝或权臣拥立，传统唐帝世系不列入正编。
+  time: 0886
+  places:
+  - 长安
+  people:
+  - 李煴
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5f2ae671-68f0-5f4a-9fac-33c967b4e6f6
+  - 734ce8bc-0700-5c75-b5ba-ff96d16a5dd9
+  time_raw: 公元886年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX016
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '24'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 襄王
+    era:
+    - 建贞
+    scope:
+    - 短暂称帝
+- id: 734ce8bc-0700-5c75-b5ba-ff96d16a5dd9
+  title: 李𥙿
+  brief: 李𥙿，唐短暂称帝（谥号德王），公元900年—公元901年在位，年号光化。 短暂称帝或权臣拥立，传统唐帝世系不列入正编。
+  time: 0900/0901
+  places:
+  - 长安
+  people:
+  - 李𥙿
+  tags:
+  - 人物
+  - 皇帝
+  - 隋唐
+  - 唐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5a7973ba-8f4f-58c9-b89f-d25d783eab6d
+  time_raw: 公元900年—公元901年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX017
+    regime:
+    - 唐
+    group:
+    - 隋唐
+    sequence:
+    - '25'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 德王
+    era:
+    - 光化
+    scope:
+    - 短暂称帝
+- id: 1bc363df-e4a1-5b3f-ad41-97564473ea68
+  title: 杨行密
+  brief: 杨行密，吴王/国王（庙号太祖，谥号武皇帝），公元902年—公元905年在位。
+  time: 0902/0905
+  places:
+  - 扬州
+  people:
+  - 杨行密
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 10dba5b0-7389-50a5-b2b5-3aadf2d8827e
+  time_raw: 公元902年—公元905年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX018
+    regime:
+    - 吴
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武皇帝
+    scope:
+    - 王/国王
+- id: 10dba5b0-7389-50a5-b2b5-3aadf2d8827e
+  title: 杨渥
+  brief: 杨渥，吴王/国王（庙号烈祖，谥号景皇帝），公元905年—公元908年在位，年号天祐。
+  time: 0905/0908
+  places:
+  - 扬州
+  people:
+  - 杨渥
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 1bc363df-e4a1-5b3f-ad41-97564473ea68
+  - 060fb072-6f97-57e5-a9cc-5f155ae7d9a6
+  time_raw: 公元905年—公元908年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX019
+    regime:
+    - 吴
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈祖
+    posthumous:
+    - 景皇帝
+    era:
+    - 天祐
+    scope:
+    - 王/国王
+- id: 060fb072-6f97-57e5-a9cc-5f155ae7d9a6
+  title: 杨隆演
+  brief: 杨隆演，吴王/国王（庙号高祖，谥号宣皇帝），公元908年—公元920年在位，年号天祐、武义。
+  time: 0908/0920
+  places:
+  - 扬州
+  people:
+  - 杨隆演
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 10dba5b0-7389-50a5-b2b5-3aadf2d8827e
+  time_raw: 公元908年—公元920年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX020
+    regime:
+    - 吴
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 宣皇帝
+    era:
+    - 天祐、武义
+    scope:
+    - 王/国王
+- id: 09198741-db93-569e-8343-fb497d420f26
+  title: 王审知
+  brief: 王审知，闽王/国王（庙号太祖，谥号昭武孝皇帝），公元909年—公元925年在位。
+  time: 0909/0925
+  places:
+  - 福州
+  people:
+  - 王审知
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d142f51e-55bd-5034-9c69-f4bfd5a4eb72
+  time_raw: 公元909年—公元925年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX021
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '5'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 昭武孝皇帝
+    scope:
+    - 王/国王
+- id: d142f51e-55bd-5034-9c69-f4bfd5a4eb72
+  title: 王延翰
+  brief: 王延翰，闽王/国王，公元925年—公元927年在位。
+  time: 0925/0927
+  places:
+  - 福州
+  people:
+  - 王延翰
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 09198741-db93-569e-8343-fb497d420f26
+  - f62b6c2f-9a03-5e27-8a9c-c92250823358
+  time_raw: 公元925年—公元927年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX022
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '6'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: f62b6c2f-9a03-5e27-8a9c-c92250823358
+  title: 朱文进
+  brief: 朱文进，闽王/国王，公元944年—公元945年在位。
+  time: 0944/0945
+  places:
+  - 福州
+  people:
+  - 朱文进
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 闽
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d142f51e-55bd-5034-9c69-f4bfd5a4eb72
+  time_raw: 公元944年—公元945年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX023
+    regime:
+    - 闽
+    group:
+    - 五代十国
+    sequence:
+    - '7'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: b6399c3a-d035-5215-adb1-dd35cf7c89c1
+  title: 刘隐
+  brief: 刘隐，南汉王/国王（庙号烈宗，谥号襄皇帝），公元909年—公元911年在位。
+  time: 0909/0911
+  places:
+  - 广州
+  people:
+  - 刘隐
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元909年—公元911年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX024
+    regime:
+    - 南汉
+    group:
+    - 五代十国
+    sequence:
+    - '5'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈宗
+    posthumous:
+    - 襄皇帝
+    scope:
+    - 王/国王
+- id: b9aaa213-2048-522b-8fe0-675c750b059e
+  title: 赵弘殷
+  brief: 赵弘殷，北宋追尊（庙号宣祖，谥号昭武皇帝，又称宋宣祖），公元899年—公元956年在世。 宋朝建立后追尊宣祖。
+  time: 0899/0956
+  places:
+  - 开封
+  people:
+  - 赵弘殷
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 北宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元899年—公元956年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX025
+    regime:
+    - 北宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '10'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 宋宣祖
+    temple:
+    - 宣祖
+    posthumous:
+    - 昭武皇帝
+    scope:
+    - 追尊
+- id: afcb9841-0659-5202-96aa-08c25cbbfc50
+  title: 赵旉
+  brief: 赵旉，南宋短暂称帝（谥号元懿太子，又称宋简宗），公元1129年在位，年号明受。 苗刘兵变时被拥立为帝，在位约28天，后复位为太子。
+  time: '1129'
+  places:
+  - 临安
+  people:
+  - 赵旉
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 南宋
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1129年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX026
+    regime:
+    - 南宋
+    group:
+    - 宋辽夏金
+    sequence:
+    - '10'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宋简宗
+    posthumous:
+    - 元懿太子
+    era:
+    - 明受
+    scope:
+    - 短暂称帝
+- id: 2a9bf232-e29c-58cd-8044-6889c2eda986
+  title: 李继迁
+  brief: 李继迁，西夏追尊（庙号太祖，谥号神武皇帝，又称夏太祖、赵保吉），公元990年—公元1004年在位。 党项首领，辽宋册封夏王，西夏建立后追尊太祖。
+  time: 0990/1004
+  places:
+  - 兴庆府
+  people:
+  - 李继迁
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8fa0320c-5b6a-5f2a-b196-3ba8f9e75ae9
+  time_raw: 公元990年—公元1004年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX027
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '11'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏太祖
+    - 赵保吉
+    temple:
+    - 太祖
+    posthumous:
+    - 神武皇帝
+    scope:
+    - 追尊
+- id: 8fa0320c-5b6a-5f2a-b196-3ba8f9e75ae9
+  title: 李德明
+  brief: 李德明，西夏追尊（庙号太宗，谥号光圣皇帝，又称夏太宗），公元1004年—公元1032年在位。 李继迁之子，西夏建立后追尊太宗。
+  time: 1004/1032
+  places:
+  - 兴庆府
+  people:
+  - 李德明
+  tags:
+  - 人物
+  - 皇帝
+  - 宋辽夏金
+  - 西夏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2a9bf232-e29c-58cd-8044-6889c2eda986
+  time_raw: 公元1004年—公元1032年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX028
+    regime:
+    - 西夏
+    group:
+    - 宋辽夏金
+    sequence:
+    - '12'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 夏太宗
+    temple:
+    - 太宗
+    posthumous:
+    - 光圣皇帝
+    scope:
+    - 追尊
+- id: 6d3a54b3-c6b0-57bd-95e8-b05379fe77f1
+  title: 张轨
+  brief: 张轨，前凉王/公（庙号太祖，谥号武王），公元301年—公元314年在位。
+  time: 0301/0314
+  places:
+  - 姑臧
+  people:
+  - 张轨
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3a373bd2-13c5-5151-9d82-911acc94a7c4
+  time_raw: 公元301年—公元314年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX029
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武王
+    scope:
+    - 王/公
+- id: 3a373bd2-13c5-5151-9d82-911acc94a7c4
+  title: 张寔
+  brief: 张寔，前凉王/公（庙号高祖，谥号昭王），公元314年—公元320年在位。
+  time: 0314/0320
+  places:
+  - 姑臧
+  people:
+  - 张寔
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6d3a54b3-c6b0-57bd-95e8-b05379fe77f1
+  - c06b0cc9-ef6e-5e00-941b-607eb500eea0
+  time_raw: 公元314年—公元320年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX030
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 高祖
+    posthumous:
+    - 昭王
+    scope:
+    - 王/公
+- id: c06b0cc9-ef6e-5e00-941b-607eb500eea0
+  title: 张茂
+  brief: 张茂，前凉王/公（庙号太宗，谥号成王），公元320年—公元324年在位。
+  time: 0320/0324
+  places:
+  - 姑臧
+  people:
+  - 张茂
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3a373bd2-13c5-5151-9d82-911acc94a7c4
+  - baa48c55-8d57-5664-8b8e-c8f46dd50377
+  time_raw: 公元320年—公元324年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX031
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太宗
+    posthumous:
+    - 成王
+    scope:
+    - 王/公
+- id: baa48c55-8d57-5664-8b8e-c8f46dd50377
+  title: 张骏
+  brief: 张骏，前凉王/公（庙号世祖，谥号文王），公元324年—公元346年在位。
+  time: 0324/0346
+  places:
+  - 姑臧
+  people:
+  - 张骏
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c06b0cc9-ef6e-5e00-941b-607eb500eea0
+  - 9b619820-cfe9-51f4-b4b6-1e4afcee8b43
+  time_raw: 公元324年—公元346年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX032
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世祖
+    posthumous:
+    - 文王
+    scope:
+    - 王/公
+- id: 9b619820-cfe9-51f4-b4b6-1e4afcee8b43
+  title: 张重华
+  brief: 张重华，前凉王/公（庙号世宗，谥号桓王），公元346年—公元353年在位。
+  time: 0346/0353
+  places:
+  - 姑臧
+  people:
+  - 张重华
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - baa48c55-8d57-5664-8b8e-c8f46dd50377
+  - 103f33b1-5399-5d58-b77b-50defe955769
+  time_raw: 公元346年—公元353年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX033
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 桓王
+    scope:
+    - 王/公
+- id: 103f33b1-5399-5d58-b77b-50defe955769
+  title: 张曜灵
+  brief: 张曜灵，前凉王/公（谥号哀公），公元353年在位。
+  time: '0353'
+  places:
+  - 姑臧
+  people:
+  - 张曜灵
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 9b619820-cfe9-51f4-b4b6-1e4afcee8b43
+  - abd42c15-e404-5741-8a2f-efc4281d61a1
+  time_raw: 公元353年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX034
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '6'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 哀公
+    scope:
+    - 王/公
+- id: abd42c15-e404-5741-8a2f-efc4281d61a1
+  title: 张祚
+  brief: 张祚，前凉王/公（谥号威王），公元353年—公元355年在位，年号和平。
+  time: 0353/0355
+  places:
+  - 姑臧
+  people:
+  - 张祚
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 103f33b1-5399-5d58-b77b-50defe955769
+  - de244850-b7d3-5b7f-bc16-3d3a98be2c26
+  time_raw: 公元353年—公元355年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX035
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '7'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 威王
+    era:
+    - 和平
+    scope:
+    - 王/公
+- id: de244850-b7d3-5b7f-bc16-3d3a98be2c26
+  title: 张玄靓
+  brief: 张玄靓，前凉王/公（谥号冲王），公元355年—公元363年在位。
+  time: 0355/0363
+  places:
+  - 姑臧
+  people:
+  - 张玄靓
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - abd42c15-e404-5741-8a2f-efc4281d61a1
+  - 652831a7-fe2e-504b-a608-4a5fc3e54500
+  time_raw: 公元355年—公元363年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX036
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '8'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 冲王
+    scope:
+    - 王/公
+- id: 652831a7-fe2e-504b-a608-4a5fc3e54500
+  title: 张天锡
+  brief: 张天锡，前凉王/公（谥号悼公），公元363年—公元376年在位。
+  time: 0363/0376
+  places:
+  - 姑臧
+  people:
+  - 张天锡
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 前凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - de244850-b7d3-5b7f-bc16-3d3a98be2c26
+  time_raw: 公元363年—公元376年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX037
+    regime:
+    - 前凉
+    group:
+    - 十六国
+    sequence:
+    - '9'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 悼公
+    scope:
+    - 王/公
+- id: 8d5472d1-966b-5cdc-9504-68676e1ee4e8
+  title: 乞伏国仁
+  brief: 乞伏国仁，西秦王/公（庙号烈祖，谥号宣烈王），公元385年—公元388年在位，年号建义。
+  time: 0385/0388
+  places:
+  - 苑川
+  people:
+  - 乞伏国仁
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 684e8d81-4e45-5edb-a895-d808f86fa1ce
+  time_raw: 公元385年—公元388年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX038
+    regime:
+    - 西秦
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈祖
+    posthumous:
+    - 宣烈王
+    era:
+    - 建义
+    scope:
+    - 王/公
+- id: 684e8d81-4e45-5edb-a895-d808f86fa1ce
+  title: 乞伏乾归
+  brief: 乞伏乾归，西秦王/公（庙号高祖，谥号武元王，又称乞伏干归），公元388年—公元400年、公元409年—公元412年在位，年号太初、更始。
+  time: 0388/0412
+  places:
+  - 苑川
+  people:
+  - 乞伏乾归
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8d5472d1-966b-5cdc-9504-68676e1ee4e8
+  - 959ff992-dd02-5a42-b2dc-40e7ecf4effa
+  time_raw: 公元388年—公元400年、公元409年—公元412年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX039
+    regime:
+    - 西秦
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 乞伏干归
+    temple:
+    - 高祖
+    posthumous:
+    - 武元王
+    era:
+    - 太初、更始
+    reign_periods:
+    - 0388/0400
+    - 0409/0412
+    scope:
+    - 王/公
+- id: 959ff992-dd02-5a42-b2dc-40e7ecf4effa
+  title: 乞伏炽磐
+  brief: 乞伏炽磐，西秦王/公（庙号太祖，谥号文昭王），公元412年—公元428年在位，年号永康、建弘。
+  time: 0412/0428
+  places:
+  - 苑川
+  people:
+  - 乞伏炽磐
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 684e8d81-4e45-5edb-a895-d808f86fa1ce
+  - 6a213501-701a-5dd2-b797-a1227b4143cc
+  time_raw: 公元412年—公元428年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX040
+    regime:
+    - 西秦
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 文昭王
+    era:
+    - 永康、建弘
+    scope:
+    - 王/公
+- id: 6a213501-701a-5dd2-b797-a1227b4143cc
+  title: 乞伏暮末
+  brief: 乞伏暮末，西秦王/公，公元428年—公元431年在位，年号永弘。
+  time: 0428/0431
+  places:
+  - 苑川
+  people:
+  - 乞伏暮末
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 959ff992-dd02-5a42-b2dc-40e7ecf4effa
+  time_raw: 公元428年—公元431年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX041
+    regime:
+    - 西秦
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 永弘
+    scope:
+    - 王/公
+- id: 4bebf431-eca6-503c-8b23-8a54005aa142
+  title: 吕光
+  brief: 吕光，后凉王/公（庙号太祖，谥号懿武皇帝），公元386年—公元399年在位，年号太安、麟嘉、龙飞。
+  time: 0386/0399
+  places:
+  - 姑臧
+  people:
+  - 吕光
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b027489a-5627-5a0a-95bb-386bf56d4c92
+  time_raw: 公元386年—公元399年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX042
+    regime:
+    - 后凉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 懿武皇帝
+    era:
+    - 太安、麟嘉、龙飞
+    scope:
+    - 王/公
+- id: b027489a-5627-5a0a-95bb-386bf56d4c92
+  title: 吕绍
+  brief: 吕绍，后凉王/公（谥号隐王），公元399年在位，年号龙飞。
+  time: 0399
+  places:
+  - 姑臧
+  people:
+  - 吕绍
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4bebf431-eca6-503c-8b23-8a54005aa142
+  - e775bdc4-160c-5fbc-8bb3-3c508c74d7ad
+  time_raw: 公元399年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX043
+    regime:
+    - 后凉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 隐王
+    era:
+    - 龙飞
+    scope:
+    - 王/公
+- id: e775bdc4-160c-5fbc-8bb3-3c508c74d7ad
+  title: 吕纂
+  brief: 吕纂，后凉王/公（谥号灵皇帝），公元399年—公元401年在位，年号咸宁。
+  time: 0399/0401
+  places:
+  - 姑臧
+  people:
+  - 吕纂
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b027489a-5627-5a0a-95bb-386bf56d4c92
+  - 202dd05d-6027-58e6-b16a-bb12107b67d7
+  time_raw: 公元399年—公元401年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX044
+    regime:
+    - 后凉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 灵皇帝
+    era:
+    - 咸宁
+    scope:
+    - 王/公
+- id: 202dd05d-6027-58e6-b16a-bb12107b67d7
+  title: 吕隆
+  brief: 吕隆，后凉王/公，公元401年—公元403年在位，年号神鼎。
+  time: 0401/0403
+  places:
+  - 姑臧
+  people:
+  - 吕隆
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 后凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e775bdc4-160c-5fbc-8bb3-3c508c74d7ad
+  time_raw: 公元401年—公元403年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX045
+    regime:
+    - 后凉
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 神鼎
+    scope:
+    - 王/公
+- id: eb396216-1233-5609-a08b-6b281172d8aa
+  title: 李暠
+  brief: 李暠，西凉王/公（庙号太祖，谥号武昭王），公元400年—公元417年在位，年号庚子、建初。
+  time: 0400/0417
+  places:
+  - 酒泉
+  people:
+  - 李暠
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f3db4005-a1ba-5e6b-9490-1a03f1f4e03f
+  time_raw: 公元400年—公元417年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX046
+    regime:
+    - 西凉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武昭王
+    era:
+    - 庚子、建初
+    scope:
+    - 王/公
+- id: f3db4005-a1ba-5e6b-9490-1a03f1f4e03f
+  title: 李歆
+  brief: 李歆，西凉王/公，公元417年—公元420年在位，年号嘉兴。
+  time: 0417/0420
+  places:
+  - 酒泉
+  people:
+  - 李歆
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - eb396216-1233-5609-a08b-6b281172d8aa
+  - 9ce0cd85-91a0-5ae8-a851-357aff31ec87
+  time_raw: 公元417年—公元420年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX047
+    regime:
+    - 西凉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 嘉兴
+    scope:
+    - 王/公
+- id: 9ce0cd85-91a0-5ae8-a851-357aff31ec87
+  title: 李恂
+  brief: 李恂，西凉王/公，公元420年—公元421年在位，年号永建。
+  time: 0420/0421
+  places:
+  - 酒泉
+  people:
+  - 李恂
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 西凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - f3db4005-a1ba-5e6b-9490-1a03f1f4e03f
+  time_raw: 公元420年—公元421年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX048
+    regime:
+    - 西凉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 永建
+    scope:
+    - 王/公
+- id: c3238069-71c2-5e11-a120-73ae9a597662
+  title: 秃发乌孤
+  brief: 秃发乌孤，南凉王/公（庙号烈祖，谥号武王），公元397年—公元399年在位，年号太初。
+  time: 0397/0399
+  places:
+  - 乐都
+  people:
+  - 秃发乌孤
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 南凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a3a6eefb-fc78-519b-bf8b-50f20bdb296a
+  time_raw: 公元397年—公元399年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX049
+    regime:
+    - 南凉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 烈祖
+    posthumous:
+    - 武王
+    era:
+    - 太初
+    scope:
+    - 王/公
+- id: a3a6eefb-fc78-519b-bf8b-50f20bdb296a
+  title: 秃发利鹿孤
+  brief: 秃发利鹿孤，南凉王/公（谥号康王），公元399年—公元402年在位，年号建和。
+  time: 0399/0402
+  places:
+  - 乐都
+  people:
+  - 秃发利鹿孤
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 南凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c3238069-71c2-5e11-a120-73ae9a597662
+  - 15f95dbc-0d14-579a-a52b-ad18683ba7b3
+  time_raw: 公元399年—公元402年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX050
+    regime:
+    - 南凉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 康王
+    era:
+    - 建和
+    scope:
+    - 王/公
+- id: 15f95dbc-0d14-579a-a52b-ad18683ba7b3
+  title: 秃发傉檀
+  brief: 秃发傉檀，南凉王/公（谥号景王），公元402年—公元404年在位，年号弘昌。
+  time: 0402/0404
+  places:
+  - 乐都
+  people:
+  - 秃发傉檀
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 南凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a3a6eefb-fc78-519b-bf8b-50f20bdb296a
+  time_raw: 公元402年—公元404年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX051
+    regime:
+    - 南凉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 景王
+    era:
+    - 弘昌
+    scope:
+    - 王/公
+- id: 64bae884-7888-5b5a-baac-f2178d7c3029
+  title: 段业
+  brief: 段业，北凉王/公，公元397年—公元401年在位，年号神玺。
+  time: 0397/0401
+  places:
+  - 张掖
+  people:
+  - 段业
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cbabc4e9-73e6-5f3b-9d8e-9780b5043aa7
+  time_raw: 公元397年—公元401年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX052
+    regime:
+    - 北凉
+    group:
+    - 十六国
+    sequence:
+    - '1'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 神玺
+    scope:
+    - 王/公
+- id: cbabc4e9-73e6-5f3b-9d8e-9780b5043aa7
+  title: 沮渠蒙逊
+  brief: 沮渠蒙逊，北凉王/公（庙号太祖，谥号武宣王），公元401年—公元433年在位，年号永安、玄始、承玄、义和。
+  time: 0401/0433
+  places:
+  - 张掖
+  people:
+  - 沮渠蒙逊
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 64bae884-7888-5b5a-baac-f2178d7c3029
+  - d91845d8-4044-53a9-ba98-c99e9163f0ba
+  time_raw: 公元401年—公元433年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX053
+    regime:
+    - 北凉
+    group:
+    - 十六国
+    sequence:
+    - '2'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 武宣王
+    era:
+    - 永安、玄始、承玄、义和
+    scope:
+    - 王/公
+- id: d91845d8-4044-53a9-ba98-c99e9163f0ba
+  title: 沮渠牧犍
+  brief: 沮渠牧犍，北凉王/公（谥号哀王），公元433年—公元439年在位，年号永和。
+  time: 0433/0439
+  places:
+  - 张掖
+  people:
+  - 沮渠牧犍
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cbabc4e9-73e6-5f3b-9d8e-9780b5043aa7
+  - 22e03f08-7855-5898-bd16-772bf652d6d0
+  time_raw: 公元433年—公元439年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX054
+    regime:
+    - 北凉
+    group:
+    - 十六国
+    sequence:
+    - '3'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 哀王
+    era:
+    - 永和
+    scope:
+    - 王/公
+- id: 22e03f08-7855-5898-bd16-772bf652d6d0
+  title: 沮渠无讳
+  brief: 沮渠无讳，北凉王/公，公元439年—公元444年在位，年号承平。
+  time: 0439/0444
+  places:
+  - 张掖
+  people:
+  - 沮渠无讳
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d91845d8-4044-53a9-ba98-c99e9163f0ba
+  - 27745fde-eb18-522d-808f-3a7b3961ea4d
+  time_raw: 公元439年—公元444年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX055
+    regime:
+    - 北凉
+    group:
+    - 十六国
+    sequence:
+    - '4'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 承平
+    scope:
+    - 王/公
+- id: 27745fde-eb18-522d-808f-3a7b3961ea4d
+  title: 沮渠安周
+  brief: 沮渠安周，北凉王/公，公元444年—公元460年在位，年号承平。
+  time: 0444/0460
+  places:
+  - 张掖
+  people:
+  - 沮渠安周
+  tags:
+  - 人物
+  - 皇帝
+  - 十六国
+  - 北凉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 22e03f08-7855-5898-bd16-772bf652d6d0
+  time_raw: 公元444年—公元460年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX056
+    regime:
+    - 北凉
+    group:
+    - 十六国
+    sequence:
+    - '5'
+    title_type:
+    - 王/公
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 承平
+    scope:
+    - 王/公
+- id: c52fd7cb-c1d6-55ce-b467-ca6efdebc125
+  title: 钱镠
+  brief: 钱镠，吴越王/国王（庙号太祖，谥号武肃王，又称吴越武肃王），公元907年—公元932年在位，年号天宝、宝大、宝正。
+  time: 0907/0932
+  places:
+  - 杭州
+  people:
+  - 钱镠
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴越
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ad22e08b-567f-564f-bee9-3426594dadd9
+  time_raw: 公元907年—公元932年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX057
+    regime:
+    - 吴越
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 吴越武肃王
+    temple:
+    - 太祖
+    posthumous:
+    - 武肃王
+    era:
+    - 天宝、宝大、宝正
+    scope:
+    - 王/国王
+- id: ad22e08b-567f-564f-bee9-3426594dadd9
+  title: 钱元瓘
+  brief: 钱元瓘，吴越王/国王（庙号世宗，谥号文穆王），公元932年—公元941年在位，年号长兴、应顺、清泰、天福。
+  time: 0932/0941
+  places:
+  - 杭州
+  people:
+  - 钱元瓘
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴越
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c52fd7cb-c1d6-55ce-b467-ca6efdebc125
+  - c3af6a26-3926-5330-b999-12b44b59384f
+  time_raw: 公元932年—公元941年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX058
+    regime:
+    - 吴越
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 世宗
+    posthumous:
+    - 文穆王
+    era:
+    - 长兴、应顺、清泰、天福
+    scope:
+    - 王/国王
+- id: c3af6a26-3926-5330-b999-12b44b59384f
+  title: 钱弘佐
+  brief: 钱弘佐，吴越王/国王（庙号成宗，谥号忠献王），公元941年—公元947年在位，年号天福、开运。
+  time: 0941/0947
+  places:
+  - 杭州
+  people:
+  - 钱弘佐
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴越
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ad22e08b-567f-564f-bee9-3426594dadd9
+  - 90ca303d-6e2a-564a-93dc-12cf0c704c90
+  time_raw: 公元941年—公元947年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX059
+    regime:
+    - 吴越
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 成宗
+    posthumous:
+    - 忠献王
+    era:
+    - 天福、开运
+    scope:
+    - 王/国王
+- id: 90ca303d-6e2a-564a-93dc-12cf0c704c90
+  title: 钱弘倧
+  brief: 钱弘倧，吴越王/国王（谥号忠逊王），公元947年—公元948年在位，年号天福。
+  time: 0947/0948
+  places:
+  - 杭州
+  people:
+  - 钱弘倧
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴越
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c3af6a26-3926-5330-b999-12b44b59384f
+  - 2da29698-e9d9-5852-a80a-798ce200a695
+  time_raw: 公元947年—公元948年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX060
+    regime:
+    - 吴越
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 忠逊王
+    era:
+    - 天福
+    scope:
+    - 王/国王
+- id: 2da29698-e9d9-5852-a80a-798ce200a695
+  title: 钱俶
+  brief: 钱俶，吴越王/国王（谥号秦国忠懿王），公元948年—公元978年在位，年号乾祐、广顺、显德、建隆、乾德、开宝、太平兴国。
+  time: 0948/0978
+  places:
+  - 杭州
+  people:
+  - 钱俶
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 吴越
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 90ca303d-6e2a-564a-93dc-12cf0c704c90
+  time_raw: 公元948年—公元978年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX061
+    regime:
+    - 吴越
+    group:
+    - 五代十国
+    sequence:
+    - '5'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 秦国忠懿王
+    era:
+    - 乾祐、广顺、显德、建隆、乾德、开宝、太平兴国
+    scope:
+    - 王/国王
+- id: b5e8d0e5-7d5e-5f75-9777-6936e99a6484
+  title: 马殷
+  brief: 马殷，楚王/国王（谥号武穆王，又称楚武穆王），公元907年—公元930年在位。
+  time: 0907/0930
+  places:
+  - 长沙
+  people:
+  - 马殷
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 177f2aae-bcaf-5fcc-abbf-1b27ed8ddb2f
+  time_raw: 公元907年—公元930年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX062
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 楚武穆王
+    posthumous:
+    - 武穆王
+    scope:
+    - 王/国王
+- id: 177f2aae-bcaf-5fcc-abbf-1b27ed8ddb2f
+  title: 马希声
+  brief: 马希声，楚王/国王，公元930年—公元932年在位。
+  time: 0930/0932
+  places:
+  - 长沙
+  people:
+  - 马希声
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b5e8d0e5-7d5e-5f75-9777-6936e99a6484
+  - da2c7322-ac33-5874-9a46-6845c6d5035e
+  time_raw: 公元930年—公元932年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX063
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: da2c7322-ac33-5874-9a46-6845c6d5035e
+  title: 马希范
+  brief: 马希范，楚王/国王（谥号文昭王），公元932年—公元947年在位。
+  time: 0932/0947
+  places:
+  - 长沙
+  people:
+  - 马希范
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 177f2aae-bcaf-5fcc-abbf-1b27ed8ddb2f
+  - bdf5f96d-9020-5d23-a88a-7ddda31199ce
+  time_raw: 公元932年—公元947年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX064
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 文昭王
+    scope:
+    - 王/国王
+- id: bdf5f96d-9020-5d23-a88a-7ddda31199ce
+  title: 马希广
+  brief: 马希广，楚王/国王，公元947年—公元950年在位。
+  time: 0947/0950
+  places:
+  - 长沙
+  people:
+  - 马希广
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - da2c7322-ac33-5874-9a46-6845c6d5035e
+  - 16b8dd5f-8e63-522e-852d-ab73ae92a7e3
+  time_raw: 公元947年—公元950年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX065
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: 16b8dd5f-8e63-522e-852d-ab73ae92a7e3
+  title: 马希萼
+  brief: 马希萼，楚王/国王（谥号恭孝王），公元950年—公元951年在位。
+  time: 0950/0951
+  places:
+  - 长沙
+  people:
+  - 马希萼
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bdf5f96d-9020-5d23-a88a-7ddda31199ce
+  - 28396eb2-f508-57c3-9cec-e1a8d8fbd9e7
+  time_raw: 公元950年—公元951年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX066
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '5'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 恭孝王
+    scope:
+    - 王/国王
+- id: 28396eb2-f508-57c3-9cec-e1a8d8fbd9e7
+  title: 马希崇
+  brief: 马希崇，楚王/国王，公元951年在位。
+  time: 0951
+  places:
+  - 长沙
+  people:
+  - 马希崇
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 楚
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 16b8dd5f-8e63-522e-852d-ab73ae92a7e3
+  time_raw: 公元951年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX067
+    regime:
+    - 楚
+    group:
+    - 五代十国
+    sequence:
+    - '6'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: b901c8ce-6cda-51ea-acfa-9bcc2553563d
+  title: 高季兴
+  brief: 高季兴，南平王/国王（谥号武信王，又称南平武信王），公元913年—公元928年在位。
+  time: 0913/0928
+  places:
+  - 江陵
+  people:
+  - 高季兴
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南平
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e1554650-6012-53a4-8dd5-9fbe1ecb90f0
+  time_raw: 公元913年—公元928年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX068
+    regime:
+    - 南平
+    group:
+    - 五代十国
+    sequence:
+    - '1'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 南平武信王
+    posthumous:
+    - 武信王
+    scope:
+    - 王/国王
+- id: e1554650-6012-53a4-8dd5-9fbe1ecb90f0
+  title: 高从诲
+  brief: 高从诲，南平王/国王（谥号文献王），公元928年—公元948年在位。
+  time: 0928/0948
+  places:
+  - 江陵
+  people:
+  - 高从诲
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南平
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b901c8ce-6cda-51ea-acfa-9bcc2553563d
+  - fab1af74-c2d5-5f0c-b4d3-295f5b9da2fe
+  time_raw: 公元928年—公元948年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX069
+    regime:
+    - 南平
+    group:
+    - 五代十国
+    sequence:
+    - '2'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 文献王
+    scope:
+    - 王/国王
+- id: fab1af74-c2d5-5f0c-b4d3-295f5b9da2fe
+  title: 高保融
+  brief: 高保融，南平王/国王（谥号贞懿王），公元948年—公元960年在位。
+  time: 0948/0960
+  places:
+  - 江陵
+  people:
+  - 高保融
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南平
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e1554650-6012-53a4-8dd5-9fbe1ecb90f0
+  - 5422cecc-5554-5356-af76-0b6815267b03
+  time_raw: 公元948年—公元960年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX070
+    regime:
+    - 南平
+    group:
+    - 五代十国
+    sequence:
+    - '3'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 贞懿王
+    scope:
+    - 王/国王
+- id: 5422cecc-5554-5356-af76-0b6815267b03
+  title: 高保勖
+  brief: 高保勖，南平王/国王（又称高保勗），公元960年—公元962年在位。
+  time: 0960/0962
+  places:
+  - 江陵
+  people:
+  - 高保勖
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南平
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fab1af74-c2d5-5f0c-b4d3-295f5b9da2fe
+  - e97ace11-c541-5196-8aae-175a2c1e1fdc
+  time_raw: 公元960年—公元962年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX071
+    regime:
+    - 南平
+    group:
+    - 五代十国
+    sequence:
+    - '4'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 高保勗
+    scope:
+    - 王/国王
+- id: e97ace11-c541-5196-8aae-175a2c1e1fdc
+  title: 高继冲
+  brief: 高继冲，南平王/国王，公元962年—公元963年在位。
+  time: 0962/0963
+  places:
+  - 江陵
+  people:
+  - 高继冲
+  tags:
+  - 人物
+  - 皇帝
+  - 五代十国
+  - 南平
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5422cecc-5554-5356-af76-0b6815267b03
+  time_raw: 公元962年—公元963年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX072
+    regime:
+    - 南平
+    group:
+    - 五代十国
+    sequence:
+    - '5'
+    title_type:
+    - 王/国王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    scope:
+    - 王/国王
+- id: 8c585778-9818-5714-adad-833ac9d871ea
+  title: 努尔哈赤
+  brief: 努尔哈赤，后金汗王/追尊（庙号太祖），公元1616年—公元1626年在位，年号天命。 后金大汗，清朝追尊太祖；生前未称皇帝。
+  time: 1616/1626
+  places:
+  - 赫图阿拉
+  - 盛京
+  people:
+  - 努尔哈赤
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 后金
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1616年—公元1626年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX073
+    regime:
+    - 后金
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 汗王/追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    temple:
+    - 太祖
+    posthumous:
+    - 承天广运圣德神功肇纪立极仁孝武皇帝
+    era:
+    - 天命
+    scope:
+    - 汗王/追尊
+- id: 41a09c5f-4648-5353-800c-8858ce7c637e
+  title: 袁世凯
+  brief: 袁世凯，中华帝国短暂称帝，公元1916年在位，年号洪宪。 1915年底称帝，1916年3月取消帝制，属近代短暂复辟。
+  time: '1916'
+  places:
+  - 北京
+  people:
+  - 袁世凯
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 中华帝国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1916年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX074
+    regime:
+    - 中华帝国
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 洪宪
+    scope:
+    - 短暂称帝
+- id: cf8304a5-7948-5df4-bd9c-69d6d7b03c78
+  title: 黄巢
+  brief: 黄巢，大齐短暂称帝，公元880年—公元884年在位，年号金统。 唐末起义军领袖，881年入长安称帝，国号大齐。
+  time: 0880/0884
+  places:
+  - 长安
+  people:
+  - 黄巢
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 大齐
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元880年—公元884年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX075
+    regime:
+    - 大齐
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 金统
+    scope:
+    - 短暂称帝
+- id: a8bde454-69cb-5831-ab04-ca0e52fd3192
+  title: 王世充
+  brief: 王世充，郑短暂称帝，公元619年—公元621年在位，年号开明。 隋末群雄，废皇泰帝后称帝，国号郑。
+  time: 0619/0621
+  places:
+  - 洛阳
+  people:
+  - 王世充
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 郑
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元619年—公元621年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX076
+    regime:
+    - 郑
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 开明
+    scope:
+    - 短暂称帝
+- id: 54f5eed1-4346-5d33-9dc6-8d7eee1a0fae
+  title: 窦建德
+  brief: 窦建德，夏（窦建德）王/建国，公元618年—公元621年在位，年号五凤。 隋末河北起义军建立夏政权，称夏王。
+  time: 0618/0621
+  places:
+  - 乐寿
+  people:
+  - 窦建德
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 夏（窦建德）
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元618年—公元621年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX077
+    regime:
+    - 夏（窦建德）
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 王/建国
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 五凤
+    scope:
+    - 王/建国
+- id: ee1a343b-0a9b-545f-b021-3d38d48a0f8a
+  title: 李自成
+  brief: 李自成，大顺短暂称帝，公元1644年—公元1645年在位，年号永昌。 明末起义军领袖，1644年在西安称帝，国号大顺。
+  time: 1644/1645
+  places:
+  - 西安
+  - 北京
+  people:
+  - 李自成
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 大顺
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1644年—公元1645年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX078
+    regime:
+    - 大顺
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 永昌
+    scope:
+    - 短暂称帝
+- id: 3483d673-368d-5c1e-8ab9-e5d56ba1dac8
+  title: 张献忠
+  brief: 张献忠，大西短暂称帝，公元1644年—公元1646年在位，年号大顺。 明末起义军领袖，1644年在成都称帝，国号大西。
+  time: 1644/1646
+  places:
+  - 成都
+  people:
+  - 张献忠
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 大西
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1644年—公元1646年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX079
+    regime:
+    - 大西
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 短暂称帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 大顺
+    scope:
+    - 短暂称帝
+- id: 498b8a7f-81b9-5fa5-9c16-e792c691b742
+  title: 洪秀全
+  brief: 洪秀全，太平天国天王，公元1851年—公元1864年在位，年号太平天国。 太平天国领袖，称天王，定都天京。
+  time: 1851/1864
+  places:
+  - 天京
+  people:
+  - 洪秀全
+  tags:
+  - 人物
+  - 皇帝
+  - 附录
+  - 太平天国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元1851年—公元1864年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX080
+    regime:
+    - 太平天国
+    group:
+    - 附录
+    sequence:
+    - '1'
+    title_type:
+    - 天王
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 太平天国
+    scope:
+    - 天王
+- id: 48b3df80-90cc-59fc-8af5-48219cd98f47
+  title: 拖雷
+  brief: 拖雷，大蒙古国追尊（庙号睿宗，又称元睿宗），公元1192年—公元1232年在世。 成吉思汗幼子，元朝追尊睿宗。
+  time: 1192/1232
+  places:
+  - 哈拉和林
+  people:
+  - 拖雷
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 大蒙古国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 06fa5135-c4a9-5be9-8eb5-bd6c3b9385cf
+  time_raw: 公元1192年—公元1232年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX081
+    regime:
+    - 大蒙古国
+    group:
+    - 元
+    sequence:
+    - '1'
+    title_type:
+    - 追尊
+    time_basis:
+    - 生卒年
+    review:
+    - 待复核
+    alias:
+    - 元睿宗
+    temple:
+    - 睿宗
+    scope:
+    - 追尊
+- id: 06fa5135-c4a9-5be9-8eb5-bd6c3b9385cf
+  title: 成吉思汗
+  brief: 成吉思汗，大蒙古国追尊（庙号太祖，谥号法天启运圣武皇帝，又称元太祖、铁木真），公元1206年—公元1227年在位。 大蒙古国大汗，元朝建立后追尊元太祖。
+  time: 1206/1227
+  places:
+  - 哈拉和林
+  people:
+  - 成吉思汗
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 大蒙古国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 48b3df80-90cc-59fc-8af5-48219cd98f47
+  - b524d801-0fe4-5109-b2fb-1bff6a10ea54
+  time_raw: 公元1206年—公元1227年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX082
+    regime:
+    - 大蒙古国
+    group:
+    - 元
+    sequence:
+    - '2'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元太祖
+    - 铁木真
+    temple:
+    - 太祖
+    posthumous:
+    - 法天启运圣武皇帝
+    scope:
+    - 追尊
+- id: b524d801-0fe4-5109-b2fb-1bff6a10ea54
+  title: 窝阔台
+  brief: 窝阔台，大蒙古国追尊（庙号太宗，又称元太宗），公元1229年—公元1241年在位。 大蒙古国第二任大汗，元朝追尊太宗。
+  time: 1229/1241
+  places:
+  - 哈拉和林
+  people:
+  - 窝阔台
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 大蒙古国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 06fa5135-c4a9-5be9-8eb5-bd6c3b9385cf
+  - a6a4a8eb-c4cd-5ae6-a3e7-dede5e70f2d2
+  time_raw: 公元1229年—公元1241年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX083
+    regime:
+    - 大蒙古国
+    group:
+    - 元
+    sequence:
+    - '3'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元太宗
+    temple:
+    - 太宗
+    scope:
+    - 追尊
+- id: a6a4a8eb-c4cd-5ae6-a3e7-dede5e70f2d2
+  title: 贵由
+  brief: 贵由，大蒙古国追尊（庙号定宗，又称元定宗），公元1246年—公元1248年在位。 大蒙古国第三任大汗，元朝追尊定宗。
+  time: 1246/1248
+  places:
+  - 哈拉和林
+  people:
+  - 贵由
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 大蒙古国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b524d801-0fe4-5109-b2fb-1bff6a10ea54
+  - 7053b138-d906-53bc-a43a-54e8a04cae6c
+  time_raw: 公元1246年—公元1248年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX084
+    regime:
+    - 大蒙古国
+    group:
+    - 元
+    sequence:
+    - '4'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元定宗
+    temple:
+    - 定宗
+    scope:
+    - 追尊
+- id: 7053b138-d906-53bc-a43a-54e8a04cae6c
+  title: 蒙哥
+  brief: 蒙哥，大蒙古国追尊（庙号宪宗，又称元宪宗），公元1251年—公元1259年在位。 大蒙古国第四任大汗，元朝追尊宪宗。
+  time: 1251/1259
+  places:
+  - 哈拉和林
+  people:
+  - 蒙哥
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 大蒙古国
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a6a4a8eb-c4cd-5ae6-a3e7-dede5e70f2d2
+  time_raw: 公元1251年—公元1259年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CX085
+    regime:
+    - 大蒙古国
+    group:
+    - 元
+    sequence:
+    - '5'
+    title_type:
+    - 追尊
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元宪宗
+    temple:
+    - 宪宗
+    scope:
+    - 追尊

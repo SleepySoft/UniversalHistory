@@ -1,0 +1,2007 @@
+version: 1
+document_id: 948dc2c6-82fc-5743-a99a-e3e74b091c8f
+events:
+- id: bb3e9693-5b00-5197-92be-53b714dbf073
+  title: 忽必烈
+  brief: 忽必烈，元朝皇帝（庙号世祖，谥号圣德神功文武皇帝，又称元世祖、薛禅汗），公元1260年—公元1294年在位，年号中统、至元。 1271年建国号大元；灭南宋统一全国。
+  time: 1260/1294
+  places:
+  - 大都
+  people:
+  - 忽必烈
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0b57735f-a158-5e04-884c-c3e526faeb0e
+  time_raw: 公元1260年—公元1294年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE307
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元世祖
+    - 薛禅汗
+    temple:
+    - 世祖
+    posthumous:
+    - 圣德神功文武皇帝
+    era:
+    - 中统、至元
+- id: 0b57735f-a158-5e04-884c-c3e526faeb0e
+  title: 铁穆耳
+  brief: 铁穆耳，元朝皇帝（庙号成宗，谥号钦明广孝皇帝，又称元成宗、完泽笃汗），公元1294年—公元1307年在位，年号元贞、大德。
+  time: 1294/1307
+  places:
+  - 大都
+  people:
+  - 铁穆耳
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - bb3e9693-5b00-5197-92be-53b714dbf073
+  - 3263e77c-f055-556a-8a48-24af90de4876
+  time_raw: 公元1294年—公元1307年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE308
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元成宗
+    - 完泽笃汗
+    temple:
+    - 成宗
+    posthumous:
+    - 钦明广孝皇帝
+    era:
+    - 元贞、大德
+- id: 3263e77c-f055-556a-8a48-24af90de4876
+  title: 海山
+  brief: 海山，元朝皇帝（庙号武宗，谥号仁惠宣孝皇帝，又称元武宗、曲律汗），公元1307年—公元1311年在位，年号至大。
+  time: 1307/1311
+  places:
+  - 大都
+  people:
+  - 海山
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0b57735f-a158-5e04-884c-c3e526faeb0e
+  - 53aac023-0e35-56fd-af01-efbf2c35ec5b
+  time_raw: 公元1307年—公元1311年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE309
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元武宗
+    - 曲律汗
+    temple:
+    - 武宗
+    posthumous:
+    - 仁惠宣孝皇帝
+    era:
+    - 至大
+- id: 53aac023-0e35-56fd-af01-efbf2c35ec5b
+  title: 爱育黎拔力八达
+  brief: 爱育黎拔力八达，元朝皇帝（庙号仁宗，谥号圣文钦孝皇帝，又称元仁宗、普颜笃汗），公元1311年—公元1320年在位，年号皇庆、延祐。
+  time: 1311/1320
+  places:
+  - 大都
+  people:
+  - 爱育黎拔力八达
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3263e77c-f055-556a-8a48-24af90de4876
+  - ead36f38-146b-5619-a189-482eb1a40880
+  time_raw: 公元1311年—公元1320年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE310
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元仁宗
+    - 普颜笃汗
+    temple:
+    - 仁宗
+    posthumous:
+    - 圣文钦孝皇帝
+    era:
+    - 皇庆、延祐
+- id: ead36f38-146b-5619-a189-482eb1a40880
+  title: 硕德八剌
+  brief: 硕德八剌，元朝皇帝（庙号英宗，谥号睿圣文孝皇帝，又称元英宗、格坚汗），公元1320年—公元1323年在位，年号至治。
+  time: 1320/1323
+  places:
+  - 大都
+  people:
+  - 硕德八剌
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 53aac023-0e35-56fd-af01-efbf2c35ec5b
+  - 2e29be69-9cc0-52f9-a1a7-43bf2153e571
+  time_raw: 公元1320年—公元1323年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE311
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元英宗
+    - 格坚汗
+    temple:
+    - 英宗
+    posthumous:
+    - 睿圣文孝皇帝
+    era:
+    - 至治
+- id: 2e29be69-9cc0-52f9-a1a7-43bf2153e571
+  title: 也孙铁木儿
+  brief: 也孙铁木儿，元朝皇帝（又称泰定帝），公元1323年—公元1328年在位，年号泰定、致和。
+  time: 1323/1328
+  places:
+  - 大都
+  people:
+  - 也孙铁木儿
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ead36f38-146b-5619-a189-482eb1a40880
+  - df013ec6-1f0b-5d0a-a9f8-0fb13eb12786
+  time_raw: 公元1323年—公元1328年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE312
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 泰定帝
+    era:
+    - 泰定、致和
+- id: df013ec6-1f0b-5d0a-a9f8-0fb13eb12786
+  title: 阿剌吉八
+  brief: 阿剌吉八，元朝皇帝（又称天顺帝），公元1328年在位，年号天顺。 上都即位，两都之战中失败。
+  time: '1328'
+  places:
+  - 大都
+  people:
+  - 阿剌吉八
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2e29be69-9cc0-52f9-a1a7-43bf2153e571
+  - 6fc16f26-eb7f-5fe9-87e8-a91b3c79462b
+  time_raw: 公元1328年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE313
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 天顺帝
+    era:
+    - 天顺
+- id: 6fc16f26-eb7f-5fe9-87e8-a91b3c79462b
+  title: 图帖睦尔
+  brief: 图帖睦尔，元朝皇帝（庙号文宗，谥号圣明元孝皇帝，又称元文宗、札牙笃汗），公元1328年—公元1332年在位，年号天历、至顺。 1328年首次即位，让位于明宗，1329年复位。
+  time: 1328/1332
+  places:
+  - 大都
+  people:
+  - 图帖睦尔
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - df013ec6-1f0b-5d0a-a9f8-0fb13eb12786
+  - d580df00-a290-5138-bc54-5399e4f48629
+  time_raw: 公元1328年—公元1332年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE314
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元文宗
+    - 札牙笃汗
+    temple:
+    - 文宗
+    posthumous:
+    - 圣明元孝皇帝
+    era:
+    - 天历、至顺
+- id: d580df00-a290-5138-bc54-5399e4f48629
+  title: 和世㻋
+  brief: 和世㻋，元朝皇帝（庙号明宗，谥号翼献景孝皇帝，又称元明宗、忽都笃汗），公元1329年在位，年号天历。
+  time: '1329'
+  places:
+  - 大都
+  people:
+  - 和世㻋
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 6fc16f26-eb7f-5fe9-87e8-a91b3c79462b
+  - b6b58896-be45-532b-a370-6a7daa0ef6b8
+  time_raw: 公元1329年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE315
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元明宗
+    - 忽都笃汗
+    temple:
+    - 明宗
+    posthumous:
+    - 翼献景孝皇帝
+    era:
+    - 天历
+- id: b6b58896-be45-532b-a370-6a7daa0ef6b8
+  title: 懿璘质班
+  brief: 懿璘质班，元朝皇帝（庙号宁宗，谥号冲圣嗣孝皇帝，又称元宁宗），公元1332年在位，年号至顺。
+  time: '1332'
+  places:
+  - 大都
+  people:
+  - 懿璘质班
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d580df00-a290-5138-bc54-5399e4f48629
+  - c50a828e-8f29-5fa4-bc01-043ada0e8cf0
+  time_raw: 公元1332年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE316
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元宁宗
+    temple:
+    - 宁宗
+    posthumous:
+    - 冲圣嗣孝皇帝
+    era:
+    - 至顺
+- id: c50a828e-8f29-5fa4-bc01-043ada0e8cf0
+  title: 妥懽贴睦尔
+  brief: 妥懽贴睦尔，元朝皇帝（庙号惠宗，又称元惠宗、元顺帝、乌哈噶图汗），公元1333年—公元1370年在位，年号元统、至元、至正。 元朝末帝，明军入大都后北走，史称元顺帝；北元延续。
+  time: 1333/1370
+  places:
+  - 大都
+  people:
+  - 妥懽贴睦尔
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b6b58896-be45-532b-a370-6a7daa0ef6b8
+  time_raw: 公元1333年—公元1370年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE317
+    regime:
+    - 元
+    group:
+    - 元
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 元惠宗
+    - 元顺帝
+    - 乌哈噶图汗
+    temple:
+    - 惠宗
+    era:
+    - 元统、至元、至正
+- id: e88f5c20-dcc2-5178-9a50-61437d38626a
+  title: 爱猷识理达腊
+  brief: 爱猷识理达腊，北元皇帝（庙号昭宗，谥号武承孝皇帝，又称北元昭宗、必里克图汗），公元1370年—公元1378年在位，年号宣光。
+  time: 1370/1378
+  places:
+  - 上都
+  people:
+  - 爱猷识理达腊
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 北元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a6f4dbb9-53c1-5abd-85d2-eefaa0728d9d
+  time_raw: 公元1370年—公元1378年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE318
+    regime:
+    - 北元
+    group:
+    - 元
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 北元昭宗
+    - 必里克图汗
+    temple:
+    - 昭宗
+    posthumous:
+    - 武承孝皇帝
+    era:
+    - 宣光
+- id: a6f4dbb9-53c1-5abd-85d2-eefaa0728d9d
+  title: 脱古思帖木儿
+  brief: 脱古思帖木儿，北元皇帝（又称北元末主、乌萨哈尔汗），公元1378年—公元1388年在位，年号天元。
+  time: 1378/1388
+  places:
+  - 上都
+  people:
+  - 脱古思帖木儿
+  tags:
+  - 人物
+  - 皇帝
+  - 元
+  - 北元
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e88f5c20-dcc2-5178-9a50-61437d38626a
+  time_raw: 公元1378年—公元1388年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE319
+    regime:
+    - 北元
+    group:
+    - 元
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 北元末主
+    - 乌萨哈尔汗
+    era:
+    - 天元
+- id: 5482f115-7fa7-5b4c-8026-8982e92d9cf9
+  title: 朱元璋
+  brief: 朱元璋，明朝皇帝（庙号太祖，又称明太祖），公元1368年—公元1398年在位，年号洪武。 建立明朝。
+  time: 1368/1398
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱元璋
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a511170f-105b-5c51-b190-7bdf25270b8c
+  time_raw: 公元1368年—公元1398年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE320
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明太祖
+    temple:
+    - 太祖
+    posthumous:
+    - 开天行道肇纪立极大圣至神仁文义武俊德成功高皇帝
+    era:
+    - 洪武
+- id: a511170f-105b-5c51-b190-7bdf25270b8c
+  title: 朱允炆
+  brief: 朱允炆，明朝皇帝（庙号惠宗，又称建文帝、明惠帝），公元1398年—公元1402年在位，年号建文。 靖难之役后不知所终。
+  time: 1398/1402
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱允炆
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5482f115-7fa7-5b4c-8026-8982e92d9cf9
+  - 4e7f0cb7-6d15-56b3-b6bc-7818a4fb5781
+  time_raw: 公元1398年—公元1402年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE321
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 建文帝
+    - 明惠帝
+    temple:
+    - 惠宗
+    posthumous:
+    - 嗣天章道诚懿渊功观文扬武克仁笃孝让皇帝
+    era:
+    - 建文
+- id: 4e7f0cb7-6d15-56b3-b6bc-7818a4fb5781
+  title: 朱棣
+  brief: 朱棣，明朝皇帝（庙号成祖，又称明成祖、明太宗），公元1402年—公元1424年在位，年号永乐。 靖难夺位，迁都北京，派遣郑和下西洋。
+  time: 1402/1424
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱棣
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - a511170f-105b-5c51-b190-7bdf25270b8c
+  - 326749a8-7fff-5ed5-b084-68246fb4a608
+  time_raw: 公元1402年—公元1424年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE322
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明成祖
+    - 明太宗
+    temple:
+    - 成祖
+    posthumous:
+    - 启天弘道高明肇运圣武神功纯仁至孝文皇帝
+    era:
+    - 永乐
+- id: 326749a8-7fff-5ed5-b084-68246fb4a608
+  title: 朱高炽
+  brief: 朱高炽，明朝皇帝（庙号仁宗，又称明仁宗），公元1424年—公元1425年在位，年号洪熙。
+  time: 1424/1425
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱高炽
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4e7f0cb7-6d15-56b3-b6bc-7818a4fb5781
+  - 574b85d6-4a79-572b-b6de-b686a3144239
+  time_raw: 公元1424年—公元1425年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE323
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明仁宗
+    temple:
+    - 仁宗
+    posthumous:
+    - 敬天体道纯诚至德弘文钦武章圣达孝昭皇帝
+    era:
+    - 洪熙
+- id: 574b85d6-4a79-572b-b6de-b686a3144239
+  title: 朱瞻基
+  brief: 朱瞻基，明朝皇帝（庙号宣宗，又称明宣宗），公元1425年—公元1435年在位，年号宣德。
+  time: 1425/1435
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱瞻基
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 326749a8-7fff-5ed5-b084-68246fb4a608
+  - 0b509521-2c02-50fc-98aa-333e2e94ea2f
+  time_raw: 公元1425年—公元1435年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE324
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明宣宗
+    temple:
+    - 宣宗
+    posthumous:
+    - 宪天崇道英明神圣钦文昭武宽仁纯孝章皇帝
+    era:
+    - 宣德
+- id: 0b509521-2c02-50fc-98aa-333e2e94ea2f
+  title: 朱祁镇
+  brief: 朱祁镇，明朝皇帝（庙号英宗，又称明英宗），公元1435年—公元1449年、公元1457年—公元1464年在位，年号正统、天顺。 1449年土木堡之变被俘，1457年复辟，两次在位。
+  time: 1435/1464
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱祁镇
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 574b85d6-4a79-572b-b6de-b686a3144239
+  - ecc1d44e-cfc9-5489-9f9d-45b197835633
+  time_raw: 公元1435年—公元1449年、公元1457年—公元1464年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE325
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明英宗
+    temple:
+    - 英宗
+    posthumous:
+    - 法天立道仁明诚敬昭文宪武至德广孝睿皇帝
+    era:
+    - 正统、天顺
+    reign_periods:
+    - 1435/1449
+    - 1457/1464
+- id: ecc1d44e-cfc9-5489-9f9d-45b197835633
+  title: 朱祁钰
+  brief: 朱祁钰，明朝皇帝（庙号代宗，又称明代宗、景泰帝），公元1449年—公元1457年在位，年号景泰。 土木堡之变后监国称帝。
+  time: 1449/1457
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱祁钰
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0b509521-2c02-50fc-98aa-333e2e94ea2f
+  - c2c937ab-506e-5d13-b3d3-9ae3bfe7bf1c
+  time_raw: 公元1449年—公元1457年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE326
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明代宗
+    - 景泰帝
+    temple:
+    - 代宗
+    posthumous:
+    - 符天建道恭仁康定隆文布武显德崇孝景皇帝
+    era:
+    - 景泰
+- id: c2c937ab-506e-5d13-b3d3-9ae3bfe7bf1c
+  title: 朱见深
+  brief: 朱见深，明朝皇帝（庙号宪宗，又称明宪宗、朱见濡），公元1464年—公元1487年在位，年号成化。
+  time: 1464/1487
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱见深
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ecc1d44e-cfc9-5489-9f9d-45b197835633
+  - c6a4aa4c-5eaa-529e-91bd-0fbaf5941729
+  time_raw: 公元1464年—公元1487年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE327
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明宪宗
+    - 朱见濡
+    temple:
+    - 宪宗
+    posthumous:
+    - 继天凝道诚明仁敬崇文肃武宏德圣孝纯皇帝
+    era:
+    - 成化
+- id: c6a4aa4c-5eaa-529e-91bd-0fbaf5941729
+  title: 朱祐樘
+  brief: 朱祐樘，明朝皇帝（庙号孝宗，又称明孝宗），公元1487年—公元1505年在位，年号弘治。
+  time: 1487/1505
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱祐樘
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c2c937ab-506e-5d13-b3d3-9ae3bfe7bf1c
+  - 2f1dc8e8-3038-52f1-94d1-39e8ac54b7f8
+  time_raw: 公元1487年—公元1505年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE328
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明孝宗
+    temple:
+    - 孝宗
+    posthumous:
+    - 建天明道诚纯中正圣文神武至仁大德敬皇帝
+    era:
+    - 弘治
+- id: 2f1dc8e8-3038-52f1-94d1-39e8ac54b7f8
+  title: 朱厚照
+  brief: 朱厚照，明朝皇帝（庙号武宗，又称明武宗），公元1505年—公元1521年在位，年号正德。
+  time: 1505/1521
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱厚照
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c6a4aa4c-5eaa-529e-91bd-0fbaf5941729
+  - ed694283-a2c7-5065-83ec-3ad5105d8bd1
+  time_raw: 公元1505年—公元1521年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE329
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明武宗
+    temple:
+    - 武宗
+    posthumous:
+    - 承天达道英肃睿哲昭德显功弘文思孝毅皇帝
+    era:
+    - 正德
+- id: ed694283-a2c7-5065-83ec-3ad5105d8bd1
+  title: 朱厚熜
+  brief: 朱厚熜，明朝皇帝（庙号世宗，又称明世宗），公元1521年—公元1567年在位，年号嘉靖。
+  time: 1521/1567
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱厚熜
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2f1dc8e8-3038-52f1-94d1-39e8ac54b7f8
+  - 95c601b9-46d8-5bdc-a86b-d06b08d2739c
+  time_raw: 公元1521年—公元1567年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE330
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明世宗
+    temple:
+    - 世宗
+    posthumous:
+    - 钦天履道英毅神圣宣文广武洪仁大孝肃皇帝
+    era:
+    - 嘉靖
+- id: 95c601b9-46d8-5bdc-a86b-d06b08d2739c
+  title: 朱载坖
+  brief: 朱载坖，明朝皇帝（庙号穆宗，又称明穆宗、朱载垕），公元1567年—公元1572年在位，年号隆庆。
+  time: 1567/1572
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱载坖
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ed694283-a2c7-5065-83ec-3ad5105d8bd1
+  - b8bb350c-1cca-5b3a-b7d9-a40d286f1d57
+  time_raw: 公元1567年—公元1572年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE331
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明穆宗
+    - 朱载垕
+    temple:
+    - 穆宗
+    posthumous:
+    - 契天隆道渊懿宽仁显文光武纯德弘孝庄皇帝
+    era:
+    - 隆庆
+- id: b8bb350c-1cca-5b3a-b7d9-a40d286f1d57
+  title: 朱翊钧
+  brief: 朱翊钧，明朝皇帝（庙号神宗，又称明神宗），公元1572年—公元1620年在位，年号万历。
+  time: 1572/1620
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱翊钧
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 95c601b9-46d8-5bdc-a86b-d06b08d2739c
+  - 22589a1d-2eb7-5825-93c2-5ea40c830541
+  time_raw: 公元1572年—公元1620年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE332
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明神宗
+    temple:
+    - 神宗
+    posthumous:
+    - 范天合道哲肃敦简光文章武安仁止孝显皇帝
+    era:
+    - 万历
+- id: 22589a1d-2eb7-5825-93c2-5ea40c830541
+  title: 朱常洛
+  brief: 朱常洛，明朝皇帝（庙号光宗，又称明光宗），公元1620年在位，年号泰昌。 在位仅约一个月。
+  time: '1620'
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱常洛
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b8bb350c-1cca-5b3a-b7d9-a40d286f1d57
+  - 7d78196b-7230-5285-8c13-b8097d5617e8
+  time_raw: 公元1620年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE333
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明光宗
+    temple:
+    - 光宗
+    posthumous:
+    - 崇天契道英睿恭纯宪文景武渊仁懿孝贞皇帝
+    era:
+    - 泰昌
+- id: 7d78196b-7230-5285-8c13-b8097d5617e8
+  title: 朱由校
+  brief: 朱由校，明朝皇帝（庙号熹宗，又称明熹宗），公元1620年—公元1627年在位，年号天启。
+  time: 1620/1627
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱由校
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 22589a1d-2eb7-5825-93c2-5ea40c830541
+  - 60c5d217-3833-5ca1-b724-d5f690ae2c55
+  time_raw: 公元1620年—公元1627年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE334
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '15'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明熹宗
+    temple:
+    - 熹宗
+    posthumous:
+    - 达天阐道敦孝笃友章文襄武靖穆庄勤悫皇帝
+    era:
+    - 天启
+- id: 60c5d217-3833-5ca1-b724-d5f690ae2c55
+  title: 朱由检
+  brief: 朱由检，明朝皇帝（庙号思宗，又称明思宗、崇祯帝），公元1627年—公元1644年在位，年号崇祯。 明朝末帝，李自成破北京后自缢。
+  time: 1627/1644
+  places:
+  - 南京
+  - 北京
+  people:
+  - 朱由检
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7d78196b-7230-5285-8c13-b8097d5617e8
+  time_raw: 公元1627年—公元1644年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE335
+    regime:
+    - 明
+    group:
+    - 明
+    sequence:
+    - '16'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 明思宗
+    - 崇祯帝
+    temple:
+    - 思宗
+    posthumous:
+    - 绍天绎道刚明恪俭揆文奋武敦仁懋孝烈皇帝
+    era:
+    - 崇祯
+- id: 55d16474-1ff1-5d19-ae76-cbb57c0c9825
+  title: 朱由崧
+  brief: 朱由崧，南明皇帝（庙号安宗，又称弘光帝），公元1644年—公元1645年在位，年号弘光。
+  time: 1644/1645
+  places:
+  - 南京
+  - 福州
+  people:
+  - 朱由崧
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 南明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 05313cf6-3ac8-51f8-9b50-95715a963172
+  time_raw: 公元1644年—公元1645年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE336
+    regime:
+    - 南明
+    group:
+    - 明
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 弘光帝
+    temple:
+    - 安宗
+    posthumous:
+    - 处天承道诚敬英哲缵文备武宣仁度孝简皇帝
+    era:
+    - 弘光
+- id: 05313cf6-3ac8-51f8-9b50-95715a963172
+  title: 朱聿键
+  brief: 朱聿键，南明皇帝（庙号绍宗，又称隆武帝），公元1645年—公元1646年在位，年号隆武。
+  time: 1645/1646
+  places:
+  - 南京
+  - 福州
+  people:
+  - 朱聿键
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 南明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 55d16474-1ff1-5d19-ae76-cbb57c0c9825
+  - 49e2cff5-a1fb-5e43-a2f0-e9179811fe14
+  time_raw: 公元1645年—公元1646年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE337
+    regime:
+    - 南明
+    group:
+    - 明
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 隆武帝
+    temple:
+    - 绍宗
+    posthumous:
+    - 配天至道弘毅肃穆思文烈武敏仁广孝襄皇帝
+    era:
+    - 隆武
+- id: 49e2cff5-a1fb-5e43-a2f0-e9179811fe14
+  title: 朱聿鐭
+  brief: 朱聿鐭，南明皇帝（又称绍武帝、朱聿钅粤），公元1646年—公元1647年在位，年号绍武。
+  time: 1646/1647
+  places:
+  - 南京
+  - 福州
+  people:
+  - 朱聿鐭
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 南明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 05313cf6-3ac8-51f8-9b50-95715a963172
+  - 243cb6f3-007a-55ed-98ff-857b045457ca
+  time_raw: 公元1646年—公元1647年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE338
+    regime:
+    - 南明
+    group:
+    - 明
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 绍武帝
+    - 朱聿钅粤
+    era:
+    - 绍武
+- id: 243cb6f3-007a-55ed-98ff-857b045457ca
+  title: 朱由榔
+  brief: 朱由榔，南明皇帝（庙号昭宗，又称永历帝），公元1646年—公元1662年在位，年号永历。 南明末帝，1662年被吴三桂杀害。
+  time: 1646/1662
+  places:
+  - 南京
+  - 福州
+  people:
+  - 朱由榔
+  tags:
+  - 人物
+  - 皇帝
+  - 明
+  - 南明
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 49e2cff5-a1fb-5e43-a2f0-e9179811fe14
+  time_raw: 公元1646年—公元1662年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE339
+    regime:
+    - 南明
+    group:
+    - 明
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 永历帝
+    temple:
+    - 昭宗
+    posthumous:
+    - 应天推道敏毅恭俭经文纬武体仁克孝匡皇帝
+    era:
+    - 永历
+- id: 2547b8c4-9241-5fae-b4a7-b8e5a945d141
+  title: 皇太极
+  brief: 皇太极，清朝皇帝（庙号太宗，又称清太宗），公元1636年—公元1643年在位，年号天聪、崇德。 1626年即后金汗位，1636年称帝改国号大清。
+  time: 1636/1643
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 皇太极
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7c08a6d7-ee85-56bc-8085-4de295629914
+  time_raw: 公元1636年—公元1643年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE340
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清太宗
+    temple:
+    - 太宗
+    posthumous:
+    - 应天兴国弘德彰武宽温仁圣睿孝敬敏昭定隆道显功文皇帝
+    era:
+    - 天聪、崇德
+- id: 7c08a6d7-ee85-56bc-8085-4de295629914
+  title: 福临
+  brief: 福临，清朝皇帝（庙号世祖，又称清世祖），公元1643年—公元1661年在位，年号顺治。 1644年清军入关迁都北京。
+  time: 1643/1661
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 福临
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2547b8c4-9241-5fae-b4a7-b8e5a945d141
+  - 730146a0-4269-54f5-b2ca-b78bd4ab38a7
+  time_raw: 公元1643年—公元1661年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE341
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清世祖
+    temple:
+    - 世祖
+    posthumous:
+    - 体天隆运定统建极英睿钦文显武大德弘功至仁纯孝章皇帝
+    era:
+    - 顺治
+- id: 730146a0-4269-54f5-b2ca-b78bd4ab38a7
+  title: 玄烨
+  brief: 玄烨，清朝皇帝（庙号圣祖，又称清圣祖），公元1661年—公元1722年在位，年号康熙。 平三藩、收台湾、抗击沙俄，开创康乾盛世。
+  time: 1661/1722
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 玄烨
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 7c08a6d7-ee85-56bc-8085-4de295629914
+  - cb1968a1-7b5e-5e79-9cb0-c35c3ac81b18
+  time_raw: 公元1661年—公元1722年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE342
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清圣祖
+    temple:
+    - 圣祖
+    posthumous:
+    - 合天弘运文武睿哲恭俭宽裕孝敬诚信中和功德大成仁皇帝
+    era:
+    - 康熙
+- id: cb1968a1-7b5e-5e79-9cb0-c35c3ac81b18
+  title: 胤禛
+  brief: 胤禛，清朝皇帝（庙号世宗，又称清世宗），公元1722年—公元1735年在位，年号雍正。 推行摊丁入亩、设军机处，加强中央集权。
+  time: 1722/1735
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 胤禛
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 730146a0-4269-54f5-b2ca-b78bd4ab38a7
+  - 0fce62c9-0184-5b5c-b0a9-46d9d30e24c7
+  time_raw: 公元1722年—公元1735年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE343
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清世宗
+    temple:
+    - 世宗
+    posthumous:
+    - 敬天昌运建中表正文武英明宽仁信毅睿圣大孝至诚宪皇帝
+    era:
+    - 雍正
+- id: 0fce62c9-0184-5b5c-b0a9-46d9d30e24c7
+  title: 弘历
+  brief: 弘历，清朝皇帝（庙号高宗，又称清高宗），公元1735年—公元1796年在位，年号乾隆。 1796年禅位仍称太上皇，1799年去世。 乾隆时期疆域扩展，后期吏治腐败与社会矛盾加剧。
+  time: 1735/1796
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 弘历
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cb1968a1-7b5e-5e79-9cb0-c35c3ac81b18
+  - 8149ea80-ce1b-58e3-9b9c-4950e274d440
+  time_raw: 公元1735年—公元1796年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE344
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清高宗
+    temple:
+    - 高宗
+    posthumous:
+    - 法天隆运至诚先觉体元立极敷文奋武钦明孝慈神圣纯皇帝
+    era:
+    - 乾隆
+- id: 8149ea80-ce1b-58e3-9b9c-4950e274d440
+  title: 颙琰
+  brief: 颙琰，清朝皇帝（庙号仁宗，又称清仁宗、永琰），公元1796年—公元1820年在位，年号嘉庆。
+  time: 1796/1820
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 颙琰
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0fce62c9-0184-5b5c-b0a9-46d9d30e24c7
+  - e1253b28-f057-5140-bfef-0ee3f455aee8
+  time_raw: 公元1796年—公元1820年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE345
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清仁宗
+    - 永琰
+    temple:
+    - 仁宗
+    posthumous:
+    - 受天兴运敷化绥猷崇文经武光裕孝恭勤俭端敏英哲睿皇帝
+    era:
+    - 嘉庆
+- id: e1253b28-f057-5140-bfef-0ee3f455aee8
+  title: 旻宁
+  brief: 旻宁，清朝皇帝（庙号宣宗，又称清宣宗、绵宁），公元1820年—公元1850年在位，年号道光。 第一次鸦片战争爆发，清朝开始半殖民地化。
+  time: 1820/1850
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 旻宁
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8149ea80-ce1b-58e3-9b9c-4950e274d440
+  - b103a0da-4a0b-513d-8be7-54ba7d9593ec
+  time_raw: 公元1820年—公元1850年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE346
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清宣宗
+    - 绵宁
+    temple:
+    - 宣宗
+    posthumous:
+    - 效天符运立中体正至文圣武智勇仁慈俭勤孝敏宽定成皇帝
+    era:
+    - 道光
+- id: b103a0da-4a0b-513d-8be7-54ba7d9593ec
+  title: 奕詝
+  brief: 奕詝，清朝皇帝（庙号文宗，又称清文宗、奕𬣞），公元1850年—公元1861年在位，年号咸丰。
+  time: 1850/1861
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 奕詝
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e1253b28-f057-5140-bfef-0ee3f455aee8
+  - d4cd290c-5a64-5ef5-ae71-20da5a418962
+  time_raw: 公元1850年—公元1861年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE347
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清文宗
+    - 奕𬣞
+    temple:
+    - 文宗
+    posthumous:
+    - 协天翊运执中垂谟懋德振武圣孝渊恭端仁宽敏庄俭显皇帝
+    era:
+    - 咸丰
+- id: d4cd290c-5a64-5ef5-ae71-20da5a418962
+  title: 载淳
+  brief: 载淳，清朝皇帝（庙号穆宗，又称清穆宗），公元1861年—公元1875年在位，年号同治。
+  time: 1861/1875
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 载淳
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b103a0da-4a0b-513d-8be7-54ba7d9593ec
+  - fab1d67b-6bb1-52c8-ab4f-279e713b3b5a
+  time_raw: 公元1861年—公元1875年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE348
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清穆宗
+    temple:
+    - 穆宗
+    posthumous:
+    - 继天开运受中居正保大定功圣智诚孝信敏恭宽明肃毅皇帝
+    era:
+    - 同治
+- id: fab1d67b-6bb1-52c8-ab4f-279e713b3b5a
+  title: 载湉
+  brief: 载湉，清朝皇帝（庙号德宗，又称清德宗），公元1875年—公元1908年在位，年号光绪。 甲午战争、戊戌变法与义和团运动期间在位。
+  time: 1875/1908
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 载湉
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d4cd290c-5a64-5ef5-ae71-20da5a418962
+  - 15597cbb-fbc7-59dc-be00-295bde0d133e
+  time_raw: 公元1875年—公元1908年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE349
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 清德宗
+    temple:
+    - 德宗
+    posthumous:
+    - 同天崇运大中至正经文纬武仁孝睿智端俭宽勤景皇帝
+    era:
+    - 光绪
+- id: 15597cbb-fbc7-59dc-be00-295bde0d133e
+  title: 溥仪
+  brief: 溥仪，清朝皇帝（又称宣统帝、宣统），公元1908年—公元1912年在位，年号宣统。 清朝末帝，1912年退位；1917年张勋复辟时一度复位。
+  time: 1908/1912
+  places:
+  - 盛京
+  - 北京
+  people:
+  - 溥仪
+  tags:
+  - 人物
+  - 皇帝
+  - 清
+  - 清
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fab1d67b-6bb1-52c8-ab4f-279e713b3b5a
+  time_raw: 公元1908年—公元1912年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE350
+    regime:
+    - 清
+    group:
+    - 清
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 宣统帝
+    - 宣统
+    era:
+    - 宣统

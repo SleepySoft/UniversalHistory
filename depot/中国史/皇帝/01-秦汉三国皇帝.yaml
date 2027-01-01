@@ -1,0 +1,1873 @@
+version: 1
+document_id: 897dce1f-c13d-5733-98c9-f879c0268f0d
+events:
+- id: dae94bd5-ac23-5915-bc60-7ac7b3eec99f
+  title: 嬴政
+  brief: 嬴政，秦朝皇帝（又称秦始皇），公元前221年—公元前210年在位。 统一六国，首称皇帝，推行郡县制并统一文字、度量衡。
+  time: -0220/-0209
+  places:
+  - 咸阳
+  people:
+  - 嬴政
+  tags:
+  - 人物
+  - 皇帝
+  - 秦
+  - 秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5630ecfc-0bc8-5216-a826-6ad5123767c3
+  time_raw: 公元前221年—公元前210年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE001
+    regime:
+    - 秦
+    group:
+    - 秦
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 秦始皇
+- id: 5630ecfc-0bc8-5216-a826-6ad5123767c3
+  title: 胡亥
+  brief: 胡亥，秦朝皇帝（又称秦二世），公元前210年—公元前207年在位。 秦二世，赵高专权，秦末起义爆发。
+  time: -0209/-0206
+  places:
+  - 咸阳
+  people:
+  - 胡亥
+  tags:
+  - 人物
+  - 皇帝
+  - 秦
+  - 秦
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - dae94bd5-ac23-5915-bc60-7ac7b3eec99f
+  time_raw: 公元前210年—公元前207年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE002
+    regime:
+    - 秦
+    group:
+    - 秦
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 秦二世
+- id: b9575d7d-fd13-5981-a415-efd6d0a0b436
+  title: 刘邦
+  brief: 刘邦，西汉皇帝（庙号太祖，谥号高皇帝，又称汉高祖），公元前206年—公元前195年在位。 秦末起兵，击败项羽后建立西汉。
+  time: -0205/-0194
+  places:
+  - 长安
+  people:
+  - 刘邦
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3e6e8a5a-d55c-5fd5-9f9d-a161004aabe0
+  time_raw: 公元前206年—公元前195年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE003
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉高祖
+    temple:
+    - 太祖
+    posthumous:
+    - 高皇帝
+- id: 3e6e8a5a-d55c-5fd5-9f9d-a161004aabe0
+  title: 刘盈
+  brief: 刘盈，西汉皇帝（谥号孝惠皇帝，又称汉惠帝），公元前195年—公元前188年在位。
+  time: -0194/-0187
+  places:
+  - 长安
+  people:
+  - 刘盈
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b9575d7d-fd13-5981-a415-efd6d0a0b436
+  - 85faf59c-0ac4-51f8-9a8f-f3dd753ebdad
+  time_raw: 公元前195年—公元前188年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE004
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉惠帝
+    posthumous:
+    - 孝惠皇帝
+- id: 85faf59c-0ac4-51f8-9a8f-f3dd753ebdad
+  title: 刘恭
+  brief: 刘恭，西汉皇帝（谥号前少帝），公元前188年—公元前184年在位。
+  time: -0187/-0183
+  places:
+  - 长安
+  people:
+  - 刘恭
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3e6e8a5a-d55c-5fd5-9f9d-a161004aabe0
+  - 8d21a2ae-9128-5ae9-8d5f-f41b87358e1d
+  time_raw: 公元前188年—公元前184年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE005
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 前少帝
+- id: 8d21a2ae-9128-5ae9-8d5f-f41b87358e1d
+  title: 刘弘
+  brief: 刘弘，西汉皇帝（谥号后少帝），公元前184年—公元前180年在位。
+  time: -0183/-0179
+  places:
+  - 长安
+  people:
+  - 刘弘
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 85faf59c-0ac4-51f8-9a8f-f3dd753ebdad
+  - 0e22ade3-891d-5f88-8f35-bf983fd7c480
+  time_raw: 公元前184年—公元前180年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE006
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 后少帝
+- id: 0e22ade3-891d-5f88-8f35-bf983fd7c480
+  title: 刘恒
+  brief: 刘恒，西汉皇帝（庙号太宗，谥号孝文皇帝，又称汉文帝），公元前180年—公元前157年在位。
+  time: -0179/-0156
+  places:
+  - 长安
+  people:
+  - 刘恒
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8d21a2ae-9128-5ae9-8d5f-f41b87358e1d
+  - d927531c-028e-5fd8-91e8-f85b52356a20
+  time_raw: 公元前180年—公元前157年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE007
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉文帝
+    temple:
+    - 太宗
+    posthumous:
+    - 孝文皇帝
+- id: d927531c-028e-5fd8-91e8-f85b52356a20
+  title: 刘启
+  brief: 刘启，西汉皇帝（谥号孝景皇帝，又称汉景帝），公元前157年—公元前141年在位。
+  time: -0156/-0140
+  places:
+  - 长安
+  people:
+  - 刘启
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 0e22ade3-891d-5f88-8f35-bf983fd7c480
+  - fe22b03a-a350-5174-aaf8-3c60c55b956d
+  time_raw: 公元前157年—公元前141年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE008
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉景帝
+    posthumous:
+    - 孝景皇帝
+- id: fe22b03a-a350-5174-aaf8-3c60c55b956d
+  title: 刘彻
+  brief: 刘彻，西汉皇帝（庙号世宗，谥号孝武皇帝，又称汉武帝），公元前141年—公元前87年在位，年号建元、元光、元朔、元狩、元鼎、元封、太初、天汉、太始、征和、后元。 加强中央集权，北击匈奴，通西域，尊崇儒术。
+  time: -0140/-0086
+  places:
+  - 长安
+  people:
+  - 刘彻
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - d927531c-028e-5fd8-91e8-f85b52356a20
+  - eaae6101-3cdf-5f02-afb1-0f36632bf4a7
+  time_raw: 公元前141年—公元前87年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE009
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉武帝
+    temple:
+    - 世宗
+    posthumous:
+    - 孝武皇帝
+    era:
+    - 建元、元光、元朔、元狩、元鼎、元封、太初、天汉、太始、征和、后元
+- id: eaae6101-3cdf-5f02-afb1-0f36632bf4a7
+  title: 刘弗陵
+  brief: 刘弗陵，西汉皇帝（谥号孝昭皇帝，又称汉昭帝），公元前87年—公元前74年在位，年号始元、元凤、元平。
+  time: -0086/-0073
+  places:
+  - 长安
+  people:
+  - 刘弗陵
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - fe22b03a-a350-5174-aaf8-3c60c55b956d
+  - e4156c6a-1627-5740-ac26-44caad0aa0fe
+  time_raw: 公元前87年—公元前74年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE010
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉昭帝
+    posthumous:
+    - 孝昭皇帝
+    era:
+    - 始元、元凤、元平
+- id: e4156c6a-1627-5740-ac26-44caad0aa0fe
+  title: 刘贺
+  brief: 刘贺，西汉皇帝（谥号废帝），公元前74年在位，年号元平。
+  time: '-0073'
+  places:
+  - 长安
+  people:
+  - 刘贺
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - eaae6101-3cdf-5f02-afb1-0f36632bf4a7
+  - cc4d031c-54d2-536f-9dc9-635d278f36ed
+  time_raw: 公元前74年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE011
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 废帝
+    era:
+    - 元平
+- id: cc4d031c-54d2-536f-9dc9-635d278f36ed
+  title: 刘询
+  brief: 刘询，西汉皇帝（庙号中宗，谥号孝宣皇帝，又称汉宣帝），公元前74年—公元前49年在位，年号本始、地节、元康、神爵、五凤、甘露、黄龙。
+  time: -0073/-0048
+  places:
+  - 长安
+  people:
+  - 刘询
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e4156c6a-1627-5740-ac26-44caad0aa0fe
+  - 3ad0ae77-7f47-5d17-9a1b-0156914896f9
+  time_raw: 公元前74年—公元前49年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE012
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉宣帝
+    temple:
+    - 中宗
+    posthumous:
+    - 孝宣皇帝
+    era:
+    - 本始、地节、元康、神爵、五凤、甘露、黄龙
+- id: 3ad0ae77-7f47-5d17-9a1b-0156914896f9
+  title: 刘奭
+  brief: 刘奭，西汉皇帝（庙号高宗（后除），谥号孝元皇帝，又称汉元帝），公元前49年—公元前33年在位，年号初元、永光、建昭、竟宁。
+  time: -0048/-0032
+  places:
+  - 长安
+  people:
+  - 刘奭
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - cc4d031c-54d2-536f-9dc9-635d278f36ed
+  - 8ee9ed73-3363-503b-be48-64c3f45ce7ec
+  time_raw: 公元前49年—公元前33年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE013
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉元帝
+    temple:
+    - 高宗（后除）
+    posthumous:
+    - 孝元皇帝
+    era:
+    - 初元、永光、建昭、竟宁
+- id: 8ee9ed73-3363-503b-be48-64c3f45ce7ec
+  title: 刘骜
+  brief: 刘骜，西汉皇帝（庙号统宗（后除），谥号孝成皇帝，又称汉成帝），公元前33年—公元前7年在位，年号建始、河平、阳朔、鸿嘉、永始、元延、绥和。
+  time: -0032/-0006
+  places:
+  - 长安
+  people:
+  - 刘骜
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 3ad0ae77-7f47-5d17-9a1b-0156914896f9
+  - 30152da9-89b1-5657-bb31-78408d3736ba
+  time_raw: 公元前33年—公元前7年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE014
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉成帝
+    temple:
+    - 统宗（后除）
+    posthumous:
+    - 孝成皇帝
+    era:
+    - 建始、河平、阳朔、鸿嘉、永始、元延、绥和
+- id: 30152da9-89b1-5657-bb31-78408d3736ba
+  title: 刘欣
+  brief: 刘欣，西汉皇帝（谥号孝哀皇帝，又称汉哀帝），公元前7年—公元前1年在位，年号建平、太初元将、元寿。
+  time: -0006/0000
+  places:
+  - 长安
+  people:
+  - 刘欣
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8ee9ed73-3363-503b-be48-64c3f45ce7ec
+  - e9d37e4b-258c-5eb3-9402-5460718eec1b
+  time_raw: 公元前7年—公元前1年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE015
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉哀帝
+    posthumous:
+    - 孝哀皇帝
+    era:
+    - 建平、太初元将、元寿
+- id: e9d37e4b-258c-5eb3-9402-5460718eec1b
+  title: 刘衎
+  brief: 刘衎，西汉皇帝（庙号元宗（后除），谥号孝平皇帝，又称汉平帝），公元前1年—公元6年在位，年号元始。
+  time: 0000/0006
+  places:
+  - 长安
+  people:
+  - 刘衎
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 西汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 30152da9-89b1-5657-bb31-78408d3736ba
+  time_raw: 公元前1年—公元6年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE016
+    regime:
+    - 西汉
+    group:
+    - 汉
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉平帝
+    temple:
+    - 元宗（后除）
+    posthumous:
+    - 孝平皇帝
+    era:
+    - 元始
+- id: cf8866bc-6bbe-5a32-985d-907f6e67c6f8
+  title: 王莽
+  brief: 王莽，新皇帝，公元9年—公元23年在位，年号始建国、始建国天凤上戊、始建国地皇上戊。
+  time: 0009/0023
+  places:
+  - 常安
+  people:
+  - 王莽
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 新
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元9年—公元23年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE017
+    regime:
+    - 新
+    group:
+    - 汉
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 始建国、始建国天凤上戊、始建国地皇上戊
+- id: f5af01d1-d503-5d25-b736-d15637db36da
+  title: 刘玄
+  brief: 刘玄，玄汉皇帝（谥号更始帝），公元23年—公元25年在位，年号更始。
+  time: 0023/0025
+  places:
+  - 宛
+  - 洛阳
+  people:
+  - 刘玄
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 玄汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元23年—公元25年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE018
+    regime:
+    - 玄汉
+    group:
+    - 汉
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 更始帝
+    era:
+    - 更始
+- id: 474357e5-26cd-5cef-a8bc-47b37793d455
+  title: 刘盆子
+  brief: 刘盆子，赤眉汉皇帝，公元25年—公元27年在位，年号建世。
+  time: 0025/0027
+  places:
+  - 长安
+  people:
+  - 刘盆子
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 赤眉汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  time_raw: 公元25年—公元27年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE019
+    regime:
+    - 赤眉汉
+    group:
+    - 汉
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    era:
+    - 建世
+- id: ff03ffc8-46a8-559c-8258-75de7a126aef
+  title: 刘秀
+  brief: 刘秀，东汉皇帝（庙号世祖，谥号光武皇帝，又称汉光武帝），公元25年—公元57年在位，年号建武、建武中元。 重建汉朝，史称东汉，定都洛阳。
+  time: 0025/0057
+  places:
+  - 洛阳
+  people:
+  - 刘秀
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e4732b66-556e-5ba6-a40c-cad9cb17cde4
+  time_raw: 公元25年—公元57年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE020
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉光武帝
+    temple:
+    - 世祖
+    posthumous:
+    - 光武皇帝
+    era:
+    - 建武、建武中元
+- id: e4732b66-556e-5ba6-a40c-cad9cb17cde4
+  title: 刘庄
+  brief: 刘庄，东汉皇帝（庙号显宗，谥号孝明皇帝，又称汉明帝），公元57年—公元75年在位，年号永平。
+  time: 0057/0075
+  places:
+  - 洛阳
+  people:
+  - 刘庄
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ff03ffc8-46a8-559c-8258-75de7a126aef
+  - 4ac328bb-c284-5600-b870-e7b4b4c8973c
+  time_raw: 公元57年—公元75年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE021
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉明帝
+    temple:
+    - 显宗
+    posthumous:
+    - 孝明皇帝
+    era:
+    - 永平
+- id: 4ac328bb-c284-5600-b870-e7b4b4c8973c
+  title: 刘炟
+  brief: 刘炟，东汉皇帝（庙号肃宗，谥号孝章皇帝，又称汉章帝），公元75年—公元88年在位，年号建初、元和、章和。
+  time: 0075/0088
+  places:
+  - 洛阳
+  people:
+  - 刘炟
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - e4732b66-556e-5ba6-a40c-cad9cb17cde4
+  - be906144-7fe9-5b3a-8bc7-7944a6060f6d
+  time_raw: 公元75年—公元88年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE022
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉章帝
+    temple:
+    - 肃宗
+    posthumous:
+    - 孝章皇帝
+    era:
+    - 建初、元和、章和
+- id: be906144-7fe9-5b3a-8bc7-7944a6060f6d
+  title: 刘肇
+  brief: 刘肇，东汉皇帝（庙号穆宗（后除），谥号孝和皇帝，又称汉和帝），公元88年—公元105年在位，年号永元、元兴。
+  time: 0088/0105
+  places:
+  - 洛阳
+  people:
+  - 刘肇
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 4ac328bb-c284-5600-b870-e7b4b4c8973c
+  - c6ac8cce-4e9f-5878-b5b9-475cda464b38
+  time_raw: 公元88年—公元105年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE023
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉和帝
+    temple:
+    - 穆宗（后除）
+    posthumous:
+    - 孝和皇帝
+    era:
+    - 永元、元兴
+- id: c6ac8cce-4e9f-5878-b5b9-475cda464b38
+  title: 刘隆
+  brief: 刘隆，东汉皇帝（谥号孝殇皇帝，又称汉殇帝），公元105年—公元106年在位，年号延平。
+  time: 0105/0106
+  places:
+  - 洛阳
+  people:
+  - 刘隆
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - be906144-7fe9-5b3a-8bc7-7944a6060f6d
+  - 13f4f039-d041-5307-8901-fc11905a768a
+  time_raw: 公元105年—公元106年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE024
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉殇帝
+    posthumous:
+    - 孝殇皇帝
+    era:
+    - 延平
+- id: 13f4f039-d041-5307-8901-fc11905a768a
+  title: 刘祜
+  brief: 刘祜，东汉皇帝（庙号恭宗（后除），谥号孝安皇帝，又称汉安帝），公元106年—公元125年在位，年号永初、元初、永宁、建光、延光。
+  time: 0106/0125
+  places:
+  - 洛阳
+  people:
+  - 刘祜
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c6ac8cce-4e9f-5878-b5b9-475cda464b38
+  - 386d28a5-93bb-5a2b-9110-ea2abda66ac1
+  time_raw: 公元106年—公元125年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE025
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '6'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉安帝
+    temple:
+    - 恭宗（后除）
+    posthumous:
+    - 孝安皇帝
+    era:
+    - 永初、元初、永宁、建光、延光
+- id: 386d28a5-93bb-5a2b-9110-ea2abda66ac1
+  title: 刘懿
+  brief: 刘懿，东汉皇帝（谥号前少帝），公元125年在位，年号延光。
+  time: '0125'
+  places:
+  - 洛阳
+  people:
+  - 刘懿
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 13f4f039-d041-5307-8901-fc11905a768a
+  - 5a1b742a-c759-5a4c-bfcc-3fa51a887059
+  time_raw: 公元125年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE026
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '7'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    posthumous:
+    - 前少帝
+    era:
+    - 延光
+- id: 5a1b742a-c759-5a4c-bfcc-3fa51a887059
+  title: 刘保
+  brief: 刘保，东汉皇帝（庙号敬宗（后除），谥号孝顺皇帝，又称汉顺帝），公元125年—公元144年在位，年号永建、阳嘉、永和、汉安、建康。
+  time: 0125/0144
+  places:
+  - 洛阳
+  people:
+  - 刘保
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 386d28a5-93bb-5a2b-9110-ea2abda66ac1
+  - 5b260059-feee-58b7-8abd-22720be24e8f
+  time_raw: 公元125年—公元144年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE027
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '8'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉顺帝
+    temple:
+    - 敬宗（后除）
+    posthumous:
+    - 孝顺皇帝
+    era:
+    - 永建、阳嘉、永和、汉安、建康
+- id: 5b260059-feee-58b7-8abd-22720be24e8f
+  title: 刘炳
+  brief: 刘炳，东汉皇帝（谥号孝冲皇帝，又称汉冲帝），公元144年—公元145年在位，年号永嘉。
+  time: 0144/0145
+  places:
+  - 洛阳
+  people:
+  - 刘炳
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5a1b742a-c759-5a4c-bfcc-3fa51a887059
+  - b4980485-c55b-5c6f-a9bd-b5b564450dba
+  time_raw: 公元144年—公元145年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE028
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '9'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉冲帝
+    posthumous:
+    - 孝冲皇帝
+    era:
+    - 永嘉
+- id: b4980485-c55b-5c6f-a9bd-b5b564450dba
+  title: 刘缵
+  brief: 刘缵，东汉皇帝（谥号孝质皇帝，又称汉质帝），公元145年—公元146年在位，年号本初。
+  time: 0145/0146
+  places:
+  - 洛阳
+  people:
+  - 刘缵
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5b260059-feee-58b7-8abd-22720be24e8f
+  - 353f409e-516c-5733-a3d7-03943b48df53
+  time_raw: 公元145年—公元146年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE029
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '10'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉质帝
+    posthumous:
+    - 孝质皇帝
+    era:
+    - 本初
+- id: 353f409e-516c-5733-a3d7-03943b48df53
+  title: 刘志
+  brief: 刘志，东汉皇帝（庙号威宗（后除），谥号孝桓皇帝，又称汉桓帝），公元146年—公元167年在位，年号建和、和平、元嘉、永兴、永寿、延熹、永康。
+  time: 0146/0167
+  places:
+  - 洛阳
+  people:
+  - 刘志
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - b4980485-c55b-5c6f-a9bd-b5b564450dba
+  - c3714346-f28d-5f99-a9d9-000206de0e1e
+  time_raw: 公元146年—公元167年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE030
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '11'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉桓帝
+    temple:
+    - 威宗（后除）
+    posthumous:
+    - 孝桓皇帝
+    era:
+    - 建和、和平、元嘉、永兴、永寿、延熹、永康
+- id: c3714346-f28d-5f99-a9d9-000206de0e1e
+  title: 刘宏
+  brief: 刘宏，东汉皇帝（谥号孝灵皇帝，又称汉灵帝），公元167年—公元189年在位，年号建宁、熹平、光和、中平。
+  time: 0167/0189
+  places:
+  - 洛阳
+  people:
+  - 刘宏
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 353f409e-516c-5733-a3d7-03943b48df53
+  - 2c06f4cb-28e8-5666-920e-61346ef1888f
+  time_raw: 公元167年—公元189年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE031
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '12'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉灵帝
+    posthumous:
+    - 孝灵皇帝
+    era:
+    - 建宁、熹平、光和、中平
+- id: 2c06f4cb-28e8-5666-920e-61346ef1888f
+  title: 刘辩
+  brief: 刘辩，东汉皇帝（谥号后少帝，又称汉少帝），公元189年在位，年号光熹、昭宁。
+  time: 0189
+  places:
+  - 洛阳
+  people:
+  - 刘辩
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - c3714346-f28d-5f99-a9d9-000206de0e1e
+  - 986a851f-f2ab-5110-a40d-2f9572e3be7f
+  time_raw: 公元189年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE032
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '13'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉少帝
+    posthumous:
+    - 后少帝
+    era:
+    - 光熹、昭宁
+- id: 986a851f-f2ab-5110-a40d-2f9572e3be7f
+  title: 刘协
+  brief: 刘协，东汉皇帝（又称汉献帝），公元189年—公元220年在位，年号永汉、中平、初平、兴平、建安、延康。
+  time: 0189/0220
+  places:
+  - 洛阳
+  people:
+  - 刘协
+  tags:
+  - 人物
+  - 皇帝
+  - 汉
+  - 东汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 2c06f4cb-28e8-5666-920e-61346ef1888f
+  time_raw: 公元189年—公元220年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE033
+    regime:
+    - 东汉
+    group:
+    - 汉
+    sequence:
+    - '14'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 汉献帝
+    posthumous:
+    - 孝献皇帝 孝愍皇帝（刘备追谥）
+    era:
+    - 永汉、中平、初平、兴平、建安、延康
+- id: 12aa703a-4135-5dbe-a703-6d8c7f46ee47
+  title: 曹丕
+  brief: 曹丕，曹魏皇帝（庙号高祖，谥号文皇帝，又称魏文帝），公元220年—公元226年在位，年号黄初。 受汉禅称帝，建立曹魏。
+  time: 0220/0226
+  places:
+  - 洛阳
+  people:
+  - 曹丕
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 044e4c42-f561-5556-8f77-b69bae3ceaf2
+  time_raw: 公元220年—公元226年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE034
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 魏文帝
+    temple:
+    - 高祖
+    posthumous:
+    - 文皇帝
+    era:
+    - 黄初
+- id: 044e4c42-f561-5556-8f77-b69bae3ceaf2
+  title: 曹叡
+  brief: 曹叡，曹魏皇帝（庙号烈祖，谥号明皇帝，又称魏明帝），公元226年—公元239年在位，年号太和、青龙、景初。
+  time: 0226/0239
+  places:
+  - 洛阳
+  people:
+  - 曹叡
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 12aa703a-4135-5dbe-a703-6d8c7f46ee47
+  - 92f4e9a7-0602-5794-b27d-de66f5a76994
+  time_raw: 公元226年—公元239年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE035
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 魏明帝
+    temple:
+    - 烈祖
+    posthumous:
+    - 明皇帝
+    era:
+    - 太和、青龙、景初
+- id: 92f4e9a7-0602-5794-b27d-de66f5a76994
+  title: 曹芳
+  brief: 曹芳，曹魏皇帝（谥号齐王，又称魏齐王），公元239年—公元254年在位，年号正始、嘉平。
+  time: 0239/0254
+  places:
+  - 洛阳
+  people:
+  - 曹芳
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 044e4c42-f561-5556-8f77-b69bae3ceaf2
+  - 8d9572cf-df60-5147-90da-10bcab84bab1
+  time_raw: 公元239年—公元254年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE036
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 魏齐王
+    posthumous:
+    - 齐王
+    era:
+    - 正始、嘉平
+- id: 8d9572cf-df60-5147-90da-10bcab84bab1
+  title: 曹髦
+  brief: 曹髦，曹魏皇帝（谥号高贵乡公，又称高贵乡公），公元254年—公元260年在位，年号正元、甘露。
+  time: 0254/0260
+  places:
+  - 洛阳
+  people:
+  - 曹髦
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 92f4e9a7-0602-5794-b27d-de66f5a76994
+  - de37a436-f55d-5420-8308-09e83afb71c7
+  time_raw: 公元254年—公元260年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE037
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 高贵乡公
+    posthumous:
+    - 高贵乡公
+    era:
+    - 正元、甘露
+- id: de37a436-f55d-5420-8308-09e83afb71c7
+  title: 曹奂
+  brief: 曹奂，曹魏皇帝（谥号元皇帝，又称魏元帝），公元260年—公元266年在位，年号景元、咸熙。
+  time: 0260/0266
+  places:
+  - 洛阳
+  people:
+  - 曹奂
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 曹魏
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 8d9572cf-df60-5147-90da-10bcab84bab1
+  time_raw: 公元260年—公元266年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE038
+    regime:
+    - 曹魏
+    group:
+    - 三国
+    sequence:
+    - '5'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 魏元帝
+    posthumous:
+    - 元皇帝
+    era:
+    - 景元、咸熙
+- id: 5eb8a464-522e-5045-befe-a709b82a3a9a
+  title: 刘备
+  brief: 刘备，蜀汉皇帝（庙号烈祖，谥号昭烈皇帝，又称蜀昭烈帝），公元221年—公元223年在位，年号章武。 在成都称帝，建立蜀汉。
+  time: 0221/0223
+  places:
+  - 成都
+  people:
+  - 刘备
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 蜀汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 248edbd6-77fb-5c19-bccf-4f7a5c040de1
+  time_raw: 公元221年—公元223年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE039
+    regime:
+    - 蜀汉
+    group:
+    - 三国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 蜀昭烈帝
+    temple:
+    - 烈祖
+    posthumous:
+    - 昭烈皇帝
+    era:
+    - 章武
+- id: 248edbd6-77fb-5c19-bccf-4f7a5c040de1
+  title: 刘禅
+  brief: 刘禅，蜀汉皇帝（谥号孝怀皇帝（刘渊追谥），又称蜀后主），公元223年—公元263年在位，年号建兴、延熙、景耀、炎兴。
+  time: 0223/0263
+  places:
+  - 成都
+  people:
+  - 刘禅
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 蜀汉
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 5eb8a464-522e-5045-befe-a709b82a3a9a
+  time_raw: 公元223年—公元263年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE040
+    regime:
+    - 蜀汉
+    group:
+    - 三国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 蜀后主
+    posthumous:
+    - 孝怀皇帝（刘渊追谥）
+    era:
+    - 建兴、延熙、景耀、炎兴
+- id: ead65a13-d901-5748-bcd4-a96b29afc1ea
+  title: 孙权
+  brief: 孙权，孙吴皇帝（庙号太祖，谥号大皇帝，又称吴大帝），公元229年—公元252年在位，年号黄武、黄龙、嘉禾、赤乌、太元、神凤。 222年称吴王，229年称帝，建立孙吴。
+  time: 0229/0252
+  places:
+  - 建业
+  people:
+  - 孙权
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 530056a6-883f-5529-801b-89df2d6aa230
+  time_raw: 公元229年—公元252年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE041
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '1'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 吴大帝
+    temple:
+    - 太祖
+    posthumous:
+    - 大皇帝
+    era:
+    - 黄武、黄龙、嘉禾、赤乌、太元、神凤
+- id: 530056a6-883f-5529-801b-89df2d6aa230
+  title: 孙亮
+  brief: 孙亮，孙吴皇帝（谥号会稽王，又称吴会稽王），公元252年—公元258年在位，年号建兴、五凤、太平。
+  time: 0252/0258
+  places:
+  - 建业
+  people:
+  - 孙亮
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ead65a13-d901-5748-bcd4-a96b29afc1ea
+  - ea3b917a-7f31-54a1-a4a3-2eda38148470
+  time_raw: 公元252年—公元258年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE042
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '2'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 吴会稽王
+    posthumous:
+    - 会稽王
+    era:
+    - 建兴、五凤、太平
+- id: ea3b917a-7f31-54a1-a4a3-2eda38148470
+  title: 孙休
+  brief: 孙休，孙吴皇帝（谥号景皇帝，又称吴景帝），公元258年—公元264年在位，年号永安。
+  time: 0258/0264
+  places:
+  - 建业
+  people:
+  - 孙休
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - 530056a6-883f-5529-801b-89df2d6aa230
+  - a97375b6-cc9f-5c61-8449-941a3d4a7757
+  time_raw: 公元258年—公元264年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE043
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '3'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 吴景帝
+    posthumous:
+    - 景皇帝
+    era:
+    - 永安
+- id: a97375b6-cc9f-5c61-8449-941a3d4a7757
+  title: 孙皓
+  brief: 孙皓，孙吴皇帝（谥号末帝，又称吴末帝），公元264年—公元280年在位，年号元兴、甘露、宝鼎、建衡、凤凰、天册、天玺、天纪。
+  time: 0264/0280
+  places:
+  - 建业
+  people:
+  - 孙皓
+  tags:
+  - 人物
+  - 皇帝
+  - 三国
+  - 孙吴
+  references:
+  - https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8
+  related_events:
+  - ea3b917a-7f31-54a1-a4a3-2eda38148470
+  time_raw: 公元264年—公元280年
+  focus: people
+  labels:
+    kind:
+    - person
+    code:
+    - CE044
+    regime:
+    - 孙吴
+    group:
+    - 三国
+    sequence:
+    - '4'
+    title_type:
+    - 皇帝
+    time_basis:
+    - 在位时间
+    review:
+    - 待复核
+    alias:
+    - 吴末帝
+    posthumous:
+    - 末帝
+    era:
+    - 元兴、甘露、宝鼎、建衡、凤凰、天册、天玺、天纪
