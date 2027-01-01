@@ -21,6 +21,75 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_merged_file_ownership(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for key in ("a", "b", "c"):
+                (root / f"{key}.yaml").write_text(
+                    f"events: [{{id: {key}, title: {key}, time: '1900/1910'}}]", encoding="utf8")
+            app = create_app(library_dir=root, file_library=AllowedFileLibrary([root]))
+            self.run_browser(app, lambda page: self.check_merged_files(page, root), locale="zh-CN")
+
+    def check_merged_files(self, page, root):
+        page.click("#toolbar [data-action=files]")
+        page.wait_for_selector("#file-list .file-item")
+        self.assertFalse(page.is_visible("#file-batch"))
+        for key in "abc":
+            page.fill("#file-query", key + ".yaml")
+            page.locator(".file-item:visible input").check()
+        page.click("#load-merged")
+        page.wait_for_function("threads.length === 1 && threads[0].group?.members.length === 3")
+        layout = page.evaluate("timeline.exportLayout(threads[0].source)")
+        page.reload()
+        page.wait_for_function("threads.length === 1 && threads[0].events.length === 3")
+        self.assertEqual(page.evaluate("timeline.exportLayout(threads[0].source)"), layout)
+        self.assertEqual(page.evaluate("timeline.getThreads().length"), 1)
+        page.evaluate("openEditorForNew(threadGroups.destination(threads[0]), '', threads[0].group)")
+        self.assertEqual(page.input_value("#ed-source"), "")
+        self.assertEqual(page.locator("#ed-source option").count(), 4)
+        page.click("#ed-close")
+        original = (root / "a.yaml").read_bytes()
+        b = str(root / "b.yaml")
+        page.evaluate("showEvent('b', true)")
+        self.assertEqual(page.input_value("#ed-source"), b)
+        self.assertTrue(page.is_disabled("#ed-source"))
+        page.fill("#ed-title", "Revised")
+        page.click("#ed-apply")
+        page.wait_for_selector("#page-details h3")
+        self.assertIn("Revised", (root / "b.yaml").read_text())
+        page.click("#ed-close")
+        page.evaluate("openQuickEntry(threads[0], '1920')")
+        self.assertEqual(page.input_value("#quick-source"), "")
+        page.fill("#quick-title", "Added")
+        page.click("#quick-apply")
+        self.assertTrue(page.inner_text("#quick-error"))
+        page.select_option("#quick-source", b)
+        page.click("#quick-apply")
+        page.wait_for_function("threads[0].events.length === 4")
+        self.assertIn("Added", (root / "b.yaml").read_text())
+        page.wait_for_selector("#page-details h3")
+        page.click("#ed-close")
+        page.click("#toolbar [data-action=threads]")
+        page.select_option("#merge-default", b)
+        page.locator("#thread-dialog .dialog-footer button").click()
+        page.reload()
+        page.wait_for_function("threads[0]?.group?.destination")
+        page.evaluate("openQuickEntry(threads[0], '1930')")
+        self.assertEqual(page.input_value("#quick-source"), b)
+        page.locator("#quick-dialog .dialog-footer [data-close]").click()
+        self.assertTrue(page.request.delete(page.url+"api/events/b?persist=true").ok)
+        page.wait_for_function("threads[0].events.length === 3 && !threads[0].events.some(e => e.uuid === 'b')")
+        self.assertEqual((root / "a.yaml").read_bytes(), original)
+        page.click("#toolbar [data-action=threads]")
+        page.click("#thread-split")
+        self.assertEqual(page.evaluate("threads.length"), 3)
+        self.assertEqual(page.evaluate("timeline.getThreads().length"), 3)
+        page.locator(".thread-item input").first.check()
+        page.locator(".thread-item input").last.check()
+        page.click("#thread-merge")
+        self.assertEqual(page.evaluate("threads.length"), 2)
+        self.assertEqual(page.evaluate("new Set(threads.flatMap(t=>t.events.map(e=>e.uuid))).size"), 3)
+
     def test_place_records_without_thread(self):
         from universal_history.service.__main__ import build_workspace
         with tempfile.TemporaryDirectory() as tmp:

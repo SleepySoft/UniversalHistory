@@ -113,6 +113,8 @@
   .dialog-error { min-height:16px; margin:0 16px 8px; color:#b91c1c; font-size:12px; }
   .dialog-body { margin:0 12px 12px; padding:0 5px; overflow:auto; }
   .dialog-footer { display:flex; justify-content:flex-end; gap:8px; padding:0 16px 14px; }
+  #file-batch[hidden] { display:none; }
+  #file-count { align-self:center; margin-right:auto; color:var(--muted); }
   .file-tools { display:flex; gap:8px; flex-wrap:wrap; margin:0 16px 10px; }
   .file-tools input:not([hidden]) { flex:1; min-width:140px; padding:8px; border:1px solid var(--line); border-radius:6px; }
   #library-path,#owner-path { overflow-wrap:anywhere; font-size:12px; color:var(--muted); margin-bottom:8px; }
@@ -144,6 +146,12 @@
   .thread-item { margin-bottom:7px; border:1px solid var(--line); border-radius:7px; background:#fff; }
   .thread-item:hover { border-color:#afbdd1; background:#fbfcff; }
   .thread-item.selected { border-color:var(--accent); background:var(--accent-soft); }
+  .thread-details { overflow-wrap:anywhere; }
+  .thread-item input { cursor:pointer; accent-color:var(--accent); }
+  #merge-tools { margin-top:10px; align-items:center; }
+  #merge-settings { margin:10px 0; }
+  #merge-settings small { color:var(--muted); }
+  .control-row select, .share-row > div, .two-col > div { min-width:0; }
   .share-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:11px; }
   .share-row input[type=range] { width:100%; }
   .control-row { display:flex; flex-wrap:wrap; gap:7px; }
@@ -369,6 +377,11 @@
       <button class="btn" id="file-expand" hidden>Expand all</button>
       <button class="btn" id="file-collapse" hidden>Collapse all</button></div>
     <div class="dialog-error" id="file-error"></div><div class="dialog-body" id="file-list"></div>
+    <div class="dialog-footer" id="file-batch" hidden>
+      <span id="file-count" aria-live="polite"></span>
+      <button class="btn" id="load-checked">Load selected</button>
+      <button class="btn btn-primary" id="load-merged">Load and merge</button>
+    </div>
   </div>
 </div>
 <div id="thread-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
@@ -381,6 +394,15 @@
         <div><label class="list-title">Add loaded source</label><div class="control-row"><select id="thread-add-source" style="flex:1"></select><button class="btn" id="thread-add-left">Add Left</button><button class="btn" id="thread-add-right">Add Right</button></div></div>
       </div>
       <div class="two-col"><div><p class="list-title">Left Threads</p><div id="left-threads"></div></div><div><p class="list-title">Right Threads</p><div id="right-threads"></div></div></div>
+      <div class="control-row" id="merge-tools">
+        <button class="btn" id="thread-merge" disabled>Merge checked threads</button>
+        <button class="btn" id="thread-split" disabled>Split into file threads</button>
+      </div>
+      <div id="merge-settings" class="field" hidden>
+        <label for="merge-default">New records in this thread</label>
+        <select id="merge-default"></select>
+        <small>Existing records stay in their original files. The merged layout is saved in this browser.</small>
+      </div>
       <div id="layout-files" class="field" style="margin-top:14px" hidden>
         <label for="layout-choice">Track layout for selected thread</label>
         <div class="control-row">
@@ -431,6 +453,7 @@
 <div id="quick-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
   <div class="dialog" style="width:min(520px,calc(100vw - 32px))"><div class="dialog-header"><h3>Quick Entry</h3><button class="btn" data-close="quick-dialog">×</button></div>
     <p class="dialog-hint" id="quick-target"></p><div class="dialog-error" id="quick-error"></div>
+    <div class="field" id="quick-files" hidden><label for="quick-source">Save to file</label><select id="quick-source"></select></div>
     <div class="dialog-body"><div class="field"><label>Title</label><input id="quick-title"></div><div class="field"><label>Natural-language time</label><input id="quick-time"></div></div>
     <div class="dialog-footer"><button class="btn" data-close="quick-dialog">Cancel</button><button class="btn btn-primary" id="quick-apply">Create</button></div></div>
 </div>
@@ -514,12 +537,12 @@ function syncThreads() {
   geography.sync();
   const current = new Set(timeline.getThreads().map(t => t.id));
   timeline.setThreads(threads.map(t => {
-    const state = layoutFiles.get(t.source);
+    const state = t.group ? !current.has(t.source) && threadGroups.layout(t.source) : layoutFiles.get(t.source);
     const install = state && !current.has(t.source);
-    return {id:t.source, title:fileLabel(t.source).split(/[\\/]/).pop(),
+    return {id:t.source, title:t.group ? threadGroups.title(t) : fileLabel(t.source).split(/[\\/]/).pop(),
       side:t.side, weight:t.share, mode:threadMeta(t.source).mode || "auto",
       colors:t.fixedColors, colorIndex:t.colorIdx, events:t.events,
-      layout:install && (state.layout || state.tracks.length) ? {tracks:state.tracks} : undefined,
+      layout:install && (t.group || state.layout || state.tracks.length) ? {tracks:state.tracks} : undefined,
       repairDefault:!!(install && !state.name && state.layout)};
   }));
 }
@@ -533,7 +556,9 @@ timeline.on("threadChanged", list => {
 timeline.on("eventClick", info => showEvent(info.eventId));
 timeline.on("eventDoubleClick", info => showEvent(info.eventId,true));
 timeline.on("blankDoubleClick", info => {
-  if (owners.get(info.threadId)) openEditorForNew(info.threadId,info.date);
+  const thread = threads.find(t => t.source === info.threadId);
+  if (thread && threadGroups.writable(thread).length)
+    openEditorForNew(threadGroups.destination(thread), info.date, thread.group);
 });
 timeline.on("groupClick", showGroup);
 const tipsButton = document.getElementById("tips");
@@ -592,12 +617,7 @@ async function reload(canApply = null) {
   owners = new Map(sources.map(item => [item.source, item.path]));
   workspaceSources = sources.map(item => item.source);
   entitySources = references;
-  threads = timelineSources.map(item => {
-    const meta = threadMeta(item.source);
-    return { source: item.source, eventCount: item.event_count,
-      events: events.filter(e => e.source === item.source), side: meta.side, share: meta.share,
-      colorIdx: meta.colorIdx, order: meta.order, custom: false };
-  }).filter(t => prefs.threadMeta[sourceKey(t.source)].visible !== false);
+  threads = threadGroups.build();
   if (filterEvents) {
     const meta = threadMeta("__filter__");
     threads.push({ source: "__filter__", eventCount: filterEvents.length, events: filterEvents,
@@ -613,7 +633,8 @@ async function reload(canApply = null) {
 
 function showGroup(item, chart = timeline) {
   const page = document.getElementById("text-body");
-  showTextDialog(tr("{count} events · {file}", {count:item.group.length, file:fileLabel(item.threadId)}), "");
+  const thread = threads.find(t => t.source === item.threadId);
+  showTextDialog(tr("{count} events · {file}", {count:item.group.length, file:thread?.group ? threadGroups.title(thread) : fileLabel(item.threadId)}), "");
   const zoom = document.createElement("button");
   zoom.className = "btn btn-primary";
   zoom.textContent = tr("Zoom to group");
@@ -655,10 +676,10 @@ timeline.on("contextMenu", info => {
   if (item) menu.append(Object.assign(document.createElement("hr")));
   addButton(tr("Manage timeline layout…"), () => openThreadManager(contextThread?.source));
   addButton(tr("Load file"), () => openFileDialog({side:info.side, after:info.threadId}));
-  if (contextThread && !contextThread.custom && owners.get(contextThread.source))
-    addButton(tr("New event"), () => openEditorForNew(contextThread.source, info.date));
-  if (contextThread && !contextThread.custom && owners.get(contextThread.source))
+  if (contextThread && threadGroups.writable(contextThread).length) {
+    addButton(tr("New event"), () => openEditorForNew(threadGroups.destination(contextThread), info.date, contextThread.group));
     addButton(tr("Quick entry"), () => openQuickEntry(contextThread, info.date));
+  }
   if (contextThread) addButton(tr("Clear track pins"), () =>
     timeline.clearPins(contextThread.source), timeline.hasPins(contextThread.source));
   if (contextThread) addButton(tr("Optimize this thread"), () => optimizeLayout(contextThread.source));
@@ -835,6 +856,12 @@ function formatFileSize(bytes) {
 }
 function makeFileItem(file) {
   const row = document.createElement("div"); row.className = "file-item";
+  const check = document.createElement("input");
+  check.type = "checkbox";
+  check.value = file.id;
+  check.setAttribute("aria-label", tr("Select {file}", {file:file.path}));
+  check.onchange = updateFileSelection;
+  row.append(check);
   const details = document.createElement("div"); details.className = "file-details";
   details.innerHTML = `<div class="file-name"></div><div class="file-meta"></div>`;
   details.querySelector(".file-name").textContent = file.name;
@@ -846,10 +873,7 @@ function makeFileItem(file) {
     const target = fileTarget;
     action.disabled = true; action.textContent = tr("Loading…"); fileError.textContent = "";
     try {
-      const result = await api("/api/files/load", {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ file_id: file.id })
-      });
+      const result = await loadLibraryFile(file.id);
       await openLoadedFile(result, target);
       setStatus(tr("Loaded {count} events from {file}", {count:result.event_count, file:file.name}));
       action.textContent = tr("Reload");
@@ -872,6 +896,7 @@ async function openFileDialog(target = null) {
 }
 async function refreshFiles() {
   fileError.textContent = ""; fileList.replaceChildren();
+  document.getElementById("file-query").value = "";
   showFileTree([]);
   const loading = document.createElement("div"); loading.className = "dialog-empty"; loading.textContent = tr("Loading…");
   fileList.append(loading);
@@ -901,6 +926,8 @@ function fileLabel(source) {
   return owners.get(source)?.split(/[\\/]/).pop() || sourceKey(source);
 }
 function sourceDisplay(source) {
+  const merged = threads.find(t => t.group && t.source === source);
+  if (merged) return threadGroups.title(merged);
   if (source === "__filter__") return tr("(filter result)");
   if (geography.title(source)) return geography.title(source);
   const path = owners.get(source);
@@ -918,12 +945,14 @@ function allThreadOptions() {
   return sourceOptions().filter(source => !entitySources.has(source));
 }
 function openThreadManager(source = "") {
+  threadGroups.checked.clear();
   openDialog("thread-dialog");
   managerSelection = source || threads[0]?.source || null;
   renderThreadManager();
 }
 function renderThreadManager() {
   if (!document.getElementById("thread-dialog").classList.contains("open")) return;
+  document.getElementById("thread-error").textContent = "";
   document.getElementById("axis-offset").value = prefs.axisOffset;
   const select = document.getElementById("thread-add-source"), oldValue = select.value;
   select.replaceChildren();
@@ -947,6 +976,7 @@ function renderThreadManager() {
     const name = document.createElement("div"); name.textContent = sourceDisplay(thread.source);
     const sub = document.createElement("div"); sub.className = "thread-sub";
     sub.textContent = tr("{count} events · weight {weight}{suffix}", {count:thread.eventCount, weight:thread.share.toFixed(2), suffix:thread.custom ? tr(" · memory only") : ""});
+    if (!thread.custom) row.append(threadGroups.checkbox(thread));
     details.append(name, sub); row.append(details);
     row.onclick = () => { managerSelection = thread.source; renderThreadManager(); };
     container.append(row);
@@ -954,6 +984,7 @@ function renderThreadManager() {
   if (!left.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No left threads"); left.append(empty); }
   if (!right.children.length) { const empty = document.createElement("div"); empty.className = "dialog-empty"; empty.textContent = tr("No right threads"); right.append(empty); }
   const selectedThread = threads.find(t => t.source === managerSelection);
+  threadGroups.render(selectedThread);
   layoutFiles.render();
   const mode = document.getElementById("thread-mode");
   mode.disabled = !selectedThread;
@@ -984,6 +1015,13 @@ document.getElementById("thread-add-right").onclick = () => addThreadFromSelecti
 function addThreadFromSelection(side) {
   const source = document.getElementById("thread-add-source").value;
   if (!source) return;
+  const merged = threads.find(t => t.group?.members.includes(source));
+  if (merged) {
+    managerSelection = merged.source;
+    if (merged.side !== side) switchThreadSide(merged.source);
+    else renderThreadManager();
+    return;
+  }
   const meta = threadMeta(source);
   meta.side = side; meta.visible = true;
   const existing = threads.find(t => t.source === source);
@@ -1026,7 +1064,8 @@ function switchThreadSide(source) {
 function removeThread(source) {
   if (!confirm(tr("Remove '{file}' from the view?\nEvents remain in the workspace.", {file:sourceDisplay(source)}))) return;
   geography.remove(source);
-  threadMeta(source).visible = false;
+  threadGroups.remove(source);
+  if (!threads.find(t => t.source === source)?.group) threadMeta(source).visible = false;
   threads = threads.filter(thread => thread.source !== source);
   if (source === "__filter__") { activeFilter = null; filterEvents = null; prefs.filterConfig = null; }
   managerSelection = null;
@@ -1044,9 +1083,9 @@ function openFilterDialog() {
   select.replaceChildren();
   const empty = document.createElement("option"); empty.value = ""; empty.textContent = tr("(all sources)");
   select.append(empty);
-  for (const thread of threads.filter(t => !t.custom)) {
-    const option = document.createElement("option"); option.value = thread.source;
-    option.textContent = sourceDisplay(thread.source); select.append(option);
+  for (const source of threads.filter(t => !t.custom).flatMap(threadGroups.members)) {
+    const option = document.createElement("option"); option.value = source;
+    option.textContent = sourceDisplay(source); select.append(option);
   }
   const config = prefs.filterConfig;
   if (config) {
@@ -1238,7 +1277,7 @@ function refreshEditor() {
   const sourceSelect = document.getElementById("ed-source"), oldValue = sourceSelect.value;
   if (document.activeElement === sourceSelect) return;
   sourceSelect.replaceChildren();
-  const options = sourceOptions();
+  const options = editorGroup?.members ?? sourceOptions();
   sourceSelect.append(new Option(tr("Choose a destination file…"), ""));
   for (const source of options) {
     const unique = options.filter(key => fileLabel(key) === fileLabel(source)).length === 1;
@@ -1371,6 +1410,8 @@ async function loadEventIntoEditor(event, editMode) {
   resetNote();
   document.getElementById("metadata").open = false;
   loadingEditor = true;
+  editorGroup = event.uuid ? null : event.group;
+  refreshEditor();
   const sourceSelect = document.getElementById("ed-source");
   sourceSelect.value = event.source;
   editorTab = "details";
@@ -1594,13 +1635,14 @@ function confirmDiscard() {
   if (!editorDirty || confirm(tr("Discard unsaved changes?"))) { editorDirty = false; return true; }
   return false;
 }
-function openEditorForNew(source, presetTime = "") {
+let editorGroup = null;
+function openEditorForNew(source, presetTime = "", group = null) {
   if (!confirmDiscard()) return;
   selectionVersion++;
   const writable = sourceOptions().filter(key => owners.get(key));
   if (!writable.length) { openFileDialog(); return; }
   if (!owners.get(source)) source = writable.length === 1 ? writable[0] : "";
-  const event = { uuid: "", source, since: null, until: null, focus_label: "event", labels: {}, dirty: !!presetTime };
+  const event = { uuid: "", source, group, since: null, until: null, focus_label: "event", labels: {}, dirty: !!presetTime };
   if (presetTime) event.labels.time = [presetTime];
   selected = null;
   editor.classList.add("open"); resize();
@@ -1610,9 +1652,11 @@ function openEditorForNew(source, presetTime = "") {
 /* ---------- quick entry ---------------------------------------------------------- */
 function openQuickEntry(thread, timeText) {
   if (!confirmDiscard()) return;
-  if (!thread || thread.custom || !owners.get(thread.source)) { alert(tr("Select a writable source thread first.")); return; }
+  if (!thread || !threadGroups.writable(thread).length) { alert(tr("Select a writable source thread first.")); return; }
   quickThread = thread;
-  document.getElementById("quick-target").textContent = tr("Saves to {file}", {file:sourceDisplay(thread.source)});
+  document.getElementById("quick-files").hidden = !thread.group;
+  threadGroups.options(document.getElementById("quick-source"), thread, false);
+  document.getElementById("quick-target").textContent = thread.group ? "" : tr("Saves to {file}", {file:sourceDisplay(thread.source)});
   document.getElementById("quick-title").value = "";
   document.getElementById("quick-time").value = timeText;
   document.getElementById("quick-error").textContent = "";
@@ -1621,6 +1665,8 @@ function openQuickEntry(thread, timeText) {
 document.getElementById("quick-apply").onclick = async () => {
   const error = document.getElementById("quick-error"); error.textContent = "";
   try {
+    const source = document.getElementById("quick-source").value;
+    if (!threadGroups.writable(quickThread).includes(source)) throw new Error(tr("Choose a destination file first."));
     const title = document.getElementById("quick-title").value.trim();
     if (!title) throw new Error(tr("Title is required."));
     const timeText = document.getElementById("quick-time").value.trim();
@@ -1628,9 +1674,9 @@ document.getElementById("quick-apply").onclick = async () => {
     if (!timeText || parsed.temporal?.status === "invalid") throw new Error(tr("Cannot parse time: {text}", {text:timeText}));
     const saved = await persistChange("/api/events", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ source: quickThread.source, since: parsed.since, until: parsed.until,
+      body: JSON.stringify({ source, since: parsed.since, until: parsed.until,
         focus_label: "event", labels: { title: [title], time: [timeText] } })
-    }, quickThread.source);
+    }, source);
     closeDialog("quick-dialog");
     await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
   } catch (caught) { error.textContent = localError(caught); }
@@ -1722,6 +1768,7 @@ function applyInitialView() {
 resize();
 </script>
 <script src="layout-files.js"></script>
+<script src="thread-groups.js"></script>
 <script src="files.js"></script>
 <script src="documents.js"></script>
 <script src="history-map/leaflet.js"></script>

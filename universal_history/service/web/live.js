@@ -98,7 +98,7 @@ function reconcileSnapshot(events, matches) {
 function patchWorkspace(changes, matches) {
   // A deleted or moved record may have no projected item in the current window.
   const affected = new Set(threads.filter(t => t.geo || t.events.some(e => changes.has(e.uuid)) ||
-    (t.custom ? matches?.size : [...changes.values()].some(e => e?.source === t.source))));
+    (t.custom ? matches?.size : [...changes.values()].some(e => e && threadGroups.accepts(t,e)))));
   patchRecords(allEvents, changes, () => true);
   // Rebuild the source list only when a file gains or loses its last timeline record.
   if (entitySources.size || [...changes.values()].some(e => !e || isEntity(e))) {
@@ -111,14 +111,14 @@ function patchWorkspace(changes, matches) {
   geography.patch(changes);
   for (const thread of threads) {
     if (thread.geo) patchRecords(thread.events,changes,e => geography.matches(e,thread.geo));
-    if (!thread.custom) patchRecords(thread.events, changes, e => e.source === thread.source);
+    if (!thread.custom) patchRecords(thread.events, changes, e => threadGroups.accepts(thread,e));
     thread.eventCount = thread.events.length;
   }
   const batch = [];
   for (const t of affected) {
     const updated = [], removed = [];
     for (const [id,record] of changes) {
-      if (record && (t.geo ? geography.matches(record,t.geo) : t.custom ? matches.has(id) : record.source === t.source)) updated.push(record);
+      if (record && (t.geo ? geography.matches(record,t.geo) : t.custom ? matches.has(id) : threadGroups.accepts(t,record))) updated.push(record);
       else removed.push(id);
     }
     batch.push({threadId:t.source, updated, removed});

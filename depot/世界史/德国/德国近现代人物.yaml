@@ -1,0 +1,30 @@
+version: 1
+document_id: 40c06c7d-5dd6-57a2-a97b-d1d7e76255c2
+events:
+- id: b935d4da-bbca-588a-a626-e2164bc6abff
+  title: 拉贝
+  brief: 德国商人，南京安全区国际委员会主席。日军占领南京期间同其他留守人员安置难民、交涉制止暴行，日记留下同时代见证。
+  time: 1882/1950
+  people:
+  - 拉贝
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://rabe.nju.edu.cn/rwgs/yhlb/lbsp/index.html
+  related_events:
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  time_raw: 1882年—1950年
+  labels:
+    code:
+    - MP047
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+    alias:
+    - 约翰·拉贝

@@ -1,0 +1,55 @@
+version: 1
+document_id: 7f623948-562e-5c0c-ad47-a61ebb87159f
+events:
+- id: c829d404-004b-50c4-b497-e90bcdceb8b1
+  title: 柯西金
+  brief: 苏联部长会议主席。1969年中苏边境多次交火后，在北京机场与周恩来会谈，双方讨论避免局势进一步升级。
+  time: 1904/1980
+  people:
+  - 柯西金
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.infoplease.com/encyclopedia/history/bios/soviet-bloc/kosygin-alexei-nikolayevich
+  related_events:
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  time_raw: 1904年—1980年
+  labels:
+    code:
+    - MP037
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: 2b0f0b25-9a5a-52d5-aa79-1a7b253b765d
+  title: 戈尔巴乔夫
+  brief: 苏共中央总书记，1989年访华并与邓小平会面。两国关系恢复正常，为进一步处理边界和经贸问题创造条件。
+  time: 1931/2022
+  people:
+  - 戈尔巴乔夫
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.cmcarchive.org/figures/mikhail-gorbachev
+  related_events:
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  time_raw: 1931年—2022年
+  labels:
+    code:
+    - MP038
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+    alias:
+    - 米哈伊尔·戈尔巴乔夫

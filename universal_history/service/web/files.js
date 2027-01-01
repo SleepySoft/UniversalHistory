@@ -34,7 +34,46 @@ async function fetchRemote(url) {
   }
   return {blob:new Blob(chunks), url:response.url};
 }
-async function openLoadedFile(result, target) {
+function loadLibraryFile(id) {
+  return api("/api/files/load", {
+    method:"POST", headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({file_id:id})
+  });
+}
+function updateFileSelection() {
+  const selected = fileList.querySelectorAll("input:checked");
+  byId("file-batch").hidden = !selected.length;
+  byId("file-count").textContent = tr("{count} files selected", {count:selected.length});
+  byId("file-count").title = [...selected].map(check => check.getAttribute("aria-label")).join("\n");
+  byId("load-merged").disabled = selected.length < 2;
+}
+async function openSelected(merge) {
+  const target = fileTarget;
+  const checks = [...fileList.querySelectorAll("input:checked")];
+  const sources = new Set();
+  let count = 0;
+  const controls = byId("file-dialog").querySelector(".dialog");
+  controls.inert = true;
+  try {
+    for (const check of checks) {
+      const result = await loadLibraryFile(check.value);
+      for (const source of result.sources) sources.add(source);
+      count += result.event_count;
+      check.checked = false;
+    }
+    await openLoadedFile({sources:[...sources], event_count:count}, target, merge);
+  } catch (error) {
+    // The backend commits each successful load independently.
+    if (sources.size) await reload();
+    throw error;
+  } finally {
+    controls.inert = false;
+    updateFileSelection();
+  }
+}
+runFileAction(byId("load-checked"), () => openSelected(false));
+runFileAction(byId("load-merged"), () => openSelected(true));
+async function openLoadedFile(result, target, merge = false) {
   for (const source of result.sources) {
     const meta = threadMeta(source);
     meta.visible = true;
@@ -57,6 +96,15 @@ async function openLoadedFile(result, target) {
   if (result.sources.length && result.sources.every(source => entitySources.has(source))) {
     openBrowse("", "", result.sources[0]);
     return;
+  }
+  if (merge) {
+    const selected = threads.filter(t => !t.custom && threadGroups.members(t).some(id => result.sources.includes(id)));
+    if (selected.some(t => threadGroups.members(t).some(id => !result.sources.includes(id)))) {
+      openThreadManager();
+      byId("thread-error").textContent = tr("Split the existing group first or select all its files.");
+      return;
+    }
+    threadGroups.merge(selected);
   }
   fitToView("main");
   if (!result.event_count) openEditorForNew(result.sources[0]);
@@ -131,6 +179,7 @@ runFileAction(byId("fetch-list"), async () => {
     row.append(info, action);
     rows.push({path:relative, row});
   }
+  byId("file-query").value = "";
   showFileTree(rows);
   if (!rows.length) fileList.textContent = tr("No supported files in this catalog.");
 });
@@ -164,8 +213,8 @@ let rememberFolders = () => {};
 function showFileTree(entries) {
   rememberFolders();
   const query = byId("file-query");
-  query.value = "";
   fileList.replaceChildren();
+  updateFileSelection();
   const root = {children:new Map(), files:[]};
   const folders = [];
   for (const entry of entries) {

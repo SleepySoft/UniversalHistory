@@ -4,6 +4,8 @@ The [Chinese history guide](depot/中国史/README.md) connects dynastic timelin
 
 UniversalHistory runs independently. The default local server lists its [YAML collections](depot/) without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.
 
+[Merge files into one thread](docs/file-access.md) from the library or layout panel. Edits stay in the original files. New records require a destination when several sources are writable unless you set a default.
+
 Click a map marker to explore all dated records for that place on an independent timeline. Rotate it to dock below or beside the map, drag the divider to resize, and select an event to read it.
 
 The [map workspace](docs/spec/how/23-history-map.md) links places, time and geographic threads. Start with the offline terrain map or opt into online street tiles. Import and export GeoJSON, draw routes and regions, or overlay a georeferenced image. Custom layers are local to the browser origin.

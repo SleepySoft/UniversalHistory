@@ -88,7 +88,13 @@ class TestDepot(TestCase):
 
     def test_modern_people_and_event_ownership(self):
         folder = "中国史/近现代史/"
-        people = self.files[folder + "近现代人物.yaml"]
+        people = list(self.files[folder + "近现代人物.yaml"])
+        for country, names in {"美国": {"尼克松", "魏特琳", "佩洛西"}, "苏联": {"柯西金", "戈尔巴乔夫"},
+                               "日本": {"田中角荣"}, "德国": {"拉贝"}}.items():
+            records = self.files[f"世界史/{country}/{country}近现代人物.yaml"]
+            self.assertTrue(names.issubset({p.title() for p in records}))
+            self.assertFalse(names.intersection(p.title() for p in people))
+            people.extend(p for p in records if p.title() in names)
         self.assertTrue(people)
         modern = {p.uuid for p in people}
         qing = {p.title() for p in self.files["中国史/历代史/11-清朝-人物.yaml"]}
