@@ -79,7 +79,7 @@ function reconcileSnapshot(events, matches) {
   const changes = new Map();
   for (const event of events) {
     const prior = old.get(event.uuid);
-    if (!prior || prior.source !== event.source || prior.since !== event.since ||
+    if (!prior || prior.kind !== event.kind || prior.source !== event.source || prior.since !== event.since ||
         prior.until !== event.until || prior.time_text !== event.time_text || prior.abstract !== event.abstract ||
         JSON.stringify(prior.temporal) !== JSON.stringify(event.temporal) ||
         JSON.stringify(prior.locations) !== JSON.stringify(event.locations) ||
@@ -100,6 +100,13 @@ function patchWorkspace(changes, matches) {
   const affected = new Set(threads.filter(t => t.geo || t.events.some(e => changes.has(e.uuid)) ||
     (t.custom ? matches?.size : [...changes.values()].some(e => e?.source === t.source))));
   patchRecords(allEvents, changes, () => true);
+  // Rebuild the source list only when a file gains or loses its last timeline record.
+  if (entitySources.size || [...changes.values()].some(e => !e || isEntity(e))) {
+    const next = entityFiles(allEvents);
+    if (next.size !== entitySources.size || [...next].some(source => !entitySources.has(source))) {
+      reload().catch(error => setStatus(localError(error)));
+    }
+  }
   if (filterEvents) patchRecords(filterEvents, changes, e => matches.has(e.uuid));
   geography.patch(changes);
   for (const thread of threads) {
@@ -151,7 +158,7 @@ async function refreshSelection(next) {
 
 // Local writes are already committed. Reflect them even if Live is paused.
 async function applyLocalChange(id, event) {
-  const index = event && {uuid:id, source:event.source, abstract:event.abstract,
+  const index = event && {uuid:id, source:event.source, abstract:event.abstract, kind:event.labels?.kind?.[0],
     since:event.since, until:event.until, temporal:event.temporal, locations:event.labels?.location, place_ids:event.labels?.place_ids, part_of:event.labels?.part_of, time_text:event.labels?.time?.[0]};
   pending.delete(id);
   const changes = new Map([[id, index]]);

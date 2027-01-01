@@ -100,6 +100,7 @@
   #analysis section { padding:12px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
   #analysis button { margin:3px; }
   .detail-value:not(.markdown) { white-space:pre-wrap; word-break:break-word; }
+  .detail-value .btn { margin:0 5px 5px 0; }
   .dialog-overlay { position:fixed; inset:0; z-index:50; display:none; align-items:center;
     justify-content:center; background:rgba(20,20,25,.45); }
   .dialog-overlay.open { display:flex; }
@@ -336,6 +337,7 @@
 <div id="browse-dialog" class="dialog-overlay" role="dialog" aria-modal="true">
   <div class="dialog">
     <div class="dialog-header"><h3>Browse records</h3><button class="btn" data-close="browse-dialog">×</button></div>
+    <select id="browse-source" class="dialog-hint" aria-label="Source"></select>
     <form id="lookup" class="actions">
       <input type="search" id="query" aria-label="Search records" placeholder="Search titles, text and labels" style="flex:1;min-width:0">
       <label><input type="checkbox" id="undated"> Undated only</label>
@@ -467,6 +469,17 @@ const prefs = {...timeline.getViewState(), threadMeta:{}, filterConfig:null};
 let allEvents = [];
 let threads = [];
 let workspaceSources = [];
+let entitySources = new Set();
+function isEntity(e) {
+  return e.since == null && !e.time_text && !e.labels?.time?.length &&
+    ["place","person","organization","concept"].includes(e.kind ?? e.labels?.kind?.[0]);
+}
+function entityFiles(events) {
+  const entities = new Set(), others = new Set();
+  for (const e of events) (isEntity(e) ? entities : others).add(e.source);
+  for (const source of others) entities.delete(source);
+  return entities;
+}
 let owners = new Map();
 const documents = new Map();
 const editor = document.getElementById("editor");
@@ -570,13 +583,16 @@ async function reload(canApply = null) {
     reconcileSnapshot(events, matches);
     return true;
   }
-  const arrangements = await layoutFiles.fetchMissing(sources);
+  const references = entityFiles(events);
+  const timelineSources = sources.filter(item => !references.has(item.source));
+  const arrangements = await layoutFiles.fetchMissing(timelineSources);
   if (version !== reloadVersion || (canApply && !canApply())) return false;
   if (filter && filter === activeFilter) filterEvents = matches;
   allEvents = events;
   owners = new Map(sources.map(item => [item.source, item.path]));
   workspaceSources = sources.map(item => item.source);
-  threads = sources.map(item => {
+  entitySources = references;
+  threads = timelineSources.map(item => {
     const meta = threadMeta(item.source);
     return { source: item.source, eventCount: item.event_count,
       events: events.filter(e => e.source === item.source), side: meta.side, share: meta.share,
@@ -694,6 +710,7 @@ async function browse(offset = 0, field = "") {
   list.replaceChildren();
   count.textContent = tr("Searching…");
   const params = new URLSearchParams({q:queryField.value, offset, field, undated:undated.checked});
+  if (browseSource.value) params.set("source", browseSource.value);
   try {
     const result = await api("/api/agent/search?" + params);
     if (version !== searchVersion) return;
@@ -704,7 +721,8 @@ async function browse(offset = 0, field = "") {
       row.style.cssText = "display:block;white-space:normal;text-align:left;width:100%;padding:10px";
       const meta = document.createElement("div");
       meta.className = "file-meta";
-      meta.textContent = (item.time.join(", ") || item.start || tr("Undated")) + " · " + sourceDisplay(item.source);
+      const when = item.time.join(", ") || item.start || tr("Undated");
+      meta.textContent = (entitySources.has(item.source) ? tr("Entity") : when) + " · " + sourceDisplay(item.source);
       row.append(item.abstract || tr("(untitled)"), meta);
       row.onclick = () => { closeDialog("browse-dialog"); showEvent(item.uuid); };
       list.append(row);
@@ -716,8 +734,13 @@ async function browse(offset = 0, field = "") {
     next.onclick = () => browse(result.next_offset, field);
   } catch (error) { if (version === searchVersion) count.textContent = localError(error); }
 }
-function openBrowse(value = "", field = "") {
+const browseSource = document.getElementById("browse-source");
+browseSource.onchange = () => browse();
+function openBrowse(value = "", field = "", source = "") {
   openDialog("browse-dialog");
+  browseSource.replaceChildren(new Option(tr("All sources"), ""));
+  for (const id of sourceOptions()) browseSource.append(new Option(sourceDisplay(id), id));
+  browseSource.value = source;
   queryField.value = value;
   undated.checked = false;
   queryField.focus();
@@ -892,7 +915,7 @@ function showOwner() {
     : owners.get(source) ? tr("Saves to {file}", {file:owners.get(source)}) : tr("Memory only · no file attached");
 }
 function allThreadOptions() {
-  return workspaceSources.filter(source => source && source !== "__filter__").sort();
+  return sourceOptions().filter(source => !entitySources.has(source));
 }
 function openThreadManager(source = "") {
   openDialog("thread-dialog");
@@ -1209,7 +1232,7 @@ document.querySelectorAll("#editor-tabs button").forEach(button => {
   };
 });
 function sourceOptions() {
-  return allThreadOptions();
+  return workspaceSources.filter(source => source && source !== "__filter__").sort();
 }
 function refreshEditor() {
   const sourceSelect = document.getElementById("ed-source"), oldValue = sourceSelect.value;
@@ -1239,7 +1262,8 @@ function refreshRecordList() {
   for (const record of records) {
     const option = document.createElement("option");
     option.value = record.uuid;
-    option.textContent = `[${record.since == null && !record.temporal ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] ${record.abstract || tr("(untitled)")}`;
+    const prefix = isEntity(record) ? "" : `[${record.since == null && !record.temporal ? "?" : fmtIndexTime(record).split(" ~ ")[0]}] `;
+    option.textContent = prefix + (record.abstract || tr("(untitled)"));
     combo.append(option);
   }
   combo.value = selected?.uuid || "";
@@ -1389,14 +1413,31 @@ function renderDetails(event) {
   const title = document.createElement("h3");
   title.textContent = (event.labels?.title || [tr("(untitled)")])[0];
   const meta = document.createElement("div"); meta.className = "detail-value";
-  meta.textContent = `${fmtIndexTime(event)} · ${sourceDisplay(event.source)}`;
+  const place = event.labels?.kind?.[0] === "place";
+  const heading = isEntity(event) ? tr(place ? "Place records" : "Entity") : fmtIndexTime(event);
+  meta.textContent = `${heading} · ${sourceDisplay(event.source)}`;
   page.append(title, meta);
   for (const [label, values] of Object.entries(event.labels || {})) {
     if (!values.length) continue;
     const labelNode = document.createElement("div"); labelNode.className = "detail-label"; labelNode.textContent = fieldName(label);
     const valueNode = document.createElement("div"); valueNode.className = "detail-value"; valueNode.textContent = values.join("\n");
     if (label === "title" || (label === "evidence" && documents.has(event.source))) continue;
-    const target = ["time", "people", "location", "organization", "tags"].includes(label) ? page : content;
+    if (place && label === "related_events") {
+      labelNode.textContent = tr("Related events");
+      valueNode.replaceChildren();
+      const ids = new Set(values);
+      for (const item of allEvents) {
+        if (!ids.delete(item.uuid)) continue;
+        const link = document.createElement("button");
+        link.className = "btn";
+        link.textContent = item.abstract;
+        link.onclick = () => showEvent(item.uuid);
+        valueNode.append(link);
+      }
+      if (ids.size) valueNode.append(tr("{count} related records not loaded", {count:ids.size}));
+    }
+    const target = ["time", "people", "location", "organization", "tags"].includes(label) ||
+      (place && ["brief", "related_events"].includes(label)) ? page : content;
     if (["people", "location", "organization", "tags"].includes(label)) {
       valueNode.replaceChildren();
       for (const value of values) {

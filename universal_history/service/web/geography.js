@@ -109,6 +109,7 @@ const geography=(()=>{
     return loading;
   }
   function matches(e,def){
+    if(isEntity(e))return false;
     const hit=index.get(e.uuid);
     return hit?.features.some(f=>def.box ? HistoryMap.intersects(f,def.box) :
       def.region ? f.properties.region===def.region : def.ids.includes(f.id)) || false;
@@ -183,7 +184,7 @@ const geography=(()=>{
       const counts=new Map();
       for(const [id,hit] of index){
         const e=records.get(id);
-        if(!hit.features.length || !e || (config.scope!=="all" && !inTime(e,lo,hi)))continue;
+        if(!hit.features.length || !e || isEntity(e) || (config.scope!=="all" && !inTime(e,lo,hi)))continue;
         for(const f of hit.features)counts.set(f,(counts.get(f)||0)+1);
       }
       lastCounts=counts;
@@ -265,7 +266,7 @@ const geography=(()=>{
   }
   function eventsFor(features,range=false){
     const set=new Set(features), [lo,hi]=extent();
-    return allEvents.filter(e=>(!range || config.scope==="all" || inTime(e,lo,hi)) &&
+    return allEvents.filter(e=>!isEntity(e) && (!range || config.scope==="all" || inTime(e,lo,hi)) &&
       index.get(e.uuid)?.features.some(f=>set.has(f))).sort((a,b)=>(a.since??Infinity)-(b.since??Infinity));
   }
   function eventRows(list){
@@ -294,6 +295,12 @@ const geography=(()=>{
     focus();
     const label=features.map(describe).join(" / ");
     open(label,browse);
+    const places=allEvents.filter(e=>e.kind==="place" &&
+      index.get(e.uuid)?.features.some(f=>features.includes(f) && !f.properties.containsPlaces));
+    if(places.length){
+      drawer.append(node("p",tr("Place records")));
+      for(const e of places)drawer.append(entry(e.abstract,fileLabel(e.source),()=>showEvent(e.uuid)));
+    }
     drawer.append(row(button(tr("Locate"),()=>widget.fit(features)),
       button(tr("Add thread"),()=>addThread({ids:features.map(f=>f.id)},label),"geo-primary")));
     for(const f of features){

@@ -85,6 +85,7 @@ class Event:
             part_of=tuple(self.labels.get("part_of", [])),
             locations=tuple(self.labels.get("location", [])),
             place_ids=tuple(self.labels.get("place_ids", [])),
+            kind=self.first_tag("kind"),
         )
 
 
@@ -107,6 +108,7 @@ class EventIndex:
     temporal: Projection | None = None
     locations: tuple[str, ...] = ()
     place_ids: tuple[str, ...] = ()
+    kind: str = ""
 
     def is_point_event(self) -> bool:
         if self.temporal:

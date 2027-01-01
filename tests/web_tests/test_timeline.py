@@ -21,6 +21,41 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_place_records_without_thread(self):
+        from universal_history.service.__main__ import build_workspace
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            events, places = root / "events.yaml", root / "places.yaml"
+            events.write_text("events: [{id: e, title: Capital, time: '1421', places: [北京]}]", encoding="utf8")
+            places.write_text("events: [{id: p, title: 北京, brief: City, places: [北京], "
+                              "related_events: [e], labels: {kind: [place]}}]", encoding="utf8")
+            ws, _ = build_workspace([str(events)])
+            self.run_browser(create_app(ws, file_library=AllowedFileLibrary([root])),
+                             self.check_place_records, instrument=False)
+            self.assertFalse((root / "places.yaml.layout.yaml").exists())
+
+    def check_place_records(self, page):
+        page.wait_for_function("allEvents.length === 1")
+        before = page.evaluate("timeline.getViewState()")
+        page.click("#toolbar [data-action=files]")
+        page.locator(".file-item", has_text="places.yaml").locator("button").click()
+        page.wait_for_selector("#matches button")
+        self.assertEqual(page.locator("#matches button").count(), 1)
+        self.assertTrue(page.input_value("#browse-source").endswith("places.yaml"))
+        self.assertEqual(page.evaluate("timeline.getViewState()"), before)
+        self.assertEqual(page.evaluate("timeline.getThreads().length"), 1)
+        page.locator("#matches button").click()
+        page.wait_for_selector("#page-details h3")
+        self.assertIn("City", page.inner_text("#page-details"))
+        page.locator("#page-details .locate-place").click()
+        page.wait_for_selector("#geo-drawer .geo-list", timeout=5000)
+        self.assertIn("Place records", page.inner_text("#geo-drawer"))
+        page.locator("#page-details").get_by_text("Capital", exact=True).click()
+        page.wait_for_function("selected.uuid === 'e'")
+        page.reload()
+        page.wait_for_function("allEvents.length === 2")
+        self.assertEqual(page.evaluate("timeline.getThreads().length"), 1)
+
     def test_library_folders(self):
         with tempfile.TemporaryDirectory() as tmp:
             roots = [Path(tmp) / name for name in ("first", "second")]

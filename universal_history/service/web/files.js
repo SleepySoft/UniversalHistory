@@ -53,8 +53,12 @@ async function openLoadedFile(result, target) {
   }
   persist();
   await reload();
-  fitToView("main");
   closeDialog("file-dialog");
+  if (result.sources.length && result.sources.every(source => entitySources.has(source))) {
+    openBrowse("", "", result.sources[0]);
+    return;
+  }
+  fitToView("main");
   if (!result.event_count) openEditorForNew(result.sources[0]);
   else if (selected && result.sources.includes(selected.source) && !editorDirty) {
     if (allEvents.some(item => item.uuid === selected.uuid)) await showEvent(selected.uuid);

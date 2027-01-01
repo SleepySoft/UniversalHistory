@@ -79,6 +79,7 @@ class EventOut(BaseModel):
 
 class IndexOut(BaseModel):
     """EventIndex wire form: pointer + time range + abstract."""
+    kind: Optional[str] = None
     part_of: Optional[List[str]] = None
     locations: Optional[List[str]] = None
     place_ids: Optional[List[str]] = None
@@ -168,6 +169,7 @@ def _index_to_dict(index) -> dict:
         "since": index.since.value if index.since is not None else None,
         "until": index.until.value if index.until is not None else None,
         "abstract": index.abstract,
+        **({"kind": index.kind} if index.kind else {}),
         **({"temporal": index.temporal.wire()} if index.temporal else {}),
         **({"time_text": index.time_text} if index.time_text and len(index.time_text) <= 64 else {}),
         **({"part_of": list(index.part_of)} if index.part_of else {}),
@@ -420,7 +422,8 @@ def create_app(
         data = _versioned(event)
         if summary:
             data["labels"] = {k: v for k, v in data["labels"].items()
-                              if k in {"title", "time", "people", "location", "organization", "tags"}}
+                              if k in {"title", "time", "people", "location", "organization", "tags", "kind"}
+                              or (event.first_tag("kind") == "place" and k in {"brief", "related_events"})}
         return data
 
     def layout_owner(source: str) -> Path:

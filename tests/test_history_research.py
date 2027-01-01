@@ -93,6 +93,8 @@ class ResearchTests(unittest.TestCase):
         urls = {s["url"] for s in sources}
         records = {}
         for file in folder.glob("*.yaml"):
+            if file.name.endswith(".layout.yaml"):
+                continue
             for event in load_yaml(file):
                 self.assertEqual(file, Path(event.source))
                 self.assertNotIn(event.uuid, records)
@@ -100,6 +102,7 @@ class ResearchTests(unittest.TestCase):
                 records[event.uuid] = event
         self.assertEqual(len(records), 50)
         self.assertEqual(sum(not e.has_time() for e in records.values()), 4)
+        self.assertEqual(sum(e.to_index().kind == "place" for e in records.values()), 4)
         for event in records.values():
             for target in event.all_tags("related_events"):
                 self.assertIn(target, records)
