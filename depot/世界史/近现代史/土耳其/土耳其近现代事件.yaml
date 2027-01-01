@@ -1,0 +1,133 @@
+version: 1
+document_id: 2b03ffd2-d437-59fc-9ed2-c3109e1c6e6b
+events:
+- id: cec30d4f-cd93-4940-a9da-5d4aed41dc7a
+  title: 奥斯曼帝国
+  brief: 跨越多个历史时期的帝国。保留旧库全时段供参照，近现代主线从一战战败后帝国解体与民族运动的分歧读起。
+  time: 1299/1922
+  people:
+  - 土耳其人、希腊人、阿拉伯人、埃及人、库尔德人、保加利亚人
+  places:
+  - 安纳托利亚
+  - 巴尔干
+  organizations:
+  - 奥斯曼帝国
+  tags:
+  - 主要
+  - 政权
+  - 帝国
+  references:
+  - https://ww1.nam.ac.uk/timeline/treaty-lausanne/
+  - https://baike.baidu.com/item/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD/730879
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  - 0d0e8904-0206-58d1-b01f-c1a2af69559d
+  time_raw: 1299-1922年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - TR01
+    topic:
+    - 政权
+    importance:
+    - 主要
+- id: 0d0e8904-0206-58d1-b01f-c1a2af69559d
+  title: 土耳其与协约国等签署洛桑条约
+  brief: 土耳其民族运动在战争后重新议定和平条件，列强承认新的领土安排。同年另订的希土人口交换协定迫使大量居民迁徙。
+  time: '1923-07-24'
+  places:
+  - 洛桑
+  tags:
+  - 主要
+  - 外交
+  - 边界
+  references:
+  - https://ww1.nam.ac.uk/timeline/treaty-lausanne/
+  - https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  - cec30d4f-cd93-4940-a9da-5d4aed41dc7a
+  time_raw: 1923年7月24日
+  labels:
+    code:
+    - TR03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 3273c706-85d5-4941-90c1-9b4af239999e
+  title: 土耳其共和国成立
+  brief: 大国民议会宣布成立共和国，穆斯塔法·凯末尔当选总统。这里以建国日定位，随后逐步改革教育、法律和文字。
+  time: '1923-10-29'
+  people:
+  - 穆斯塔法·凯末尔
+  places:
+  - 安卡拉
+  organizations:
+  - 土耳其共和国
+  tags:
+  - 主要
+  - 建国
+  - 制度
+  references:
+  - https://www.ktb.gov.tr/EN-103908/biography-of-ataturk.html
+  - https://www.presidency.gov.tr/en/past_presidents/
+  - https://baike.baidu.com/item/%E5%9C%9F%E8%80%B3%E5%85%B6/198448?fromtitle=%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%B1%E5%92%8C%E5%9B%BD&fromid=1630684
+  related_events:
+  - 0d0e8904-0206-58d1-b01f-c1a2af69559d
+  time_raw: 1923年10月29日
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - TR02
+    legacy_time:
+    - 1923年10月29日 - 至今
+    topic:
+    - 建国
+    importance:
+    - 主要
+    legacy_title:
+    - 土耳其共和国
+    person_ids:
+    - 92ac3e0c-789f-55d0-92d9-bf251b0ca05c
+- id: 30e5d3c0-1baf-50b7-a791-cac4e171c544
+  title: 土耳其改革文字
+  brief: 土耳其改用以拉丁字母为基础的新文字，政府组织识字教学，学校和出版业更换教材与印刷设备。
+  time: '1928'
+  people:
+  - 穆斯塔法·凯末尔
+  places:
+  - 安卡拉
+  tags:
+  - 主要
+  - 教育
+  - 改革
+  references:
+  - https://www.ktb.gov.tr/EN-103908/biography-of-ataturk.html
+  related_events:
+  - 3273c706-85d5-4941-90c1-9b4af239999e
+  time_raw: 1928年
+  labels:
+    code:
+    - TR04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 教育
+    importance:
+    - 主要
+    person_ids:
+    - 92ac3e0c-789f-55d0-92d9-bf251b0ca05c

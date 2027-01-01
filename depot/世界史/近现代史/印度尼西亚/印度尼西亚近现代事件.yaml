@@ -1,0 +1,64 @@
+version: 1
+document_id: 8b5b6e97-7d58-56c7-9a57-cae81ae2cef1
+events:
+- id: 95843e49-28ca-523e-ad98-1197fe79d3f9
+  title: 印度尼西亚宣布独立至荷兰移交主权
+  brief: 日本宣布投降后，苏加诺和哈达宣读独立宣言。荷兰试图恢复统治，经过武装斗争与谈判向印度尼西亚联邦移交主权，西新几内亚问题暂留。
+  time: 1945-08-17/1949-12-27
+  people:
+  - 苏加诺
+  places:
+  - 雅加达
+  - 海牙
+  tags:
+  - 主要
+  - 独立
+  - 战争
+  references:
+  - https://history.state.gov/countries/indonesia
+  - https://perpustakaan.kemlu.go.id/index.php?id=1325&keywords=&p=show_detail
+  related_events:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  - 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  time_raw: 1945年8月17日—1949年12月27日
+  labels:
+    code:
+    - ID01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+    person_ids:
+    - a77e4c6f-3aa1-56bb-804c-22d0cc6424d8
+- id: da64fcb5-507c-5d8d-a22c-8ef2b7a11f2e
+  title: 东帝汶公投与独立
+  brief: 东帝汶居民在联合国组织的投票中否决留在印度尼西亚的特别自治方案。暴力和迁徙后，联合国过渡管理机构协助筹备独立。
+  time: 1999/2002
+  places:
+  - 帝力
+  tags:
+  - 主要
+  - 独立
+  - 联合国
+  references:
+  - https://peacekeeping.un.org/sites/default/files/past/etimor/etimor.htm
+  related_events:
+  - 95843e49-28ca-523e-ad98-1197fe79d3f9
+  - aa375953-5103-59d7-93f2-8499248144e9
+  time_raw: 1999年—2002年
+  labels:
+    code:
+    - ID02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要

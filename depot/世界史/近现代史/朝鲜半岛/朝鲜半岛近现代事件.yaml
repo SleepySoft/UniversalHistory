@@ -1,0 +1,1422 @@
+version: 1
+document_id: 019ec046-aaeb-5955-aa06-39bb720112fe
+events:
+- id: 5c787de7-d960-43b2-8f6f-268c6e54d867
+  title: 朝鲜战争
+  brief: 朝鲜人民军越过三八线南下，美军主导的联合国军和中国人民志愿军先后参战。战线多次越过原有分界，停战未能解决统一问题，离散家庭长期分隔。
+  time: 1950-06-25/1953-07-27
+  people:
+  - 金日成
+  places:
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 战争
+  - 冷战
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  - https://baike.baidu.com/item/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89/5310
+  - https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89#%E4%B8%AD%E5%90%8E%E6%9C%9F%E7%BB%8F%E8%BF%87%EF%BC%881951%E5%B9%B46%E6%9C%88%E2%80%931953%E5%B9%B47%E6%9C%88%EF%BC%89
+  related_events:
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  - bdb5ff52-aa9e-550d-8b66-156e467eeb18
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - e681c71f-8c61-5027-a39d-8354353d5981
+  time_raw: 1950年6月25日 - 1953年7月27日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR01
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 06117069-402d-5147-a73a-c50e15a8d804
+- id: cc112b16-43d9-416e-8bca-a99cb5c19972
+  title: 美国提出三八线
+  brief: 苏联对日参战后，美方提出以北纬三十八度线划分美苏接受日军投降的区域。原为军事接收安排的分界逐渐固化为政治分裂。
+  time: 1945-08
+  places:
+  - 华盛顿
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 外交
+  - 战后秩序
+  references:
+  - https://www.archives.gov/education/lessons/korean-conflict
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - 22b2f537-b612-5ef0-b1d2-6c3df369b372
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  time_raw: 1945年8月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR02
+    legacy_time:
+    - 1945年8月9日
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 7650536b-60ed-4862-a667-305991775354
+  title: 上甘岭战役
+  brief: 停战谈判僵持期间，联合国军与志愿军在狭小高地反复争夺。坑道防御、炮兵和夜间补给支撑持续作战，双方均有重大伤亡。
+  time: 1952-10-14/1952-11-25
+  places:
+  - 金化
+  - 上甘岭
+  tags:
+  - 主要
+  - 战争
+  - 阵地战
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4843738.html
+  related_events:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1952年10月14日—1952年11月25日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR03
+    legacy_time:
+    - 1952年10月14日
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: af339ba0-aaf0-4f69-bb66-d098f8613428
+  title: 第二共和国
+  brief: 四月革命后韩国转向议会内阁制，总统权力缩小。新政府面临社会改革压力和军方挑战，在五月政变中被推翻。
+  time: 1960-08/1961-05-16
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 制度
+  - 议会
+  references:
+  - https://theme.archives.go.kr/next/vote/outline/lineOut01.do
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  related_events:
+  - 8059c2bb-13ed-5549-b491-8b137c0b2824
+  - 1900f58f-b372-5684-8aec-58f752f775f4
+  time_raw: 1960年8月—1961年5月16日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR04
+    legacy_time:
+    - 1960年4月19日 - 1961年5月16日
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: da7956c3-c89d-4ba6-bfb3-a2ad03b54b76
+  title: 第三共和国
+  brief: 军政府转为以总统直选为基础的政体，经济计划与出口工业化加速。维新宪法生效后，权力进一步集中于总统。
+  time: 1963-12-17/1972-12
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 制度
+  - 工业
+  references:
+  - https://contents.history.go.kr/front/ta/view.do?levelId=ta_h52_0060
+  - https://contents.history.go.kr/front/hm/print.do?levelId=hm_150_0030&tabId=01&treeId=010801&whereStr=
+  related_events:
+  - ba8d89de-362a-4966-a281-6dd42e4db1e8
+  - e8969aa7-34d2-5bf1-8977-55117357195c
+  time_raw: 1963年12月17日—1972年12月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR05
+    legacy_time:
+    - 1963年12月17日 - 1972年
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: b515391d-2337-41f7-a96a-c38b4bc3da2a
+  title: 日本吞并朝鲜半岛
+  brief: 日本强迫大韩帝国接受合并条约，设朝鲜总督府实施殖民统治。以日本宣布投降作为这一统治阶段的阅读终点。
+  time: 1910-08-29/1945-08-15
+  places:
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 殖民
+  - 统治
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - dffce024-b3d2-5266-95c5-3617afeec711
+  - 22beafba-3336-5fe0-8813-98366a6dd527
+  - 39ac2ac7-8cf8-5f7d-9748-5d0a4d661838
+  time_raw: 1910年8月29日—1945年8月15日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR06
+    legacy_time:
+    - 1910年8月-1945年
+    topic:
+    - 殖民
+    importance:
+    - 主要
+- id: 99a3e908-b67a-4d00-890c-ef5b26942602
+  title: 三一运动
+  brief: 独立宣言发表后，学生、宗教界与城乡居民举行示威。日本殖民当局武力镇压，独立运动在海内外继续组织。
+  time: '1919-03-01'
+  people:
+  - 柳宽顺
+  places:
+  - 京城
+  - 天安
+  tags:
+  - 主要
+  - 独立
+  - 社会运动
+  references:
+  - https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=144383
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - b515391d-2337-41f7-a96a-c38b4bc3da2a
+  - 65c57f11-fccc-4cf6-bcb4-6717e56ced2d
+  time_raw: 1919年3月1日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR07
+    topic:
+    - 独立
+    importance:
+    - 主要
+    person_ids:
+    - bf346399-a563-55cc-befa-e200d5e6a7a0
+- id: 306dd9e2-ed88-4468-be98-ca37701ffaf2
+  title: 李承晚任总统时期
+  brief: 韩国首任总统任内经历朝鲜战争和战后重建。延长执政与选举争议引发反对运动，最终在四月革命中辞职。
+  time: 1948/1960
+  people:
+  - 李承晚
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 建国
+  references:
+  - https://sites.bu.edu/koreandiaspora/individuals/1910s/rhee-syngman-first-president-of-the-republic-of-korea/
+  related_events:
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 8059c2bb-13ed-5549-b491-8b137c0b2824
+  time_raw: 1948年-1960年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR08
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - cf053cf7-bf18-51be-9e19-1fdf1df66791
+- id: eef13c4b-40fa-42ad-a61b-7e3cb57e4a9c
+  title: 尹潽善任总统时期
+  brief: 议会内阁制下由尹潽善任总统，张勉领导内阁。军人政变后总统名义职务短暂保留，实权转移至军政府。
+  time: 1960/1962
+  people:
+  - 尹潽善
+  places:
+  - 首尔
+  tags:
+  - 次主要
+  - 政治
+  - 制度
+  references:
+  - https://www.pa.go.kr/online_contents/president/history01.jsp
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  related_events:
+  - af339ba0-aaf0-4f69-bb66-d098f8613428
+  - 1900f58f-b372-5684-8aec-58f752f775f4
+  time_raw: 1960年-1962年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR09
+    topic:
+    - 政治
+    importance:
+    - 次主要
+- id: ba8d89de-362a-4966-a281-6dd42e4db1e8
+  title: 朴正熙任总统时期
+  brief: 朴正熙在1961年通过军事政变掌权，1963年正式出任总统。政府推动出口工业化，维新体制下限制反对派活动。
+  time: 1963-12/1979-10
+  people:
+  - 朴正熙
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 工业
+  references:
+  - https://contents.history.go.kr/front/hm/print.do?levelId=hm_150_0030&tabId=01&treeId=010801&whereStr=
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 1900f58f-b372-5684-8aec-58f752f775f4
+  - e8969aa7-34d2-5bf1-8977-55117357195c
+  - 39ac2ac7-8cf8-5f7d-9748-5d0a4d661838
+  time_raw: 1963年12月—1979年10月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR10
+    legacy_time:
+    - 1961年-1979年
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - d53226cb-fdb2-5fb9-be59-475f56c70c35
+- id: fc00c5c1-0fae-486b-b05e-c59b01e1fa34
+  title: 崔圭夏任总统时期
+  brief: 朴正熙遇刺后，崔圭夏由总理代行总统职务并当选总统。新军人集团控制军队和政局，崔圭夏随后辞职。
+  time: 1979/1980
+  people:
+  - 崔圭夏
+  places:
+  - 首尔
+  tags:
+  - 次主要
+  - 政治
+  - 军事
+  references:
+  - https://www.pa.go.kr/online_contents/president/history01.jsp
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  related_events:
+  - ba8d89de-362a-4966-a281-6dd42e4db1e8
+  - 587e81dc-c053-5a9a-94a5-79226801764e
+  time_raw: 1979年-1980年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR11
+    topic:
+    - 政治
+    importance:
+    - 次主要
+- id: 6cbf2e99-78dc-4b6d-b699-d43d7063e5c9
+  title: 全斗焕任总统时期
+  brief: 全斗焕在军方控制政局后出任总统。政治活动和媒体受到限制，民主化抗争最终迫使执政阵营接受修宪。
+  time: 1980/1988
+  people:
+  - 全斗焕
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 军事
+  references:
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  related_events:
+  - 587e81dc-c053-5a9a-94a5-79226801764e
+  - 03a4b4e0-a40c-50e9-9ba8-3f018b5f3525
+  time_raw: 1980年-1988年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR12
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: 36cc44f5-a331-4802-8c6b-66dcc127bf43
+  title: 卢泰愚任总统时期
+  brief: 总统直选恢复后卢泰愚就任。韩国推进北方外交，在任内与苏联、中国建交并与朝鲜同时加入联合国。
+  time: 1988/1993
+  people:
+  - 卢泰愚
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 外交
+  references:
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  related_events:
+  - 03a4b4e0-a40c-50e9-9ba8-3f018b5f3525
+  - f4080db4-5192-55be-a09c-da4e3417541d
+  time_raw: 1988年-1993年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR13
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: 894d4cf6-09bd-4639-a4f3-89c312183663
+  title: 金泳三任总统时期
+  brief: 文人政府推动军队人事整顿和金融实名制。任期末亚洲金融危机波及韩国，政府向国际机构寻求救助。
+  time: 1993/1998
+  people:
+  - 金泳三
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 金融
+  references:
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 391220c5-671a-5630-b823-4c0db8b0fb62
+  time_raw: 1993年-1998年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR14
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: 7296f768-6712-494d-af39-d94f81f2da26
+  title: 金大中任总统时期
+  brief: 韩国在金融危机后经历朝野政党轮替。金大中政府推进经济重组，对朝采取接触政策并促成首次南北首脑会晤。
+  time: 1998/2003
+  people:
+  - 金大中
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 外交
+  - 经济
+  references:
+  - https://www.korea.net/NewsFocus/policies/view?articleId=156856
+  related_events:
+  - 391220c5-671a-5630-b823-4c0db8b0fb62
+  - 64fcec91-654a-54ea-bc15-682f7fd62933
+  time_raw: 1998年-2003年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR15
+    topic:
+    - 外交
+    importance:
+    - 主要
+    person_ids:
+    - f49d1c79-a5fc-5932-a939-446538c0c5d9
+- id: 1dd1c2fd-d40d-4df0-80ee-bf6dcf1ab9c0
+  title: 卢武铉任总统时期
+  brief: 卢武铉政府继续推进南北接触，2007年举行第二次南北首脑会晤，议题包括和平机制和经济合作。
+  time: 2003/2008
+  people:
+  - 卢武铉
+  places:
+  - 首尔
+  - 平壤
+  tags:
+  - 次主要
+  - 政治
+  - 外交
+  references:
+  - https://peacemaker.un.org/sites/default/files/document/files/2024/05/kp20kr071004declaration20on20advancement20of20south-north20korean20relations.pdf
+  related_events:
+  - 64fcec91-654a-54ea-bc15-682f7fd62933
+  time_raw: 2003年-2008年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR16
+    topic:
+    - 政治
+    importance:
+    - 次主要
+- id: 67d2c7fb-304f-4174-810e-2c7c95626428
+  title: 李明博任总统时期
+  brief: 李明博任内韩国应对国际金融危机，并在首尔主办二十国集团峰会，参与讨论危机后的国际经济协调。
+  time: 2008/2013
+  people:
+  - 李明博
+  places:
+  - 首尔
+  tags:
+  - 次主要
+  - 政治
+  - 经济
+  references:
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 391220c5-671a-5630-b823-4c0db8b0fb62
+  time_raw: 2008年-2013年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR17
+    topic:
+    - 政治
+    importance:
+    - 次主要
+- id: 1c3a57a3-c932-49c3-9cb7-78874820a652
+  title: 朴槿惠任总统时期
+  brief: 朴槿惠成为韩国首位女总统。亲信干政丑闻引发大规模示威，国会通过弹劾案，宪法法院裁定罢免。
+  time: 2013-02-25/2017-03-10
+  people:
+  - 朴槿惠
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 制度
+  references:
+  - https://english.ccourt.go.kr/site/eng/ex/bbs/View.do?bcIdx=984856&cbIdx=1142
+  related_events:
+  - b83f547a-c619-4165-9cbf-cd8b0302fbaf
+  - c8a25397-25e7-473f-b1e5-2641797d429a
+  time_raw: 2013年2月25日—2017年3月10日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR18
+    legacy_time:
+    - 2013年-2017年
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: b83f547a-c619-4165-9cbf-cd8b0302fbaf
+  title: 文在寅任总统时期
+  brief: 总统被罢免后提前选举，文在寅就任。其政府恢复南北首脑对话，推动缓和军事紧张。
+  time: 2017/2022
+  people:
+  - 文在寅
+  places:
+  - 首尔
+  - 板门店
+  tags:
+  - 主要
+  - 政治
+  - 外交
+  references:
+  - https://peacemaker.un.org/sites/default/files/document/files/2024/05/panmunjeom20declaration.pdf
+  related_events:
+  - 1c3a57a3-c932-49c3-9cb7-78874820a652
+  - 299b6c38-aedf-5e23-ba31-3457d98bab01
+  time_raw: 2017年-2022年
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR19
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: c8a25397-25e7-473f-b1e5-2641797d429a
+  title: 尹锡悦任总统时期
+  brief: 尹锡悦任内宣布紧急戒严，引发国会表决与总统弹劾。任期按宪法法院确认罢免之日结束，停职期间由代理总统履职。
+  time: 2022-05-10/2025-04-04
+  people:
+  - 尹锡悦
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 制度
+  references:
+  - https://www.korea.net/NewsFocus/policies/view?articleId=269283&koreanId=269271
+  - https://www.korea.net/NewsFocus/policies/view?articleId=214510
+  related_events:
+  - 9cc2ca05-7a18-54b6-87d3-baf9a7f02237
+  time_raw: 2022年5月10日—2025年4月4日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR20
+    legacy_time:
+    - 2022年-2023年
+    topic:
+    - 政治
+    importance:
+    - 主要
+- id: 522d45fc-9974-4b88-97dc-18f202e1306a
+  title: 李在明就任韩国总统
+  brief: 提前总统选举结束后，李在明在选举结果获确认当日就职。时间仅标就任日，不推定卸任日期。
+  time: '2025-06-04'
+  people:
+  - 李在明
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政治
+  - 选举
+  references:
+  - https://www.korea.net/NewsFocus/policies/view?articleId=272644
+  related_events:
+  - c8a25397-25e7-473f-b1e5-2641797d429a
+  time_raw: 2025年6月4日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR21
+    legacy_time:
+    - 2023年-至今
+    topic:
+    - 政治
+    importance:
+    - 主要
+    legacy_title:
+    - 李在明任总统时期
+- id: b3ad048e-2412-4d72-bb3c-259e831811db
+  title: 朝鲜高宗建立大韩帝国
+  brief: 高宗称帝并改国号为大韩帝国，试图通过改革和外交维持自主。旧库时段涵盖建国至被日本吞并。
+  time: 1897-10-12/1910-08-29
+  places:
+  - 汉城
+  tags:
+  - 主要
+  - 政权
+  - 外交
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  - https://baike.baidu.com/item/%E5%A4%A7%E9%9F%A9%E5%B8%9D%E5%9B%BD/6644329
+  - https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E5%B8%9D%E5%9C%8B
+  related_events:
+  - aa5ea5c0-5179-59d2-b27c-7ff662940ed4
+  - dffce024-b3d2-5266-95c5-3617afeec711
+  time_raw: 1897年10月12日 - 1910年8月29日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR22
+    topic:
+    - 政权
+    importance:
+    - 主要
+- id: 65c57f11-fccc-4cf6-bcb4-6717e56ced2d
+  title: 大韩民国临时政府成立
+  brief: 三一运动后，独立运动人士在上海建立临时政府，通过外交、宣传和组织工作在海外延续抗争。
+  time: '1919-04-11'
+  places:
+  - 上海
+  tags:
+  - 主要
+  - 独立
+  - 组织
+  references:
+  - https://contents.history.go.kr/front/hm/view.do?levelId=hm_123_0060
+  related_events:
+  - 99a3e908-b67a-4d00-890c-ef5b26942602
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  time_raw: 1919年4月11日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR23
+    topic:
+    - 独立
+    importance:
+    - 主要
+- id: 2968b163-5c4d-4d56-90de-fdf79c6311aa
+  title: 第一共和国
+  brief: 南部制宪议会选举后成立以总统为核心的政府。本条从政府正式成立算起，结束以四月革命和李承晚辞职为标志。
+  time: 1948-08-15/1960-04
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政权
+  - 建国
+  references:
+  - https://contents.history.go.kr/front/ta/view.do?levelId=ta_m42_0060_0010
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  - https://baike.baidu.com/item/%E5%A4%A7%E9%9F%A9%E6%B0%91%E5%9B%BD%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD
+  - https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B_(%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B)
+  related_events:
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 8059c2bb-13ed-5549-b491-8b137c0b2824
+  time_raw: 1948年8月15日—1960年4月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR24
+    legacy_time:
+    - 1948年5月10日 - 1960年3月15日
+    topic:
+    - 政权
+    importance:
+    - 主要
+- id: 64762222-2546-4325-9075-e9c30cc0be31
+  title: 仁川登陆
+  brief: 麦克阿瑟指挥联合国军从朝鲜人民军后方登陆，切断主要补给线，战局由釜山防御转向北进。
+  time: '1950-09-15'
+  people:
+  - 麦克阿瑟
+  places:
+  - 仁川
+  tags:
+  - 主要
+  - 战争
+  - 登陆
+  references:
+  - https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Korean-War/
+  - https://baike.baidu.com/item/%E4%BB%81%E5%B7%9D%E7%99%BB%E9%99%86/3156477
+  - https://zh.wikipedia.org/wiki/%E4%BB%81%E5%B7%9D%E7%99%BB%E9%99%86
+  related_events:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  - bdb5ff52-aa9e-550d-8b66-156e467eeb18
+  time_raw: 1950年9月15日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR25
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: de22abc7-a2f0-4c1e-9327-c8b799433f25
+  title: 抗美援朝战争第一次战役
+  brief: 志愿军入朝后利用山地隐蔽接敌，打击向中朝边境推进的部队，联合国军部分兵力后撤。
+  time: 1950-10-25/1950-11-05
+  places:
+  - 温井
+  - 云山
+  tags:
+  - 主要
+  - 战争
+  - 机动战
+  references:
+  - https://www.mod.gov.cn/gfbw/jmsd/4884653_4.html
+  - https://baike.baidu.com/item/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E6%88%98%E4%BA%89%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%88%98%E5%BD%B9/1186452
+  - https://zh.wikipedia.org/wiki/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%88%98%E5%BD%B9
+  related_events:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1950年10月25日 - 1950年11月5日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR26
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: cd229ccf-d957-4f67-870f-fe49b8f505c5
+  title: 抗美援朝战争第二次战役
+  brief: 志愿军先诱敌深入，十一月下旬在东西两线展开大规模反击。联合国军撤退，严寒和补给不足使参战人员伤亡加重。
+  time: 1950-11-07/1950-12-24
+  places:
+  - 清川江
+  - 长津湖
+  tags:
+  - 主要
+  - 战争
+  - 机动战
+  references:
+  - https://www.gfbzb.gov.cn/zbbm/gfzs/201403/20140314/819925728.html
+  - https://baike.baidu.com/item/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E6%88%98%E4%BA%89%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%88%98%E5%BD%B9/3196872
+  - https://zh.wikipedia.org/wiki/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%88%98%E5%BD%B9
+  related_events:
+  - de22abc7-a2f0-4c1e-9327-c8b799433f25
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1950年11月7日—1950年12月24日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR27
+    legacy_time:
+    - 1950年11月7日 - 1950年12月24日
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: df3977b7-64d3-4589-ab7d-ae3e6342cb8a
+  title: 抗美援朝战争第三次战役
+  brief: 志愿军与朝鲜人民军越过三八线并进入汉城。持续南进使补给距离拉长，攻势随后停止。
+  time: 1950-12-31/1951-01-08
+  places:
+  - 三八线
+  - 汉城
+  tags:
+  - 主要
+  - 战争
+  - 机动战
+  references:
+  - https://www.mod.gov.cn/gfbw/jmsd/4884653_4.html
+  - https://baike.baidu.com/item/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E6%88%98%E4%BA%89%E7%AC%AC%E4%B8%89%E6%AC%A1%E6%88%98%E5%BD%B9/3197714
+  - https://zh.wikipedia.org/wiki/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%AC%AC%E4%B8%89%E6%AC%A1%E6%88%98%E5%BD%B9
+  related_events:
+  - cd229ccf-d957-4f67-870f-fe49b8f505c5
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1950年12月31日 - 1951年1月8日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR28
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: b7cf0ad9-445a-40bd-a04a-26af95fbea30
+  title: 抗美援朝战争第四次战役
+  brief: 联合国军发动反攻，志愿军与朝鲜人民军采取阻击和局部反击。战线逐步回到三八线附近。
+  time: 1951-01-25/1951-04-21
+  places:
+  - 汉江
+  - 横城
+  tags:
+  - 主要
+  - 战争
+  - 防御
+  references:
+  - https://www.mod.gov.cn/gfbw/jmsd/4884653_4.html
+  - https://baike.baidu.com/item/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E6%88%98%E4%BA%89%E7%AC%AC%E5%9B%9B%E6%AC%A1%E6%88%98%E5%BD%B9/7351966
+  - https://zh.wikipedia.org/wiki/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%AC%AC%E5%9B%9B%E6%AC%A1%E6%88%98%E5%BD%B9
+  related_events:
+  - df3977b7-64d3-4589-ab7d-ae3e6342cb8a
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1951年1月25日 - 1951年4月21日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR29
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: b3d3e4f6-0d83-48a5-b92d-eb6a950a6906
+  title: 抗美援朝战争第五次战役
+  brief: 志愿军与朝鲜人民军发动新攻势，补给困难后转入防御。大规模机动作战逐渐让位于阵地战与停战谈判。
+  time: 1951-04-22/1951-06-10
+  places:
+  - 临津江
+  - 朝鲜半岛中部
+  tags:
+  - 主要
+  - 战争
+  - 机动战
+  references:
+  - https://www.mod.gov.cn/gfbw/jmsd/4884653_4.html
+  - https://baike.baidu.com/item/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E6%88%98%E4%BA%89%E7%AC%AC%E4%BA%94%E6%AC%A1%E6%88%98%E5%BD%B9/7352004
+  - https://zh.wikipedia.org/wiki/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%AC%AC%E4%BA%94%E6%AC%A1%E6%88%98%E5%BD%B9
+  related_events:
+  - b7cf0ad9-445a-40bd-a04a-26af95fbea30
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - e681c71f-8c61-5027-a39d-8354353d5981
+  time_raw: 1951年4月22日 - 1951年6月10日
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - KR30
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: 4d2cb15f-0c85-5334-b55c-590d0b5d7124
+  title: 朝日签订江华条约
+  brief: 日本以武力施压迫使朝鲜开放港口，并取得领事裁判等特权。朝鲜原有的对外关系和贸易秩序受到冲击。
+  time: '1876'
+  places:
+  - 江华岛
+  - 釜山
+  tags:
+  - 主要
+  - 外交
+  - 开港
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - abec8779-1403-5bba-9b72-912dbab62da9
+  time_raw: 1876年
+  labels:
+    code:
+    - KR31
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: aa5ea5c0-5179-59d2-b27c-7ff662940ed4
+  title: 东学农民起义与清日出兵
+  brief: 农民反抗地方官吏盘剥，朝鲜政府向清廷求援。日本也派军登陆，两国争夺半岛主导权的冲突迅速升级。
+  time: '1894'
+  places:
+  - 全州
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 农民
+  - 战争
+  references:
+  - https://www.korea.net/NewsFocus/Society/view?articleId=170844
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  - 86122ca9-e2e7-54d0-90ae-d416b9a88e70
+  time_raw: 1894年
+  labels:
+    code:
+    - KR32
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 农民
+    importance:
+    - 主要
+- id: dffce024-b3d2-5266-95c5-3617afeec711
+  title: 日本强迫韩国接受乙巳条约
+  brief: 日俄议和后，日本剥夺大韩帝国的外交自主权，随后设置统监府。各地义兵和外交抗争延续至吞并前后。
+  time: '1905'
+  people:
+  - 伊藤博文
+  places:
+  - 汉城
+  tags:
+  - 主要
+  - 殖民
+  - 外交
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - 22beafba-3336-5fe0-8813-98366a6dd527
+  - b3ad048e-2412-4d72-bb3c-259e831811db
+  - b515391d-2337-41f7-a96a-c38b4bc3da2a
+  time_raw: 1905年
+  labels:
+    code:
+    - KR33
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 殖民
+    importance:
+    - 主要
+    person_ids:
+    - 989cda03-883a-5b1e-a766-5ca6c4b28139
+- id: f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  title: 大韩民国政府成立
+  brief: 南部单独选举制宪议会后，李承晚出任总统。南北分区占领逐步转为两个政府并立。
+  time: '1948-08-15'
+  people:
+  - 李承晚
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 建国
+  - 冷战
+  references:
+  - https://contents.history.go.kr/front/ta/view.do?levelId=ta_m42_0060_0010
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - cc112b16-43d9-416e-8bca-a99cb5c19972
+  - 2968b163-5c4d-4d56-90de-fdf79c6311aa
+  - 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  time_raw: 1948年8月15日
+  labels:
+    code:
+    - KR34
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 建国
+    importance:
+    - 主要
+    person_ids:
+    - cf053cf7-bf18-51be-9e19-1fdf1df66791
+- id: 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  title: 朝鲜民主主义人民共和国成立
+  brief: 北部成立以金日成为首相的政府。南北双方都主张代表整个半岛，边界冲突持续加剧。
+  time: '1948-09-09'
+  people:
+  - 金日成
+  places:
+  - 平壤
+  tags:
+  - 主要
+  - 建国
+  - 冷战
+  references:
+  - https://tile.loc.gov/storage-services/master/frd/frdcstdy/no/northkoreacountr00word/northkoreacountr00word.pdf
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - cc112b16-43d9-416e-8bca-a99cb5c19972
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  time_raw: 1948年9月9日
+  labels:
+    code:
+    - KR35
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 建国
+    importance:
+    - 主要
+    person_ids:
+    - 06117069-402d-5147-a73a-c50e15a8d804
+- id: 8059c2bb-13ed-5549-b491-8b137c0b2824
+  title: 四一九革命与李承晚下台
+  brief: 选举舞弊和警察暴力引发学生与市民抗议。李承晚辞职，随后通过修宪改行议会内阁制。
+  time: 1960-04
+  people:
+  - 李承晚
+  places:
+  - 马山
+  - 首尔
+  tags:
+  - 主要
+  - 社会运动
+  - 选举
+  references:
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - 306dd9e2-ed88-4468-be98-ca37701ffaf2
+  - af339ba0-aaf0-4f69-bb66-d098f8613428
+  time_raw: 1960年4月
+  labels:
+    code:
+    - KR36
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    importance:
+    - 主要
+    person_ids:
+    - cf053cf7-bf18-51be-9e19-1fdf1df66791
+- id: 1900f58f-b372-5684-8aec-58f752f775f4
+  title: 朴正熙等发动军事政变
+  brief: 军人夺取政府机关，第二共和国中断。军政府集中行政和经济决策权，后来转入总统制。
+  time: '1961-05-16'
+  people:
+  - 朴正熙
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 政权
+  - 军事
+  references:
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  - https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf
+  related_events:
+  - af339ba0-aaf0-4f69-bb66-d098f8613428
+  - ba8d89de-362a-4966-a281-6dd42e4db1e8
+  time_raw: 1961年5月16日
+  labels:
+    code:
+    - KR37
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - d53226cb-fdb2-5fb9-be59-475f56c70c35
+- id: e8969aa7-34d2-5bf1-8977-55117357195c
+  title: 韩国启动第一个经济开发五年计划
+  brief: 政府以信贷和投资配置推动基础设施与制造业建设，出口逐渐成为增长动力，劳动力大量向工业城市转移。
+  time: '1962'
+  people:
+  - 朴正熙
+  places:
+  - 韩国
+  tags:
+  - 主要
+  - 工业
+  - 贸易
+  references:
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 1900f58f-b372-5684-8aec-58f752f775f4
+  - 39ac2ac7-8cf8-5f7d-9748-5d0a4d661838
+  time_raw: 1962年
+  labels:
+    code:
+    - KR38
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 工业
+    importance:
+    - 主要
+    person_ids:
+    - d53226cb-fdb2-5fb9-be59-475f56c70c35
+- id: 587e81dc-c053-5a9a-94a5-79226801764e
+  title: 光州民主化运动遭镇压
+  brief: 扩大戒严后，军队以暴力对付抗议学生，市民加入抵抗。镇压和遇难者追悼成为此后民主运动的重要记忆。
+  time: 1980-05
+  places:
+  - 光州
+  tags:
+  - 主要
+  - 社会运动
+  - 军事
+  references:
+  - https://www.unesco.org/en/memory-world/human-rights-documentary-heritage-1980-archives-may-18th-democratic-uprising-against-military-regime
+  related_events:
+  - 6cbf2e99-78dc-4b6d-b699-d43d7063e5c9
+  time_raw: 1980年5月
+  labels:
+    code:
+    - KR39
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    importance:
+    - 主要
+- id: 03a4b4e0-a40c-50e9-9ba8-3f018b5f3525
+  title: 六月民主抗争推动总统直选
+  brief: 刑讯致死和维持旧选举制度的决定引发全国抗议。执政阵营接受修宪要求，公民重新取得直接选举总统的权利。
+  time: 1987-06
+  places:
+  - 首尔
+  - 韩国
+  tags:
+  - 主要
+  - 制度
+  - 社会运动
+  references:
+  - https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=3983&contentLanguage=korean&headwordCd=79&headwordGroupCd=17&pageIndex=1
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 587e81dc-c053-5a9a-94a5-79226801764e
+  - 36cc44f5-a331-4802-8c6b-66dcc127bf43
+  time_raw: 1987年6月
+  labels:
+    code:
+    - KR40
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: f4080db4-5192-55be-a09c-da4e3417541d
+  title: 朝鲜和韩国同时加入联合国
+  brief: 南北双方分别成为联合国会员国。国际组织内的并列席位提供新的外交渠道，半岛停战体制仍然延续。
+  time: '1991-09-17'
+  places:
+  - 纽约
+  tags:
+  - 主要
+  - 外交
+  - 国际组织
+  references:
+  - https://digitallibrary.un.org/record/133631?in=%5B%27en%27%5D
+  - https://digitallibrary.un.org/record/125255?ln=en
+  related_events:
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  - d6aa1613-090e-5eca-ad1b-696ce30322a9
+  time_raw: 1991年9月17日
+  labels:
+    code:
+    - KR41
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 49a9f1ce-d8ce-5911-9652-c80b9be04cdf
+  title: 朝鲜粮食危机的集中阶段
+  brief: 外部贸易条件恶化、农业投入不足和灾害叠加，公共分配失灵。粮食短缺迫使家庭寻找市场和跨境生计，国际机构介入救援。
+  time: 1995/1998
+  places:
+  - 朝鲜
+  tags:
+  - 主要
+  - 民生
+  - 饥荒
+  references:
+  - https://1997-2001.state.gov/briefings/statements/970219.html
+  - https://documents.un.org/doc/undoc/gen/g14/108/71/pdf/g1410871.pdf
+  related_events:
+  - 6b905fae-85a2-5aa0-ba55-3aa86be211d9
+  time_raw: 1995年—1998年
+  labels:
+    code:
+    - KR42
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 民生
+    importance:
+    - 主要
+- id: 391220c5-671a-5630-b823-4c0db8b0fb62
+  title: 韩国金融危机与国际救助
+  brief: 短期外债集中到期，外汇储备承压。韩国与国际货币基金组织达成救助安排，金融和企业重组伴随失业增加。
+  time: 1997-12
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 金融
+  - 就业
+  references:
+  - https://www.imf.org/en/news/articles/2015/09/28/04/53/pn99115
+  related_events:
+  - e8969aa7-34d2-5bf1-8977-55117357195c
+  time_raw: 1997年12月
+  labels:
+    code:
+    - KR43
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 金融
+    importance:
+    - 主要
+- id: 64fcec91-654a-54ea-bc15-682f7fd62933
+  title: 首次朝韩首脑会晤
+  brief: 金大中与金正日会谈并发表共同宣言，推动离散家属会面和经济合作。政治接触开始直接影响普通家庭。
+  time: 2000-06
+  people:
+  - 金大中
+  places:
+  - 平壤
+  tags:
+  - 主要
+  - 外交
+  - 家庭
+  references:
+  - https://www.korea.net/NewsFocus/policies/view?articleId=156856
+  - https://data.nobelprize.org/resource/laureate/725
+  related_events:
+  - 7296f768-6712-494d-af39-d94f81f2da26
+  - f4080db4-5192-55be-a09c-da4e3417541d
+  time_raw: 2000年6月
+  labels:
+    code:
+    - KR44
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+    person_ids:
+    - f49d1c79-a5fc-5932-a939-446538c0c5d9
+- id: 116ad67b-bb1f-5fd2-bbd8-a7f1d646506a
+  title: 朝鲜首次核试验与安理会制裁
+  brief: 朝鲜宣布进行核试验。联合国安理会通过第1718号决议实施制裁，核问题成为半岛安全谈判的核心障碍。
+  time: 2006-10
+  places:
+  - 朝鲜
+  - 纽约
+  tags:
+  - 主要
+  - 核武器
+  - 外交
+  references:
+  - https://main.un.org/securitycouncil/en/s/res/1718-%282006%29
+  related_events:
+  - f4080db4-5192-55be-a09c-da4e3417541d
+  time_raw: 2006年10月
+  labels:
+    code:
+    - KR45
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 核武器
+    importance:
+    - 主要
+- id: 299b6c38-aedf-5e23-ba31-3457d98bab01
+  title: 朝韩发表板门店宣言
+  brief: 文在寅和金正恩就降低军事紧张、改善交流与建设和平机制提出共同目标。宣言记录的是承诺，执行另需谈判。
+  time: '2018-04-27'
+  places:
+  - 板门店
+  tags:
+  - 主要
+  - 外交
+  - 安全
+  references:
+  - https://peacemaker.un.org/sites/default/files/document/files/2024/05/panmunjeom20declaration.pdf
+  related_events:
+  - 64fcec91-654a-54ea-bc15-682f7fd62933
+  - 116ad67b-bb1f-5fd2-bbd8-a7f1d646506a
+  - b83f547a-c619-4165-9cbf-cd8b0302fbaf
+  time_raw: 2018年4月27日
+  labels:
+    code:
+    - KR47
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 9cc2ca05-7a18-54b6-87d3-baf9a7f02237
+  title: 韩国紧急戒严与国会要求解除
+  brief: 总统宣布紧急戒严，军警进入国会区域。议员通过要求解除戒严的决议，政府随后撤销戒严，争议转入弹劾程序。
+  time: 2024-12-03/2024-12-04
+  places:
+  - 首尔
+  tags:
+  - 主要
+  - 制度
+  - 军事
+  references:
+  - https://www.korea.net/NewsFocus/policies/view?articleId=269283&koreanId=269271
+  - https://english.ccourt.go.kr/site/eng/ex/bbs/List.do?cbIdx=1143&searchBcIdx=4258448
+  related_events:
+  - c8a25397-25e7-473f-b1e5-2641797d429a
+  - 03a4b4e0-a40c-50e9-9ba8-3f018b5f3525
+  time_raw: 2024年12月3日—2024年12月4日
+  labels:
+    code:
+    - KR46
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要

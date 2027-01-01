@@ -1,0 +1,139 @@
+version: 1
+document_id: 4c16ccce-a7cc-5e94-9e89-ccee0a1a7bd7
+events:
+- id: cf053cf7-bf18-51be-9e19-1fdf1df66791
+  title: 李承晚
+  brief: 流亡时期参与独立运动，1948年成为韩国首任总统。在选举舞弊引发全国抗议后辞职。
+  time: 1875/1965
+  people:
+  - 李承晚
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://1997-2001.state.gov/background_notes/southkorea_0006_bgn.html
+  - https://sites.bu.edu/koreandiaspora/individuals/1910s/rhee-syngman-first-president-of-the-republic-of-korea/
+  related_events:
+  - f29bf204-a8c8-5c3e-8c17-ff11c1abebbb
+  - 8059c2bb-13ed-5549-b491-8b137c0b2824
+  - 306dd9e2-ed88-4468-be98-ca37701ffaf2
+  time_raw: 1875年—1965年
+  labels:
+    code:
+    - KRP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: bf346399-a563-55cc-befa-e200d5e6a7a0
+  title: 柳宽顺
+  brief: 学生独立运动参与者，在天安一带组织示威，被日本殖民当局拘押，死于狱中。
+  time: 1902/1920
+  people:
+  - 柳宽顺
+  tags:
+  - 人物
+  - 独立
+  references:
+  - https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=144383
+  - https://contents.history.go.kr/collection/level.do?levelId=mp_010_0010_0010
+  related_events:
+  - 99a3e908-b67a-4d00-890c-ef5b26942602
+  time_raw: 1902年—1920年
+  labels:
+    code:
+    - KRP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 独立
+    time_basis:
+    - 生卒年
+- id: 06117069-402d-5147-a73a-c50e15a8d804
+  title: 金日成
+  brief: 朝鲜建国时任首相，领导北方政权发动朝鲜战争，战后长期掌握党政军权力。
+  time: 1912/1994
+  people:
+  - 金日成
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.monash.edu/arts/languages-literatures-cultures-linguistics/korean-studies-research-hub/research/on-this-day-in-korean-history/13-7.8-death-of-kim-il-sung
+  - https://tile.loc.gov/storage-services/master/frd/frdcstdy/no/northkoreacountr00word/northkoreacountr00word.pdf
+  related_events:
+  - 547e78d9-c6fe-5b9a-a480-9659f95dab14
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  time_raw: 1912年—1994年
+  labels:
+    code:
+    - KRP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: d53226cb-fdb2-5fb9-be59-475f56c70c35
+  title: 朴正熙
+  brief: 军人出身，通过军事政变掌权。推行出口导向型工业化，后以维新体制强化总统权力，任内遇刺。
+  time: 1917/1979
+  people:
+  - 朴正熙
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://contents.history.go.kr/front/hm/print.do?levelId=hm_150_0030&tabId=01&treeId=010801&whereStr=
+  - https://www.korea.net/fileDownExec.jsp?fileUrl=pdfdata%2F2020%2F12%2FFactsaboutKorea_en.pdf
+  related_events:
+  - 1900f58f-b372-5684-8aec-58f752f775f4
+  - e8969aa7-34d2-5bf1-8977-55117357195c
+  - ba8d89de-362a-4966-a281-6dd42e4db1e8
+  time_raw: 1917年—1979年
+  labels:
+    code:
+    - KRP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: f49d1c79-a5fc-5932-a939-446538c0c5d9
+  title: 金大中
+  brief: 韩国民主运动人士，曾遭绑架和监禁。担任总统后推行对朝接触政策并赴平壤参加首次南北首脑会晤。
+  time: 1924/2009
+  people:
+  - 金大中
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://data.nobelprize.org/resource/laureate/725
+  - https://www.korea.net/NewsFocus/policies/view?articleId=156856
+  related_events:
+  - 64fcec91-654a-54ea-bc15-682f7fd62933
+  - 7296f768-6712-494d-af39-d94f81f2da26
+  time_raw: 1924年—2009年
+  labels:
+    code:
+    - KRP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年

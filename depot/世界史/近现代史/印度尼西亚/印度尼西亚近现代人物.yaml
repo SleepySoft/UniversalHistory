@@ -1,0 +1,30 @@
+version: 1
+document_id: 438ada79-2cc3-5ca2-a66c-1316d4cc2179
+events:
+- id: a77e4c6f-3aa1-56bb-804c-22d0cc6424d8
+  title: 苏加诺
+  brief: 同哈达宣告印度尼西亚独立，出任首任总统，在万隆会议上主张亚非团结与反殖民。
+  time: 1901/1970
+  people:
+  - 苏加诺
+  tags:
+  - 人物
+  - 独立
+  references:
+  - https://perpustakaan.kemlu.go.id/index.php?id=1325&keywords=&p=show_detail
+  - https://history.state.gov/milestones/1953-1960/bandung-conf
+  related_events:
+  - 95843e49-28ca-523e-ad98-1197fe79d3f9
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  time_raw: 1901年—1970年
+  labels:
+    code:
+    - IDP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 独立
+    time_basis:
+    - 生卒年

@@ -1,0 +1,914 @@
+version: 1
+document_id: 3f9cebf8-c406-576a-8590-620e62c71794
+events:
+- id: 23b546d6-d4f2-578a-9a94-74ad6cdd41cf
+  title: 神圣罗马帝国解体
+  brief: 拿破仑在德意志建立莱茵邦联后，弗朗茨二世放弃帝位。旧帝国消失，众多邦国的统合问题留了下来。
+  time: '1806'
+  people:
+  - 拿破仑·波拿巴
+  places:
+  - 维也纳
+  tags:
+  - 主要
+  - 政权
+  - 战争
+  references:
+  - https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/introduction
+  related_events:
+  - 47575fa7-961c-57a7-8895-e0c6eaed26db
+  time_raw: 1806年
+  labels:
+    code:
+    - DE01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - d486b6f0-fb76-52f4-a027-646a0d0c1e45
+- id: e9cad344-479b-5e8c-b0e8-2a9dd339c227
+  title: 维也纳会议建立德意志邦联
+  brief: 各邦保留主权，奥地利主持邦联议会。恢复秩序和建立统一民族国家成为两种相互竞争的政治目标。
+  time: '1815'
+  places:
+  - 维也纳
+  - 法兰克福
+  tags:
+  - 主要
+  - 外交
+  - 制度
+  references:
+  - https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/introduction
+  - https://www.dhm.de/lemo/kapitel/reaktionszeit/deutscherbund/norddeutschebund
+  related_events:
+  - 23b546d6-d4f2-578a-9a94-74ad6cdd41cf
+  - 2d877fdf-cbfb-5e34-b8d3-292a061a35f4
+  time_raw: 1815年
+  labels:
+    code:
+    - DE02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 72881f9d-7a79-5e3b-87da-0018b51aacec
+  title: 德意志关税同盟生效
+  brief: 普鲁士主导的同盟取消成员间多道关税，扩大铁路和工业产品的共同市场，奥地利留在体系之外。
+  time: '1834'
+  places:
+  - 普鲁士
+  tags:
+  - 主要
+  - 经济
+  - 贸易
+  references:
+  - https://www.dhm.de/lemo/jahreschronik/1834
+  related_events:
+  - e9cad344-479b-5e8c-b0e8-2a9dd339c227
+  time_raw: 1834年
+  labels:
+    code:
+    - DE03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+- id: 429fdad0-2929-5adc-9639-d8ee70a52943
+  title: 三月革命与法兰克福国民议会
+  brief: 各地抗议促成全德议会。议员拟定统一宪法，普鲁士国王拒绝接受议会授予的帝冠，革命遭镇压。
+  time: 1848/1849
+  places:
+  - 柏林
+  - 法兰克福
+  tags:
+  - 主要
+  - 革命
+  - 议会
+  references:
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/1848
+  related_events:
+  - d633a9f2-18e4-52cb-9bc7-7fdd354db90b
+  - e9cad344-479b-5e8c-b0e8-2a9dd339c227
+  time_raw: 1848年—1849年
+  labels:
+    code:
+    - DE04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  title: 普奥战争与德意志邦联解散
+  brief: 普鲁士击败奥地利，解散旧邦联，次年建立北德意志邦联。统一进程由普鲁士掌握军政主导权。
+  time: '1866'
+  people:
+  - 威廉一世
+  - 俾斯麦
+  places:
+  - 克尼格雷茨
+  tags:
+  - 主要
+  - 战争
+  - 统一
+  references:
+  - https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871
+  related_events:
+  - 72881f9d-7a79-5e3b-87da-0018b51aacec
+  - 429fdad0-2929-5adc-9639-d8ee70a52943
+  time_raw: 1866年
+  labels:
+    code:
+    - DE05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 9859d2c1-8009-4856-ad04-7397378610eb
+    - 997c75c0-c59c-5399-84c0-00fa78825169
+- id: b8a270ab-4824-4f48-82aa-604f80967db1
+  title: 德意志帝国（德意志第二帝国）
+  brief: 普法战争期间威廉一世在凡尔赛宣告称帝。帝国议会由男性普选产生，宰相却向皇帝负责。以十一月革命宣布共和为帝制终点。
+  time: 1871-01-18/1918-11-09
+  people:
+  - 威廉一世
+  - 俾斯麦
+  places:
+  - 凡尔赛
+  - 柏林
+  organizations:
+  - 德意志帝国
+  - 德意志第二帝国
+  tags:
+  - 主要
+  - 政权
+  - 统一
+  references:
+  - https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871
+  - https://www.bundestag.de/dokumente/textarchiv/1918-11-09-revolutionskalender-38-091118-574088
+  - https://baike.baidu.com/item/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9B%BD/1902?fromtitle=%E5%BE%B7%E6%84%8F%E5%BF%97%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9B%BD&fromid=9926851
+  related_events:
+  - a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  - 52b6ba17-3f8b-5f73-af58-4db82019c5e1
+  time_raw: 1871年1月18日—1918年11月9日
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - DE06
+    legacy_time:
+    - 1871年1月18日 - 1918年11月11日
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - 9859d2c1-8009-4856-ad04-7397378610eb
+    - 997c75c0-c59c-5399-84c0-00fa78825169
+- id: f4268fea-593b-580b-8d75-eaee4838f4a4
+  title: 德国分步建立社会保险
+  brief: 俾斯麦政府先后引入疾病、工伤、养老和伤残保险。工业劳动者获得部分风险保障，政府同时压制社会主义运动。
+  time: 1883/1889
+  people:
+  - 俾斯麦
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 民生
+  - 劳工
+  references:
+  - https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetze
+  related_events:
+  - b8a270ab-4824-4f48-82aa-604f80967db1
+  - 4bb93fc2-239f-53dc-851b-b0ce05689c2e
+  time_raw: 1883年—1889年
+  labels:
+    code:
+    - DE10
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 民生
+    importance:
+    - 主要
+    person_ids:
+    - 997c75c0-c59c-5399-84c0-00fa78825169
+- id: f4d59c3e-d81e-58df-b002-88b1328830e5
+  title: 德国入侵比利时与西线战争扩大
+  brief: 德军为迅速击败法国而穿越中立的比利时，英国对德宣战。速胜计划受挫，西线逐渐转入堑壕战。
+  time: 1914-08
+  places:
+  - 比利时
+  - 法国
+  tags:
+  - 主要
+  - 战争
+  - 外交
+  references:
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959198/pdf/1914-1918-Online-july_crisis_1914-2017-01-06.pdf
+  - https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-germany-2021-04-22-V1.1.pdf
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  time_raw: 1914年8月
+  labels:
+    code:
+    - DE11
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: 52b6ba17-3f8b-5f73-af58-4db82019c5e1
+  title: 基尔水兵起义与德国宣布共和
+  brief: 水兵拒绝在败局中出海决战，工兵委员会迅速扩散。君主制瓦解，两种不同的共和国方案在柏林被提出。
+  time: 1918-11
+  people:
+  - 弗里德里希·艾伯特
+  - 罗莎·卢森堡
+  places:
+  - 基尔
+  - 柏林
+  tags:
+  - 主要
+  - 革命
+  - 政权
+  references:
+  - https://www.bundestag.de/dokumente/textarchiv/1918-11-09-revolutionskalender-38-091118-574088
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/weimar/weimar-200326
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  - b8a270ab-4824-4f48-82aa-604f80967db1
+  time_raw: 1918年11月
+  labels:
+    code:
+    - DE12
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+    person_ids:
+    - 11b2061a-d1df-5f5b-93af-8c4cf60504e2
+    - 8a0d0f89-3b0c-5930-b313-47701f88fb8d
+- id: 5ef143a7-ba23-5e02-bbcd-8607c550af06
+  title: 魏玛宪法与妇女首次参加全国选举
+  brief: 女性首次参加全国制宪议会选举。宪法确立议会民主，也赋予总统紧急权力，危机时行政权得以绕开议会。
+  time: '1919'
+  people:
+  - 弗里德里希·艾伯特
+  places:
+  - 魏玛
+  tags:
+  - 主要
+  - 制度
+  - 权利
+  references:
+  - https://www.bundestag.de/dokumente/textarchiv/1918-11-30-frauenwahlrecht-580156
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/weimar/weimar-200326
+  related_events:
+  - 52b6ba17-3f8b-5f73-af58-4db82019c5e1
+  - 3734effc-dd12-5fa3-b1d8-488eefd6ff0d
+  time_raw: 1919年
+  labels:
+    code:
+    - DE13
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+    person_ids:
+    - 11b2061a-d1df-5f5b-93af-8c4cf60504e2
+- id: 1e147fb0-34f6-56b9-b1d2-ef14d59726f1
+  title: 鲁尔占领与恶性通胀
+  brief: 法国和比利时因赔款争议出兵鲁尔。德国以增发货币维持消极抵抗，物价失控，工资和储蓄迅速贬值。
+  time: '1923'
+  places:
+  - 鲁尔区
+  tags:
+  - 主要
+  - 金融
+  - 民生
+  references:
+  - https://history.state.gov/milestones/1921-1936/dawes
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/weimar/weimar-200326
+  related_events:
+  - 5b427e39-89e5-5505-936e-9f334ad087d9
+  - 5ef143a7-ba23-5e02-bbcd-8607c550af06
+  time_raw: 1923年
+  labels:
+    code:
+    - DE14
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 金融
+    importance:
+    - 主要
+- id: a1dad708-e9c1-5da7-9830-e97fac3380d4
+  title: 德国经济萧条与议会多数瓦解
+  brief: 外资撤回与失业激增加深社会危机。政府频繁依靠总统紧急命令，纳粹党借选举扩大势力，却未单独赢得过半选票。
+  time: 1929/1932
+  places:
+  - 德国
+  tags:
+  - 主要
+  - 经济
+  - 政治
+  references:
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/weimar/weimar-200326
+  - https://encyclopedia.ushmm.org/content/en/timeline/holocaust
+  related_events:
+  - 2b15cc03-2c31-546a-a0ff-5d822716be33
+  - 1e147fb0-34f6-56b9-b1d2-ef14d59726f1
+  time_raw: 1929年—1932年
+  labels:
+    code:
+    - DE15
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+- id: 2ab31029-6570-4d3b-bb77-9cbe5503e0b3
+  title: 纳粹德国（德意志第三帝国）
+  brief: 希特勒上台后摧毁议会民主，以警察统治、种族迫害和对外侵略重塑德国。旧库终点按弗伦斯堡政府成员被捕计。
+  time: 1933/1945-05-23
+  people:
+  - 希特勒
+  places:
+  - 柏林
+  organizations:
+  - 纳粹德国
+  - 德意志第三帝国
+  tags:
+  - 主要
+  - 政权
+  - 独裁
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/third-reich?series=152
+  - https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/die-geschaeftsfuehrende-reichsregierung-doenitz/
+  - https://baike.baidu.com/item/%E7%BA%B3%E7%B2%B9%E5%BE%B7%E5%9B%BD/601719?fromtitle=%E5%BE%B7%E6%84%8F%E5%BF%97%E7%AC%AC%E4%B8%89%E5%B8%9D%E5%9B%BD&fromid=1219414
+  related_events:
+  - 4d31f4b1-ed0b-5ed4-9f89-587e5edb5028
+  - 8d8ee667-c64b-52f8-a4da-a53b7081fb7f
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  time_raw: 1933年 - 1945年5月23日
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - DE07
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+- id: 1851a7a7-4829-4068-a2bb-a4c80206df2c
+  title: 德意志国
+  brief: 旧库以此名称标出纳粹统治前期。德意志国这一称谓早在1933年以前已经使用，此条与政权记录重叠。
+  time: 1933/1943
+  places:
+  - 柏林
+  organizations:
+  - 德意志国
+  - Deutsches Reich
+  tags:
+  - 次主要
+  - 国名
+  references:
+  - https://www.dhm.de/lemo/kapitel/kaiserreich/reich/verfassung
+  - https://encyclopedia.ushmm.org/content/en/article/third-reich?series=152
+  related_events:
+  - 2ab31029-6570-4d3b-bb77-9cbe5503e0b3
+  time_raw: 1933年-1943年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 国名使用时段待复核
+    code:
+    - DE08
+    topic:
+    - 国名
+    importance:
+    - 次主要
+- id: 4d31f4b1-ed0b-5ed4-9f89-587e5edb5028
+  title: 希特勒获任德国总理
+  brief: 保守派精英促成兴登堡任命希特勒，试图用联合内阁控制纳粹党。新政府很快动用国家力量打击反对派。
+  time: '1933-01-30'
+  people:
+  - 希特勒
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 政治
+  - 独裁
+  references:
+  - https://encyclopedia.ushmm.org/content/en/timeline/holocaust
+  related_events:
+  - a1dad708-e9c1-5da7-9830-e97fac3380d4
+  time_raw: 1933年1月30日
+  labels:
+    code:
+    - DE16
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+- id: 8d8ee667-c64b-52f8-a4da-a53b7081fb7f
+  title: 国会通过授权法
+  brief: 在共产党议员被排除、其余反对者遭恐吓的环境下，政府取得绕过议会立法的权力，独裁统治加速成形。
+  time: '1933-03-23'
+  people:
+  - 希特勒
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 制度
+  - 镇压
+  references:
+  - https://www.bundestag.de/blueprint/servlet/en/parliament/history/parliamentarism/third_reich/third_reich-200358
+  - https://www.bundestag.de/en/parliament/history/parliamentarism/weimar/weimar-200326
+  related_events:
+  - 4d31f4b1-ed0b-5ed4-9f89-587e5edb5028
+  time_raw: 1933年3月23日
+  labels:
+    code:
+    - DE17
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+- id: 52e23735-5800-546b-9c6c-10115f6b0244
+  title: 纽伦堡法剥夺犹太人公民权
+  brief: 纳粹政权以血统划分公民资格，禁止犹太人与所谓德国血统者通婚。种族排斥深入家庭与日常生活。
+  time: 1935-09
+  people:
+  - 希特勒
+  places:
+  - 纽伦堡
+  tags:
+  - 主要
+  - 迫害
+  - 法律
+  references:
+  - https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/nuremberg-race-laws
+  related_events:
+  - 8d8ee667-c64b-52f8-a4da-a53b7081fb7f
+  time_raw: 1935年9月
+  labels:
+    code:
+    - DE18
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 迫害
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+- id: 6806aaa4-029b-529d-aa66-b4d7c6ae76c1
+  title: 纳粹组织针对犹太人的十一月暴行
+  brief: 党组织和冲锋队等焚烧犹太会堂、破坏商铺并大规模拘捕犹太男子。公开暴力迫使更多家庭寻求逃亡。
+  time: 1938-11
+  places:
+  - 德国
+  - 奥地利
+  tags:
+  - 主要
+  - 迫害
+  - 社会
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+  related_events:
+  - 52e23735-5800-546b-9c6c-10115f6b0244
+  time_raw: 1938年11月
+  labels:
+    code:
+    - DE19
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 迫害
+    importance:
+    - 主要
+- id: 194f7f24-2203-5513-9c33-3cb3e2ae3876
+  title: 纳粹对欧洲犹太人的系统性屠杀
+  brief: 早期迫害发展为大规模枪杀、驱逐和灭绝营杀戮。纳粹德国及其盟友与合作者在整个大屠杀期间杀害约六百万犹太人。
+  time: 1941/1945
+  people:
+  - 希特勒
+  places:
+  - 东欧
+  - 奥斯维辛
+  tags:
+  - 主要
+  - 种族灭绝
+  - 战争
+  references:
+  - https://encyclopedia.ushmm.org/content/en/timeline/holocaust
+  - https://encyclopedia.ushmm.org/content/en/article/the-final-solution
+  related_events:
+  - 6806aaa4-029b-529d-aa66-b4d7c6ae76c1
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  time_raw: 1941年—1945年
+  labels:
+    code:
+    - DE20
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 种族灭绝
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+- id: d1f5b1ef-65a8-49eb-bfa6-f1ce35d38ef9
+  title: 大德意志国
+  brief: 旧库保留的战时称谓，反映扩张后的官方用语，名称使用范围和具体起止仍待核对。
+  time: 1943/1945
+  places:
+  - 柏林
+  organizations:
+  - 大德意志国
+  tags:
+  - 次主要
+  - 国名
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/third-reich?series=152
+  - https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/die-geschaeftsfuehrende-reichsregierung-doenitz/
+  related_events:
+  - 2ab31029-6570-4d3b-bb77-9cbe5503e0b3
+  time_raw: 1943年-1945年
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 国名使用时段待复核
+    code:
+    - DE09
+    topic:
+    - 国名
+    importance:
+    - 次主要
+- id: b7686d3e-f89c-544c-b303-067d3530d70d
+  title: 白玫瑰抵抗者被捕和处决
+  brief: 朔尔兄妹在大学散发反纳粹传单时被捕，与普罗布斯特一同被处决。其他成员继续受到追捕与审判。
+  time: 1943-02
+  people:
+  - 索菲·朔尔
+  places:
+  - 慕尼黑
+  tags:
+  - 次主要
+  - 抵抗
+  - 学生
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/white-rose
+  - https://www.dhm.de/lemo/biografie/sophie-scholl
+  related_events:
+  - 194f7f24-2203-5513-9c33-3cb3e2ae3876
+  time_raw: 1943年2月
+  labels:
+    code:
+    - DE21
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 抵抗
+    importance:
+    - 次主要
+    person_ids:
+    - 15972df9-a561-5d95-9c1a-0998d13c3212
+- id: e2f7b16d-1779-5be9-914c-b8ea99f74aaa
+  title: 德国战败后分区占领
+  brief: 美英法苏分别管理占领区，柏林也由四国分管。赔偿、货币与政制安排的冲突逐渐改变分区性质。
+  time: '1945'
+  places:
+  - 德国
+  - 柏林
+  tags:
+  - 主要
+  - 战后秩序
+  - 占领
+  references:
+  - https://www.hdg.de/lemo/kapitel
+  related_events:
+  - e0f1e635-9d55-5595-b848-7dc81abdb194
+  - d6e17625-b37a-5081-a3f5-226232629e01
+  time_raw: 1945年
+  labels:
+    code:
+    - DE22
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战后秩序
+    importance:
+    - 主要
+- id: fdd8b023-ce58-55da-bc34-3f0fbf9174f7
+  title: 西部占领区货币改革
+  brief: 新马克替代旧币，配合价格管制放松，商品重新进入商店。储蓄折损与东西方货币分裂也随之出现。
+  time: 1948-06
+  places:
+  - 德国西部
+  tags:
+  - 主要
+  - 经济
+  - 重建
+  references:
+  - https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen/soziale-marktwirtschaft.html
+  related_events:
+  - e2f7b16d-1779-5be9-914c-b8ea99f74aaa
+  - d6e17625-b37a-5081-a3f5-226232629e01
+  time_raw: 1948年6月
+  labels:
+    code:
+    - DE23
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+- id: 98ba901e-9b19-52ab-8412-48f054d608ca
+  title: 联邦德国与民主德国先后成立
+  brief: 五月西部基本法公布，十月东部成立民主德国。一个国家的分区占领演变为两个政治经济制度不同的国家并存。
+  time: '1949'
+  people:
+  - 阿登纳
+  places:
+  - 波恩
+  - 东柏林
+  tags:
+  - 主要
+  - 政权
+  - 冷战
+  references:
+  - https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung.html
+  related_events:
+  - e2f7b16d-1779-5be9-914c-b8ea99f74aaa
+  - d6e17625-b37a-5081-a3f5-226232629e01
+  time_raw: 1949年
+  labels:
+    code:
+    - DE24
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - 01ded229-c80d-5476-ba7b-f815a74f106c
+- id: dbf750bb-95f6-5390-b963-987dc6e89799
+  title: 民主德国工人抗议遭镇压
+  brief: 建筑工人反对提高劳动定额的罢工扩展为政治抗议，苏军出动镇压。经济计划与劳动者生计之间的矛盾公开化。
+  time: '1953-06-17'
+  places:
+  - 东柏林
+  tags:
+  - 主要
+  - 劳工
+  - 冷战
+  references:
+  - https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/17-juni-1953-volksaufstand.html
+  related_events:
+  - 98ba901e-9b19-52ab-8412-48f054d608ca
+  time_raw: 1953年6月17日
+  labels:
+    code:
+    - DE25
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 劳工
+    importance:
+    - 主要
+- id: ffb529a1-2aed-568f-b76b-6b5b4110b9f6
+  title: 两德签署基础条约
+  brief: 联邦德国推行新东方政策，两德同意在平等基础上发展关系。次年双方加入联合国，跨境接触获得更多制度保障。
+  time: '1972'
+  people:
+  - 勃兰特
+  places:
+  - 东柏林
+  tags:
+  - 主要
+  - 外交
+  - 冷战
+  references:
+  - https://germanhistorydocs.org/en/two-germanies-1961-1989/the-basic-treaty-december-21-1972
+  related_events:
+  - f957b484-6f43-5400-864f-55ffdd28f58d
+  - 98ba901e-9b19-52ab-8412-48f054d608ca
+  time_raw: 1972年
+  labels:
+    code:
+    - DE26
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+    person_ids:
+    - f88fb449-bb6c-5fcb-8396-b699750356fb
+- id: d625127e-de93-59e3-8b38-ec5d4d324712
+  title: 柏林墙开放
+  brief: 持续示威和经东欧外逃动摇东德政府。旅行规定发布后，群众涌向口岸，边防人员开放通道，分隔多年的家庭得以相见。
+  time: '1989-11-09'
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 社会运动
+  - 冷战
+  references:
+  - https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel34
+  related_events:
+  - f957b484-6f43-5400-864f-55ffdd28f58d
+  - 29cfdfbd-f9c2-526a-b63c-c7c14d0068aa
+  - ffb529a1-2aed-568f-b76b-6b5b4110b9f6
+  time_raw: 1989年11月9日
+  labels:
+    code:
+    - DE27
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    importance:
+    - 主要
+- id: 2521e756-894f-5e74-a8dd-5d6bc342d086
+  title: 德国统一
+  brief: 两德与四个战胜国解决统一的外部条件，东部各州加入联邦德国。制度迅速合并，企业重组和失业却长期影响东部家庭。
+  time: '1990-10-03'
+  people:
+  - 科尔
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 政权
+  - 民生
+  references:
+  - https://www.bundestag.de/dokumente/textarchiv/deutsche-einheit-202098
+  - https://www.deutschland.de/en/topic/politics/development-dialogue/25th-anniversary-of-the-two-plus-four-treaty
+  related_events:
+  - d625127e-de93-59e3-8b38-ec5d4d324712
+  - 98ba901e-9b19-52ab-8412-48f054d608ca
+  time_raw: 1990年10月3日
+  labels:
+    code:
+    - DE28
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - 184f2fbf-bfb8-5783-9d4f-088977d644b1
+- id: 326d27c1-ddfe-54fe-a89c-e29487078543
+  title: 默克尔成为德国首位女总理
+  brief: 来自原东德的默克尔领导大联合政府。统一后成长起来的跨地区政治联盟面对就业、福利和欧洲协调等问题。
+  time: '2005'
+  people:
+  - 默克尔
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 政治
+  - 政党
+  references:
+  - https://www.bundestag.de/webarchiv/abgeordnete/biografien19/M/merkel_angela-521968
+  related_events:
+  - 2521e756-894f-5e74-a8dd-5d6bc342d086
+  time_raw: 2005年
+  labels:
+    code:
+    - DE29
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - 99438ff2-278e-59dd-8fef-448d2af93274
+- id: d86e5515-d81c-5a30-b86f-7943b3b77443
+  title: 德国政府宣布安全政策转向
+  brief: 俄罗斯全面入侵乌克兰后，朔尔茨宣布设立联邦国防军特别基金并提高防务投入。德国重新权衡对俄能源依赖与安全风险。
+  time: 2022-02
+  places:
+  - 柏林
+  tags:
+  - 主要
+  - 外交
+  - 军事
+  references:
+  - https://www.bundesregierung.de/breg-de/suche/regierungserklaerung-von-bundeskanzler-olaf-scholz-2008606
+  related_events:
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2022年2月
+  labels:
+    code:
+    - DE30
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要

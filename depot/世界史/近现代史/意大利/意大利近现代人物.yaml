@@ -1,0 +1,55 @@
+version: 1
+document_id: d1c25bfb-49ff-5a5f-8a7e-d814fd22bb78
+events:
+- id: 7c5d8bc2-65df-58c1-977c-a2c14561a6ee
+  title: 加里波第
+  brief: 意大利民族运动志愿军领袖，率千人远征队进攻西西里和那不勒斯，接受将南部交给统一王国。
+  time: 1807/1882
+  people:
+  - 加里波第
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.senato.it/node/110233/printable/print
+  related_events:
+  - 698d7043-e7c2-565e-ab91-46928af27c9c
+  time_raw: 1807年—1882年
+  labels:
+    code:
+    - ITP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年
+- id: ee0a3097-1035-5b12-a61d-bccaf32a7951
+  title: 墨索里尼
+  brief: 意大利法西斯党领袖，组阁后摧毁多党政治，向非洲扩张并加入轴心国战争，1943年被解除首相职务。
+  time: 1883/1945
+  people:
+  - 墨索里尼
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1
+  related_events:
+  - e2da80d3-2f65-5526-9f2e-cda7391bf61e
+  - 74257143-a48b-5578-a559-144920a830c6
+  - 8380342e-32c0-59f2-b026-4fec4dbe0ad9
+  time_raw: 1883年—1945年
+  labels:
+    code:
+    - ITP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年

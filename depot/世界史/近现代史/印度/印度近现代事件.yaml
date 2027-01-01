@@ -1,0 +1,153 @@
+version: 1
+document_id: f784f53a-75e0-52ad-8d72-5086002652e3
+events:
+- id: ba840de9-47ac-54ea-805d-b77a93506cbc
+  title: 印度大起义
+  brief: 东印度公司军队中的印度士兵起事，地方贵族和农民因各自的不满加入。英国镇压后重组军政体系，公司统治退出。
+  time: 1857/1858
+  places:
+  - 密拉特
+  - 德里
+  tags:
+  - 主要
+  - 战争
+  - 殖民
+  references:
+  - https://www.nam.ac.uk/explore/why-did-indian-mutiny-happen
+  related_events:
+  - 8dfa284a-eea3-56ef-bc6d-2578577e7f68
+  - 79b1a91e-f921-5e9f-abbb-346b58cd948a
+  time_raw: 1857年—1858年
+  labels:
+    code:
+    - IN01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: 05022f8c-c367-512e-92e6-6d648deb75b4
+  title: 甘地发动食盐进军
+  brief: 甘地带领追随者步行到海边制盐，公开违反殖民政府盐法。日常必需品的税负把普通家庭与非暴力不合作行动联系起来。
+  time: '1930'
+  people:
+  - 甘地
+  places:
+  - 古吉拉特
+  - 丹迪
+  tags:
+  - 主要
+  - 独立
+  - 民生
+  references:
+  - https://culture.gov.in/mahatma-gandhi
+  related_events:
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  time_raw: 1930年
+  labels:
+    code:
+    - IN02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+    person_ids:
+    - da3472bb-fc7d-5bb6-a714-16a7112b2493
+- id: 858e4280-9343-5d9a-8f38-ec973c5354a0
+  title: 英属印度分治与印巴独立
+  brief: 英国撤出后，印度与巴基斯坦分别独立。边界划分切开村庄和交通网络，宗教暴力迫使数以百万计的人离开家园。
+  time: 1947-08
+  people:
+  - 艾德礼
+  - 甘地
+  - 尼赫鲁
+  places:
+  - 旁遮普
+  - 孟加拉
+  - 新德里
+  tags:
+  - 主要
+  - 独立
+  - 迁徙
+  references:
+  - https://www.nam.ac.uk/explore/independence-and-partition-1947
+  - https://peacekeeping.un.org/sites/default/files/past/unipombackgr.html
+  related_events:
+  - 79b1a91e-f921-5e9f-abbb-346b58cd948a
+  - 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  - 05022f8c-c367-512e-92e6-6d648deb75b4
+  time_raw: 1947年8月
+  labels:
+    code:
+    - IN03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+    person_ids:
+    - 8a9ef2fa-afc3-51be-8ec6-845d376c53e8
+    - da3472bb-fc7d-5bb6-a714-16a7112b2493
+    - 1197c494-3941-51df-9dc4-b549b07c5f09
+- id: e1c5d79a-f420-537d-b3f4-4b946ed637f3
+  title: 印度宪法施行与共和国成立
+  brief: 制宪议会拟定的宪法生效，确立议会制、联邦结构和基本权利。废除不可接触制的法律承诺面对根深蒂固的种姓差异。
+  time: '1950-01-26'
+  places:
+  - 新德里
+  tags:
+  - 主要
+  - 制度
+  - 权利
+  references:
+  - https://drambedkarwritings.gov.in/content/innerpage/indian-constitution.php
+  related_events:
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  time_raw: 1950年1月26日
+  labels:
+    code:
+    - IN04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: 1e3a32fa-2893-50ac-a52c-a5a394afc538
+  title: 印度外汇危机与经济改革启动
+  brief: 外汇不足危及进口支付，政府在紧急融资之外降低工业准入和贸易壁垒。企业竞争环境改变，地区和行业受益程度不同。
+  time: '1991'
+  places:
+  - 新德里
+  tags:
+  - 主要
+  - 经济
+  - 贸易
+  references:
+  - https://digitallibrary.niti.gov.in/items/759cfd26-2ae5-41da-9d0a-f51806ae6f27
+  related_events:
+  - e1c5d79a-f420-537d-b3f4-4b946ed637f3
+  time_raw: 1991年
+  labels:
+    code:
+    - IN05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要

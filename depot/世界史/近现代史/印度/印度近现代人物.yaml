@@ -1,0 +1,56 @@
+version: 1
+document_id: 743a9071-5481-5e78-8aaf-5d367b151c74
+events:
+- id: da3472bb-fc7d-5bb6-a714-16a7112b2493
+  title: 甘地
+  brief: 以非暴力不合作和公民抗命动员印度民众抗争殖民统治，分治期间奔走于发生宗教冲突的地区。
+  time: 1869/1948
+  people:
+  - 甘地
+  tags:
+  - 人物
+  - 独立
+  references:
+  - https://culture.gov.in/mahatma-gandhi
+  related_events:
+  - 05022f8c-c367-512e-92e6-6d648deb75b4
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  time_raw: 1869年—1948年
+  labels:
+    code:
+    - INP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 独立
+    time_basis:
+    - 生卒年
+- id: 1197c494-3941-51df-9dc4-b549b07c5f09
+  title: 尼赫鲁
+  brief: 独立运动领导人，印度首任总理，参与处理分治后的国家建设，并推动亚非国家合作。
+  time: 1889/1964
+  people:
+  - 尼赫鲁
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.pmindia.gov.in/en/former_pm/shri-jawaharlal-nehru/
+  - https://history.state.gov/milestones/1953-1960/bandung-conf
+  related_events:
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  time_raw: 1889年—1964年
+  labels:
+    code:
+    - INP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年

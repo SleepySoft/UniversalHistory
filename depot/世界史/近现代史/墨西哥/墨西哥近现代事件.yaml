@@ -1,0 +1,60 @@
+version: 1
+document_id: 3c874dab-fe26-5715-b973-0622dcae730d
+events:
+- id: 21fa391c-b7cf-5f14-aadb-129e5fe1c8c1
+  title: 墨西哥革命的主要武装阶段
+  brief: 反对迪亚斯长期执政的政治运动演变为多方战争。不同阵营对土地再分配和中央权力分歧深刻，政权更替后农民继续作战。
+  time: 1910/1920
+  people:
+  - 萨帕塔
+  places:
+  - 墨西哥城
+  - 莫雷洛斯
+  tags:
+  - 主要
+  - 革命
+  - 土地
+  references:
+  - https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/timeline.html
+  related_events:
+  - 0056fc52-9aea-548d-b6c6-fd24c5b74502
+  time_raw: 1910年—1920年
+  labels:
+    code:
+    - MX01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+    person_ids:
+    - 3c520f56-8e9a-5e08-ab94-1d86208e0f8f
+- id: 8868c638-4c7b-5fa7-921d-ecafe0085ee5
+  title: 墨西哥颁布革命宪法
+  brief: 制宪会议将土地、地下资源与劳工权利写入宪法。地方农民争取的土地返还仍需依靠后续政策落实。
+  time: '1917'
+  places:
+  - 克雷塔罗
+  tags:
+  - 主要
+  - 制度
+  - 土地
+  references:
+  - https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/timeline.html
+  related_events:
+  - 21fa391c-b7cf-5f14-aadb-129e5fe1c8c1
+  time_raw: 1917年
+  labels:
+    code:
+    - MX02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要

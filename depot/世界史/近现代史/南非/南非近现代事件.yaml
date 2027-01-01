@@ -1,0 +1,144 @@
+version: 1
+document_id: 8a249a8e-658c-525a-b3ba-77c72cb0b21a
+events:
+- id: a0a9df4c-99fc-5077-9a78-dd9b7294ec97
+  title: 南非原住民土地法
+  brief: 法律严格限制非洲人在划定区域以外取得土地，许多家庭失去租佃和独立经营的空间。土地隔离早于正式的种族隔离政权。
+  time: '1913'
+  places:
+  - 南非
+  tags:
+  - 主要
+  - 土地
+  - 种族
+  references:
+  - https://www.gov.za/news/events/commemorative-events/1913-natives-land-act-centenary
+  related_events:
+  - ccfd7043-56b8-5a4a-901e-b425e1524670
+  time_raw: 1913年
+  labels:
+    code:
+    - ZA04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 土地
+    importance:
+    - 主要
+- id: ccfd7043-56b8-5a4a-901e-b425e1524670
+  title: 南非国民党上台推行种族隔离
+  brief: 已有的种族歧视被进一步制度化。居住地、通行和就业受到种族分类制约，抵抗运动从请愿走向大规模群众行动。
+  time: '1948'
+  places:
+  - 南非
+  tags:
+  - 主要
+  - 制度
+  - 种族
+  references:
+  - https://www.gov.za/st/node/758813
+  related_events:
+  - f870cc08-3f81-5028-9af3-66071c717e2b
+  time_raw: 1948年
+  labels:
+    code:
+    - ZA01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: f870cc08-3f81-5028-9af3-66071c717e2b
+  title: 索韦托学生起义
+  brief: 学生反对强制以南非荷兰语教授部分课程，警察开枪造成伤亡。抗议扩散，青年一代成为反种族隔离运动的重要力量。
+  time: '1976-06-16'
+  places:
+  - 索韦托
+  tags:
+  - 主要
+  - 教育
+  - 社会运动
+  references:
+  - https://www.gov.za/YouthDay2019
+  related_events:
+  - ccfd7043-56b8-5a4a-901e-b425e1524670
+  time_raw: 1976年6月16日
+  labels:
+    code:
+    - ZA02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 教育
+    importance:
+    - 主要
+- id: f5e8cb0a-725e-5540-91c5-20843997a2d2
+  title: 南非反对组织解禁与曼德拉获释
+  brief: 政府解除对非国大等组织的禁令，曼德拉结束长期监禁。公开谈判成为可能，但政治暴力仍威胁转型。
+  time: 1990-02
+  people:
+  - 曼德拉
+  places:
+  - 开普敦
+  tags:
+  - 主要
+  - 政治
+  - 和谈
+  references:
+  - https://www.gov.za/mandela100/biography
+  - https://cdn.un.org/unyearbook/yun/pdf/1990/1990_148.pdf
+  related_events:
+  - f870cc08-3f81-5028-9af3-66071c717e2b
+  - 9153e579-b048-5743-8ff6-149199501c24
+  time_raw: 1990年2月
+  labels:
+    code:
+    - ZA05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - d70a646c-da6a-5e38-8c6d-626e247e9a2f
+- id: 9153e579-b048-5743-8ff6-149199501c24
+  title: 南非首次举行不分种族的全国大选
+  brief: 政治组织解禁、曼德拉获释和多方谈判之后，成年公民不再因种族被排除在选举外。非国大获胜，曼德拉随后出任总统。
+  time: 1994-04
+  people:
+  - 曼德拉
+  places:
+  - 南非
+  tags:
+  - 主要
+  - 权利
+  - 选举
+  references:
+  - https://www.gov.za/mandela100/biography
+  related_events:
+  - ccfd7043-56b8-5a4a-901e-b425e1524670
+  - f870cc08-3f81-5028-9af3-66071c717e2b
+  time_raw: 1994年4月
+  labels:
+    code:
+    - ZA03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 权利
+    importance:
+    - 主要
+    person_ids:
+    - d70a646c-da6a-5e38-8c6d-626e247e9a2f

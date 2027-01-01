@@ -1,0 +1,546 @@
+version: 1
+document_id: b11106ff-b064-5f59-8a7f-4cf0d00308ff
+events:
+- id: 3dbaccfd-d66a-5017-b685-e30887e4562e
+  title: 长期议会召开
+  brief: 查理一世为对苏格兰作战筹款而召集议会。议员要求追究王室重臣责任，征税和军队控制权的争执不断升级。
+  time: '1640'
+  places:
+  - 伦敦
+  tags:
+  - 主要
+  - 制度
+  - 财政
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/longparliament/
+  time_raw: 1640年
+  labels:
+    code:
+    - GB01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: 9adb18ef-c719-5142-bb8c-a674d75219fd
+  title: 英国内战
+  brief: 议会军和王党交战，冲突卷入不列颠各地。新模范军成为政治力量，查理一世被处决后，共和政权仍须以战争巩固统治。
+  time: 1642/1651
+  people:
+  - 克伦威尔
+  places:
+  - 英格兰
+  - 苏格兰
+  tags:
+  - 主要
+  - 战争
+  - 革命
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/
+  related_events:
+  - 3dbaccfd-d66a-5017-b685-e30887e4562e
+  time_raw: 1642年—1651年
+  labels:
+    code:
+    - GB02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - d06a4914-dbd4-5ea8-af92-98dc1db54566
+- id: b498504f-cb47-5048-8d17-d2d9f05ad2dc
+  title: 查理一世被处决与共和国成立
+  brief: 议会中的胜利者审判并处决国王，废除君主制和上院。谁能代表人民的问题并未解决，军队继续左右议会。
+  time: '1649'
+  people:
+  - 克伦威尔
+  places:
+  - 伦敦
+  tags:
+  - 主要
+  - 制度
+  - 革命
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/overview/rump-dissolved/
+  related_events:
+  - 9adb18ef-c719-5142-bb8c-a674d75219fd
+  time_raw: 1649年
+  labels:
+    code:
+    - GB03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+    person_ids:
+    - d06a4914-dbd4-5ea8-af92-98dc1db54566
+- id: 0ce89b33-632f-5c5c-940f-7e07a91d0e7e
+  title: 光荣革命与权利法案
+  brief: 詹姆斯二世出走，威廉和玛丽接受王位。议会以法律限制国王停止施行法律和擅自征税的权力，选举权仍局限于少数人。
+  time: 1688/1689
+  places:
+  - 伦敦
+  tags:
+  - 主要
+  - 制度
+  - 议会
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/
+  related_events:
+  - b498504f-cb47-5048-8d17-d2d9f05ad2dc
+  time_raw: 1688年—1689年
+  labels:
+    code:
+    - GB04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: 2a6de300-ef5e-5cc3-b878-90168bac110f
+  title: 英格兰与苏格兰合并为大不列颠王国
+  brief: 两地议会合为一个，苏格兰取得进入统一贸易市场的机会，同时保留独立的司法和教会传统。
+  time: '1707'
+  places:
+  - 伦敦
+  - 爱丁堡
+  tags:
+  - 主要
+  - 制度
+  - 联合
+  references:
+  - https://commonslibrary.parliament.uk/research-briefings/CBP-10649/
+  related_events:
+  - 0ce89b33-632f-5c5c-940f-7e07a91d0e7e
+  time_raw: 1707年
+  labels:
+    code:
+    - GB05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: 8dfa284a-eea3-56ef-bc6d-2578577e7f68
+  title: 东印度公司在普拉西获胜
+  brief: 东印度公司借助孟加拉统治集团的分裂击败当地军队。公司逐渐从经营贸易转向控制税收和军政。
+  time: '1757'
+  places:
+  - 孟加拉
+  tags:
+  - 主要
+  - 殖民
+  - 贸易
+  references:
+  - https://www.nam.ac.uk/explore/battle-plassey
+  related_events:
+  - ba840de9-47ac-54ea-805d-b77a93506cbc
+  time_raw: 1757年
+  labels:
+    code:
+    - GB06
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 殖民
+    importance:
+    - 主要
+- id: 4bb93fc2-239f-53dc-851b-b0ce05689c2e
+  title: 英国工业革命早期
+  brief: 棉纺机械、煤炭和蒸汽动力推动工厂集中生产。工资劳动和城市人口增长，童工、工时与居住卫生成为公共问题。起止为阅读分期。
+  time: 1760~/1840~
+  places:
+  - 曼彻斯特
+  - 英格兰
+  tags:
+  - 主要
+  - 工业
+  - 劳工
+  references:
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/overview/textileindustries/
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/
+  related_events:
+  - 63572f6a-0c91-5e2a-b54a-7fc3610cdd15
+  time_raw: 约1760年—约1840年
+  labels:
+    code:
+    - GB07
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 工业
+    importance:
+    - 主要
+- id: a5af8118-606f-582c-85fa-efeb42f262eb
+  title: 从禁止奴隶贸易到帝国废奴立法
+  brief: 废奴运动先促成禁止英国奴隶贸易，再推动多数英属殖民地废奴。政府向奴隶主支付补偿，被奴役者仍经历强制学徒期。
+  time: 1807/1833
+  people:
+  - 威廉·威尔伯福斯
+  places:
+  - 伦敦
+  - 加勒比海
+  tags:
+  - 主要
+  - 权利
+  - 殖民
+  references:
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/parliament-abolishes-the-slave-trade/
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-west-indian-colonies-and-emancipation/
+  related_events:
+  - 5026b73d-eede-5efc-ab5d-7dff72df442c
+  - 0723b573-b043-5c9e-8e4d-c929fd669f34
+  time_raw: 1807年—1833年
+  labels:
+    code:
+    - GB08
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 权利
+    importance:
+    - 主要
+    person_ids:
+    - ac196938-f5ce-5c80-adc4-944ca96e0bef
+- id: eb135bfa-1006-5ca2-9dd8-51cdec45f5ad
+  title: 议会改革与宪章运动
+  brief: 第一次改革调整选区，许多工人仍无投票权。宪章派组织请愿要求普遍男性选举权，后续改革逐步扩大城市男性选民范围。
+  time: 1832/1867
+  places:
+  - 英国
+  tags:
+  - 主要
+  - 权利
+  - 议会
+  references:
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/keydates/
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/ross-sinclair/1838-peoples-charter-gallery/
+  related_events:
+  - 4bb93fc2-239f-53dc-851b-b0ce05689c2e
+  time_raw: 1832年—1867年
+  labels:
+    code:
+    - GB10
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 权利
+    importance:
+    - 主要
+- id: 63572f6a-0c91-5e2a-b54a-7fc3610cdd15
+  title: 工厂法限制纺织童工
+  brief: 议会限制部分纺织厂使用童工及儿童劳动时间，要求提供教育并设置监察员。保护范围仍受行业与执法能力限制。
+  time: '1833'
+  places:
+  - 英国
+  tags:
+  - 主要
+  - 劳工
+  - 教育
+  references:
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/
+  related_events:
+  - 4bb93fc2-239f-53dc-851b-b0ce05689c2e
+  time_raw: 1833年
+  labels:
+    code:
+    - GB09
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 劳工
+    importance:
+    - 主要
+- id: 79b1a91e-f921-5e9f-abbb-346b58cd948a
+  title: 英国王室接管印度统治
+  brief: 印度大起义后，议会结束东印度公司的统治职能，改由英国政府管理。军队编制和与土邦的关系随之调整。
+  time: '1858'
+  places:
+  - 伦敦
+  - 加尔各答
+  tags:
+  - 主要
+  - 殖民
+  - 制度
+  references:
+  - https://www.nam.ac.uk/explore/why-did-indian-mutiny-happen
+  - https://www.nam.ac.uk/explore/armies-east-india-company
+  related_events:
+  - ba840de9-47ac-54ea-805d-b77a93506cbc
+  - 8dfa284a-eea3-56ef-bc6d-2578577e7f68
+  time_raw: 1858年
+  labels:
+    code:
+    - GB11
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 殖民
+    importance:
+    - 主要
+- id: 3734effc-dd12-5fa3-b1d8-488eefd6ff0d
+  title: 英国妇女分两步取得平等选举权
+  brief: 长期参政运动和战争动员后，符合年龄和财产等条件的部分妇女先获选举权。十年后女性与男性适用相同年龄门槛。
+  time: 1918/1928
+  people:
+  - 埃米琳·潘克赫斯特
+  places:
+  - 伦敦
+  tags:
+  - 主要
+  - 权利
+  - 社会运动
+  references:
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/case-studies-women-parliament/what-difference/the-vote-for-some/
+  - https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/unesco/equal-franchise-act-1928/
+  related_events:
+  - eb135bfa-1006-5ca2-9dd8-51cdec45f5ad
+  - 264ac39a-728a-503d-9290-d1a116e1cffc
+  time_raw: 1918年—1928年
+  labels:
+    code:
+    - GB12
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 权利
+    importance:
+    - 主要
+    person_ids:
+    - 519d0d35-1d0d-50fb-8708-7cc1d546ac9f
+- id: 501cc404-7799-5024-87b6-1f0b6129583a
+  title: 英爱条约与爱尔兰自由邦成立
+  brief: 英国与爱尔兰代表议定自治领安排，北爱尔兰选择留在英国。条约引发爱尔兰内部冲突，分治延续下来。
+  time: 1921/1922
+  places:
+  - 伦敦
+  - 都柏林
+  tags:
+  - 主要
+  - 独立
+  - 制度
+  references:
+  - https://researchbriefings.files.parliament.uk/documents/CBP-9260/CBP-9260.pdf
+  related_events:
+  - c2c7aa0e-6054-585c-b02b-2f168c94d103
+  time_raw: 1921年—1922年
+  labels:
+    code:
+    - GB19
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+- id: 5b098b42-3cf3-577c-ae05-dbe7c75c1d14
+  title: 不列颠空战与英国本土防御
+  brief: 法国战败后，英国依靠雷达预警、地面指挥和战斗机抵御德国空袭。德国未能取得制空权，城市居民仍承受长期轰炸。
+  time: '1940'
+  people:
+  - 丘吉尔
+  places:
+  - 伦敦
+  - 英吉利海峡
+  tags:
+  - 主要
+  - 战争
+  - 平民
+  references:
+  - https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/introduction-to-the-phases-of-the-battle-of-britain/
+  - https://www.gov.uk/government/history/past-prime-ministers/winston-churchill
+  related_events:
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  - 1e5dd27d-2984-5416-9116-0308b7aa154f
+  time_raw: 1940年
+  labels:
+    code:
+    - GB13
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - d21813df-eb37-5c49-8d6e-d1d4c8ee2695
+- id: aed40795-dd40-5078-a64e-205dc55a61a6
+  title: 英国国民医疗服务体系启动
+  brief: 艾德礼政府以公共财政组织覆盖全国的医疗服务，将大部分诊疗费用从就诊时支付转为社会共同承担。
+  time: '1948'
+  people:
+  - 艾德礼
+  places:
+  - 英国
+  tags:
+  - 主要
+  - 民生
+  - 医疗
+  references:
+  - https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/articles/nhs70marking70yearsofthenationalhealthservice/2018-06-26
+  - https://www.gov.uk/government/history/past-prime-ministers/clement-attlee
+  related_events:
+  - 5b098b42-3cf3-577c-ae05-dbe7c75c1d14
+  time_raw: 1948年
+  labels:
+    code:
+    - GB14
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 民生
+    importance:
+    - 主要
+    person_ids:
+    - 8a9ef2fa-afc3-51be-8ec6-845d376c53e8
+- id: 2ad1b887-4599-596d-8d26-c9a518be38da
+  title: 英国加入欧洲共同体
+  brief: 英国加入共同市场，贸易、农业和监管政策更多地由成员国共同协调。议会主权与经济收益之间的争论一直延续。
+  time: '1973'
+  places:
+  - 英国
+  tags:
+  - 主要
+  - 贸易
+  - 外交
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-europe/key-dates/
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-europe/overview/britain-and-eec-to-single-european-act/
+  related_events:
+  - d22379d0-1559-5676-a1c4-b342b4581929
+  - 3ce6789f-f882-57c6-96ed-c2d0ad2a6068
+  time_raw: 1973年
+  labels:
+    code:
+    - GB15
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 贸易
+    importance:
+    - 主要
+- id: 541d9a83-cbe0-55d8-9cee-3a560764026c
+  title: 撒切尔政府推进私有化与工会改革
+  brief: 政府出售国有企业、改变劳资关系并强调控制通胀。服务业扩张与传统工业地区的失业压力同时出现。
+  time: 1979/1990
+  people:
+  - 撒切尔夫人
+  places:
+  - 英国
+  tags:
+  - 主要
+  - 经济
+  - 劳工
+  references:
+  - https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher
+  related_events:
+  - e7f6489e-21f7-56e1-a718-959364fe00d6
+  time_raw: 1979年—1990年
+  labels:
+    code:
+    - GB16
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+    person_ids:
+    - fc699671-6e64-52a3-ab2a-82da8ff1cb6b
+- id: c2c7aa0e-6054-585c-b02b-2f168c94d103
+  title: 北爱尔兰贝尔法斯特协议
+  brief: 英国、爱尔兰和北爱多方就权力分享与跨境合作达成安排，以居民同意原则处理北爱地位，为结束长期暴力提供制度途径。
+  time: '1998-04-10'
+  places:
+  - 贝尔法斯特
+  tags:
+  - 主要
+  - 和平
+  - 制度
+  references:
+  - https://www.gov.uk/government/publications/the-belfast-agreement
+  related_events:
+  - 2a6de300-ef5e-5cc3-b878-90168bac110f
+  time_raw: 1998年4月10日
+  labels:
+    code:
+    - GB17
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 和平
+    importance:
+    - 主要
+- id: 3ce6789f-f882-57c6-96ed-c2d0ad2a6068
+  title: 英国脱欧公投至正式退出欧盟
+  brief: 公投多数选择退出，随后数届政府围绕退出条件和北爱边界谈判。正式退出后另有过渡期，贸易关系继续调整。
+  time: 2016-06/2020-01-31
+  places:
+  - 英国
+  - 布鲁塞尔
+  tags:
+  - 主要
+  - 政治
+  - 贸易
+  references:
+  - https://commonslibrary.parliament.uk/research-briefings/cbp-7960/
+  related_events:
+  - 2ad1b887-4599-596d-8d26-c9a518be38da
+  - 320cb053-c89c-516d-9efe-510c8ffa52c0
+  time_raw: 2016年6月—2020年1月31日
+  labels:
+    code:
+    - GB18
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要

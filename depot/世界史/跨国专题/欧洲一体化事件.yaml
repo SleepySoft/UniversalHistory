@@ -1,0 +1,155 @@
+version: 1
+document_id: 4b66b259-6cc9-5c99-94a0-df0de351d4a5
+events:
+- id: ad8618c9-7da7-5044-a49b-40c76fb423b9
+  title: 舒曼提出法德煤钢联营方案
+  brief: 法国提议把煤钢生产交给共同机构管理，让两国战争工业的核心资源置于相互监督之下。六国次年签署煤钢共同体条约。
+  time: '1950-05-09'
+  people:
+  - 阿登纳
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 经济
+  - 和平
+  references:
+  - https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en
+  related_events:
+  - 98ba901e-9b19-52ab-8412-48f054d608ca
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1950年5月9日
+  labels:
+    code:
+    - EU01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+    person_ids:
+    - 01ded229-c80d-5476-ba7b-f815a74f106c
+- id: d22379d0-1559-5676-a1c4-b342b4581929
+  title: 六国签署罗马条约
+  brief: 法国、联邦德国、意大利和比荷卢三国决定建立欧洲经济共同体等组织，从单一产业合作转向消除内部贸易壁垒。
+  time: '1957-03-25'
+  places:
+  - 罗马
+  tags:
+  - 主要
+  - 经济
+  - 贸易
+  references:
+  - https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/treaty-of-rome
+  related_events:
+  - ad8618c9-7da7-5044-a49b-40c76fb423b9
+  - 2ad1b887-4599-596d-8d26-c9a518be38da
+  time_raw: 1957年3月25日
+  labels:
+    code:
+    - EU02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 经济
+    importance:
+    - 主要
+- id: d8910855-8e23-5844-9f63-9e1b63384843
+  title: 法德签署爱丽舍条约
+  brief: 戴高乐与阿登纳把两国定期磋商、教育和青年交流写进合作机制，使战后和解延伸到家庭和学校。
+  time: '1963-01-22'
+  people:
+  - 阿登纳
+  - 戴高乐
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 外交
+  - 教育
+  references:
+  - https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/elys%C3%A9e-treaty-2159314
+  related_events:
+  - ad8618c9-7da7-5044-a49b-40c76fb423b9
+  - d22379d0-1559-5676-a1c4-b342b4581929
+  time_raw: 1963年1月22日
+  labels:
+    code:
+    - EU05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+    person_ids:
+    - 01ded229-c80d-5476-ba7b-f815a74f106c
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: 320cb053-c89c-516d-9efe-510c8ffa52c0
+  title: 马斯特里赫特条约签署与欧盟成立
+  brief: 成员国把合作推进到货币、外交与司法等领域。条约生效后欧洲联盟成立，共同货币仍须满足财政和经济条件。
+  time: 1992/1993
+  people:
+  - 科尔
+  - 密特朗
+  places:
+  - 马斯特里赫特
+  tags:
+  - 主要
+  - 制度
+  - 金融
+  references:
+  - https://www.consilium.europa.eu/en/policies/how-eu-treaties-shaped-the-council-of-the-eu-and-the-european-council/
+  - https://www.consilium.europa.eu/en/policies/emu-deepening/
+  related_events:
+  - d22379d0-1559-5676-a1c4-b342b4581929
+  - 2521e756-894f-5e74-a8dd-5d6bc342d086
+  time_raw: 1992年—1993年
+  labels:
+    code:
+    - EU03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+    person_ids:
+    - 184f2fbf-bfb8-5783-9d4f-088977d644b1
+    - ecbdeca6-9f0c-530e-b3d1-49909b5ecc79
+- id: c128c737-9243-5b96-bcdb-6436e6e1e259
+  title: 欧元从记账货币进入日常流通
+  brief: 首批成员先固定汇率并实行统一货币政策，随后发行纸币与硬币。旅行和交易更便利，各国也失去单独调整汇率的空间。
+  time: 1999/2002
+  places:
+  - 欧元区
+  tags:
+  - 主要
+  - 金融
+  - 民生
+  references:
+  - https://www.consilium.europa.eu/en/policies/emu-deepening/
+  - https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html
+  related_events:
+  - 320cb053-c89c-516d-9efe-510c8ffa52c0
+  time_raw: 1999年—2002年
+  labels:
+    code:
+    - EU04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 金融
+    importance:
+    - 主要

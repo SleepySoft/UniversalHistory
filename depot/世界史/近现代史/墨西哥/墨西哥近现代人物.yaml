@@ -1,0 +1,28 @@
+version: 1
+document_id: 72c0d219-6e9f-55ae-871e-4dd1175cc6da
+events:
+- id: 3c520f56-8e9a-5e08-ab94-1d86208e0f8f
+  title: 萨帕塔
+  brief: 墨西哥南部农民武装领导人，提出阿亚拉计划，要求向村社归还被侵占的土地。
+  time: 1879/1919
+  people:
+  - 萨帕塔
+  tags:
+  - 人物
+  - 土地
+  references:
+  - https://www.gob.mx/sedena/documentos/10-de-abril-de-1919-fallece-emiliano-zapata
+  related_events:
+  - 21fa391c-b7cf-5f14-aadb-129e5fe1c8c1
+  time_raw: 1879年—1919年
+  labels:
+    code:
+    - MXP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 土地
+    time_basis:
+    - 生卒年

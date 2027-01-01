@@ -1,0 +1,305 @@
+version: 1
+document_id: 40c06c7d-5dd6-57a2-a97b-d1d7e76255c2
+events:
+- id: b935d4da-bbca-588a-a626-e2164bc6abff
+  title: 拉贝
+  brief: 德国商人，南京安全区国际委员会主席。日军占领南京期间同其他留守人员安置难民、交涉制止暴行，日记留下同时代见证。
+  time: 1882/1950
+  people:
+  - 拉贝
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://rabe.nju.edu.cn/rwgs/yhlb/lbsp/index.html
+  related_events:
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  time_raw: 1882年—1950年
+  labels:
+    code:
+    - MP047
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+    alias:
+    - 约翰·拉贝
+- id: 9859d2c1-8009-4856-ad04-7397378610eb
+  title: 威廉一世
+  brief: 普鲁士国王，任用俾斯麦为首相，在普鲁士主导的统一战争后成为德意志皇帝。
+  time: 1797-03-22/1888-03-09
+  people:
+  - 威廉一世
+  places:
+  - 德国
+  organizations:
+  - 普鲁士
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dhm.de/lemo/biografie/otto-bismarck
+  - https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871
+  - https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%80%E4%B8%96_(%E5%BE%B7%E5%9B%BD)
+  - https://baike.baidu.com/item/%E5%BE%B7%E7%9A%87%E5%A8%81%E5%BB%89%E4%B8%80%E4%B8%96/8333500?fromtitle=%E5%A8%81%E5%BB%89%E4%B8%80%E4%B8%96&fromid=7594557
+  related_events:
+  - a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  - b8a270ab-4824-4f48-82aa-604f80967db1
+  time_raw: 1797年3月22日－1888年3月9日
+  focus: people
+  labels:
+    kind:
+    - person
+    review:
+    - 待复核
+    code:
+    - DEP01
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 997c75c0-c59c-5399-84c0-00fa78825169
+  title: 俾斯麦
+  brief: 普鲁士首相和德意志帝国首任宰相。利用战争与外交实现小德意志统一，在国内同时推行社会保险和反社会主义立法。
+  time: 1815/1898
+  people:
+  - 俾斯麦
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dhm.de/lemo/biografie/otto-bismarck
+  related_events:
+  - a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  - b8a270ab-4824-4f48-82aa-604f80967db1
+  - f4268fea-593b-580b-8d75-eaee4838f4a4
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1815年—1898年
+  labels:
+    code:
+    - DEP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 11b2061a-d1df-5f5b-93af-8c4cf60504e2
+  title: 弗里德里希·艾伯特
+  brief: 社会民主党领导人，帝制结束后主持过渡政府，成为魏玛共和国首任总统。其与旧军官集团合作的选择引发左翼分裂。
+  time: 1871/1925
+  people:
+  - 弗里德里希·艾伯特
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dhm.de/lemo/biografie/friedrich-ebert
+  related_events:
+  - 52b6ba17-3f8b-5f73-af58-4db82019c5e1
+  - 5ef143a7-ba23-5e02-bbcd-8607c550af06
+  time_raw: 1871年—1925年
+  labels:
+    code:
+    - DEP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 8a0d0f89-3b0c-5930-b313-47701f88fb8d
+  title: 罗莎·卢森堡
+  brief: 波兰出身的社会主义理论家和反战活动家。德国革命期间参与组织斯巴达克同盟与德国共产党，后被自由军团成员杀害。
+  time: 1871/1919
+  people:
+  - 罗莎·卢森堡
+  tags:
+  - 人物
+  - 社会运动
+  references:
+  - https://www.dhm.de/lemo/biografie/rosa-luxemburg
+  related_events:
+  - 52b6ba17-3f8b-5f73-af58-4db82019c5e1
+  time_raw: 1871年—1919年
+  labels:
+    code:
+    - DEP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    time_basis:
+    - 生卒年
+- id: 01ded229-c80d-5476-ba7b-f815a74f106c
+  title: 阿登纳
+  brief: 联邦德国首任总理，在占领结束与主权恢复过程中选择西欧合作，推动与法国和解。
+  time: 1876/1967
+  people:
+  - 阿登纳
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.hdg.de/lemo/biografie/konrad-adenauer.html
+  - https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/elys%C3%A9e-treaty-2159314
+  related_events:
+  - 98ba901e-9b19-52ab-8412-48f054d608ca
+  - ad8618c9-7da7-5044-a49b-40c76fb423b9
+  - d8910855-8e23-5844-9f63-9e1b63384843
+  time_raw: 1876年—1967年
+  labels:
+    code:
+    - DEP07
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年
+- id: 7b60911b-16ed-5fad-ad3e-7f647c384de5
+  title: 希特勒
+  brief: 纳粹党领袖，利用任命和紧急权力摧毁德国议会民主。其独裁政权发动侵略战争，组织对欧洲犹太人等群体的迫害与屠杀。
+  time: 1889/1945
+  people:
+  - 希特勒
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dhm.de/lemo/biografie/adolf-hitler
+  - https://encyclopedia.ushmm.org/content/en/timeline/holocaust
+  related_events:
+  - 2ab31029-6570-4d3b-bb77-9cbe5503e0b3
+  - 4d31f4b1-ed0b-5ed4-9f89-587e5edb5028
+  - 8d8ee667-c64b-52f8-a4da-a53b7081fb7f
+  - 52e23735-5800-546b-9c6c-10115f6b0244
+  - 194f7f24-2203-5513-9c33-3cb3e2ae3876
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  time_raw: 1889年—1945年
+  labels:
+    code:
+    - DEP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: f88fb449-bb6c-5fcb-8396-b699750356fb
+  title: 勃兰特
+  brief: 柏林墙修建时担任西柏林市长。出任联邦德国总理后推动新东方政策，以承认现实边界换取接触空间。
+  time: 1913/1992
+  people:
+  - 勃兰特
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.hdg.de/lemo/biografie/willy-brandt.html
+  related_events:
+  - ffb529a1-2aed-568f-b76b-6b5b4110b9f6
+  - f957b484-6f43-5400-864f-55ffdd28f58d
+  time_raw: 1913年—1992年
+  labels:
+    code:
+    - DEP08
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年
+- id: 15972df9-a561-5d95-9c1a-0998d13c3212
+  title: 索菲·朔尔
+  brief: 慕尼黑大学学生，参加白玫瑰抵抗小组，因参与印发反纳粹传单与哥哥汉斯等人一同遇害。
+  time: 1921/1943
+  people:
+  - 索菲·朔尔
+  tags:
+  - 人物
+  - 抵抗
+  references:
+  - https://www.dhm.de/lemo/biografie/sophie-scholl
+  - https://encyclopedia.ushmm.org/content/en/article/white-rose
+  related_events:
+  - b7686d3e-f89c-544c-b303-067d3530d70d
+  time_raw: 1921年—1943年
+  labels:
+    code:
+    - DEP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 抵抗
+    time_basis:
+    - 生卒年
+- id: 184f2fbf-bfb8-5783-9d4f-088977d644b1
+  title: 科尔
+  brief: 联邦德国总理，推动两德统一，并同法国领导人一起把欧洲合作推进到货币联盟阶段。
+  time: 1930/2017
+  people:
+  - 科尔
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.bundesregierung.de/breg-en/service/archive/archive/the-chancellor-who-reunited-germany-413888
+  related_events:
+  - 2521e756-894f-5e74-a8dd-5d6bc342d086
+  - 320cb053-c89c-516d-9efe-510c8ffa52c0
+  time_raw: 1930年—2017年
+  labels:
+    code:
+    - DEP09
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 99438ff2-278e-59dd-8fef-448d2af93274
+  title: 默克尔
+  brief: 在民主德国成长的物理学研究者，统一前后进入政界，2005年至2021年担任联邦德国总理。
+  time: '1954'
+  people:
+  - 默克尔
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.bundestag.de/webarchiv/abgeordnete/biografien19/M/merkel_angela-521968
+  related_events:
+  - 326d27c1-ddfe-54fe-a89c-e29487078543
+  time_raw: 1954年
+  labels:
+    code:
+    - DEP10
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 出生年

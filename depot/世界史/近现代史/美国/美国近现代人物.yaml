@@ -1,0 +1,327 @@
+version: 1
+document_id: 2e7286e8-eac7-5b5d-ae77-e030b348543d
+events:
+- id: 840cd2fb-85d0-56cb-8bdb-8341dcf13d0d
+  title: 魏特琳
+  brief: 美国教育工作者。南京沦陷后在金陵女子文理学院收容和保护大批妇女儿童，日记记录了难民的处境和持续的侵害。
+  time: 1886/1941
+  people:
+  - 魏特琳
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://historymuseum.nju.edu.cn/info/1171/11981.htm
+  related_events:
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  time_raw: 1886年—1941年
+  labels:
+    code:
+    - MP048
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+    alias:
+    - 华群
+- id: ad99941b-50d5-5389-82b7-9b7518df8c4c
+  title: 尼克松
+  brief: 美国总统，1972年访华，与毛泽东会面并同周恩来会谈。上海公报记录两国立场及分歧，正式建交发生在他离任以后。
+  time: 1913/1994
+  people:
+  - 尼克松
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.dpm.org.cn/lemmas/245356.html
+  related_events:
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - 90100167-8356-50ae-baa9-cea47b03d0ca
+  - bac46908-1a51-5dcc-9d49-f001b34e8eae
+  - 5789e193-f40a-5e54-b9a7-1e2fad9c661f
+  - bd5ecca6-cb40-50af-aca9-85b9bef56d8d
+  time_raw: 1913年—1994年
+  labels:
+    code:
+    - MP028
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+    alias:
+    - 理查德·尼克松
+- id: e9a88553-6bf2-58c2-b6c0-abd1fa51a8f5
+  title: 佩洛西
+  brief: 美国国会众议员，曾任众议长。2022年以众议长身份率团访问台湾，随后台海周边军事活动升级。
+  time: '1940'
+  people:
+  - 佩洛西
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://history.house.gov/People/Detail/19519?current_search_qs=%3FAsianPacificAmericansInCongress%3Dfalse%26BlackAmericansInCongress%3Dfalse%26Command%3DCongress%26CongressNumberList%3D119%26ContinentalCongress%3Dfalse%26CurrentPage%3D3%26HispanicAmericansInCongress%3Dfalse%26Leadership%3D%26Office%3D%26Party%3D%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c119%252cLastName%26ResultType%3DList%26SearchIn%3DLastName%26ShowNonMember%3Dfalse%26SortOrder%3DLastName%26State%3D%26Term%3DSearch%26WomenInCongress%3Dfalse
+  - https://www.cmcarchive.org/figures/nancy-pelosi
+  related_events:
+  - c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  time_raw: 1940年
+  labels:
+    code:
+    - MP040
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 出生年
+    topic:
+    - 外交
+    alias:
+    - 南希·佩洛西
+- id: aad30600-f743-5dad-9705-fe771af8e484
+  title: 华盛顿
+  brief: 大陆军总司令，独立战争后交还军权。主持制宪会议并成为新联邦首任总统。
+  time: 1732/1799
+  people:
+  - 华盛顿
+  tags:
+  - 人物
+  - 建国
+  references:
+  - https://home.nps.gov/people/georgewashington.htm
+  related_events:
+  - 6977fe6e-9861-511f-9943-c4c508c603d6
+  - 695cfede-a9a9-5bf5-af78-c09f75e89fa3
+  time_raw: 1732年—1799年
+  labels:
+    code:
+    - USP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 建国
+    time_basis:
+    - 生卒年
+- id: 66b1ffe2-c889-5527-897d-1eb8d4c8bccc
+  title: 林肯
+  brief: 内战时期的美国总统，维护联邦统一，发布解放奴隶宣言，并在葛底斯堡重新阐述战争与平等的关系。
+  time: 1809/1865
+  people:
+  - 林肯
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.nps.gov/people/abraham-lincoln.htm
+  related_events:
+  - bd5c6109-2791-5a24-b212-5de5c95a1629
+  - 0723b573-b043-5c9e-8e4d-c929fd669f34
+  - f2d88e36-f1b5-54f5-9112-b986aa3587ba
+  time_raw: 1809年—1865年
+  labels:
+    code:
+    - USP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 2f44e3f0-b491-58f9-8607-6af67f309c8b
+  title: 弗雷德里克·道格拉斯
+  brief: 逃离奴隶制后成为报人和演说家，推动废奴和黑人参军，内战后继续争取平等公民权。
+  time: 1818/1895
+  people:
+  - 弗雷德里克·道格拉斯
+  tags:
+  - 人物
+  - 权利
+  references:
+  - https://wwws.loc.gov/exhibits/lincoln/lincoln-and-frederick-douglass.html
+  - https://www.loc.gov/exhibits/civil-war-in-america/biographies/frederick-douglass.html
+  related_events:
+  - 0723b573-b043-5c9e-8e4d-c929fd669f34
+  - e3b59f99-dbb9-5633-adb8-f8dc3584a328
+  time_raw: 1818年—1895年
+  labels:
+    code:
+    - USP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 权利
+    time_basis:
+    - 生卒年
+- id: 80e5e2b1-93d4-544e-bcc9-31df544c58a0
+  title: 凯莉·查普曼·卡特
+  brief: 美国妇女选举权运动组织者，协调州级动员和联邦修宪游说，推动第十九修正案获得各州批准。
+  time: 1859/1947
+  people:
+  - 凯莉·查普曼·卡特
+  tags:
+  - 人物
+  - 社会运动
+  references:
+  - https://guides.loc.gov/chronicling-america-carrie-chapman-catt/introduction
+  related_events:
+  - 264ac39a-728a-503d-9290-d1a116e1cffc
+  time_raw: 1859年—1947年
+  labels:
+    code:
+    - USP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    time_basis:
+    - 生卒年
+- id: 81cae5d9-1f8c-539d-94cc-bbc96cd2a42d
+  title: 富兰克林·罗斯福
+  brief: 大萧条中出任总统，推动新政和社会保障立法。二战期间组织军事工业动员并参与盟国战后安排。
+  time: 1882/1945
+  people:
+  - 富兰克林·罗斯福
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.fdrlibrary.org/en_US/fdr-biography
+  related_events:
+  - 600e5e82-e2bc-5a95-b416-a88c080cdcef
+  - 7cb59ef7-3414-5655-b737-c7e05b2fe250
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  - 4d8caa0c-8df2-5b1e-be24-59a8768dd8c8
+  - 80a45ca8-02e4-5a23-aa4e-74048a933b33
+  time_raw: 1882年—1945年
+  labels:
+    code:
+    - USP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 6868834d-dff6-5a1a-bf58-7b56369da29c
+  title: 里根
+  brief: 任美国总统期间推动减税与扩大军备，后与戈尔巴乔夫谈判并签署中导条约。
+  time: 1911/2004
+  people:
+  - 里根
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.reaganlibrary.gov/reagans/reagan-administration/reagan-presidency
+  related_events:
+  - e7f6489e-21f7-56e1-a718-959364fe00d6
+  - 2c4f6e22-1710-58e8-b03e-136702136ae9
+  time_raw: 1911年—2004年
+  labels:
+    code:
+    - USP09
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 381c58d5-fdc3-55c1-8fed-c5d5f8432e35
+  title: 肯尼迪
+  brief: 古巴导弹危机期间担任美国总统，选择海上隔离并通过公开与秘密渠道同苏联谈判。
+  time: 1917/1963
+  people:
+  - 肯尼迪
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.archives.gov/news/topics/cuban-missile-crisis
+  - https://www.archives.gov/presidential-libraries/events/centennials/jfk100/bio
+  related_events:
+  - 07195f31-8601-56d1-b40e-e60e061e8aa9
+  time_raw: 1917年—1963年
+  labels:
+    code:
+    - USP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年
+- id: 5c055296-01f3-5c03-9446-7303ab38ddee
+  title: 马丁·路德·金
+  brief: 美国民权运动领袖，以非暴力抗议挑战公共场所隔离和选民登记障碍，参与组织塞尔玛游行。
+  time: 1929/1968
+  people:
+  - 马丁·路德·金
+  tags:
+  - 人物
+  - 社会运动
+  references:
+  - https://www.nps.gov/subjects/civilrights/martin-luther-king.htm
+  - https://wwws.loc.gov/exhibits/civil-rights-act/civil-rights-era.html
+  related_events:
+  - df0f0081-04ae-52a8-ae5f-dabc42897659
+  - d09b9f91-8740-50cd-9507-d62b7ea54332
+  time_raw: 1929年—1968年
+  labels:
+    code:
+    - USP07
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    time_basis:
+    - 生卒年
+- id: 0d4e7286-24cb-5ce1-89d4-0e888d7cf8db
+  title: 尼尔·阿姆斯特朗
+  brief: 试飞员、阿波罗十一号指令长，驾驶登月舱着陆，成为首位踏上月球的人。
+  time: 1930/2012
+  people:
+  - 尼尔·阿姆斯特朗
+  tags:
+  - 人物
+  - 航天
+  references:
+  - https://www.nasa.gov/people/neil-a-armstrong/?linkId=536088590
+  related_events:
+  - 247c20f1-dd09-5475-bb4f-f8e7637b052a
+  time_raw: 1930年—2012年
+  labels:
+    code:
+    - USP08
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 航天
+    time_basis:
+    - 生卒年

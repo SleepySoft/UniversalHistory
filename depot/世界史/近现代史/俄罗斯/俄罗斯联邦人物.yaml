@@ -1,0 +1,118 @@
+version: 1
+document_id: c0f7fc99-9644-5066-a42b-8b935eff4192
+events:
+- id: 8f435827-eaf9-554c-9547-d7c3b4bf1bb5
+  title: 叶利钦
+  brief: 俄罗斯首任民选总统，参与终结苏联并推动市场转型。任内经历宪政危机、车臣战争和卢布危机。
+  time: 1931/2007
+  people:
+  - 叶利钦
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/history/618999
+  related_events:
+  - 0eb06011-8475-585d-83bf-8c91b2f77393
+  - e8aa3ecd-487f-5d5e-9be0-b80096bfbfae
+  - c0d4cc11-592b-5c2c-99cb-2983065efcd4
+  - 433f0c90-3ada-5ea1-b160-0b76c1a1ef97
+  - 0e9a22da-89cc-5623-9e5e-8aa5d582cea2
+  - 682d5317-e7d1-53b1-ad59-ee81727a8934
+  - ce58f571-405c-5149-b21a-9b18fd031a8a
+  time_raw: 1931年—2007年
+  labels:
+    code:
+    - RFP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 3b62090a-0694-5d54-8691-e421a95e3946
+  title: 普京
+  brief: 曾任俄罗斯总理和总统，推动中央集权。其领导下俄罗斯吞并克里米亚，并在2022年全面入侵乌克兰。
+  time: '1952'
+  people:
+  - 普京
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/Great_Russia/statesmen_XXI/Putin
+  related_events:
+  - a883cd28-327f-5a5b-9dff-59c322fef81c
+  - 682d5317-e7d1-53b1-ad59-ee81727a8934
+  - 892f6a4c-5453-59e9-8de6-25c813c92e19
+  - aba0e88f-946b-56d2-a1a6-765384f5239c
+  - 7b7b9c0e-edd6-57d2-8d4b-39b9ba8f9138
+  - 617672f5-36cb-5735-a0ef-4f55123b7dba
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  - e553f6f8-a513-5c18-b4c6-89a6095ea396
+  time_raw: 1952年
+  labels:
+    code:
+    - RFP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 出生年
+- id: 626601fd-010d-559f-85d2-52d9262963da
+  title: 盖达尔
+  brief: 俄罗斯经济学家，主持价格自由化等市场改革。急速转型缓解部分短缺，也让居民直接承受通胀冲击。
+  time: 1956/2009
+  people:
+  - 盖达尔
+  tags:
+  - 人物
+  - 经济
+  references:
+  - https://worldleaders.columbia.edu/directory/yegor-gaidar
+  - https://econ.umd.edu/sites/www.econ.umd.edu/files/pubs/What%20is%20Shock%20Therapy.pdf
+  related_events:
+  - c0d4cc11-592b-5c2c-99cb-2983065efcd4
+  time_raw: 1956年—2009年
+  labels:
+    code:
+    - RFP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 经济
+    time_basis:
+    - 生卒年
+- id: 1062e4cb-e4bc-5041-9fe1-ae95bb256a86
+  title: 梅德韦杰夫
+  brief: 2008年至2012年任俄罗斯总统，任内发生俄格战争。普京重返总统职位后转任总理。
+  time: '1965'
+  people:
+  - 梅德韦杰夫
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://government.ru/gov/persons/183/telegrams/21166/
+  related_events:
+  - a4785d7c-d722-5f02-873f-d05447b61890
+  - aba0e88f-946b-56d2-a1a6-765384f5239c
+  time_raw: 1965年
+  labels:
+    code:
+    - RFP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 出生年

@@ -1,0 +1,185 @@
+version: 1
+document_id: e8d52853-fd1c-59e3-82d8-99800abc169b
+events:
+- id: 698d7043-e7c2-565e-ab91-46928af27c9c
+  title: 意大利统一战争与王国成立
+  brief: 撒丁王国借法国援助击败奥地利，加里波第率志愿军控制南方。各地合并后宣布成立意大利王国，威尼斯和罗马尚未并入。
+  time: 1859/1861
+  people:
+  - 加里波第
+  places:
+  - 都灵
+  - 西西里
+  - 那不勒斯
+  tags:
+  - 主要
+  - 统一
+  - 战争
+  references:
+  - https://history.state.gov/countries/italy
+  - https://www.senato.it/node/110233/printable/print
+  related_events:
+  - a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  time_raw: 1859年—1861年
+  labels:
+    code:
+    - IT01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 统一
+    importance:
+    - 主要
+    person_ids:
+    - 7c5d8bc2-65df-58c1-977c-a2c14561a6ee
+- id: f5356708-31c3-5e9d-af34-faf0be131e53
+  title: 意大利军队进入罗马
+  brief: 普法战争使法国撤出保卫教皇的驻军，意大利军队攻入罗马。统一王国获得新首都，政府与教廷的地位争议长期存在。
+  time: '1870'
+  places:
+  - 罗马
+  tags:
+  - 主要
+  - 统一
+  - 宗教
+  references:
+  - https://history.state.gov/countries/papal-states
+  related_events:
+  - 698d7043-e7c2-565e-ab91-46928af27c9c
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1870年
+  labels:
+    code:
+    - IT02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 统一
+    importance:
+    - 主要
+- id: e2da80d3-2f65-5526-9f2e-cda7391bf61e
+  title: 向罗马进军与墨索里尼组阁
+  brief: 法西斯武装以进军威胁政府，国王邀请墨索里尼组阁。街头暴力和合法任命结合，随后反对党与新闻自由受到压制。
+  time: 1922-10
+  people:
+  - 墨索里尼
+  places:
+  - 罗马
+  tags:
+  - 主要
+  - 政治
+  - 法西斯主义
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  - 4d31f4b1-ed0b-5ed4-9f89-587e5edb5028
+  time_raw: 1922年10月
+  labels:
+    code:
+    - IT03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - ee0a3097-1035-5b12-a61d-bccaf32a7951
+- id: 74257143-a48b-5578-a559-144920a830c6
+  title: 意大利入侵埃塞俄比亚
+  brief: 法西斯意大利试图在东非扩张殖民帝国。国际联盟制裁未能阻止占领，埃塞俄比亚抵抗延续至二战期间。
+  time: 1935/1936
+  people:
+  - 墨索里尼
+  places:
+  - 亚的斯亚贝巴
+  tags:
+  - 主要
+  - 战争
+  - 殖民
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1
+  related_events:
+  - e2da80d3-2f65-5526-9f2e-cda7391bf61e
+  - cd63f762-6f64-5a02-80c7-99c80c25b784
+  time_raw: 1935年—1936年
+  labels:
+    code:
+    - IT04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - ee0a3097-1035-5b12-a61d-bccaf32a7951
+- id: 8380342e-32c0-59f2-b026-4fec4dbe0ad9
+  title: 墨索里尼下台与意大利停战
+  brief: 盟军登陆西西里后，国王解除墨索里尼职务。政府同盟军停战，德国随即占领意大利大片地区，抵抗战争与内战交织。
+  time: '1943'
+  people:
+  - 墨索里尼
+  places:
+  - 罗马
+  - 西西里
+  tags:
+  - 主要
+  - 战争
+  - 抵抗
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1
+  - https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+  related_events:
+  - e2da80d3-2f65-5526-9f2e-cda7391bf61e
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  time_raw: 1943年
+  labels:
+    code:
+    - IT05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - ee0a3097-1035-5b12-a61d-bccaf32a7951
+- id: 1a62c704-896e-518a-b627-fd72328666c5
+  title: 意大利公投废除君主制
+  brief: 战后选民在君主制和共和制之间选择共和国，同时选举制宪议会。女性首次参加全国性投票。
+  time: 1946-06
+  places:
+  - 意大利
+  tags:
+  - 主要
+  - 制度
+  - 权利
+  references:
+  - https://www.senato.it/CESUS/2026/2giugno/
+  related_events:
+  - 8380342e-32c0-59f2-b026-4fec4dbe0ad9
+  - d22379d0-1559-5676-a1c4-b342b4581929
+  time_raw: 1946年6月
+  labels:
+    code:
+    - IT06
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要

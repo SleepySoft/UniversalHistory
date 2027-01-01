@@ -8,13 +8,8 @@ from universal_history.chrono.projection import project
 from universal_history.service.file_library import AllowedFileLibrary
 
 ROOT = Path(__file__).resolve().parents[1] / "depot"
-WORLD_PATHS = {
-    "US": "世界史/美国/美国近现代事件.yaml",
-    "JP": "世界史/日本/日本近现代事件.yaml",
-    "RU": "世界史/俄罗斯/帝俄近代事件.yaml",
-    "SU": "世界史/苏联/苏联事件.yaml",
-    "RF": "世界史/俄罗斯/俄罗斯联邦事件.yaml",
-}
+WORLD = "世界史/近现代史/"
+TOPICS = "世界史/跨国专题/"
 
 
 class TestDepot(TestCase):
@@ -95,16 +90,22 @@ class TestDepot(TestCase):
 
     def test_modern_world_events(self):
         by_code = {}
-        for prefix, path in WORLD_PATHS.items():
-            for event in self.files[path]:
+        for path, events in self.files.items():
+            if not path.startswith((WORLD, TOPICS)) or not path.endswith("事件.yaml"):
+                continue
+            if path.startswith(WORLD):
+                self.assertIn(path.replace("事件.yaml", "人物.yaml"), self.files)
+            self.assertTrue(events, path)
+            prefix = events[0].first_tag("code")[:2]
+            for event in events:
                 code = event.first_tag("code")
                 self.assertRegex(code, "^" + prefix + r"[0-9]+$")
                 self.assertNotIn(code, by_code)
                 by_code[code] = event
                 self.assertEqual(event.first_tag("kind"), "event")
-                self.assertTrue(event.has_time() and event.brief(), code)
+                self.assertTrue(event.has_time(), code)
+                self.assertTrue(event.brief() and event.all_tags("references"), code)
                 self.assertLessEqual(event.since, event.until, code)
-                self.assertTrue(event.all_tags("references"), code)
                 for uid in event.all_tags("part_of"):
                     parent = self.records[uid]
                     self.assertLessEqual(parent.since, event.since, code)
@@ -115,6 +116,9 @@ class TestDepot(TestCase):
                              ("JP14", "RU10"), ("US60", "N29"), ("JP51", "Q109")]:
             related = by_code[code].all_tags("related_events")
             self.assertIn(target, [self.records[u].first_tag("code") for u in related])
+        self.assertIn(by_code["DE06"].uuid, by_code["FR12"].all_tags("related_events"))
+        self.assertEqual(by_code["KR20"].until.year, 2025)
+        self.assertEqual(by_code["KR21"].since.year, 2025)
         self.assertEqual(by_code["SU01"].since.month, 11)
         self.assertEqual(by_code["RU14"].since.month, 3)
 
@@ -123,21 +127,30 @@ class TestDepot(TestCase):
         people = list(self.files[folder + "近现代人物.yaml"])
         for country, names in {"美国": {"尼克松", "魏特琳", "佩洛西"}, "苏联": {"柯西金", "戈尔巴乔夫"},
                                "日本": {"田中角荣"}, "德国": {"拉贝"}}.items():
-            records = self.files[f"世界史/{country}/{country}近现代人物.yaml"]
+            filename = "俄罗斯/苏联人物.yaml" if country == "苏联" else f"{country}/{country}近现代人物.yaml"
+            records = self.files[WORLD + filename]
             self.assertTrue(names.issubset({p.title() for p in records}))
             self.assertFalse(names.intersection(p.title() for p in people))
-            people.extend(p for p in records if p.title() in names)
+        for path, records in self.files.items():
+            if path.startswith(WORLD) and path.endswith("人物.yaml"):
+                self.assertTrue(records)
+                for person in records:
+                    self.assertEqual(person.first_tag("kind"), "person")
+                    self.assertTrue(person.has_time() and person.brief() and person.all_tags("references"))
+                people.extend(records)
         self.assertTrue(people)
         modern = {p.uuid for p in people}
         qing = {p.title() for p in self.files["中国史/历代史/11-清朝-人物.yaml"]}
         self.assertFalse(qing.intersection(p.title() for p in people))
         links = set()
         paths = [folder + name + ".yaml" for name in ("建国前", "建国后", "建国后战争与冲突")]
-        for path in paths + list(WORLD_PATHS.values()):
+        paths.extend(p for p in self.files if p.startswith((WORLD, TOPICS)) and p.endswith("事件.yaml"))
+        for path in paths:
             for event in self.files[path]:
                 ids = event.all_tags("person_ids")
                 self.assertEqual(len(ids), len(set(ids)))
-                self.assertEqual(event.all_tags("people"), [self.records[u].title() for u in ids])
+                if ids or path.startswith(folder):
+                    self.assertEqual(event.all_tags("people"), [self.records[u].title() for u in ids])
                 for uid in ids:
                     person = self.records[uid]
                     self.assertEqual(person.first_tag("kind"), "person")
@@ -151,6 +164,20 @@ class TestDepot(TestCase):
             self.assertTrue(person.all_tags("related_events"))
             self.assertIn(person.first_tag("time_basis"), ("出生年", "生卒年"))
         self.assertEqual(links, {(p.uuid, u) for p in people for u in p.all_tags("related_events")})
+
+    def test_world_record_ownership(self):
+        expected = {
+            "威廉一世": WORLD + "德国/德国近现代人物.yaml",
+            "巴黎公社": WORLD + "法国/法国近现代事件.yaml",
+            "启蒙运动": TOPICS + "欧洲思想文化事件.yaml",
+            "戈尔巴乔夫": WORLD + "俄罗斯/苏联人物.yaml",
+            "叶利钦": WORLD + "俄罗斯/俄罗斯联邦人物.yaml",
+            "彼得一世": WORLD + "俄罗斯/帝俄近代人物.yaml",
+            "第一次世界大战": TOPICS + "世界大战与国际秩序事件.yaml",
+            "朝鲜战争": WORLD + "朝鲜半岛/朝鲜半岛近现代事件.yaml",
+        }
+        for title, path in expected.items():
+            self.assertEqual([p for p, items in self.files.items() for e in items if e.title() == title], [path])
 
     def test_centuries(self):
         self.assertGreater(sum(e.since is not None and e.since.year <= 0

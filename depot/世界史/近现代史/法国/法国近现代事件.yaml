@@ -1,0 +1,673 @@
+version: 1
+document_id: f3552204-e7a7-524a-881e-542f58d8ece0
+events:
+- id: a5795f1a-6422-5c31-a3f1-7a59588654b7
+  title: 法国大革命爆发与人权宣言通过
+  brief: 财政危机迫使国王召集三级会议。第三等级代表主张国民主权，民众攻占巴士底狱，制宪议会宣布废除封建特权并通过人权宣言。
+  time: '1789'
+  places:
+  - 凡尔赛
+  - 巴黎
+  tags:
+  - 主要
+  - 革命
+  - 权利
+  references:
+  - https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet
+  - https://hrlibrary.law.umn.edu/education/frdeclaration.html
+  related_events:
+  - e3babaa7-ed0e-40f3-a2b1-99cd8fcbfaf9
+  - af2d1a26-d0d1-526b-8882-ac6b6a6aadbf
+  time_raw: 1789年
+  labels:
+    code:
+    - FR01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: c8a658ad-02e3-5b2b-9e2a-b1e61d95dbb2
+  title: 法国废除君主制
+  brief: 对外战争和王室信用危机加深，巴黎民众冲击王宫。国民公会废除君主制，法国进入共和时期。
+  time: 1792-09
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 革命
+  - 政权
+  references:
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+  related_events:
+  - a5795f1a-6422-5c31-a3f1-7a59588654b7
+  time_raw: 1792年9月
+  labels:
+    code:
+    - FR02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: d99de681-a9a1-5d55-a40d-f855c3d3a662
+  title: 革命政府实施恐怖统治
+  brief: 内战和外敌进攻下，政府扩大征兵、征粮与特别审判。处决不断扩大，热月政变中罗伯斯庇尔等人倒台。
+  time: 1793/1794
+  people:
+  - 罗伯斯庇尔
+  places:
+  - 巴黎
+  - 旺代
+  tags:
+  - 主要
+  - 政治
+  - 镇压
+  references:
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-terreur
+  related_events:
+  - c8a658ad-02e3-5b2b-9e2a-b1e61d95dbb2
+  time_raw: 1793年—1794年
+  labels:
+    code:
+    - FR03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - 6563122a-625d-5062-af5d-b92c14586dd5
+- id: b7b673f4-1ec9-5b33-b6b6-be1af15dfa93
+  title: 雾月政变
+  brief: 拿破仑等人推翻督政府，建立执政府。第一执政集中了行政权，革命时期频繁更换政体的局面暂时结束。
+  time: 1799-11
+  people:
+  - 拿破仑·波拿巴
+  places:
+  - 巴黎
+  - 圣克卢
+  tags:
+  - 主要
+  - 政权
+  - 军事
+  references:
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine
+  - https://www.elysee.fr/la-presidence/le-senatus-consulte-organique-du-28-floreal-an-xii
+  related_events:
+  - d99de681-a9a1-5d55-a40d-f855c3d3a662
+  time_raw: 1799年11月
+  labels:
+    code:
+    - FR04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - d486b6f0-fb76-52f4-a027-646a0d0c1e45
+- id: 47575fa7-961c-57a7-8895-e0c6eaed26db
+  title: 拿破仑称帝至百日王朝结束
+  brief: 拿破仑通过法典、行政改革和战争扩展法国影响。远征俄国失败后帝国瓦解，他于1814年退位，次年短暂复辟后在滑铁卢战败。
+  time: 1804/1815
+  people:
+  - 拿破仑·波拿巴
+  places:
+  - 法国
+  - 欧洲
+  tags:
+  - 主要
+  - 战争
+  - 制度
+  references:
+  - https://www.elysee.fr/la-presidence/le-senatus-consulte-organique-du-28-floreal-an-xii
+  - https://www.nam.ac.uk/explore/battle-waterloo?page=1
+  related_events:
+  - b7b673f4-1ec9-5b33-b6b6-be1af15dfa93
+  - 23b546d6-d4f2-578a-9a94-74ad6cdd41cf
+  - 7e8bd4a6-d27e-592c-99cf-bf7d93729155
+  - 5026b73d-eede-5efc-ab5d-7dff72df442c
+  time_raw: 1804年—1815年
+  labels:
+    code:
+    - FR05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - d486b6f0-fb76-52f4-a027-646a0d0c1e45
+- id: 2d877fdf-cbfb-5e34-b8d3-292a061a35f4
+  title: 滑铁卢战败与波旁王朝再次复辟
+  brief: 英军及盟军与普军合力击败法军，拿破仑再次退位。路易十八恢复统治，革命以来的财产权与社会变化却难以逆转。
+  time: '1815'
+  people:
+  - 拿破仑·波拿巴
+  places:
+  - 滑铁卢
+  - 巴黎
+  tags:
+  - 主要
+  - 战争
+  - 政权
+  references:
+  - https://www.nam.ac.uk/explore/battle-waterloo?page=1
+  related_events:
+  - 47575fa7-961c-57a7-8895-e0c6eaed26db
+  - e9cad344-479b-5e8c-b0e8-2a9dd339c227
+  time_raw: 1815年
+  labels:
+    code:
+    - FR06
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - d486b6f0-fb76-52f4-a027-646a0d0c1e45
+- id: c54ed331-a3f1-5266-879a-fc595e46f491
+  title: 七月革命
+  brief: 查理十世以敕令限制出版和选举，引发街垒战。路易·菲利普即位，财产资格仍将大部分民众排除在选举之外。
+  time: 1830-07
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 革命
+  - 出版
+  references:
+  - https://vie-publique.fr/fiches/268895-la-monarchie-de-juillet-louis-philippe-guizot-revolution-1848
+  related_events:
+  - 2d877fdf-cbfb-5e34-b8d3-292a061a35f4
+  time_raw: 1830年7月
+  labels:
+    code:
+    - FR07
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: d633a9f2-18e4-52cb-9bc7-7fdd354db90b
+  title: 二月革命、男性普选与废奴
+  brief: 七月王朝倒台，第二共和国扩大男性选举权并废除殖民地奴隶制。国家工场关闭引发六月起义，工人和政府的分歧转为武装冲突。
+  time: '1848'
+  places:
+  - 巴黎
+  - 法属殖民地
+  tags:
+  - 主要
+  - 革命
+  - 权利
+  references:
+  - https://www.elysee.fr/la-presidence/la-constitution-du-4-novembre-1848
+  - https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel
+  - https://www.vie-publique.fr/fiches/268973-la-iie-republique-1848-1851-un-regime-ephemere
+  related_events:
+  - c54ed331-a3f1-5266-879a-fc595e46f491
+  - 429fdad0-2929-5adc-9639-d8ee70a52943
+  - a5af8118-606f-582c-85fa-efeb42f262eb
+  time_raw: 1848年
+  labels:
+    code:
+    - FR08
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: 631ddae0-4529-56da-97e1-4bec422db7db
+  title: 路易·拿破仑政变与第二帝国
+  brief: 总统以政变解散议会，次年称帝。铁路和城市建设迅速推进，政权后期逐步放宽政治限制，最终在普法战争中崩溃。
+  time: 1851/1870
+  people:
+  - 拿破仑三世
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 政权
+  - 工业
+  references:
+  - https://www.elysee.fr/la-presidence/la-constitution-du-14-janvier-1852-et-ses-modifications
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine
+  related_events:
+  - d633a9f2-18e4-52cb-9bc7-7fdd354db90b
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1851年—1870年
+  labels:
+    code:
+    - FR11
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政权
+    importance:
+    - 主要
+    person_ids:
+    - 77e8d54a-2b0e-5a88-bfa9-0a2074dabbf7
+- id: b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  title: 普法战争与第三共和国诞生
+  brief: 拿破仑三世在色当被俘，巴黎宣布共和。围城、赔款和割地留下深刻分裂，法国战败也推动德意志统一。
+  time: 1870-07/1871-05
+  people:
+  - 俾斯麦
+  - 拿破仑三世
+  places:
+  - 色当
+  - 巴黎
+  tags:
+  - 主要
+  - 战争
+  - 政权
+  references:
+  - https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871
+  - https://vie-publique.fr/fiches/268977-origines-troisieme-republique-lois-constitutionnelles-de-1875-1940
+  related_events:
+  - a6da29f5-ea85-5c71-82ad-03b9a84e63b0
+  - b8a270ab-4824-4f48-82aa-604f80967db1
+  - 7e0b0664-edd7-4b97-a894-5a88bb29b85c
+  time_raw: 1870年7月—1871年5月
+  labels:
+    code:
+    - FR12
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 997c75c0-c59c-5399-84c0-00fa78825169
+    - 77e8d54a-2b0e-5a88-bfa9-0a2074dabbf7
+- id: 7e0b0664-edd7-4b97-a894-5a88bb29b85c
+  title: 巴黎公社
+  brief: 普法战争失败和长期围城后，巴黎国民自卫军与中央政府决裂。公社尝试地方自治和社会改革，在五月的街巷战中被政府军镇压。
+  time: 1871-03-18/1871-05-28
+  places:
+  - 巴黎
+  organizations:
+  - 巴黎公社
+  tags:
+  - 主要
+  - 革命
+  - 城市
+  references:
+  - https://www.paris.fr/pages/les-150-ans-de-la-commune-l-origine-1-5-16961
+  - https://baike.baidu.com/item/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE/503099
+  related_events:
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1871年3月18日-1871年5月28日
+  focus: organization
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - FR09
+    topic:
+    - 革命
+    importance:
+    - 主要
+- id: 7c137f4c-fc82-44ac-8583-4b0cfbe8bed3
+  title: 国际歌歌词诞生
+  brief: 公社失败后，欧仁·鲍狄埃以诗歌表达工人的联合与抗争。此处记录文字创作，后来谱曲和跨国传播另计。
+  time: 1871-06
+  people:
+  - 欧仁·鲍狄埃
+  places:
+  - 巴黎
+  tags:
+  - 次主要
+  - 文化
+  - 劳工
+  references:
+  - https://cdn.paris.fr/paris/2021/04/02/0132c4a16d83dc4b67bd17a89c6fc0b0.pdf
+  - https://users.wfu.edu/cottrell/ope/archive/0305/0000.html
+  related_events:
+  - 7e0b0664-edd7-4b97-a894-5a88bb29b85c
+  time_raw: 1871年6月
+  labels:
+    kind:
+    - event
+    review:
+    - 待复核
+    code:
+    - FR10
+    topic:
+    - 文化
+    importance:
+    - 次主要
+- id: c08367b2-d728-5099-b5ac-804dfc172465
+  title: 居里夫妇报告发现钋和镭
+  brief: 玛丽和皮埃尔·居里从铀矿物异常强的放射性追查未知元素，先后报告钋和镭，放射性成为跨越物理与化学的研究领域。
+  time: '1898'
+  people:
+  - 玛丽·居里
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 科技
+  - 研究
+  references:
+  - https://www.sciencehistory.org/education/scientific-biographies/marie-sklodowska-curie/
+  time_raw: 1898年
+  labels:
+    code:
+    - FR22
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 科技
+    importance:
+    - 主要
+    person_ids:
+    - 7f15cc55-2b58-5e23-b3dc-91a702938737
+- id: 4b51f936-802c-56c1-b89c-dd45b8f29a9d
+  title: 法国通过政教分离法
+  brief: 法律保障良心自由并改变国家供养宗教组织的体制。公共权力与宗教组织的边界成为共和国制度的一部分。
+  time: '1905'
+  places:
+  - 法国
+  tags:
+  - 主要
+  - 制度
+  - 宗教
+  references:
+  - https://vie-publique.fr/eclairage/20200-la-laicite-en-france-depuis-la-revolution-chronologie
+  related_events:
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1905年
+  labels:
+    code:
+    - FR13
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+- id: b6e6046b-b2b6-5dd4-8c44-8cb4d291376c
+  title: 人民阵线执政与马提尼翁协议
+  brief: 选举胜利后工人掀起罢工潮，政府促成劳资谈判。工资、集体协商和工会权利得到改善，带薪休假与每周四十小时工时随后立法。
+  time: '1936'
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 劳工
+  - 社会运动
+  references:
+  - https://www.assemblee-nationale.fr/dyn/histoire/il-y-a-90-ans-le-front-populaire-et-les-lois-sociales-de-la-republique
+  related_events:
+  - 2b15cc03-2c31-546a-a0ff-5d822716be33
+  time_raw: 1936年
+  labels:
+    code:
+    - FR14
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 劳工
+    importance:
+    - 主要
+- id: 1e5dd27d-2984-5416-9116-0308b7aa154f
+  title: 法国战败、停战与自由法国的号召
+  brief: 德军突破防线后，贝当政府寻求停战，戴高乐从伦敦呼吁继续抵抗。占领、合作与抵抗成为法国人面对的现实选择。
+  time: 1940-06
+  people:
+  - 戴高乐
+  places:
+  - 巴黎
+  - 伦敦
+  tags:
+  - 主要
+  - 战争
+  - 占领
+  references:
+  - https://www.elysee.fr/charles-de-gaulle
+  - https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1940-1958-d-une-republique-a-l-autre
+  related_events:
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  - 5b098b42-3cf3-577c-ae05-dbe7c75c1d14
+  time_raw: 1940年6月
+  labels:
+    code:
+    - FR15
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: 35c76ceb-40cb-55dd-8850-74df171ed03b
+  title: 法国解放与妇女首次投票
+  brief: 临时政权在解放过程中确立妇女选举权。巴黎解放后恢复共和制度，女性在1945年市政选举中首次投票。
+  time: 1944/1945
+  people:
+  - 戴高乐
+  places:
+  - 巴黎
+  - 法国
+  tags:
+  - 主要
+  - 权利
+  - 重建
+  references:
+  - https://www.vie-publique.fr/fiches/23925-grandes-etapes-de-la-conquete-du-droit-de-vote-des-femmes
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/gouvernement-provisoire-de-la-republique-francaise-et-restauration-de-la-legalite-republicaine
+  related_events:
+  - 1e5dd27d-2984-5416-9116-0308b7aa154f
+  - 3734effc-dd12-5fa3-b1d8-488eefd6ff0d
+  time_raw: 1944年—1945年
+  labels:
+    code:
+    - FR16
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 权利
+    importance:
+    - 主要
+    person_ids:
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: 8fdc804d-f227-53e7-8000-5be5931d506a
+  title: 第一次印度支那战争
+  brief: 法国试图恢复殖民统治，越盟争取独立。法军在奠边府失利后，各方达成停战安排，越南暂时划分军事集结区。
+  time: 1946/1954
+  places:
+  - 河内
+  - 奠边府
+  - 日内瓦
+  tags:
+  - 主要
+  - 殖民
+  - 战争
+  references:
+  - https://history.state.gov/milestones/1953-1960/dien-bien-phu
+  related_events:
+  - 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  time_raw: 1946年—1954年
+  labels:
+    code:
+    - FR17
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 殖民
+    importance:
+    - 主要
+- id: f056cf5f-5eb8-5757-b9f2-a03a7fd35200
+  title: 阿尔及利亚独立战争
+  brief: 民族解放阵线发动武装斗争，法国大规模调兵。酷刑、袭击与强制迁徙伤及平民，埃维昂协议后阿尔及利亚独立。
+  time: 1954/1962
+  people:
+  - 戴高乐
+  places:
+  - 阿尔及尔
+  - 巴黎
+  - 埃维昂
+  tags:
+  - 主要
+  - 殖民
+  - 战争
+  references:
+  - https://vie-publique.fr/questions-reponses/273915-guerre-dalgerie-quelle-celebration-du-19-mars-1962
+  related_events:
+  - 8fdc804d-f227-53e7-8000-5be5931d506a
+  - 60a8cb06-115b-5a30-948d-add47a2cbec7
+  time_raw: 1954年—1962年
+  labels:
+    code:
+    - FR18
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 殖民
+    importance:
+    - 主要
+    person_ids:
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: 60a8cb06-115b-5a30-948d-add47a2cbec7
+  title: 法兰西第五共和国成立
+  brief: 阿尔及利亚危机使第四共和国难以维持，戴高乐重新执政。新宪法加强行政权，1962年公投又确立总统直接普选。
+  time: '1958'
+  people:
+  - 戴高乐
+  places:
+  - 巴黎
+  - 阿尔及尔
+  tags:
+  - 主要
+  - 制度
+  - 政权
+  references:
+  - https://www.elysee.fr/charles-de-gaulle
+  - https://www.vie-publique.fr/election-presidentielle-2027-regles-du-scrutin-role-du-president
+  related_events:
+  - f056cf5f-5eb8-5757-b9f2-a03a7fd35200
+  time_raw: 1958年
+  labels:
+    code:
+    - FR19
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 制度
+    importance:
+    - 主要
+    person_ids:
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: b3695341-41d2-5c21-8c5a-5434eb984072
+  title: 法国学生抗议与全国罢工
+  brief: 大学抗议遭遇警察干预后扩大，工人罢工使生产停顿。劳资谈判改善工资条件，政府解散议会并在选举中保住多数。
+  time: 1968-05
+  people:
+  - 戴高乐
+  places:
+  - 巴黎
+  - 南泰尔
+  tags:
+  - 主要
+  - 社会运动
+  - 劳工
+  references:
+  - https://www.elysee.fr/charles-de-gaulle
+  related_events:
+  - 60a8cb06-115b-5a30-948d-add47a2cbec7
+  time_raw: 1968年5月
+  labels:
+    code:
+    - FR20
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    importance:
+    - 主要
+    person_ids:
+    - 9a73c402-9e47-5506-b72e-0c624f278fe9
+- id: a5578b7c-c65d-5726-9943-f9065f339dd8
+  title: 密特朗当选与废除死刑
+  brief: 左翼首次赢得第五共和国总统选举。司法部长巴丹戴尔推动议会废除死刑，政党轮替带来刑事司法制度变化。
+  time: '1981'
+  people:
+  - 密特朗
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 政治
+  - 权利
+  references:
+  - https://www.elysee.fr/francois-mitterrand
+  - https://www.elysee.fr/emmanuel-macron/2024/02/09/disparition-de-robert-badinter
+  related_events:
+  - 60a8cb06-115b-5a30-948d-add47a2cbec7
+  time_raw: 1981年
+  labels:
+    code:
+    - FR21
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 政治
+    importance:
+    - 主要
+    person_ids:
+    - ecbdeca6-9f0c-530e-b3d1-49909b5ecc79

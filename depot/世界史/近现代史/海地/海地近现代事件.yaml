@@ -1,0 +1,62 @@
+version: 1
+document_id: 1d29c118-ea2e-508a-bd4a-17cf8163d48f
+events:
+- id: 5026b73d-eede-5efc-ab5d-7dff72df442c
+  title: 海地革命与独立
+  brief: 法国殖民地种植园的被奴役者大规模起义。革命者先争取废奴，又抵御法国远征军，最终建立海地。奴隶制下的自由问题由此改变大西洋政治。
+  time: 1791/1804
+  people:
+  - 杜桑·卢维杜尔
+  places:
+  - 圣多明各
+  - 海地
+  tags:
+  - 主要
+  - 革命
+  - 废奴
+  references:
+  - https://history.state.gov/countries/haiti
+  - https://www.un.org/en/observances/transatlantic-slave-trade
+  - https://history.state.gov/milestones/1784-1800/haitian-rev
+  related_events:
+  - a5795f1a-6422-5c31-a3f1-7a59588654b7
+  - 47575fa7-961c-57a7-8895-e0c6eaed26db
+  - 0dd496f6-72da-5406-9000-9c607f0bbb33
+  time_raw: 1791年—1804年
+  labels:
+    code:
+    - HT01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 革命
+    importance:
+    - 主要
+    person_ids:
+    - 87e65fd6-65b8-53b0-8269-300dfab3c1b2
+- id: 2afe9cc9-1ac1-5232-ae62-0d684d9f695f
+  title: 海地地震
+  brief: 地震摧毁住房、医院和政府设施，首都周边大量居民流离失所。救援物资进入与长期安置同时面临基础设施损毁的困难。
+  time: '2010-01-12'
+  places:
+  - 太子港
+  tags:
+  - 主要
+  - 灾害
+  - 民生
+  references:
+  - https://www.un.org/en/in-memoriam/haiti
+  time_raw: 2010年1月12日
+  labels:
+    code:
+    - HT02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 灾害
+    importance:
+    - 主要

@@ -1,0 +1,63 @@
+version: 1
+document_id: a9c62f48-9920-5665-9735-f3d0309ce349
+events:
+- id: 47080df7-b128-5dd3-b193-239e313e8198
+  title: 苏伊士运河国有化与苏伊士危机
+  brief: 纳赛尔宣布运河公司国有化后，以色列、英国和法国出兵。国际压力促使英法撤军，以军次年撤离，埃及保住运河控制权。
+  time: 1956-07/1956-12
+  people:
+  - 纳赛尔
+  places:
+  - 苏伊士运河
+  - 塞得港
+  tags:
+  - 主要
+  - 战争
+  - 贸易
+  references:
+  - https://history.state.gov/milestones/1953-1960/suez
+  related_events:
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  - f056cf5f-5eb8-5757-b9f2-a03a7fd35200
+  time_raw: 1956年7月—1956年12月
+  labels:
+    code:
+    - EG01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 89e6a41d-4ace-593e-98b6-e45c5bf1fa1e
+- id: a1fc8fbd-6fd4-5ce2-85b1-b44a975bda62
+  title: 戴维营协议与埃以和平条约
+  brief: 美国斡旋下，埃及和以色列先议定和平框架，随后缔结条约。双方建立正常关系，以色列分期撤出西奈半岛。
+  time: 1978-09/1979-03
+  places:
+  - 戴维营
+  - 华盛顿
+  tags:
+  - 主要
+  - 外交
+  - 和谈
+  references:
+  - https://history.state.gov/milestones/1977-1980/camp-david
+  related_events:
+  - d439c2d5-8db7-5e2d-a628-9c978c4eb517
+  - edd5cf48-8290-56bc-9b16-0f29848ab402
+  time_raw: 1978年9月—1979年3月
+  labels:
+    code:
+    - EG02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要

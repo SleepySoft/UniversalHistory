@@ -1,0 +1,29 @@
+version: 1
+document_id: 7ba9d9fd-8106-5c84-9b5e-c83d4bdd00cd
+events:
+- id: 92ac3e0c-789f-55d0-92d9-bf251b0ca05c
+  title: 穆斯塔法·凯末尔
+  brief: 土耳其民族运动领袖，共和国首任总统，推动世俗化、文字和教育改革，后获姓阿塔图尔克。
+  time: 1881/1938
+  people:
+  - 穆斯塔法·凯末尔
+  tags:
+  - 人物
+  - 建国
+  references:
+  - https://www.ktb.gov.tr/EN-103908/biography-of-ataturk.html
+  related_events:
+  - 3273c706-85d5-4941-90c1-9b4af239999e
+  - 30e5d3c0-1baf-50b7-a791-cac4e171c544
+  time_raw: 1881年—1938年
+  labels:
+    code:
+    - TRP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 建国
+    time_basis:
+    - 生卒年

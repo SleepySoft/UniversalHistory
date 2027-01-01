@@ -1,0 +1,38 @@
+version: 1
+document_id: e9bfb3e6-a2a7-5459-bddb-c4e96b7a2e38
+events:
+- id: 0056fc52-9aea-548d-b6c6-fd24c5b74502
+  title: 西属南美独立战争主阶段
+  brief: 西班牙王权危机促使地方成立自治机构。玻利瓦尔、圣马丁等组织跨地区作战，阿亚库乔战役摧毁王党主力，独立后的国家边界仍在变化。
+  time: 1810/1824
+  people:
+  - 西蒙·玻利瓦尔
+  places:
+  - 加拉加斯
+  - 波哥大
+  - 阿亚库乔
+  tags:
+  - 主要
+  - 独立
+  - 战争
+  references:
+  - https://postalmuseum.si.edu/exhibition/celebrating-hispanic-heritage-independence/sim%C3%B3n-bol%C3%ADvar
+  - https://history.state.gov/countries/venezuela
+  - https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/perucountrystudy00huds_0/perucountrystudy00huds_0.pdf
+  related_events:
+  - 47575fa7-961c-57a7-8895-e0c6eaed26db
+  - 5026b73d-eede-5efc-ab5d-7dff72df442c
+  time_raw: 1810年—1824年
+  labels:
+    code:
+    - LA01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+    person_ids:
+    - cd6e3d2f-79b7-5454-9356-39adc9a9bdd6

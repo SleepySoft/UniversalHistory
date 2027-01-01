@@ -1,0 +1,1878 @@
+version: 1
+document_id: 906bab10-8d92-5cce-b6bd-51c085ead619
+events:
+- id: 6977fe6e-9861-511f-9943-c4c508c603d6
+  title: 美国独立战争
+  brief: 征税与代表权之争演变为武装冲突。十三殖民地在法国等国援助下作战，英国最终在巴黎和约中承认美国独立。
+  time: 1775/1783
+  people:
+  - 华盛顿
+  places:
+  - 列克星敦
+  - 约克镇
+  - 巴黎
+  tags:
+  - 主要
+  - 战争
+  - 建国
+  references:
+  - https://www.loc.gov/classroom-materials/american-revolution/
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/
+  time_raw: 1775年—1783年
+  labels:
+    kind:
+    - event
+    code:
+    - US01
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - aad30600-f743-5dad-9705-fe771af8e484
+- id: af2d1a26-d0d1-526b-8882-ac6b6a6aadbf
+  title: 大陆会议通过独立宣言
+  brief: 代表以人民有权改变政府为理由宣布脱离英国。宣言中的平等主张也给日后废奴和妇女争权提供了语言。
+  time: '1776-07-04'
+  places:
+  - 费城
+  tags:
+  - 主要
+  - 建国
+  - 权利
+  part_of:
+  - 6977fe6e-9861-511f-9943-c4c508c603d6
+  references:
+  - https://guides.loc.gov/declaration-of-independence
+  - https://www.archives.gov/milestone-documents/list
+  related_events:
+  - 695cfede-a9a9-5bf5-af78-c09f75e89fa3
+  time_raw: 1776年7月4日
+  labels:
+    kind:
+    - event
+    code:
+    - US02
+    topic:
+    - 建国
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 695cfede-a9a9-5bf5-af78-c09f75e89fa3
+  title: 制宪与联邦政府成立
+  brief: 邦联难以直接征税偿债。新宪法把征税、对外贸易和国防等权力交给联邦，同时在代表名额分配上向蓄奴州妥协。
+  time: 1787/1789
+  people:
+  - 华盛顿
+  places:
+  - 费城
+  - 纽约
+  tags:
+  - 主要
+  - 制度
+  - 财政
+  references:
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/new-nation-1783-1815/overview/
+  - https://www.archives.gov/milestone-documents/list
+  related_events:
+  - 6977fe6e-9861-511f-9943-c4c508c603d6
+  - a5795f1a-6422-5c31-a3f1-7a59588654b7
+  time_raw: 1787年—1789年
+  labels:
+    kind:
+    - event
+    code:
+    - US03
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - aad30600-f743-5dad-9705-fe771af8e484
+- id: 513c9c6c-aee1-529b-beaa-b18788a36bf6
+  title: 权利法案获批准
+  brief: 首十条修正案为言论、信仰和刑事审判提供保障。它们起初主要限制联邦政府的权力。
+  time: '1791'
+  places:
+  - 美国
+  tags:
+  - 次主要
+  - 权利
+  - 制度
+  references:
+  - https://www.archives.gov/milestone-documents/list
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/new-nation-1783-1815/overview/
+  related_events:
+  - 695cfede-a9a9-5bf5-af78-c09f75e89fa3
+  time_raw: 1791年
+  labels:
+    kind:
+    - event
+    code:
+    - US04
+    topic:
+    - 权利
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0dd496f6-72da-5406-9000-9c607f0bbb33
+  title: 美国向法国购买路易斯安那
+  brief: 控制密西西比河出口有利于西部农产外运。美法交易没有取得内陆原住民族同意，土地争夺继续。
+  time: '1803'
+  places:
+  - 新奥尔良
+  - 密西西比河
+  tags:
+  - 主要
+  - 扩张
+  - 土地
+  references:
+  - https://guides.loc.gov/louisiana-purchase
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/new-nation-1783-1815/overview/
+  related_events:
+  - 695cfede-a9a9-5bf5-af78-c09f75e89fa3
+  - 5026b73d-eede-5efc-ab5d-7dff72df442c
+  time_raw: 1803年
+  labels:
+    kind:
+    - event
+    code:
+    - US05
+    topic:
+    - 扩张
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e1a32ac3-c31d-5f69-aaac-8c78cf99857b
+  title: 美英再战与北美边界维持
+  brief: 英国干预海运和边疆冲突推动美国宣战。战后疆界大体恢复，试图阻止美国向西扩张的原住民联盟受挫。
+  time: 1812/1815
+  places:
+  - 五大湖
+  - 新奥尔良
+  tags:
+  - 次主要
+  - 战争
+  - 海贸
+  references:
+  - https://www.archives.gov/milestone-documents/treaty-of-ghent
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/new-nation-1783-1815/overview/
+  related_events:
+  - 0dd496f6-72da-5406-9000-9c607f0bbb33
+  time_raw: 1812年—1815年
+  labels:
+    kind:
+    - event
+    code:
+    - US06
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 15926677-cf00-5eca-806b-d0067e9cb26d
+  title: 印第安人迁移法与血泪之路
+  brief: 联邦以条约和军队迫使东南部多个原住民族西迁。切罗基人被押离故土，大批居民在途中和营地死亡。
+  time: 1830/1839
+  places:
+  - 佐治亚
+  - 俄克拉何马
+  tags:
+  - 主要
+  - 土地
+  - 强制迁徙
+  references:
+  - https://guides.loc.gov/indian-removal-act/introduction
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/national-expansion-and-reform-1815-1880/overview/
+  related_events:
+  - 0dd496f6-72da-5406-9000-9c607f0bbb33
+  - e1a32ac3-c31d-5f69-aaac-8c78cf99857b
+  time_raw: 1830年—1839年
+  labels:
+    kind:
+    - event
+    code:
+    - US07
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 2d2629a7-4e46-5bd3-aa83-c553eceaf5bb
+  title: 美墨战争与西南领土割让
+  brief: 吞并得克萨斯后边界争执引发战争。美国获得加利福尼亚等大片土地，新领土能否蓄奴使南北矛盾激化。
+  time: 1846/1848
+  places:
+  - 得克萨斯
+  - 墨西哥城
+  - 加利福尼亚
+  tags:
+  - 主要
+  - 战争
+  - 奴隶制
+  references:
+  - https://history.state.gov/milestones/1830-1860/texas-annexation
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/national-expansion-and-reform-1815-1880/overview/
+  related_events:
+  - 0dd496f6-72da-5406-9000-9c607f0bbb33
+  time_raw: 1846年—1848年
+  labels:
+    kind:
+    - event
+    code:
+    - US08
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bd5c6109-2791-5a24-b212-5de5c95a1629
+  title: 美国内战
+  brief: 林肯当选后，维护奴隶制的南方多州脱离联邦。北方动员工业、铁路和兵源，战争目标逐渐扩展到解放奴隶。
+  time: 1861-04/1865-05
+  people:
+  - 林肯
+  places:
+  - 查尔斯顿
+  - 里士满
+  tags:
+  - 主要
+  - 战争
+  - 奴隶制
+  references:
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/civil-war-and-reconstruction-1861-1877/overview/
+  - https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/
+  related_events:
+  - 2d2629a7-4e46-5bd3-aa83-c553eceaf5bb
+  time_raw: 1861年4月—1865年5月
+  labels:
+    kind:
+    - event
+    code:
+    - US09
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 66b1ffe2-c889-5527-897d-1eb8d4c8bccc
+- id: ed787aec-5a1c-5838-ae26-6fce16434025
+  title: 宅地法开放联邦土地申请
+  brief: 定居者按规定居住耕种后可取得土地。西迁家庭得到机会，原住民的生活空间进一步缩小。
+  time: '1862'
+  places:
+  - 美国大平原
+  tags:
+  - 次主要
+  - 土地
+  - 移民
+  references:
+  - https://www.archives.gov/milestone-documents/homestead-act
+  related_events:
+  - 15926677-cf00-5eca-806b-d0067e9cb26d
+  - bd5c6109-2791-5a24-b212-5de5c95a1629
+  time_raw: 1862年
+  labels:
+    kind:
+    - event
+    code:
+    - US10
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0723b573-b043-5c9e-8e4d-c929fd669f34
+  title: 解放奴隶宣言生效
+  brief: 林肯宣布叛乱地区的奴隶获得自由，授权招募黑人参军。宣言未覆盖留在联邦的蓄奴边境州。
+  time: '1863-01-01'
+  people:
+  - 林肯
+  - 弗雷德里克·道格拉斯
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 权利
+  - 战争
+  part_of:
+  - bd5c6109-2791-5a24-b212-5de5c95a1629
+  references:
+  - https://www.archives.gov/milestone-documents/emancipation-proclamation
+  related_events:
+  - e3b59f99-dbb9-5633-adb8-f8dc3584a328
+  time_raw: 1863年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - US11
+    topic:
+    - 权利
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 66b1ffe2-c889-5527-897d-1eb8d4c8bccc
+    - 2f44e3f0-b491-58f9-8607-6af67f309c8b
+- id: f2d88e36-f1b5-54f5-9112-b986aa3587ba
+  title: 葛底斯堡战役
+  brief: 李将军率南军进攻宾夕法尼亚，在三天激战后撤退。北军阻止南方再次大举北侵，但战争仍持续近两年。
+  time: 1863-07
+  people:
+  - 林肯
+  places:
+  - 葛底斯堡
+  tags:
+  - 次主要
+  - 战争
+  - 军事
+  part_of:
+  - bd5c6109-2791-5a24-b212-5de5c95a1629
+  references:
+  - https://loc.gov/exhibits/civil-war-in-america/december-1862-october-1863.html
+  - https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/
+  time_raw: 1863年7月
+  labels:
+    kind:
+    - event
+    code:
+    - US55
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+    person_ids:
+    - 66b1ffe2-c889-5527-897d-1eb8d4c8bccc
+- id: e3b59f99-dbb9-5633-adb8-f8dc3584a328
+  title: 南方重建与公民权修宪
+  brief: 修宪废奴、确立公民权并禁止以种族为由剥夺选举权。联邦保护收缩后，暴力和地方立法又把许多黑人挡在票箱外。
+  time: 1865/1877
+  people:
+  - 弗雷德里克·道格拉斯
+  places:
+  - 美国南部
+  tags:
+  - 主要
+  - 制度
+  - 权利
+  references:
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/civil-war-and-reconstruction-1861-1877/overview/
+  - https://www.archives.gov/milestone-documents/13th-amendment
+  - https://www.archives.gov/founding-docs/amendments-11-27
+  related_events:
+  - bd5c6109-2791-5a24-b212-5de5c95a1629
+  - 0723b573-b043-5c9e-8e4d-c929fd669f34
+  time_raw: 1865年—1877年
+  labels:
+    kind:
+    - event
+    code:
+    - US12
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 2f44e3f0-b491-58f9-8607-6af67f309c8b
+- id: fcdf745b-55da-5eda-9359-dd10b756cc30
+  title: 美国向俄国购买阿拉斯加
+  brief: 俄国出售难以防守的北美属地，美国的太平洋沿岸版图向北延伸。生活在当地的原住民没有参与交易。
+  time: '1867'
+  places:
+  - 锡特卡
+  tags:
+  - 次主要
+  - 外交
+  - 扩张
+  references:
+  - https://history.state.gov/milestones/1866-1898/alaska-purchase
+  - https://guides.loc.gov/alaska-treaty
+  time_raw: 1867年
+  labels:
+    kind:
+    - event
+    code:
+    - US13
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 4cf0b273-56f5-5284-8c09-cd6d2ed1d1e5
+  title: 首条横贯美国大陆的铁路接轨
+  brief: 华工等劳动者穿越山地铺轨，东西海岸运输时间缩短。铁路沿线定居扩张也加速了平原部族失地。
+  time: '1869'
+  places:
+  - 犹他
+  tags:
+  - 次主要
+  - 交通
+  - 劳工
+  references:
+  - https://guides.loc.gov/chronicling-america-golden-spike/introduction
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900
+  related_events:
+  - ed787aec-5a1c-5838-ae26-6fce16434025
+  - a3bf7c51-534a-57fb-8f79-99ccf385df79
+  time_raw: 1869年
+  labels:
+    kind:
+    - event
+    code:
+    - US14
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: fe6411d9-9a46-5f0b-8b3a-62b2fffd9e48
+  title: 铁路降薪引发跨州大罢工
+  brief: 经济萧条中铁路公司再度降薪，停工沿铁路网蔓延。州民兵和联邦军队介入，工人与企业的冲突成为全国政治问题。
+  time: '1877'
+  places:
+  - 马丁斯堡
+  - 匹兹堡
+  tags:
+  - 次主要
+  - 劳工
+  - 工业
+  references:
+  - https://guides.loc.gov/this-month-in-business-history/july/great-railroad-strike-1877
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900
+  related_events:
+  - 4cf0b273-56f5-5284-8c09-cd6d2ed1d1e5
+  time_raw: 1877年
+  labels:
+    kind:
+    - event
+    code:
+    - US15
+    topic:
+    - 劳工
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a3bf7c51-534a-57fb-8f79-99ccf385df79
+  title: 美国通过排华法案
+  brief: 联邦暂停中国劳工入境，证件审查也妨碍在美华人往返与家庭团聚。排斥政策后来多次延长。
+  time: '1882'
+  places:
+  - 华盛顿
+  - 加利福尼亚
+  tags:
+  - 主要
+  - 移民
+  - 种族
+  references:
+  - https://history.state.gov/milestones/1866-1898/chinese-immigration
+  related_events:
+  - 4cf0b273-56f5-5284-8c09-cd6d2ed1d1e5
+  - 6b463d64-5501-59bf-9b08-6598e15ffacf
+  time_raw: 1882年
+  labels:
+    kind:
+    - event
+    code:
+    - US16
+    topic:
+    - 移民
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 38393965-2ac5-5c6d-8a13-bfa42fd5bc8a
+  title: 美西战争与海外扩张
+  brief: 美国击败西班牙，取得菲律宾、关岛和波多黎各。菲律宾独立力量随后转而对抗美国统治。
+  time: '1898'
+  places:
+  - 马尼拉
+  - 古巴
+  tags:
+  - 主要
+  - 战争
+  - 殖民
+  references:
+  - https://history.state.gov/milestones/1866-1898/spanish-american-war
+  related_events:
+  - c6450fcc-958f-52e8-86b0-4e2fa8407d9e
+  time_raw: 1898年
+  labels:
+    kind:
+    - event
+    code:
+    - US17
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c6450fcc-958f-52e8-86b0-4e2fa8407d9e
+  title: 美国提出对华门户开放照会
+  brief: 美国要求列强在华势力范围内保留平等贸易机会，又提出维护中国领土和行政完整，着眼于保障美国商业准入。
+  time: 1899/1900
+  places:
+  - 华盛顿
+  - 北京
+  tags:
+  - 次主要
+  - 外交
+  - 商贸
+  references:
+  - https://history.state.gov/milestones/1899-1913/hay-and-china
+  related_events:
+  - 38393965-2ac5-5c6d-8a13-bfa42fd5bc8a
+  - 1fca4f7e-3257-509a-a5a2-46a925af2f3c
+  - 8f596f00-d581-5fa4-a304-7ca7e02fdf66
+  time_raw: 1899年—1900年
+  labels:
+    kind:
+    - event
+    code:
+    - US18
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 4b3c5bc4-b4ec-5c9a-be59-317ef5e4c887
+  title: 美国决定退还部分庚子赔款用于教育
+  brief: 美国国会授权减免部分赔款，清政府把相应款项用于派遣留美学生等教育事业。留学渠道扩大与排华法律同时存在。
+  time: '1908'
+  places:
+  - 华盛顿
+  - 北京
+  tags:
+  - 主要
+  - 教育
+  - 外交
+  references:
+  - https://history.state.gov/historicaldocuments/frus1908/d64
+  - https://www.law.uchicago.edu/news/seeking-past-early-chinese-scholars-law-school
+  related_events:
+  - 93f46e2a-1ab7-5373-a9cb-a21dc60ffddc
+  - a3bf7c51-534a-57fb-8f79-99ccf385df79
+  time_raw: 1908年
+  labels:
+    kind:
+    - event
+    code:
+    - US62
+    topic:
+    - 教育
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b8927da4-2987-5d9e-94cd-46b3f61bc095
+  title: 美国参加第一次世界大战
+  brief: 德国恢复无限制潜艇战后美国对德宣战。征兵、借款和跨洋运输把美国的人员与工业力量投入欧洲战场。
+  time: 1917/1918
+  places:
+  - 华盛顿
+  - 法国
+  tags:
+  - 主要
+  - 战争
+  - 动员
+  references:
+  - https://history.state.gov/milestones/1914-1920/wwi
+  related_events:
+  - 16f3b094-e944-5d42-a8f6-173aac8b539c
+  - 2be58495-060f-54cb-a348-0b763b68b040
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  time_raw: 1917年—1918年
+  labels:
+    kind:
+    - event
+    code:
+    - US19
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9e96e8e6-78ef-5939-bd74-686e647bb1d8
+  title: 参议院拒绝批准凡尔赛和约
+  brief: 威尔逊推动成立国际联盟，参议员却对集体安全义务是否限制国会权力分歧严重，美国最终未加入国联。
+  time: 1919/1920
+  places:
+  - 巴黎
+  - 华盛顿
+  tags:
+  - 次主要
+  - 外交
+  - 制度
+  references:
+  - https://history.state.gov/milestones/1914-1920/league
+  related_events:
+  - b8927da4-2987-5d9e-94cd-46b3f61bc095
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  - 5b427e39-89e5-5505-936e-9f334ad087d9
+  time_raw: 1919年—1920年
+  labels:
+    kind:
+    - event
+    code:
+    - US20
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 264ac39a-728a-503d-9290-d1a116e1cffc
+  title: 妇女选举权修正案获批准
+  brief: 长期请愿、游行和各州争取投票权的运动促成第十九修正案。性别限制被禁止，种族歧视仍阻碍不少女性投票。
+  time: '1920'
+  people:
+  - 凯莉·查普曼·卡特
+  places:
+  - 美国
+  tags:
+  - 主要
+  - 权利
+  - 社会运动
+  references:
+  - https://www.archives.gov/milestone-documents/19th-amendment
+  related_events:
+  - e3b59f99-dbb9-5633-adb8-f8dc3584a328
+  time_raw: 1920年
+  labels:
+    kind:
+    - event
+    code:
+    - US21
+    topic:
+    - 权利
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 80e5e2b1-93d4-544e-bcc9-31df544c58a0
+- id: c7543cce-9b96-5c99-99c7-84b04103ba2f
+  title: 华盛顿会议限制海军军备
+  brief: 美英日等国约定主力舰吨位限制，九国公约重申在华机会均等。会议把太平洋军备和中国问题放在同一张谈判桌上。
+  time: 1921/1922
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 外交
+  - 海军
+  references:
+  - https://history.state.gov/milestones/1921-1936/naval-conference
+  related_events:
+  - c6450fcc-958f-52e8-86b0-4e2fa8407d9e
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  - cb8f2ea9-82e8-5ccf-991f-8482e40721a2
+  time_raw: 1921年—1922年
+  labels:
+    kind:
+    - event
+    code:
+    - US22
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b93fd5c4-126a-5835-8d51-52b9d77d8dee
+  title: 移民法收紧国别配额
+  brief: 新法按国籍来源分配配额，又以归化资格限制入境，进一步封堵日本等亚洲国家移民的渠道。
+  time: '1924'
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 移民
+  - 种族
+  references:
+  - https://history.state.gov/milestones/1921-1936/immigration-act
+  related_events:
+  - a3bf7c51-534a-57fb-8f79-99ccf385df79
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  time_raw: 1924年
+  labels:
+    kind:
+    - event
+    code:
+    - US23
+    topic:
+    - 移民
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 2b15cc03-2c31-546a-a0ff-5d822716be33
+  title: 股市崩盘与大萧条急剧收缩期
+  brief: 股价暴跌后，银行倒闭和信贷紧缩相互强化。失业与农产品跌价压低消费，1933年经济触底后就业恢复仍很缓慢。
+  time: 1929/1933
+  places:
+  - 纽约
+  - 美国
+  tags:
+  - 主要
+  - 金融
+  - 就业
+  references:
+  - https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/
+  related_events:
+  - b4ee403a-8567-5847-b064-2c0b1554e5a3
+  time_raw: 1929年—1933年
+  labels:
+    kind:
+    - event
+    code:
+    - US24
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 600e5e82-e2bc-5a95-b416-a88c080cdcef
+  title: 罗斯福新政
+  brief: 政府整顿银行、组织公共工程并建立社会保险。联邦开始更直接地承担救济责任，许多农工和家政工最初仍在保障之外。
+  time: 1933/1939
+  people:
+  - 富兰克林·罗斯福
+  places:
+  - 华盛顿
+  - 田纳西河流域
+  tags:
+  - 主要
+  - 经济
+  - 社会保障
+  references:
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/franklin-delano-roosevelt-and-the-new-deal/
+  - https://www.loc.gov/classroom-materials/new-deal/
+  related_events:
+  - 2b15cc03-2c31-546a-a0ff-5d822716be33
+  time_raw: 1933年—1939年
+  labels:
+    kind:
+    - event
+    code:
+    - US25
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 81cae5d9-1f8c-539d-94cc-bbc96cd2a42d
+- id: 7cb59ef7-3414-5655-b737-c7e05b2fe250
+  title: 社会保障法建立养老与失业保障
+  brief: 工资缴费支持老年保险，联邦与各州合作办理失业保障，工人家庭获得抵御收入中断的新途径。
+  time: '1935'
+  people:
+  - 富兰克林·罗斯福
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 民生
+  - 制度
+  part_of:
+  - 600e5e82-e2bc-5a95-b416-a88c080cdcef
+  references:
+  - https://www.archives.gov/milestone-documents/social-security-act
+  time_raw: 1935年
+  labels:
+    kind:
+    - event
+    code:
+    - US26
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+    person_ids:
+    - 81cae5d9-1f8c-539d-94cc-bbc96cd2a42d
+- id: 4d8caa0c-8df2-5b1e-be24-59a8768dd8c8
+  title: 美国通过租借法案
+  brief: 美国总统获得向关系美国防务的国家转让物资的权限。英国、中国和苏联先后得到援助，美国参战前已深度介入战时供应。
+  time: 1941-03
+  people:
+  - 富兰克林·罗斯福
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 援助
+  - 工业
+  references:
+  - https://www.archives.gov/milestone-documents/lend-lease-act
+  - https://history.state.gov/milestones/1937-1945/us-soviet
+  related_events:
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  time_raw: 1941年3月
+  labels:
+    kind:
+    - event
+    code:
+    - US56
+    topic:
+    - 援助
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 81cae5d9-1f8c-539d-94cc-bbc96cd2a42d
+- id: 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  title: 美国参战与战时工业动员
+  brief: 珍珠港遇袭后美国投入两洋战争。工厂转产军需，女性和黑人进入更多工业岗位，配给与征兵改变家庭生活。
+  time: 1941-12/1945-09
+  people:
+  - 富兰克林·罗斯福
+  places:
+  - 美国
+  - 太平洋
+  - 欧洲
+  tags:
+  - 主要
+  - 战争
+  - 工业
+  references:
+  - https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/world-war-ii/
+  - https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific
+  related_events:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  - 61c822ea-0a1e-582c-8308-ccdff37bf220
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  time_raw: 1941年12月—1945年9月
+  labels:
+    kind:
+    - event
+    code:
+    - US27
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 81cae5d9-1f8c-539d-94cc-bbc96cd2a42d
+- id: b5ef8fab-8d7e-5769-9ef3-4303d8555ca6
+  title: 美国强制迁移和拘禁日裔居民
+  brief: 军方依据第9066号行政令划出禁区。包括美国公民在内的大批日裔居民被迫离开住所和生意，迁入拘禁营。
+  time: 1942/1945
+  places:
+  - 美国西海岸
+  tags:
+  - 次主要
+  - 权利
+  - 战争
+  part_of:
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  references:
+  - https://www.loc.gov/classroom-materials/immigration/japanese/behind-the-wire/
+  related_events:
+  - b93fd5c4-126a-5835-8d51-52b9d77d8dee
+  time_raw: 1942年—1945年
+  labels:
+    kind:
+    - event
+    code:
+    - US28
+    topic:
+    - 权利
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 8d23e970-a16e-5de3-beef-f244080cf5fb
+  title: 布雷顿森林会议规划战后货币体系
+  brief: 盟国代表设计国际货币基金组织和国际复兴开发银行，以汇率合作、短期融资和重建贷款应对战间期的金融动荡。
+  time: '1944'
+  places:
+  - 布雷顿森林
+  tags:
+  - 主要
+  - 金融
+  - 国际秩序
+  references:
+  - https://history.state.gov/milestones/1937-1945/bretton-woods
+  related_events:
+  - 2b15cc03-2c31-546a-a0ff-5d822716be33
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  time_raw: 1944年
+  labels:
+    kind:
+    - event
+    code:
+    - US29
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 62b1f65a-2112-5ec1-8520-c5bb9394e0be
+  title: 退伍军人权利法案通过
+  brief: 联邦为退伍军人提供学费资助和住房贷款担保。战后更多家庭能够升学或置业，地方隔离和信贷歧视却限制黑人老兵受益。
+  time: '1944'
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 教育
+  - 住房
+  references:
+  - https://www.archives.gov/milestone-documents/servicemens-readjustment-act
+  related_events:
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  time_raw: 1944年
+  labels:
+    kind:
+    - event
+    code:
+    - US57
+    topic:
+    - 教育
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d6aa1613-090e-5eca-ad1b-696ce30322a9
+  title: 旧金山会议签署联合国宪章
+  brief: 与会国同意由安全理事会承担维护和平的主要责任。常任理事国否决权保障大国参与，也限制了对大国采取集体行动的能力。
+  time: '1945'
+  places:
+  - 旧金山
+  tags:
+  - 主要
+  - 外交
+  - 国际秩序
+  references:
+  - https://history.state.gov/milestones/1937-1945/un
+  related_events:
+  - 9e96e8e6-78ef-5939-bd74-686e647bb1d8
+  - 80a45ca8-02e4-5a23-aa4e-74048a933b33
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  - aa375953-5103-59d7-93f2-8499248144e9
+  time_raw: 1945年
+  labels:
+    kind:
+    - event
+    code:
+    - US30
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8fb24ead-2da7-5ca1-a75f-97680c9ef2c9
+  title: 杜鲁门主义提出援助希腊和土耳其
+  brief: 英国难以继续承担援助，美国要求国会拨款接手。政府把地区危机解释为遏制共产主义扩张的一部分。
+  time: '1947'
+  places:
+  - 华盛顿
+  - 希腊
+  - 土耳其
+  tags:
+  - 次主要
+  - 冷战
+  - 外援
+  references:
+  - https://history.state.gov/departmenthistory/short-history/truman
+  related_events:
+  - 0d8dbedd-05ca-5af4-a54c-876b407dbc7b
+  time_raw: 1947年
+  labels:
+    kind:
+    - event
+    code:
+    - US31
+    topic:
+    - 冷战
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 96c89eb8-c4c6-5263-99f9-c889d89e61d0
+  title: 马歇尔计划援助欧洲复兴
+  brief: 美国提供资金和物资，受援国协调重建。苏联拒绝参加并阻止东欧国家加入，欧洲经济合作逐渐分成两套体系。
+  time: 1948/1952
+  places:
+  - 西欧
+  tags:
+  - 主要
+  - 经济
+  - 冷战
+  references:
+  - https://history.state.gov/milestones/1945-1952/marshall-plan
+  related_events:
+  - 8fb24ead-2da7-5ca1-a75f-97680c9ef2c9
+  - d6e17625-b37a-5081-a3f5-226232629e01
+  time_raw: 1948年—1952年
+  labels:
+    kind:
+    - event
+    code:
+    - US32
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: dee0f89a-ab13-5d20-936a-d1fd2c151606
+  title: 北大西洋公约签署
+  brief: 美国、加拿大和西欧十国约定集体防御，把北美安全承诺长期延伸至欧洲。
+  time: '1949'
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 冷战
+  - 同盟
+  references:
+  - https://history.state.gov/milestones/1945-1952/nato
+  related_events:
+  - 96c89eb8-c4c6-5263-99f9-c889d89e61d0
+  - d6e17625-b37a-5081-a3f5-226232629e01
+  - 07ce21ec-ceb0-5427-b6a6-dd0543d2cd89
+  time_raw: 1949年
+  labels:
+    kind:
+    - event
+    code:
+    - US33
+    topic:
+    - 冷战
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bdb5ff52-aa9e-550d-8b66-156e467eeb18
+  title: 美国决定出兵朝鲜并接掌联合国军指挥
+  brief: 朝鲜人民军南下后，杜鲁门先派海空力量，继而投入地面部队。安理会建议由美国统一指挥参战部队，杜鲁门任命麦克阿瑟担任司令。
+  time: 1950-06-27/1950-07-08
+  places:
+  - 华盛顿
+  - 朝鲜半岛
+  tags:
+  - 主要
+  - 战争
+  - 冷战
+  part_of:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  references:
+  - https://www.eisenhowerlibrary.gov/research/online-documents/korean-war
+  - https://www.archives.gov/education/lessons/korean-conflict
+  related_events:
+  - 6468cb87-f50d-5a80-b20f-cbc2705f7a19
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - e681c71f-8c61-5027-a39d-8354353d5981
+  time_raw: 1950年6月27日—1950年7月8日
+  labels:
+    kind:
+    - event
+    code:
+    - US34
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 33fe5a07-91aa-56d6-98f4-afb3aed68cf6
+  title: 布朗案裁定公立学校种族隔离违宪
+  brief: 黑人家庭挑战学校隔离，最高法院认定分校教育本身不平等。南方各地抵制使判决落实延宕多年。
+  time: '1954'
+  places:
+  - 华盛顿
+  - 托皮卡
+  tags:
+  - 主要
+  - 权利
+  - 教育
+  references:
+  - https://www.archives.gov/milestone-documents/brown-v-board-of-education
+  related_events:
+  - e3b59f99-dbb9-5633-adb8-f8dc3584a328
+  time_raw: 1954年
+  labels:
+    kind:
+    - event
+    code:
+    - US35
+    topic:
+    - 权利
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: ff45bfce-f9bd-5d07-8852-457e103110e6
+  title: 联邦援助公路法推动州际高速公路建设
+  brief: 联邦承担州际公路建设的大部分费用。公路缩短货运时间并促进郊区发展，穿城线路也迫使许多社区拆迁。
+  time: '1956'
+  places:
+  - 美国
+  tags:
+  - 次主要
+  - 交通
+  - 城市
+  references:
+  - https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act
+  related_events:
+  - 62b1f65a-2112-5ec1-8520-c5bb9394e0be
+  time_raw: 1956年
+  labels:
+    kind:
+    - event
+    code:
+    - US58
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 07195f31-8601-56d1-b40e-e60e061e8aa9
+  title: 古巴导弹危机
+  brief: 美国发现苏联在古巴部署导弹后实施海上隔离。苏联同意撤弹，美国承诺不入侵古巴，并秘密同意撤出土耳其的美方导弹。
+  time: 1962-10
+  people:
+  - 赫鲁晓夫
+  - 肯尼迪
+  places:
+  - 古巴
+  - 华盛顿
+  - 莫斯科
+  tags:
+  - 主要
+  - 冷战
+  - 核武器
+  references:
+  - https://history.state.gov/milestones/1961-1968/cuban-missile-crisis
+  related_events:
+  - 10ee8ba1-e283-58af-85b1-1dbee14d3ec0
+  - f957b484-6f43-5400-864f-55ffdd28f58d
+  time_raw: 1962年10月
+  labels:
+    kind:
+    - event
+    code:
+    - US36
+    topic:
+    - 冷战
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 50b29913-a6bf-5b51-96ea-45012c25d6d5
+    - 381c58d5-fdc3-55c1-8fed-c5d5f8432e35
+- id: df0f0081-04ae-52a8-ae5f-dabc42897659
+  title: 民权法与投票权法相继通过
+  brief: 抗议者挑战公共场所隔离和登记障碍。联邦立法禁止多类歧视，并授权联邦干预歧视性的选民登记程序。
+  time: 1964/1965
+  people:
+  - 马丁·路德·金
+  places:
+  - 华盛顿
+  - 塞尔玛
+  tags:
+  - 主要
+  - 权利
+  - 社会运动
+  references:
+  - https://www.archives.gov/milestone-documents/civil-rights-act
+  - https://www.archives.gov/milestone-documents/voting-rights-act
+  related_events:
+  - 33fe5a07-91aa-56d6-98f4-afb3aed68cf6
+  - 264ac39a-728a-503d-9290-d1a116e1cffc
+  - d09b9f91-8740-50cd-9507-d62b7ea54332
+  time_raw: 1964年—1965年
+  labels:
+    kind:
+    - event
+    code:
+    - US37
+    topic:
+    - 权利
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - 5c055296-01f3-5c03-9446-7303ab38ddee
+- id: ccb56641-0b6d-580e-b3af-31fea698336e
+  title: 东京湾决议后美军扩大越战直至撤军
+  brief: 国会授权后，美军扩大轰炸并派出地面作战部队。伤亡和征兵激起反战压力，巴黎协定促成美军撤离，越南战事仍延续到1975年。
+  time: 1964-08/1973-03
+  places:
+  - 越南
+  - 华盛顿
+  - 巴黎
+  tags:
+  - 主要
+  - 战争
+  - 反战
+  references:
+  - https://history.state.gov/milestones/1961-1968/gulf-of-tonkin
+  - https://history.state.gov/milestones/1969-1976/ending-vietnam
+  related_events:
+  - 3eed6d8d-0575-5c81-90b8-6ead3cbead06
+  - bdb5ff52-aa9e-550d-8b66-156e467eeb18
+  time_raw: 1964年8月—1973年3月
+  labels:
+    kind:
+    - event
+    code:
+    - US38
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1d903633-7b36-5826-a96f-b3ec459afd72
+  title: 移民与国籍法改革
+  brief: 新法废除以国籍来源为基础的配额制度，强调亲属团聚和职业资格，扩大亚洲移民合法进入美国的机会。
+  time: '1965'
+  places:
+  - 纽约
+  tags:
+  - 主要
+  - 移民
+  - 家庭
+  references:
+  - https://prologue.blogs.archives.gov/2015/09/17/fifty-year-later-a-brief-history-of-the-immigration-act-of-1965/
+  related_events:
+  - b93fd5c4-126a-5835-8d51-52b9d77d8dee
+  - df0f0081-04ae-52a8-ae5f-dabc42897659
+  time_raw: 1965年
+  labels:
+    kind:
+    - event
+    code:
+    - US59
+    topic:
+    - 移民
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 247c20f1-dd09-5475-bb4f-f8e7637b052a
+  title: 阿波罗十一号实现载人登月
+  brief: 宇航员登上月球并返回地球。美苏竞赛把火箭、计算和通信领域的长期投入集中到一个可验证的目标上。
+  time: 1969-07
+  people:
+  - 尼尔·阿姆斯特朗
+  places:
+  - 肯尼迪航天中心
+  - 月球
+  tags:
+  - 次主要
+  - 科技
+  - 冷战
+  references:
+  - https://www.nasa.gov/mission/apollo-11/
+  related_events:
+  - 58a0597f-22c4-5ccf-b2b3-28756f34a2f1
+  - f9f2d7fe-1204-53f1-a9b4-13545195d132
+  time_raw: 1969年7月
+  labels:
+    kind:
+    - event
+    code:
+    - US39
+    topic:
+    - 科技
+    importance:
+    - 次主要
+    review:
+    - 待复核
+    person_ids:
+    - 0d4e7286-24cb-5ce1-89d4-0e888d7cf8db
+- id: 90100167-8356-50ae-baa9-cea47b03d0ca
+  title: 尼克松暂停美元兑换黄金
+  brief: 海外美元债权不断增加，美国暂停外国官方持有者按固定价格兑换黄金，战后固定汇率安排走向瓦解。
+  time: '1971'
+  people:
+  - 尼克松
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 金融
+  - 贸易
+  references:
+  - https://history.state.gov/milestones/1969-1976/nixon-shock
+  related_events:
+  - 8d23e970-a16e-5de3-beef-f244080cf5fb
+  - 153cb5cd-9b3e-5c70-817a-01e1074a7f72
+  time_raw: 1971年
+  labels:
+    kind:
+    - event
+    code:
+    - US40
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - ad99941b-50d5-5389-82b7-9b7518df8c4c
+- id: bd5ecca6-cb40-50af-aca9-85b9bef56d8d
+  title: 基辛格秘密访华
+  brief: 尼克松派基辛格经巴基斯坦秘密到北京与周恩来会谈，商定总统访华安排。中美开始在越战和中苏对立的背景下直接沟通。
+  time: 1971-07
+  people:
+  - 尼克松
+  - 周恩来
+  places:
+  - 北京
+  tags:
+  - 次主要
+  - 外交
+  - 冷战
+  references:
+  - https://history.state.gov/historicaldocuments/frus1969-76v13/d283
+  - https://history.state.gov/historicaldocuments/frus1969-76v17/d125
+  related_events:
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - f37f608e-312f-58f5-b4d8-d2196b173740
+  - ccb56641-0b6d-580e-b3af-31fea698336e
+  time_raw: 1971年7月
+  labels:
+    kind:
+    - event
+    code:
+    - US60
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+    person_ids:
+    - ad99941b-50d5-5389-82b7-9b7518df8c4c
+    - 11cfea46-4a07-520e-aa6b-152b6d9dde01
+- id: bac46908-1a51-5dcc-9d49-f001b34e8eae
+  title: 美苏签署首轮限制战略武器协议
+  brief: 尼克松与勃列日涅夫同意限制反导系统和部分战略导弹发射装置。双方仍能通过改进弹头继续竞争。
+  time: '1972'
+  people:
+  - 尼克松
+  places:
+  - 莫斯科
+  tags:
+  - 主要
+  - 冷战
+  - 军控
+  references:
+  - https://history.state.gov/milestones/1969-1976/salt
+  related_events:
+  - 07195f31-8601-56d1-b40e-e60e061e8aa9
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - 7f1f809c-1cf2-52aa-84c1-cd0ff41b40b7
+  time_raw: 1972年
+  labels:
+    kind:
+    - event
+    code:
+    - US41
+    topic:
+    - 冷战
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - ad99941b-50d5-5389-82b7-9b7518df8c4c
+- id: 5789e193-f40a-5e54-b9a7-1e2fad9c661f
+  title: 水门事件与尼克松辞职
+  brief: 民主党总部被闯入后，记者调查、国会听证和法院要求交出录音逐步揭开掩盖行动。尼克松在弹劾压力下辞职。
+  time: 1972/1974
+  people:
+  - 尼克松
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 制度
+  - 监督
+  references:
+  - https://www.archives.gov/education/lessons/watergate-constitution/chronology.html
+  - https://visit.archives.gov/whats-on/explore-exhibits/president-resigns-50-years-later
+  related_events:
+  - ccb56641-0b6d-580e-b3af-31fea698336e
+  time_raw: 1972年—1974年
+  labels:
+    kind:
+    - event
+    code:
+    - US43
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+    person_ids:
+    - ad99941b-50d5-5389-82b7-9b7518df8c4c
+- id: 8eae0feb-3fd3-5c73-949f-38c814d2fd52
+  title: 石油禁运冲击美国经济
+  brief: 阿拉伯产油国实施禁运，汽油短缺和油价上涨冲击依赖汽车的家庭。能源成本加剧已有的通胀压力。
+  time: 1973/1974
+  places:
+  - 美国
+  - 中东
+  tags:
+  - 次主要
+  - 能源
+  - 通胀
+  references:
+  - https://www.federalreservehistory.org/essays/great-inflation
+  - https://history.state.gov/milestones/1969-1976/oil-embargo
+  related_events:
+  - 410ef5a9-6ab1-577e-8566-d82ff7dfcb0a
+  - 90100167-8356-50ae-baa9-cea47b03d0ca
+  - d439c2d5-8db7-5e2d-a628-9c978c4eb517
+  time_raw: 1973年—1974年
+  labels:
+    kind:
+    - event
+    code:
+    - US42
+    topic:
+    - 能源
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b487fd85-2b1b-504e-a17c-efb09115899b
+  title: 沃尔克紧缩货币遏制通胀
+  brief: 美联储收紧货币，借款成本急升。通胀回落的代价包括经济衰退、失业和高负债行业承压。
+  time: 1979/1982
+  places:
+  - 美国
+  tags:
+  - 主要
+  - 金融
+  - 就业
+  references:
+  - https://www.federalreservehistory.org/essays/great-inflation
+  related_events:
+  - 8eae0feb-3fd3-5c73-949f-38c814d2fd52
+  time_raw: 1979年—1982年
+  labels:
+    kind:
+    - event
+    code:
+    - US44
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 80453eb9-960f-576d-971d-abb641576535
+  title: 美国制定与台湾关系法
+  brief: 中美建交后，美国国会以国内法规定对台非官方关系及提供防御性装备等事项，成为此后美国处理台海事务的重要法律依据。
+  time: '1979-04-10'
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 外交
+  - 制度
+  references:
+  - https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg14.pdf?inline=1
+  related_events:
+  - e8c9338a-a560-5bc1-9065-89f4afa4dd60
+  - 572d2855-7830-5b15-910e-b09355b20dd9
+  - c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  time_raw: 1979年4月10日
+  labels:
+    kind:
+    - event
+    code:
+    - US63
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e7f6489e-21f7-56e1-a718-959364fe00d6
+  title: 里根政府推动减税
+  brief: 新政府主张通过降低边际税率刺激投资，国会通过分阶段减税法案。减税、国防开支与衰退共同加重预算压力。
+  time: '1981'
+  people:
+  - 里根
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 财政
+  - 分配
+  references:
+  - https://web.stanford.edu/dept/press/cgi-bin/yawp/chapter-27-the-triumph-of-the-right.html
+  - https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-proposed-package-the-program-for-economic-recovery
+  related_events:
+  - b487fd85-2b1b-504e-a17c-efb09115899b
+  time_raw: 1981年
+  labels:
+    kind:
+    - event
+    code:
+    - US61
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+    person_ids:
+    - 6868834d-dff6-5a1a-bf58-7b56369da29c
+- id: 2d82a991-b030-5234-b3a1-2f517974d3dc
+  title: 美国主导多国部队进行海湾战争
+  brief: 伊拉克入侵科威特后，美国组织多国部队进驻海湾。空袭与地面作战迫使伊军撤出科威特，萨达姆政权仍在。
+  time: 1990/1991
+  places:
+  - 科威特
+  - 伊拉克
+  - 沙特阿拉伯
+  tags:
+  - 主要
+  - 战争
+  - 能源
+  references:
+  - https://history.state.gov/milestones/1989-1992/gulf-war
+  related_events:
+  - 9d63efd1-a5f9-5bd6-852b-b9e63af12453
+  time_raw: 1990年—1991年
+  labels:
+    kind:
+    - event
+    code:
+    - US45
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4f15f6ae-948c-531d-9771-032a02208954
+  title: 北美自由贸易协定生效
+  brief: 三国分阶段降低贸易壁垒，汽车等行业跨境分工加深。企业和消费者获得新选择，部分制造业社区承受岗位转移压力。
+  time: '1994'
+  places:
+  - 美国
+  - 加拿大
+  - 墨西哥
+  tags:
+  - 次主要
+  - 贸易
+  - 就业
+  references:
+  - https://www.americanyawp.com/text/30-the-recent-past/
+  related_events:
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  time_raw: 1994年
+  labels:
+    kind:
+    - event
+    code:
+    - US46
+    topic:
+    - 贸易
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 89d1bbcb-c560-541c-ba30-6162fa4782c8
+  title: 九一一恐怖袭击
+  brief: 基地组织成员劫持客机袭击世界贸易中心和五角大楼，另一架客机坠毁。大规模平民伤亡推动反恐成为国家安全重点。
+  time: '2001-09-11'
+  places:
+  - 纽约
+  - 阿灵顿
+  - 宾夕法尼亚
+  tags:
+  - 主要
+  - 安全
+  - 社会
+  references:
+  - https://www.georgewbushlibrary.gov/research/topic-guides/the-war-in-afghanistan
+  - https://www.americanyawp.com/text/30-the-recent-past/
+  related_events:
+  - c17e3ac1-8d1c-5d2b-8ff6-d396f219d873
+  time_raw: 2001年9月11日
+  labels:
+    kind:
+    - event
+    code:
+    - US47
+    topic:
+    - 安全
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c17e3ac1-8d1c-5d2b-8ff6-d396f219d873
+  title: 美国在阿富汗作战及撤军
+  brief: 美国及盟友推翻庇护基地组织的塔利班政权，随后陷入长期反叛乱作战。撤军末期阿富汗政府瓦解，塔利班重新掌权。
+  time: 2001-10/2021-08
+  places:
+  - 阿富汗
+  - 喀布尔
+  tags:
+  - 主要
+  - 战争
+  - 反恐
+  references:
+  - https://www.georgewbushlibrary.gov/research/topic-guides/the-war-in-afghanistan
+  - https://media.defense.gov/2022/Aug/16/2003058233/-1/-1/1/LEAD%20INSPECTOR%20GENERAL%20FOR%20OPERATION%20FREEDOM%E2%80%99S%20SENTINEL%20AND%20OPERATION%20ENDURING%20SENTINEL%20-%20APRIL%201%2C%202022%20%E2%80%93%20JUNE%2030%2C%202022.PDF
+  related_events:
+  - 89d1bbcb-c560-541c-ba30-6162fa4782c8
+  - 5dcd5179-469a-5cda-a87b-cd647391c457
+  time_raw: 2001年10月—2021年8月
+  labels:
+    kind:
+    - event
+    code:
+    - US48
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9d63efd1-a5f9-5bd6-852b-b9e63af12453
+  title: 美国入侵伊拉克至首轮大规模撤军
+  brief: 美英等国以大规模杀伤性武器威胁等理由开战，未找到所称库存。政权倒台后，叛乱和教派暴力长期威胁平民。
+  time: 2003-03/2011-12
+  places:
+  - 巴格达
+  - 伊拉克
+  tags:
+  - 主要
+  - 战争
+  - 占领
+  references:
+  - https://www.georgewbushlibrary.gov/research/topic-guides/the-iraq-war
+  - https://www.americanyawp.com/text/30-the-recent-past/
+  related_events:
+  - 2d82a991-b030-5234-b3a1-2f517974d3dc
+  - 89d1bbcb-c560-541c-ba30-6162fa4782c8
+  time_raw: 2003年3月—2011年12月
+  labels:
+    kind:
+    - event
+    code:
+    - US49
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8d9d61e7-d634-5fc3-bcce-c1161a917c88
+  title: 次贷危机与美国经济大衰退
+  brief: 房价下跌使抵押贷款违约增多，证券化把损失传入金融机构。信贷收缩和裁员相互推动，许多家庭同时失去住房与收入保障。
+  time: 2007-12/2009-06
+  places:
+  - 美国
+  - 纽约
+  tags:
+  - 主要
+  - 金融
+  - 民生
+  references:
+  - https://www.federalreservehistory.org/essays/great-recession-of-200709
+  related_events:
+  - ff551d77-2e68-53a3-ae81-62d51391cdea
+  time_raw: 2007年12月—2009年6月
+  labels:
+    kind:
+    - event
+    code:
+    - US50
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9e260548-d1a0-54a7-b6c4-24f7a45274fc
+  title: 美国通过平价医疗法案
+  brief: 法案以保险市场、补贴和扩大医疗补助等办法降低无保险人口比例，并限制保险公司以既往病史拒保。
+  time: '2010'
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 民生
+  - 医疗
+  references:
+  - https://obamawhitehouse.archives.gov/realitycheck/healthreform/healthcare-overview
+  related_events:
+  - 7cb59ef7-3414-5655-b737-c7e05b2fe250
+  time_raw: 2010年
+  labels:
+    kind:
+    - event
+    code:
+    - US51
+    topic:
+    - 民生
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9bc37d10-ad12-515a-bc94-2e9ebef37f5b
+  title: 疫情救济法案出台
+  brief: 停业和失业骤增，联邦通过现金补助、额外失业救济和企业贷款支撑家庭与雇佣关系，快速发放也增加审核难度。
+  time: '2020'
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 民生
+  - 财政
+  references:
+  - https://files.gao.gov/reports/104237/index.html
+  related_events:
+  - 8d9d61e7-d634-5fc3-bcce-c1161a917c88
+  time_raw: 2020年
+  labels:
+    kind:
+    - event
+    code:
+    - US52
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: b5d6a496-0cfa-5a8b-9658-eb5bccdeb8a4
+  title: 芯片与科学法案扶持本土制造
+  brief: 美国以建厂补助和研发支持吸引半导体投资。供应链安全开始更直接地影响企业选址。
+  time: '2022'
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 工业
+  - 科技
+  references:
+  - https://www.nist.gov/chips
+  related_events:
+  - 58c1146b-6c36-51f6-be78-267379bc535c
+  time_raw: 2022年
+  labels:
+    kind:
+    - event
+    code:
+    - US53
+    topic:
+    - 工业
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d3eb8f36-66fe-5094-bf01-72be15c2802e
+  title: 美国宣布新一轮进口关税安排
+  brief: 总统行政令提出普遍基准税率和区别税率，引发贸易伙伴应对。此处记录公布时的安排，后续调整另计。
+  time: '2025-04-02'
+  places:
+  - 华盛顿
+  tags:
+  - 次主要
+  - 贸易
+  - 外交
+  references:
+  - https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/
+  related_events:
+  - 58c1146b-6c36-51f6-be78-267379bc535c
+  - b5d6a496-0cfa-5a8b-9658-eb5bccdeb8a4
+  time_raw: 2025年4月2日
+  labels:
+    kind:
+    - event
+    code:
+    - US54
+    topic:
+    - 贸易
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d09b9f91-8740-50cd-9507-d62b7ea54332
+  title: 华盛顿就业与自由大游行
+  brief: 民权和劳工团体共同争取就业机会、平等教育与反歧视立法。马丁·路德·金在林肯纪念堂前发表演说。
+  time: '1963-08-28'
+  people:
+  - 马丁·路德·金
+  places:
+  - 华盛顿
+  tags:
+  - 主要
+  - 社会运动
+  - 权利
+  references:
+  - https://wwws.loc.gov/exhibits/civil-rights-act/civil-rights-era.html
+  - https://www.nps.gov/subjects/civilrights/martin-luther-king.htm
+  related_events:
+  - 33fe5a07-91aa-56d6-98f4-afb3aed68cf6
+  - df0f0081-04ae-52a8-ae5f-dabc42897659
+  time_raw: 1963年8月28日
+  labels:
+    code:
+    - US64
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    importance:
+    - 主要
+    person_ids:
+    - 5c055296-01f3-5c03-9446-7303ab38ddee

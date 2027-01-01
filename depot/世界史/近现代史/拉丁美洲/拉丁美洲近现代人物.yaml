@@ -1,0 +1,28 @@
+version: 1
+document_id: d8a3567c-99b7-502d-8b4c-d02217892c75
+events:
+- id: cd6e3d2f-79b7-5454-9356-39adc9a9bdd6
+  title: 西蒙·玻利瓦尔
+  brief: 出生于加拉加斯，率领跨安第斯山的独立战争，推动建立大哥伦比亚共和国，未能长期维持统一。
+  time: 1783/1830
+  people:
+  - 西蒙·玻利瓦尔
+  tags:
+  - 人物
+  - 独立
+  references:
+  - https://postalmuseum.si.edu/exhibition/celebrating-hispanic-heritage-independence/sim%C3%B3n-bol%C3%ADvar
+  related_events:
+  - 0056fc52-9aea-548d-b6c6-fd24c5b74502
+  time_raw: 1783年—1830年
+  labels:
+    code:
+    - LAP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 独立
+    time_basis:
+    - 生卒年

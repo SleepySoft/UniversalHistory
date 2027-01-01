@@ -1,0 +1,167 @@
+version: 1
+document_id: 820e02d9-df45-55c1-97d9-187e9d87b17b
+events:
+- id: 6563122a-625d-5062-af5d-b92c14586dd5
+  title: 罗伯斯庇尔
+  brief: 雅各宾派政治家，参加公共安全委员会，支持革命时期的紧急统治。热月政变后被处决。
+  time: 1758/1794
+  people:
+  - 罗伯斯庇尔
+  tags:
+  - 人物
+  - 革命
+  references:
+  - https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/robespierre-10-mai-1793
+  - https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-terreur
+  related_events:
+  - d99de681-a9a1-5d55-a40d-f855c3d3a662
+  time_raw: 1758年—1794年
+  labels:
+    code:
+    - FRP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 革命
+    time_basis:
+    - 生卒年
+- id: d486b6f0-fb76-52f4-a027-646a0d0c1e45
+  title: 拿破仑·波拿巴
+  brief: 法国革命战争中的将领，通过雾月政变掌权，后称帝。其战争和制度改革改变欧洲政治版图，滑铁卢后被放逐。
+  time: 1769/1821
+  people:
+  - 拿破仑·波拿巴
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.elysee.fr/la-presidence/le-senatus-consulte-organique-du-28-floreal-an-xii
+  - https://www.nam.ac.uk/explore/battle-waterloo?page=1
+  related_events:
+  - b7b673f4-1ec9-5b33-b6b6-be1af15dfa93
+  - 47575fa7-961c-57a7-8895-e0c6eaed26db
+  - 2d877fdf-cbfb-5e34-b8d3-292a061a35f4
+  - 7e8bd4a6-d27e-592c-99cf-bf7d93729155
+  - 23b546d6-d4f2-578a-9a94-74ad6cdd41cf
+  time_raw: 1769年—1821年
+  labels:
+    code:
+    - FRP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年
+- id: 77e8d54a-2b0e-5a88-bfa9-0a2074dabbf7
+  title: 拿破仑三世
+  brief: 第二共和国总统路易·拿破仑，以政变和公投建立第二帝国，普法战争中被俘。
+  time: 1808/1873
+  people:
+  - 拿破仑三世
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.elysee.fr/la-presidence/la-constitution-du-14-janvier-1852-et-ses-modifications
+  - https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871
+  related_events:
+  - 631ddae0-4529-56da-97e1-4bec422db7db
+  - b41e092d-ac41-56c1-a70f-f61b272f0cd7
+  time_raw: 1808年—1873年
+  labels:
+    code:
+    - FRP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 7f15cc55-2b58-5e23-b3dc-91a702938737
+  title: 玛丽·居里
+  brief: 出生在华沙，在巴黎开展放射性研究。她与皮埃尔·居里等发现钋和镭，后来主持研究与医学应用工作。
+  time: 1867/1934
+  people:
+  - 玛丽·居里
+  tags:
+  - 人物
+  - 科学
+  references:
+  - https://www.sciencehistory.org/education/scientific-biographies/marie-sklodowska-curie/
+  related_events:
+  - c08367b2-d728-5099-b5ac-804dfc172465
+  time_raw: 1867年—1934年
+  labels:
+    code:
+    - FRP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 科学
+    time_basis:
+    - 生卒年
+- id: 9a73c402-9e47-5506-b72e-0c624f278fe9
+  title: 戴高乐
+  brief: 战时组织自由法国，解放后主持临时政府。1958年重返政坛建立第五共和国，推动解决阿尔及利亚问题和法德和解。
+  time: 1890/1970
+  people:
+  - 戴高乐
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.elysee.fr/charles-de-gaulle
+  related_events:
+  - 1e5dd27d-2984-5416-9116-0308b7aa154f
+  - 35c76ceb-40cb-55dd-8850-74df171ed03b
+  - f056cf5f-5eb8-5757-b9f2-a03a7fd35200
+  - 60a8cb06-115b-5a30-948d-add47a2cbec7
+  - b3695341-41d2-5c21-8c5a-5434eb984072
+  - d8910855-8e23-5844-9f63-9e1b63384843
+  time_raw: 1890年—1970年
+  labels:
+    code:
+    - FRP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: ecbdeca6-9f0c-530e-b3d1-49909b5ecc79
+  title: 密特朗
+  brief: 法国社会党总统，任内废除死刑，与科尔合作推进欧洲一体化。
+  time: 1916/1996
+  people:
+  - 密特朗
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.elysee.fr/francois-mitterrand
+  related_events:
+  - a5578b7c-c65d-5726-9943-f9065f339dd8
+  - 320cb053-c89c-516d-9efe-510c8ffa52c0
+  time_raw: 1916年—1996年
+  labels:
+    code:
+    - FRP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年

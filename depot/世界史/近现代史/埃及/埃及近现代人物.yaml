@@ -1,0 +1,30 @@
+version: 1
+document_id: dee9d19c-25b6-5454-8c9c-c9525e89e66f
+events:
+- id: 89e6a41d-4ace-593e-98b6-e45c5bf1fa1e
+  title: 纳赛尔
+  brief: 埃及总统，参加万隆会议，推动苏伊士运河公司国有化，主张阿拉伯民族主义与独立外交。
+  time: 1918/1970
+  people:
+  - 纳赛尔
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://sis.gov.eg/en/egypt/egyptian-figures/gamal-abdel-nasser/
+  - https://history.state.gov/milestones/1953-1960/suez
+  related_events:
+  - 47080df7-b128-5dd3-b193-239e313e8198
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  time_raw: 1918年—1970年
+  labels:
+    code:
+    - EGP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年

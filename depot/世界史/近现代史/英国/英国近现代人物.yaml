@@ -1,0 +1,157 @@
+version: 1
+document_id: 38e21c4e-a4bc-55c0-9cd5-495136b4115a
+events:
+- id: d06a4914-dbd4-5ea8-af92-98dc1db54566
+  title: 克伦威尔
+  brief: 议会军指挥官，支持审判和处决查理一世，后任护国公。其军队在爱尔兰的征服伴随严重杀戮。
+  time: 1599/1658
+  people:
+  - 克伦威尔
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.gloucester.gov.uk/media/dlkg3ugg/final-blm-reportredux-05_24.pdf
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/
+  related_events:
+  - 9adb18ef-c719-5142-bb8c-a674d75219fd
+  - b498504f-cb47-5048-8d17-d2d9f05ad2dc
+  time_raw: 1599年—1658年
+  labels:
+    code:
+    - GBP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年
+- id: ac196938-f5ce-5c80-adc4-944ca96e0bef
+  title: 威廉·威尔伯福斯
+  brief: 在议会长期提出禁止英国奴隶贸易的动议，与民间废奴团体合作，把公众请愿转化为立法压力。
+  time: 1759/1833
+  people:
+  - 威廉·威尔伯福斯
+  tags:
+  - 人物
+  - 社会运动
+  references:
+  - https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/maria-amidu/1807-abolition-of-the-slave-trade//
+  related_events:
+  - a5af8118-606f-582c-85fa-efeb42f262eb
+  time_raw: 1759年—1833年
+  labels:
+    code:
+    - GBP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    time_basis:
+    - 生卒年
+- id: 519d0d35-1d0d-50fb-8708-7cc1d546ac9f
+  title: 埃米琳·潘克赫斯特
+  brief: 妇女社会政治同盟创办者之一，组织激进行动争取女性选举权，多次遭到拘捕。
+  time: 1858/1928
+  people:
+  - 埃米琳·潘克赫斯特
+  tags:
+  - 人物
+  - 社会运动
+  references:
+  - https://www.nationalarchives.gov.uk/explore-the-collection/stories/emmeline-pankhurst/
+  related_events:
+  - 3734effc-dd12-5fa3-b1d8-488eefd6ff0d
+  time_raw: 1858年—1928年
+  labels:
+    code:
+    - GBP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 社会运动
+    time_basis:
+    - 生卒年
+- id: d21813df-eb37-5c49-8d6e-d1d4c8ee2695
+  title: 丘吉尔
+  brief: 1940年出任首相，领导英国在法国战败后继续对德作战，参与协调英美苏战时同盟。
+  time: 1874/1965
+  people:
+  - 丘吉尔
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.gov.uk/government/history/past-prime-ministers/winston-churchill
+  related_events:
+  - 5b098b42-3cf3-577c-ae05-dbe7c75c1d14
+  - 554537bd-a321-5537-80fe-82eeae0fc479
+  time_raw: 1874年—1965年
+  labels:
+    code:
+    - GBP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 8a9ef2fa-afc3-51be-8ec6-845d376c53e8
+  title: 艾德礼
+  brief: 工党首相，战后政府建立国民医疗服务体系，任内英国撤出印度，南亚经历分治。
+  time: 1883/1967
+  people:
+  - 艾德礼
+  tags:
+  - 人物
+  - 民生
+  references:
+  - https://www.gov.uk/government/history/past-prime-ministers/clement-attlee
+  related_events:
+  - aed40795-dd40-5078-a64e-205dc55a61a6
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  time_raw: 1883年—1967年
+  labels:
+    code:
+    - GBP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 民生
+    time_basis:
+    - 生卒年
+- id: fc699671-6e64-52a3-ab2a-82da8ff1cb6b
+  title: 撒切尔夫人
+  brief: 英国首位女首相，推动国有企业私有化、货币紧缩与工会立法，改变战后政府和产业的关系。
+  time: 1925/2013
+  people:
+  - 撒切尔夫人
+  tags:
+  - 人物
+  - 经济
+  references:
+  - https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher
+  related_events:
+  - 541d9a83-cbe0-55d8-9cee-3a560764026c
+  time_raw: 1925年—2013年
+  labels:
+    code:
+    - GBP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 经济
+    time_basis:
+    - 生卒年

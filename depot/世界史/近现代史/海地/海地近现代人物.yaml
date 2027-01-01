@@ -1,0 +1,29 @@
+version: 1
+document_id: dbb85b89-e70a-5d9f-87f8-f3c48599e8d0
+events:
+- id: 87e65fd6-65b8-53b0-8269-300dfab3c1b2
+  title: 杜桑·卢维杜尔
+  brief: 从被奴役者成长为圣多明各革命领袖，维护废奴成果，遭法国远征军拘捕后死于法国狱中，未及见证海地独立。
+  time: 1743~/1803
+  people:
+  - 杜桑·卢维杜尔
+  tags:
+  - 人物
+  - 独立
+  references:
+  - https://nmaahc.si.edu/latinx/toussaint-louverture
+  - https://history.state.gov/milestones/1784-1800/haitian-rev
+  related_events:
+  - 5026b73d-eede-5efc-ab5d-7dff72df442c
+  time_raw: 约1743年—1803年
+  labels:
+    code:
+    - HTP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 独立
+    time_basis:
+    - 生卒年

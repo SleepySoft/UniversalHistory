@@ -1,0 +1,163 @@
+version: 1
+document_id: aa38ccc5-fc6d-5dfe-a157-79cba9aa1252
+events:
+- id: 70ade5ec-982b-51ed-b366-5357a7a2cabd
+  title: 彼得一世
+  brief: 由共治沙皇成为俄罗斯帝国首位皇帝。建设海军和新都，以长期战争推动税收、征兵与行政改革。
+  time: 1672/1725
+  people:
+  - 彼得一世
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/history/619299
+  - https://www.prlib.ru/history/619267
+  related_events:
+  - 233a3404-e69f-5ddb-b413-9dfd2b746f7a
+  - fe9b7db6-556d-5c17-a911-1ff8ae143d6f
+  - 49316f52-6431-5c7d-b93d-8a5d6c25b67a
+  time_raw: 1672年—1725年
+  labels:
+    code:
+    - RUP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 73b06cd2-3dc6-5e19-a90e-72731553ce3e
+  title: 叶卡捷琳娜二世
+  brief: 通过宫廷政变掌权，扩大帝国在黑海沿岸的控制，依靠贵族治理地方，农奴制度延续。
+  time: 1729/1796
+  people:
+  - 叶卡捷琳娜二世
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/history/619370
+  - https://www.prlib.ru/history/619179
+  related_events:
+  - 0193fff9-c594-5bc5-bc6e-62f295f1c020
+  - 152c3c9d-4c1c-52ba-89f3-4a3bef253096
+  time_raw: 1729年—1796年
+  labels:
+    code:
+    - RUP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 08fa8f9b-34d4-50be-bb10-3e7a5a2e7beb
+  title: 亚历山大二世
+  brief: 克里米亚战争后主持废除农奴制和地方司法改革。改革保留沙皇专制与赎金负担，最终在革命组织的刺杀中身亡。
+  time: 1818/1881
+  people:
+  - 亚历山大二世
+  tags:
+  - 人物
+  - 改革
+  references:
+  - https://www.prlib.ru/history/619206
+  related_events:
+  - 327d755a-fb94-563b-a02c-aaac5631df02
+  - c29f7c7f-d4fd-566c-933f-a996afbb1160
+  - 0221581a-f84b-5ea3-8670-6169153ab223
+  time_raw: 1818年—1881年
+  labels:
+    code:
+    - RUP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 改革
+    time_basis:
+    - 生卒年
+- id: 268d682b-3170-507f-ad60-b79a2972aebc
+  title: 维特
+  brief: 俄国财政大臣，推动铁路建设、货币改革和工业投资。日俄战争后代表俄国在美国主持议和谈判。
+  time: 1849/1915
+  people:
+  - 维特
+  tags:
+  - 人物
+  - 经济
+  references:
+  - https://www.prlib.ru/history/619345
+  related_events:
+  - 418e7f45-5d19-5484-a9e6-a962913584de
+  - 22beafba-3336-5fe0-8813-98366a6dd527
+  time_raw: 1849年—1915年
+  labels:
+    code:
+    - RUP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 经济
+    time_basis:
+    - 生卒年
+- id: 2bce4a38-c07b-5253-b3bb-0d5bea93a69b
+  title: 斯托雷平
+  brief: 革命后出任大臣会议主席，一面镇压反对运动，一面推动农户退出村社，试图以土地私有培养支持政权的农户。
+  time: 1862/1911
+  people:
+  - 斯托雷平
+  tags:
+  - 人物
+  - 农业
+  references:
+  - https://www.prlib.ru/history/619166
+  related_events:
+  - 74b36de2-de88-5a48-809a-319cfd30d6aa
+  time_raw: 1862年—1911年
+  labels:
+    code:
+    - RUP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 农业
+    time_basis:
+    - 生卒年
+- id: a475353d-5fb3-5d81-b721-b54b2bf297a9
+  title: 尼古拉二世
+  brief: 俄罗斯帝国末代沙皇。接受设立国家杜马但保留广泛权力，世界大战期间亲掌军令，在二月革命中退位。
+  time: 1868/1918
+  people:
+  - 尼古拉二世
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/history/619250
+  related_events:
+  - 9f6de9ca-1419-56e5-8a9e-cd93cbc8b6d6
+  - 16f3b094-e944-5d42-a8f6-173aac8b539c
+  - b99a6048-a5d5-5f65-8051-9b7fb7e363f6
+  time_raw: 1868年—1918年
+  labels:
+    code:
+    - RUP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年

@@ -1,0 +1,229 @@
+version: 1
+document_id: 01038afa-279f-5a4e-afa7-da7286a990b4
+events:
+- id: 30d82693-8d4b-5798-9788-5e683eac64bd
+  title: 第一次世界大战
+  brief: 萨拉热窝刺杀后的七月危机引发连锁动员。帝国征用殖民地人力与物资，工业消耗战拖垮多个王朝。终点取西线停战，其他地区战事延续。
+  time: 1914-07-28/1918-11-11
+  places:
+  - 欧洲
+  - 中东
+  - 非洲
+  tags:
+  - 主要
+  - 战争
+  - 动员
+  references:
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959198/pdf/1914-1918-Online-july_crisis_1914-2017-01-06.pdf
+  - https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-germany-2021-04-22-V1.1.pdf
+  - https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-treaty-of-versailles/
+  related_events:
+  - f4d59c3e-d81e-58df-b002-88b1328830e5
+  - 16f3b094-e944-5d42-a8f6-173aac8b539c
+  - b8927da4-2987-5d9e-94cd-46b3f61bc095
+  - 5f04d21c-9b42-57e0-9889-c89a779df630
+  - 2be58495-060f-54cb-a348-0b763b68b040
+  time_raw: 1914年7月28日—1918年11月11日
+  labels:
+    code:
+    - WW01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: 5b427e39-89e5-5505-936e-9f334ad087d9
+  title: 凡尔赛和约签署
+  brief: 战胜国与德国规定领土、裁军和赔偿安排。山东权益处置引发中国抗议，美国国内对国际联盟义务的争执也影响战后秩序。
+  time: '1919-06-28'
+  places:
+  - 凡尔赛
+  tags:
+  - 主要
+  - 外交
+  - 战后秩序
+  references:
+  - https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-treaty-of-versailles/
+  - https://history.state.gov/milestones/1921-1936/dawes
+  related_events:
+  - 30d82693-8d4b-5798-9788-5e683eac64bd
+  - 9e96e8e6-78ef-5939-bd74-686e647bb1d8
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  - 1e147fb0-34f6-56b9-b1d2-ef14d59726f1
+  time_raw: 1919年6月28日
+  labels:
+    code:
+    - WW03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 554537bd-a321-5537-80fe-82eeae0fc479
+  title: 第二次世界大战
+  brief: 按欧洲全面开战至日本签署投降书标记全球战期。中国战场的全面抗战早在1937年开始，1941年后欧亚主要战场通过同盟与运输网络进一步连结。
+  time: 1939-09-01/1945-09-02
+  people:
+  - 希特勒
+  - 丘吉尔
+  places:
+  - 欧洲
+  - 亚洲
+  - 太平洋
+  - 非洲
+  tags:
+  - 主要
+  - 战争
+  - 平民
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 2ab31029-6570-4d3b-bb77-9cbe5503e0b3
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1939年9月1日—1945年9月2日
+  labels:
+    code:
+    - WW02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+    person_ids:
+    - 7b60911b-16ed-5fad-ad3e-7f647c384de5
+    - d21813df-eb37-5c49-8d6e-d1d4c8ee2695
+- id: 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  title: 战后亚洲与非洲的独立浪潮
+  brief: 殖民地政治组织利用战后宗主国衰弱及民族自决获得支持的机会，通过谈判或战争争取独立。这里选取独立浪潮的集中阶段，殖民统治并未在1975年全部结束。
+  time: 1945/1975
+  places:
+  - 亚洲
+  - 非洲
+  tags:
+  - 主要
+  - 独立
+  - 殖民
+  references:
+  - https://history.state.gov/milestones/1945-1952/asia-and-africa
+  - https://www.un.org/en/global-issues/decolonization/
+  related_events:
+  - d6aa1613-090e-5eca-ad1b-696ce30322a9
+  - 8fdc804d-f227-53e7-8000-5be5931d506a
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  - 95843e49-28ca-523e-ad98-1197fe79d3f9
+  - f056cf5f-5eb8-5757-b9f2-a03a7fd35200
+  - aa375953-5103-59d7-93f2-8499248144e9
+  time_raw: 1945年—1975年
+  labels:
+    code:
+    - WW04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 独立
+    importance:
+    - 主要
+- id: 70956856-4d5c-508b-a43d-71ce8a996fc4
+  title: 万隆亚非会议
+  brief: 亚非国家代表讨论反殖民、经济合作与和平共处。新独立国家尝试在美苏同盟体系之外协调立场，内部仍有安全分歧。
+  time: 1955-04
+  people:
+  - 尼赫鲁
+  - 纳赛尔
+  - 苏加诺
+  places:
+  - 万隆
+  tags:
+  - 主要
+  - 外交
+  - 独立
+  references:
+  - https://history.state.gov/milestones/1953-1960/bandung-conf
+  related_events:
+  - 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  - 95843e49-28ca-523e-ad98-1197fe79d3f9
+  - 858e4280-9343-5d9a-8f38-ec973c5354a0
+  time_raw: 1955年4月
+  labels:
+    code:
+    - WW05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+    person_ids:
+    - 1197c494-3941-51df-9dc4-b549b07c5f09
+    - 89e6a41d-4ace-593e-98b6-e45c5bf1fa1e
+    - a77e4c6f-3aa1-56bb-804c-22d0cc6424d8
+- id: aa375953-5103-59d7-93f2-8499248144e9
+  title: 联合国大会通过给予殖民地国家和人民独立宣言
+  brief: 越来越多新独立国家进入联合国，大会确认人民自决权并要求结束殖民统治。国际规范为独立运动提供新的外交依据。
+  time: '1960-12-14'
+  places:
+  - 纽约
+  tags:
+  - 主要
+  - 外交
+  - 独立
+  references:
+  - https://legal.un.org/avl/HA/dicc/dicc.html
+  related_events:
+  - 38f69b28-9417-5f28-b5f7-d40cb16a7960
+  - 70956856-4d5c-508b-a43d-71ce8a996fc4
+  time_raw: 1960年12月14日
+  labels:
+    code:
+    - WW06
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: bb687f1d-7fc5-50b9-93a2-51b82d401686
+  title: 巴黎气候协定通过
+  brief: 各方议定共同温控目标，以国家自主贡献和定期盘点组织减排行动。发展阶段、资金与能源结构决定各国落实承诺的不同难度。
+  time: '2015-12-12'
+  places:
+  - 巴黎
+  tags:
+  - 主要
+  - 环境
+  - 国际合作
+  references:
+  - https://unfccc.int/process-and-meetings/the-paris-agreement
+  related_events:
+  - d6aa1613-090e-5eca-ad1b-696ce30322a9
+  time_raw: 2015年12月12日
+  labels:
+    code:
+    - WW07
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 环境
+    importance:
+    - 主要

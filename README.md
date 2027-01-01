@@ -1,6 +1,6 @@
 # UniversalHistory
 
-The [modern world history guide](depot/世界史/README.md) covers 204 draft events across five files for the United States, Japan, Imperial Russia, the Soviet Union and the Russian Federation. Load them separately or merge them into a single thread.
+The [world history guide](depot/世界史/README.md) uses country-specific starting dates. Modern history and cross-border topics cover 382 draft [events](depot/世界史/交错年表.md) and 78 [people](depot/世界史/人物索引.md). Load files separately or merge them into one thread.
 
 The [Chinese history guide](depot/中国史/README.md) connects dynastic timelines with modern China before and after 1949. Load the separate conflict chronology alongside domestic history. The [biographical guide](depot/中国史/近现代史/人物阅读表.md) links people across 1949. The 304 new records are research drafts.
 

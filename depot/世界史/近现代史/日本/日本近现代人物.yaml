@@ -1,0 +1,207 @@
+version: 1
+document_id: 54752bd3-f1e8-5542-a0cb-e68e1447dc89
+events:
+- id: f6841249-8cda-5679-bd39-f69a5c650b42
+  title: 田中角荣
+  brief: 日本首相，1972年率团访华，与周恩来等签署中日联合声明。邦交正常化为此后的经济与人员交流建立了外交基础。
+  time: 1918/1993
+  people:
+  - 田中角荣
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.dpm.org.cn/lemmas/245358.html
+  related_events:
+  - 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  time_raw: 1918年—1993年
+  labels:
+    code:
+    - MP029
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: da156bce-8b77-58cf-8ec1-d6b7eb1f5bb8
+  title: 西乡隆盛
+  brief: 萨摩藩出身的倒幕领导人，曾参与明治政府建设，后来率士族起兵反对政府，在西南战争中身亡。
+  time: 1828/1877
+  people:
+  - 西乡隆盛
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/85/?lang=en
+  related_events:
+  - 08c6e165-10a9-5faf-961d-784839218409
+  - 3ab7447f-1961-5d4c-a560-342ac5314e39
+  time_raw: 1828年—1877年
+  labels:
+    code:
+    - JPP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年
+- id: 47bb1008-1435-5557-88f5-a60b54ed2067
+  title: 福泽谕吉
+  brief: 创办庆应义塾，通过著述介绍海外制度与实学，强调教育对个人独立的作用。
+  time: 1835/1901
+  people:
+  - 福泽谕吉
+  tags:
+  - 人物
+  - 教育
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/185/index.html
+  related_events:
+  - d0490253-ea24-55a4-a5b8-bb6c5e63b21b
+  time_raw: 1835年—1901年
+  labels:
+    code:
+    - JPP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 教育
+    time_basis:
+    - 生卒年
+- id: 989cda03-883a-5b1e-a766-5ca6c4b28139
+  title: 伊藤博文
+  brief: 主持明治宪法起草，曾多次组阁。出任首任韩国统监，参与日本对朝鲜半岛的殖民扩张。
+  time: 1841/1909
+  people:
+  - 伊藤博文
+  tags:
+  - 人物
+  - 制度
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/12/?newwindow=true
+  related_events:
+  - 8d6bd43c-2594-5720-8ee2-956476d7f47d
+  - dffce024-b3d2-5266-95c5-3617afeec711
+  time_raw: 1841年—1909年
+  labels:
+    code:
+    - JPP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 制度
+    time_basis:
+    - 生卒年
+- id: 7c4b645f-7854-56f3-9fd2-bf09ee537e86
+  title: 原敬
+  brief: 立宪政友会领袖，米骚动后组织政党内阁，扩大政党在行政决策中的影响。
+  time: 1856/1921
+  people:
+  - 原敬
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/172/
+  related_events:
+  - 66548b22-e708-5021-87e6-f42b7c6e9638
+  time_raw: 1856年—1921年
+  labels:
+    code:
+    - JPP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 99fe4fb6-b618-57ee-8a83-7f323b47e40c
+  title: 津田梅子
+  brief: 幼年赴美留学，回国后创办女子英学塾，为女性接受高等教育和从事专业工作开辟途径。
+  time: 1864/1929
+  people:
+  - 津田梅子
+  tags:
+  - 人物
+  - 教育
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/292/
+  related_events:
+  - 545dff5e-79f7-55da-85b1-dd6563331395
+  time_raw: 1864年—1929年
+  labels:
+    code:
+    - JPP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 教育
+    time_basis:
+    - 生卒年
+- id: 69e4e901-01ca-58df-822c-b99870ea212b
+  title: 吉田茂
+  brief: 战后日本首相，代表日本签署旧金山和约与日美安保条约，选择依靠美国安全保障并优先恢复经济。
+  time: 1878/1967
+  people:
+  - 吉田茂
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/350/
+  related_events:
+  - 14205033-6685-5899-96d2-31ddd371afb4
+  - c7825069-23dc-5937-9838-e4af93983dbc
+  time_raw: 1878年—1967年
+  labels:
+    code:
+    - JPP07
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 外交
+    time_basis:
+    - 生卒年
+- id: 608be8b6-b147-5e18-8716-72c60d107d2e
+  title: 东条英机
+  brief: 日本陆军将领，日美开战时兼任首相和陆相。战局恶化后辞职，战后经远东国际军事法庭审判处决。
+  time: 1884/1948
+  people:
+  - 东条英机
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.ndl.go.jp/portrait/e/datas/142/index.html
+  related_events:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  - 38f9b2d4-ec31-51df-978a-49058952f897
+  time_raw: 1884年—1948年
+  labels:
+    code:
+    - JPP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年

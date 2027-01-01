@@ -1,0 +1,29 @@
+version: 1
+document_id: 629e5086-ca63-521b-99c2-9f03b5509655
+events:
+- id: d70a646c-da6a-5e38-8c6d-626e247e9a2f
+  title: 曼德拉
+  brief: 非洲人国民大会领导人，因反对种族隔离长期服刑，获释后参加民主转型谈判，成为南非首位黑人总统。
+  time: 1918/2013
+  people:
+  - 曼德拉
+  tags:
+  - 人物
+  - 权利
+  references:
+  - https://www.gov.za/mandela100/biography
+  related_events:
+  - 9153e579-b048-5743-8ff6-149199501c24
+  - f5e8cb0a-725e-5540-91c5-20843997a2d2
+  time_raw: 1918年—2013年
+  labels:
+    code:
+    - ZAP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 权利
+    time_basis:
+    - 生卒年

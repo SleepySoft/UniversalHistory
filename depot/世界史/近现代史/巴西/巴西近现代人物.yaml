@@ -1,0 +1,29 @@
+version: 1
+document_id: 40a37758-2a2e-5b3c-be1e-f03f50ad6c08
+events:
+- id: b4373b20-d8fa-5e4c-a38d-4a39a2d3c285
+  title: 巴西伊莎贝尔公主
+  brief: 巴西皇帝佩德罗二世之女，担任摄政时签署黄金法，结束巴西法律上的奴隶制。
+  time: 1846/1921
+  people:
+  - 巴西伊莎贝尔公主
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://atom-museuhistorico.museus.gov.br/index.php/isabel-cristina-leopoldina-augusta-micaela-gabriela-rafaela-gonzaga
+  - https://bndigital.bn.gov.br/princesa-isabel-2/
+  related_events:
+  - f7b62447-f69b-568f-834c-7b895464a342
+  time_raw: 1846年—1921年
+  labels:
+    code:
+    - BRP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年

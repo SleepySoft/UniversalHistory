@@ -1,0 +1,147 @@
+version: 1
+document_id: d17f852e-c8f1-5469-834e-179e43497723
+events:
+- id: 29470e72-de56-5f13-948f-efd9ba5b3910
+  title: 联合国大会通过巴勒斯坦分治建议
+  brief: 联大建议在英国委任统治结束后分别建立阿拉伯国和犹太国，耶路撒冷实行特殊国际管理。方案未获各方接受，武装冲突扩大。
+  time: '1947-11-29'
+  places:
+  - 纽约
+  - 巴勒斯坦
+  tags:
+  - 主要
+  - 外交
+  - 领土
+  references:
+  - https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977
+  related_events:
+  - d6aa1613-090e-5eca-ad1b-696ce30322a9
+  - 5d894da0-ddb0-5fb6-b1fe-b3c5bea352a5
+  time_raw: 1947年11月29日
+  labels:
+    code:
+    - ME01
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要
+- id: 5d894da0-ddb0-5fb6-b1fe-b3c5bea352a5
+  title: 以色列建国与第一次中东战争
+  brief: 以色列宣布独立，周边阿拉伯国家军队参战。停战线改变实际控制范围，大批巴勒斯坦人被驱逐或逃离家园，难民返回问题长期悬而未决。
+  time: 1948/1949
+  places:
+  - 巴勒斯坦
+  - 以色列
+  tags:
+  - 主要
+  - 战争
+  - 难民
+  references:
+  - https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977
+  - https://www.un.org/unispal/en/about-the-nakba
+  related_events:
+  - 29470e72-de56-5f13-948f-efd9ba5b3910
+  time_raw: 1948年—1949年
+  labels:
+    code:
+    - ME02
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: edd5cf48-8290-56bc-9b16-0f29848ab402
+  title: 六日战争
+  brief: 以色列同埃及、约旦和叙利亚交战并占领多片领土。领土、难民与安全问题成为其后谈判焦点。
+  time: 1967-06
+  places:
+  - 西奈半岛
+  - 加沙地带
+  - 约旦河西岸
+  - 东耶路撒冷
+  - 戈兰高地
+  tags:
+  - 主要
+  - 战争
+  - 占领
+  references:
+  - https://www.un.org/unispal/en/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977
+  related_events:
+  - 5d894da0-ddb0-5fb6-b1fe-b3c5bea352a5
+  - 47080df7-b128-5dd3-b193-239e313e8198
+  time_raw: 1967年6月
+  labels:
+    code:
+    - ME03
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: d439c2d5-8db7-5e2d-a628-9c978c4eb517
+  title: 第四次中东战争
+  brief: 埃及与叙利亚进攻以色列控制的西奈和戈兰地区。战事牵动美苏军事援助，产油国禁运把冲击传到更远的经济体。
+  time: 1973-10
+  places:
+  - 西奈半岛
+  - 戈兰高地
+  tags:
+  - 主要
+  - 战争
+  - 能源
+  references:
+  - https://history.state.gov/milestones/1969-1976/oil-embargo
+  - https://cdn.un.org/unyearbook/yun/pdf/1973/1973_204.pdf
+  related_events:
+  - edd5cf48-8290-56bc-9b16-0f29848ab402
+  - 8eae0feb-3fd3-5c73-949f-38c814d2fd52
+  - a1fc8fbd-6fd4-5ce2-85b1-b44a975bda62
+  time_raw: 1973年10月
+  labels:
+    code:
+    - ME04
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 战争
+    importance:
+    - 主要
+- id: bc93ab66-ff8c-5e2e-9386-86a87a2fe36b
+  title: 以色列与巴解组织签署奥斯陆原则宣言
+  brief: 双方在互相承认后约定分阶段建立巴勒斯坦临时自治。边界、耶路撒冷和难民等问题留待最终地位谈判。
+  time: 1993-09
+  places:
+  - 华盛顿
+  - 奥斯陆
+  tags:
+  - 主要
+  - 外交
+  - 自治
+  references:
+  - https://history.state.gov/milestones/1993-2000/oslo
+  related_events:
+  - edd5cf48-8290-56bc-9b16-0f29848ab402
+  time_raw: 1993年9月
+  labels:
+    code:
+    - ME05
+    kind:
+    - event
+    review:
+    - 待复核
+    topic:
+    - 外交
+    importance:
+    - 主要

@@ -1,0 +1,229 @@
+version: 1
+document_id: 7f623948-562e-5c0c-ad47-a61ebb87159f
+events:
+- id: c829d404-004b-50c4-b497-e90bcdceb8b1
+  title: 柯西金
+  brief: 苏联部长会议主席。1969年中苏边境多次交火后，在北京机场与周恩来会谈，双方讨论避免局势进一步升级。
+  time: 1904/1980
+  people:
+  - 柯西金
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.infoplease.com/encyclopedia/history/bios/soviet-bloc/kosygin-alexei-nikolayevich
+  related_events:
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  - 7f1f809c-1cf2-52aa-84c1-cd0ff41b40b7
+  - 941faf86-bca1-50c5-b10a-a199ead4b7c0
+  time_raw: 1904年—1980年
+  labels:
+    code:
+    - MP037
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: 2b0f0b25-9a5a-52d5-aa79-1a7b253b765d
+  title: 戈尔巴乔夫
+  brief: 苏共中央总书记，1989年访华并与邓小平会面。两国关系恢复正常，为进一步处理边界和经贸问题创造条件。
+  time: 1931/2022
+  people:
+  - 戈尔巴乔夫
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.cmcarchive.org/figures/mikhail-gorbachev
+  related_events:
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  - a86d75af-184c-5533-8cda-4c03e85d07c6
+  - 2c4f6e22-1710-58e8-b03e-136702136ae9
+  - ce58f571-405c-5149-b21a-9b18fd031a8a
+  - 6b905fae-85a2-5aa0-ba55-3aa86be211d9
+  - 29cfdfbd-f9c2-526a-b63c-c7c14d0068aa
+  time_raw: 1931年—2022年
+  labels:
+    code:
+    - MP038
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+    alias:
+    - 米哈伊尔·戈尔巴乔夫
+- id: 98bcf40a-50f3-5586-84de-36bb7a143020
+  title: 列宁
+  brief: 布尔什维克领导人，十月革命后主持苏俄政府。内战后推行新经济政策，参与筹建苏联。
+  time: 1870/1924
+  people:
+  - 列宁
+  tags:
+  - 人物
+  - 革命
+  references:
+  - https://www.prlib.ru/history/619187
+  - https://www.loc.gov/exhibits/archives/intn.html
+  related_events:
+  - 5f84e6c5-7353-5137-be78-499f901edb2f
+  - dc0ad343-def6-5e27-aea8-33d399684140
+  - 81b66313-f176-5a26-bc45-7a4e14c1f0ad
+  - 265595b8-c98b-55d2-b43c-b3930b111c91
+  - 35aba435-0e6d-5ca3-aeba-b407b4d13b16
+  time_raw: 1870年—1924年
+  labels:
+    code:
+    - SUP01
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 革命
+    time_basis:
+    - 生卒年
+- id: 8762501a-8168-52c9-ba65-9e6f8aa5a9d2
+  title: 斯大林
+  brief: 苏共中央总书记，推动强制集体化和重工业优先，主导大规模镇压。苏德战争中统率战时国家机构。生年按出生登记，另有1879年说。
+  time: 1878/1953
+  people:
+  - 斯大林
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/history/619830
+  - https://digital.janeaddams.ramapo.edu/items/show/47239
+  related_events:
+  - 35aba435-0e6d-5ca3-aeba-b407b4d13b16
+  - f4819939-ffcc-5ec1-a667-4701321810f4
+  - bd0569e2-6e03-5fe8-b1e6-5c57c9cb95db
+  - b7177abf-4b33-5029-8ecc-a1062a6afd37
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  - 80a45ca8-02e4-5a23-aa4e-74048a933b33
+  - c17e7076-cf6d-5661-a07d-189d4c9d46dd
+  time_raw: 1878年—1953年
+  labels:
+    code:
+    - SUP02
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 50b29913-a6bf-5b51-96ea-45012c25d6d5
+  title: 赫鲁晓夫
+  brief: 苏共中央第一书记，批判斯大林的个人崇拜，主持国内改革。其任内美苏在古巴逼近核战争，后经谈判退让。
+  time: 1894/1971
+  people:
+  - 赫鲁晓夫
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.prlib.ru/node/619123
+  related_events:
+  - 16c2ac09-025e-52e4-aa5c-a0f02d5c99e9
+  - 7f1f809c-1cf2-52aa-84c1-cd0ff41b40b7
+  - 07195f31-8601-56d1-b40e-e60e061e8aa9
+  - 82a166a3-e701-5976-9959-7efaaa04c003
+  time_raw: 1894年—1971年
+  labels:
+    code:
+    - SUP04
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 政治
+    time_basis:
+    - 生卒年
+- id: 2bef6aa4-9bf6-58f0-ae0d-5b486895279d
+  title: 朱可夫
+  brief: 苏联军事指挥员，指挥诺门罕作战，苏德战争后期率白俄罗斯第一方面军进攻柏林。
+  time: 1896/1974
+  people:
+  - 朱可夫
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.prlib.ru/Great_Russia/military_XX/Zhukov
+  related_events:
+  - 26e880a0-e816-59b5-b467-be8a0e5b3ecb
+  - e0f1e635-9d55-5595-b848-7dc81abdb194
+  time_raw: 1896年—1974年
+  labels:
+    code:
+    - SUP03
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 军事
+    time_basis:
+    - 生卒年
+- id: f11dac72-d963-5161-9196-0b67fd3bc87d
+  title: 萨哈罗夫
+  brief: 参与苏联热核武器研究，后来倡导限制核试验、保护政治犯与言论自由，1975年获诺贝尔和平奖。
+  time: 1921/1989
+  people:
+  - 萨哈罗夫
+  tags:
+  - 人物
+  - 科学
+  references:
+  - https://data.nobelprize.org/resource/laureate/534
+  related_events:
+  - 3f5d8159-0b72-597a-beb9-4b8a6d7590ce
+  time_raw: 1921年—1989年
+  labels:
+    code:
+    - SUP06
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 科学
+    time_basis:
+    - 生卒年
+- id: 31f2346b-137f-51c8-bd34-f19359e79725
+  title: 加加林
+  brief: 苏联空军飞行员，乘东方一号绕地球飞行，成为首位进入太空的人。
+  time: 1934/1968
+  people:
+  - 加加林
+  tags:
+  - 人物
+  - 航天
+  references:
+  - https://www.esa.int/articles/about-us/who-we-are/history/yuri-gagarin
+  - https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/
+  related_events:
+  - f9f2d7fe-1204-53f1-a9b4-13545195d132
+  time_raw: 1934年—1968年
+  labels:
+    code:
+    - SUP05
+    kind:
+    - person
+    review:
+    - 待复核
+    topic:
+    - 航天
+    time_basis:
+    - 生卒年
