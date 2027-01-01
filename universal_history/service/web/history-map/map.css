@@ -15,6 +15,11 @@
 .geo-head,.geo-buttons {overflow-x:auto;scrollbar-width:thin;flex:none}
 .geo-head>* ,.geo-buttons>* {flex:none;white-space:nowrap}
 .geo-head {border-bottom:1px solid #cbdbe0;padding-left:14px}
+#geo-move {display:none}
+[data-map=mini] #geo-move {display:grid;place-items:center;width:30px;height:28px;color:#527689;font-size:20px;touch-action:none}
+[data-map=mini] .geo-head {cursor:grab;user-select:none}
+[data-map=mini] .geo-panel {max-height:100%}
+body.geo-dragging,body.geo-dragging * {user-select:none!important;cursor:grabbing!important}
 .geo-title {font-weight:700;font-size:13px;letter-spacing:.04em;color:#215d62}
 .geo-panel button:hover,.geo-panel button[aria-pressed=true] {color:#165458;background:#e0f1ee;border-color:#77b6ad}
 .geo-panel .geo-primary {background:#19695f;color:white;border-color:#19695f}

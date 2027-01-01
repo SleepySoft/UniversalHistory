@@ -235,6 +235,32 @@ class TimelineTest(unittest.TestCase):
         for mode in ["mini", "split", "map", "off", "split"]:
             page.select_option("#geo-mode", mode)
             self.assertEqual(before, page.evaluate("timeline.getViewState()"))
+            if mode == "mini":
+                panel = page.locator("#geo-panel")
+                start = panel.bounding_box()
+                handle = page.locator("#geo-move").bounding_box()
+                x, y = handle["x"] + 12, handle["y"] + 12
+                page.mouse.move(x, y)
+                page.mouse.down()
+                page.mouse.move(x - 90, y - 64, steps=5)
+                self.assertEqual(page.evaluate("getComputedStyle(document.body).userSelect"), "none")
+                page.mouse.up()
+                moved = panel.bounding_box()
+                self.assertAlmostEqual(moved["x"], start["x"] - 90, delta=1)
+                self.assertAlmostEqual(moved["y"], start["y"] - 64, delta=1)
+                self.assertFalse(page.evaluate("getSelection().toString() || document.body.classList.contains('geo-dragging')"))
+                page.click("#geo-expand")
+                page.click("#geo-expand")
+                self.assertEqual(panel.bounding_box(), moved)
+                grip = page.locator("#geo-grip").bounding_box()
+                page.mouse.move(grip["x"] + 4, grip["y"] + 4)
+                page.mouse.down()
+                page.mouse.move(grip["x"] - 20, grip["y"] - 20)
+                page.mouse.up()
+                resized = panel.bounding_box()
+                for axis, length in (("x", "width"), ("y", "height")):
+                    self.assertAlmostEqual(resized[axis] + resized[length], moved[axis] + moved[length], delta=1)
+                    self.assertAlmostEqual(resized[length], moved[length] + 20, delta=2)
         page.select_option("#geo-scope", "year")
         page.evaluate("timeline.goTo(timeline.fromYear(1853))")
         page.wait_for_selector('.hm-dot[title*="天京"]')
@@ -1400,6 +1426,29 @@ class TimelineTest(unittest.TestCase):
         page.click("#ed-edit")
         page.wait_for_selector("#ed-event")
         self.assertEqual(page.input_value("#ed-event"), text)
+        self.assertTrue(page.is_visible("#page-content #ed-event"))
+        page.fill("#page-content #ed-brief", "A new summary")
+        page.fill("#ed-event", "**Revised**")
+        page.click("[data-tab=details]")
+        page.fill("#ed-title", "Second edition")
+        page.click("[data-tab=content]")
+        self.assertEqual(page.input_value("#ed-event"), "**Revised**")
+        page.click("#ed-apply")
+        page.wait_for_selector("#page-content strong")
+        self.assertEqual(page.inner_text("#page-content strong"), "Revised")
+        self.assertIn("A new summary", page.inner_text("#page-content"))
+        page.click("[data-tab=details]")
+        self.assertEqual(page.inner_text("#page-details h3"), "Second edition")
+        page.click("#ed-edit")
+        page.wait_for_selector("#page-details #ed-title")
+        for width in (1280, 330):
+            page.set_viewport_size({"width": width, "height": 780})
+            self.assertTrue(page.locator(".radio-grid").evaluate("""grid =>
+                grid.scrollWidth <= grid.clientWidth && [...grid.children].every(label =>
+                    label.offsetHeight < 40 && label.querySelector('input').offsetWidth < 24)
+            """))
+        page.click("#ed-cancel")
+        page.wait_for_selector("#page-details h3")
 
     def test_yaml_document(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -60,7 +60,8 @@
   .editor-head h2 { margin:0 0 10px; font-size:17px; }
   .source-row,.record-row { display:flex; gap:7px; align-items:center; }
   .record-row { margin-top:7px; }
-  #editor.writing .record-row,#editor.writing [data-tab="details"],#editor.writing [data-tab="content"],
+  #editor.creating .record-row,#editor.creating [data-tab="content"],
+  #editor.writing .reader,#editor:not(.writing) #page-form,#editor:not(.writing) #note-fields,
   #editor:not(.writing) #ed-cancel,#editor.creating #ed-cancel { display:none; }
   .source-row select { padding:6px; border:1px solid var(--line); border-radius:6px; }
   #document-body { width:100%; min-height:45vh; padding:12px; font-size:14px; line-height:1.7; resize:vertical; }
@@ -75,14 +76,19 @@
   .editor-page.active { display:block; }
   .field { margin-bottom:11px; }
   .field label { display:block; margin-bottom:4px; color:var(--muted); font-size:12px; }
-  .field input,.field textarea,.field select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  .field input:not([type=radio]),.field textarea,.field select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
   #ed-uuid { background:var(--panel,#f5f7fb); color:var(--muted); font:12px monospace; }
   .field textarea { min-height:78px; resize:vertical; }
   .field-row { display:flex; gap:8px; align-items:center; }
   #time-preview { display:block; color:var(--muted); overflow-wrap:anywhere; }
   .field-row input[type=checkbox] { width:auto; }
-  .radio-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; }
-  .radio-grid label { display:flex; align-items:center; gap:3px; font-size:12px; }
+  .radio-grid { display:flex; flex-wrap:wrap; gap:4px; }
+  .radio-grid label { display:flex; align-items:center; justify-content:center; flex:1 0 auto;
+    gap:4px; white-space:nowrap; margin:0; padding:7px 4px; border:1px solid var(--line); border-radius:6px; cursor:pointer; }
+  .radio-grid input { margin:0; accent-color:var(--accent); }
+  .radio-grid label:has(:checked) { color:var(--accent); border-color:var(--accent); background:#eff6ff; }
+  #note-fields .field-row,#editor > .actions { flex-wrap:wrap; }
+  #editor-error:empty { display:none; }
   .actions { display:flex; gap:8px; padding:12px 14px; border-top:1px solid var(--line); background:var(--panel-soft); }
   .btn { padding:7px 11px; border:1px solid var(--line); background:#fff; border-radius:6px; }
   .btn:hover { border-color:#afbdd1; background:#f8fbff; }
@@ -96,7 +102,7 @@
   .markdown th,.markdown td { border-bottom:1px solid var(--line); padding:4px 9px; }
   .markdown blockquote,#analysis blockquote { margin:8px 0; border-left:3px solid #b8c8ec; padding-left:12px; color:var(--muted); }
   .markdown h1 { font-size:1.4em; }
-  #page-form summary { cursor:pointer; color:var(--muted); margin:16px 0; }
+  #metadata summary { cursor:pointer; color:var(--muted); padding:7px 0; margin:4px 0 8px; }
   #analysis section { padding:12px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
   #analysis button { margin:3px; }
   .detail-value:not(.markdown) { white-space:pre-wrap; word-break:break-word; }
@@ -244,6 +250,7 @@
       <section class="geo-panel" id="geo-panel" aria-label="Geography" hidden>
         <div id="geo-grip" title="Drag to resize map"></div>
         <div class="geo-head">
+          <span id="geo-move" title="Drag to move map">⠿</span>
           <button id="geo-browse">Places</button>
           <select id="geo-scope" aria-label="Time on map">
             <option value="all">All dates</option><option value="window">Visible dates</option><option value="year">Cursor year</option>
@@ -297,15 +304,15 @@
       <div id="editor-tabs">
         <button data-tab="details" class="active">Details</button>
         <button data-tab="content">Content</button>
-        <button data-tab="form">Write</button>
         <button data-tab="labels">Labels</button>
       </div>
-      <div id="page-details" class="editor-page active"></div>
-      <div id="page-content" class="editor-page"></div>
-      <div id="page-form" class="editor-page">
+      <div id="page-details" class="editor-page active">
+        <div id="details-read" class="reader"></div>
+        <div id="page-form">
         <div class="field"><label for="ed-uuid">UUID</label><input id="ed-uuid" readonly placeholder="Assigned on save"></div>
         <div class="field"><label>Title</label><input id="ed-title" placeholder="Optional · defaults to the first line" type="text"></div>
         <div class="field"><label>Time</label><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><small id="time-preview" aria-live="polite"></small></div>
+        <div id="note-fields">
         <div class="field"><label for="ed-event">Markdown</label>
           <textarea id="ed-event" placeholder="Write or paste your source here…"></textarea>
           <div id="note-preview" class="markdown" hidden></div>
@@ -316,9 +323,10 @@
           <button class="btn" id="analyze">Analyze with AI</button>
         </div>
         <div id="analysis" aria-live="polite"></div>
+        </div>
         <details id="metadata"><summary>People, places &amp; other fields</summary>
-        <div class="field"><label>Brief</label><textarea id="ed-brief"></textarea></div>
-        <div class="field"><label>Focus</label><div class="radio-grid">
+        <div class="field" id="brief-field"><label for="ed-brief">Brief</label><textarea id="ed-brief"></textarea></div>
+        <div class="field"><label id="focus-label">Focus</label><div class="radio-grid" role="radiogroup" aria-labelledby="focus-label">
           <label><input name="ed-focus" type="radio" value="time">Time</label>
           <label><input name="ed-focus" type="radio" value="location">Location</label>
           <label><input name="ed-focus" type="radio" value="people">People</label>
@@ -330,7 +338,9 @@
         <div class="field"><label>Organization</label><input id="ed-organization" type="text"></div>
         <div class="field"><label>Tags</label><input id="ed-tags" type="text"></div>
         </details>
+        </div>
       </div>
+      <div id="page-content" class="editor-page"><div class="reader" id="content-read"></div></div>
       <div id="page-labels" class="editor-page"><div id="label-table"></div><button class="btn" id="add-label">Add Label</button></div>
       <div id="editor-error"></div>
       <div class="actions">
@@ -1254,14 +1264,14 @@ function switchTab(name) {
   }
   document.querySelectorAll("#editor-tabs button").forEach(button =>
     button.classList.toggle("active", button.dataset.tab === name));
-  for (const page of ["details", "content", "form", "labels"])
+  for (const page of ["details", "content", "labels"])
     document.getElementById(`page-${page}`).classList.toggle("active", page === name);
   editorTab = name;
 }
 document.querySelectorAll("#editor-tabs button").forEach(button => {
   button.onclick = async () => {
     const tab = button.dataset.tab;
-    if (tab === "details") return switchTab(tab);
+    if (editor.classList.contains("writing") || tab === "details") return switchTab(tab);
     if (tab === "content") return showEvent(selected.uuid, false, true);
     if (selected && document.getElementById("ed-apply").hidden) {
       await showEvent(selected.uuid, true);
@@ -1314,11 +1324,22 @@ async function showEvent(uuid, edit = false, content = false) {
   try {
     const event = await api(`/api/events/${encodeURIComponent(uuid)}${edit || content ? "" : "?summary=true"}`);
     if (version !== selectionVersion || editorDirty) return;
+    const same = selected?.uuid === uuid && editor.classList.contains("open");
+    const scroll = ["details", "content"].map(tab => {
+      const page = byId("page-" + tab);
+      return [page, same ? page.scrollTop : 0];
+    });
     selected = event;
-    editor.classList.add("open"); resize();
-    geography.select(uuid);
+    if (!same) {
+      editor.classList.add("open"); resize();
+      geography.select(uuid);
+    }
     await loadEventIntoEditor(event, edit && !!owners.get(event.source));
-    if (content) { switchTab("content"); showDocumentContent(event); }
+    if (content) {
+      switchTab("content");
+      if (!edit) showDocumentContent(event);
+    }
+    for (const [page, top] of scroll) page.scrollTop = top;
   } catch (error) { setStatus(localError(error)); }
 }
 function setEditMode(on) {
@@ -1327,13 +1348,16 @@ function setEditMode(on) {
   const writable = selected && owners.get(selected.source);
   document.getElementById("ed-apply").hidden = !on;
   document.getElementById("ed-edit").hidden = on || !writable;
-  document.getElementById("ed-delete").disabled = !writable;
-  document.querySelector('[data-tab="content"]').disabled = on || !selected;
-  document.querySelector('[data-tab="details"]').disabled = on;
-  for (const tab of ["form", "labels"]) {
-    document.querySelector(`[data-tab="${tab}"]`).disabled = !on && !writable;
-  }
-  switchTab(on ? "form" : "details");
+  byId("ed-delete").disabled = on || !writable;
+  byId("ed-record").disabled = on;
+  document.querySelector('[data-tab="content"]').disabled = !selected;
+  document.querySelector('[data-tab="labels"]').disabled = !on && !writable;
+  // New records start with the Markdown field in view. Existing notes stay on Content.
+  if (selected) byId("page-content").append(byId("note-fields"));
+  else byId("metadata").before(byId("note-fields"));
+  if (selected && selected.labels?.kind?.[0] !== "place") byId("note-fields").prepend(byId("brief-field"));
+  else byId("metadata").querySelector("summary").after(byId("brief-field"));
+  switchTab("details");
 }
 function addLabelRow(label = "", tags = "") {
   const row = document.createElement("div"); row.className = "label-row";
@@ -1408,7 +1432,7 @@ document.getElementById("add-label").onclick = () => addLabelRow();
 async function loadEventIntoEditor(event, editMode) {
   evidenceRevision = null;
   resetNote();
-  document.getElementById("metadata").open = false;
+  document.getElementById("metadata").open = !!event.uuid;
   loadingEditor = true;
   editorGroup = event.uuid ? null : event.group;
   refreshEditor();
@@ -1443,8 +1467,8 @@ function fieldName(label) {
     ? tr(label) : label;
 }
 function renderDetails(event) {
-  const page = document.getElementById("page-details");
-  const content = document.getElementById("page-content");
+  const page = byId("details-read");
+  const content = byId("content-read");
   content.replaceChildren();
   page.replaceChildren();
   if (!event) {
@@ -1588,7 +1612,10 @@ async function applyEditor() {
       method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload)
     }, payload.source);
     editorDirty = false;
-    await applyLocalChange(saved.uuid, saved); await showEvent(saved.uuid); if (saved.since != null) revealTime(saved.since);
+    const creating = !selected, content = editorTab === "content";
+    await applyLocalChange(saved.uuid, saved);
+    await showEvent(saved.uuid, false, content);
+    if (creating && saved.since != null) revealTime(saved.since);
   } catch (caught) { error.textContent = localError(caught); }
   finally { button.disabled = false; }
 }
@@ -1606,9 +1633,9 @@ async function deleteEvent(uuid) {
   await applyLocalChange(uuid, null);
 }
 document.getElementById("ed-apply").onclick = applyEditor;
-document.getElementById("ed-edit").onclick = () => showEvent(selected.uuid, true);
+document.getElementById("ed-edit").onclick = () => showEvent(selected.uuid, true, editorTab === "content");
 document.getElementById("ed-cancel").onclick = () => {
-  if (selected) showEvent(selected.uuid);
+  if (selected) showEvent(selected.uuid, false, editorTab === "content");
   else document.getElementById("ed-close").click();
 };
 document.getElementById("ed-close").onclick = () => { if (confirmDiscard()) { selectionVersion++; editor.classList.remove("open"); resize(); } };

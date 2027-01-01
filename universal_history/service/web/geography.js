@@ -602,14 +602,52 @@ const geography=(()=>{
   document.addEventListener("keydown",e=>{
     if(e.key==="Escape"&&enabled()){cancel();close();}
   });
-  const grip=el("grip");
-  grip.onpointerdown=e=>grip.setPointerCapture(e.pointerId);
+  const grip=el("grip"), panel=el("panel"), head=panel.querySelector(".geo-head");
+  let drag=null;
+  function positionMini(){
+    if(mode()!=="mini") {
+      panel.style.right=panel.style.bottom="";
+      return;
+    }
+    const right=Math.max(0,wrap.clientWidth-panel.offsetWidth);
+    const bottom=Math.max(0,wrap.clientHeight-panel.offsetHeight);
+    panel.style.right=Math.min(right,config.miniRight??12)+"px";
+    panel.style.bottom=Math.min(bottom,config.miniBottom??12)+"px";
+  }
+  const boundsObserver=new ResizeObserver(positionMini);
+  boundsObserver.observe(wrap);
+  boundsObserver.observe(panel);
+  head.addEventListener("pointerdown",e=>{
+    if(mode()!=="mini"||drag||e.button!==0||!e.isPrimary||e.target.closest("button,select,input"))return;
+    e.preventDefault();
+    head.setPointerCapture(e.pointerId);
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY,right:parseFloat(panel.style.right),bottom:parseFloat(panel.style.bottom)};
+    document.body.classList.add("geo-dragging");
+  });
+  head.addEventListener("pointermove",e=>{
+    if(drag?.id!==e.pointerId||mode()!=="mini")return;
+    config.miniRight=Math.max(0,Math.min(wrap.clientWidth-panel.offsetWidth,drag.right+drag.x-e.clientX));
+    config.miniBottom=Math.max(0,Math.min(wrap.clientHeight-panel.offsetHeight,drag.bottom+drag.y-e.clientY));
+    positionMini();
+  });
+  head.addEventListener("lostpointercapture",e=>{
+    if(drag?.id!==e.pointerId)return;
+    drag=null;
+    document.body.classList.remove("geo-dragging");
+    persist();
+  });
+  let corner;
+  grip.onpointerdown=e=>{
+    e.preventDefault();
+    corner=panel.getBoundingClientRect();
+    grip.setPointerCapture(e.pointerId);
+  };
   grip.onpointermove=e=>{
     if(!grip.hasPointerCapture(e.pointerId))return;
     const r=wrap.getBoundingClientRect();
     const clamp=x=>Math.max(21,Math.min(80,x));
-    if(mode()==="mini"||innerWidth>800)config.width=clamp(100*(r.right-e.clientX)/r.width);
-    if(mode()==="mini"||innerWidth<=800)config.height=clamp(100*(r.bottom-e.clientY)/r.height);
+    if(mode()==="mini"||innerWidth>800)config.width=clamp(100*(corner.right-e.clientX)/r.width);
+    if(mode()==="mini"||innerWidth<=800)config.height=clamp(100*(corner.bottom-e.clientY)/r.height);
     size();
   };
   grip.onlostpointercapture=persist;
@@ -648,6 +686,7 @@ const geography=(()=>{
     config.mode=wrap.dataset.map=value;
     el("panel").hidden=!enabled();
     size();
+    positionMini();
     if(enabled()){
       if(!widget)init();
       load();

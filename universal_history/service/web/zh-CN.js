@@ -422,6 +422,7 @@ i18n.register("zh-CN", "简体中文", {
   "Map only": "仅地图",
   "Geography": "地理",
   "Drag to resize map": "拖动调整地图大小",
+  "Drag to move map": "拖动移动浮动地图",
   "Time on map": "地图时间范围",
   "All dates": "所有时间",
   "Visible dates": "可见时段",

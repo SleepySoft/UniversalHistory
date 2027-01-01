@@ -139,7 +139,7 @@ async function refreshSelection(next) {
     document.getElementById("ed-delete").disabled = true;
     return;
   }
-  if (editorDirty || !["details", "content"].includes(tab)) return;
+  if (editorDirty || editor.classList.contains("writing") || !["details", "content"].includes(tab)) return;
   try {
     const event = await api(`/api/events/${encodeURIComponent(next.uuid)}${tab === "details" ? "?summary=true" : ""}`);
     if (current !== selected || version !== selectionVersion || editorDirty || editorTab !== tab ||

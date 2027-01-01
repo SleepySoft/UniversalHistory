@@ -269,6 +269,8 @@ Default framing is computed separately for each thread and then ranges are combi
 - Drag the canvas to pan, Ctrl + wheel to zoom around the cursor, and **Rotate timeline** to switch between horizontal and vertical.
 - **Crosshair** controls the crosshair overlay. On empty space it shows the date. On an event, the first tooltip line shows title and time, and the second shows the crosshair date and duration progress or the parent/contemporary events. A question mark marks uncertain time; an aggregation marker previews two events. Tooltips flip sides near an edge.
 - Click an event to view details, double-click to edit, and right-click to quick-enter within a thread. **Filter** creates an in-memory result thread.
+- Select **Edit** on **Details** or **Content** to edit the current tab. Edit the event summary and Markdown on **Content**. Switching tabs keeps the draft. Linked source documents have their own editor.
+- Drag the six-dot handle or empty toolbar space to move the floating map. Drag the upper-left corner to resize it, or drag inside the map to pan. The browser remembers the floating position.
 
 ## Agent Entry and Live Updates
 

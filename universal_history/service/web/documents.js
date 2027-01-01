@@ -30,7 +30,7 @@ function captureEvidence(quote, revision) {
 }
 async function showDocumentContent(event) {
   if (!documents.size) return;
-  const target = byId("page-content");
+  const target = byId("content-read");
   const block = document.createElement("section");
   block.className = "detail-value";
   target.prepend(block);
@@ -78,7 +78,7 @@ async function openDocument(quote, source = activeEditorSource()) {
     field.value = doc.text;
     field.defaultValue = field.value;
     const cite = byId("document-cite");
-    cite.hidden = owner !== source || !["form", "labels"].includes(editorTab);
+    cite.hidden = owner !== source || !editor.classList.contains("writing");
     cite.onclick = () => {
       const quote = field.value.slice(field.selectionStart, field.selectionEnd);
       if (!quote.trim() || field.value !== field.defaultValue) {
