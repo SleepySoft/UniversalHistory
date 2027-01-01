@@ -83,7 +83,8 @@ events:
   - 大卫王
   places:
   - 伯利恒
-  - 以色列王国耶路撒冷
+  - 耶路撒冷
+  - 以色列王国
   organizations:
   - 以色列王国
   time_raw: 前1040年 - 前970年
@@ -213,6 +214,9 @@ events:
 - id: b8f4257b-12b7-4675-807e-b96172af7ede
   title: 丕平
   time: 0714/0768-09-24
+  places:
+  - 法兰克王国
+  - 高卢
   people:
   - 丕平
   time_raw: 714年－768年9月24日
@@ -225,6 +229,9 @@ events:
 - id: d4df8639-99a0-4e9f-a8ab-28fa1f9b4aa3
   title: 查理大帝
   time: 0742-04-02/0814-01-28
+  places:
+  - 法兰克王国
+  - 亚琛
   people:
   - 查理大帝
   organizations:
@@ -243,6 +250,9 @@ events:
 - id: 2229dbc4-575a-45e3-8cbe-fe110799f1d0
   title: 阿尔弗雷德大帝
   time: 0849/0899-10-26
+  places:
+  - 英格兰
+  - 威塞克斯
   people:
   - 阿尔弗雷德大帝
   references:
@@ -257,6 +267,9 @@ events:
 - id: 51fff05f-6edc-4ccf-a89b-a7dc8718454e
   title: 埃塞尔斯坦
   time: 0894/0939-10-27
+  places:
+  - 英格兰
+  - 威塞克斯
   people:
   - 埃塞尔斯坦
   time_raw: 894年－939年10月27日

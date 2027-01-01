@@ -5,6 +5,9 @@ events:
   title: 罗马帝国
   brief: 通常指公元前27年至公元476年的罗马帝国；395年分裂后，东罗马（拜占廷帝国）延续至1453年。
   time: -0026/1453
+  places:
+  - 罗马
+  - 地中海
   organizations:
   - 罗马帝国
   references:
@@ -18,6 +21,9 @@ events:
 - id: ad29732b-e54b-4e8f-af90-097e23e27b15
   title: 西罗马帝国灭亡，欧洲进入中世纪时代
   time: '0476'
+  places:
+  - 拉文纳
+  - 罗马
   organizations:
   - 西罗马帝国
   references:
@@ -32,6 +38,8 @@ events:
 - id: db67a82a-ca09-4e62-99e9-2a3ca835cda1
   title: 东罗马帝国灭亡，中世纪时代结束
   time: '1453'
+  places:
+  - 君士坦丁堡
   organizations:
   - 东罗马帝国
   time_raw: 1453年
@@ -43,6 +51,8 @@ events:
 - id: df7fbd2e-bbae-4490-87a2-6d1e23ce7104
   title: 罗马共和国
   time: -0508/-0026
+  places:
+  - 罗马
   organizations:
   - 罗马共和国
   time_raw: 公元前509～公元前27年
@@ -54,6 +64,8 @@ events:
 - id: cce4c9e5-0cf4-4e4a-9f15-38dc8ded6352
   title: 罗马王国
   time: -0752/-0508
+  places:
+  - 罗马
   organizations:
   - 罗马王国
   references:
@@ -84,6 +96,9 @@ events:
 - id: 788a7792-e09c-4612-bf70-495dbcf8e166
   title: 古希腊文明
   time: -0799/-0145
+  places:
+  - 希腊
+  - 爱琴海
   organizations:
   - 古希腊文明
   time_raw: 公元前800年-公元前146年
@@ -111,6 +126,10 @@ events:
 - id: d6a854b8-2a7d-4e5c-92c7-d282dac8f094
   title: 第二次希波战争
   time: -0479
+  places:
+  - 希腊
+  - 温泉关
+  - 萨拉米斯
   time_raw: 公元前480年
   labels:
     kind:
@@ -135,6 +154,9 @@ events:
   title: 伯罗奔尼撒同盟
   brief: 伯罗奔尼撒同盟是 古代希腊以斯巴达为首的伯罗奔尼撒半岛大部分城邦组成的军事同盟，当时称为“拉凯达伊蒙人及其同盟者”。
   time: -0529~/-0365
+  places:
+  - 斯巴达
+  - 伯罗奔尼撒半岛
   organizations:
   - 斯巴达
   time_raw: 约公元前530年-公元前 366年
@@ -146,6 +168,10 @@ events:
 - id: 4d45cd3c-6a97-458f-aa9e-ab3e6aaf488f
   title: 伯罗奔尼撒战争
   time: -0430/-0403
+  places:
+  - 雅典
+  - 斯巴达
+  - 伯罗奔尼撒半岛
   organizations:
   - 雅典
   - 提洛同盟
@@ -162,6 +188,10 @@ events:
 - id: fa66944a-82ea-4388-bdae-18392d5f6879
   title: 拜占廷帝国（东罗马帝国）
   time: 0395/1453
+  places:
+  - 君士坦丁堡
+  - 巴尔干
+  - 小亚细亚
   organizations:
   - 拜占廷帝国
   references:
@@ -175,6 +205,8 @@ events:
 - id: b57a43dc-4801-4f22-b0fc-2ce5b75ea184
   title: 古风时代
   time: -0799/-0599
+  places:
+  - 希腊
   time_raw: 公元前800年-公元前600年
   labels:
     kind:
@@ -210,6 +242,8 @@ events:
 - id: dc5ae093-79cc-45bd-a3d5-562ec1063c08
   title: 米诺斯人定居
   time: '-6999'
+  places:
+  - 克里特岛
   time_raw: 前7000年
   labels:
     kind:
@@ -219,6 +253,9 @@ events:
 - id: 9c709957-b7dd-478b-9131-b4b6f06ceb4f
   title: 迈锡尼文明
   time: -1899/-1099
+  places:
+  - 迈锡尼
+  - 伯罗奔尼撒半岛
   time_raw: 前1900年 – 前1100年
   labels:
     kind:
@@ -239,6 +276,9 @@ events:
 - id: 0c3a85fe-33e0-4ca1-8030-248d94742f3c
   title: 米诺斯的迷宫传说
   time: 前2850年（伪）
+  places:
+  - 克诺索斯
+  - 克里特岛
   labels:
     kind:
     - event
@@ -247,6 +287,8 @@ events:
 - id: 52f4c3f2-72ff-4a28-b4d2-67dfbd6a5b6e
   title: 黑暗时代
   time: -1099~/-0799
+  places:
+  - 希腊
   people:
   - 荷马
   references:
@@ -260,6 +302,8 @@ events:
 - id: 83d29d67-b73a-426c-9e61-098597e29938
   title: 米诺斯文明早期
   time: -2999/-1999
+  places:
+  - 克里特岛
   organizations:
   - 米诺斯文明
   time_raw: 前3000-前2000
@@ -271,6 +315,8 @@ events:
 - id: 5aec4fa6-8d47-4f32-9d1c-846767e47663
   title: 米诺斯文明中期
   time: -1999/-1699
+  places:
+  - 克里特岛
   organizations:
   - 克里特文明
   time_raw: 前2000-前1700
@@ -282,6 +328,8 @@ events:
 - id: 3d8bc458-c099-4dca-bb74-a222ab1d03cd
   title: 米诺斯文明全盛时期（晚期）
   time: -1699/-1449
+  places:
+  - 克里特岛
   time_raw: 前1700-前1450
   labels:
     kind:
@@ -291,6 +339,9 @@ events:
 - id: 4665ea0a-7c49-4822-abe1-9f285ec7fc47
   title: 克里特岛被迈锡尼人征服
   time: '-1419'
+  places:
+  - 克里特岛
+  - 迈锡尼
   time_raw: 前1420
   labels:
     kind:
@@ -300,6 +351,9 @@ events:
 - id: a4fcd35a-560a-42fb-a6fd-d12d4bf9c890
   title: 迈锡尼时期
   time: -1419/-1049
+  places:
+  - 迈锡尼
+  - 伯罗奔尼撒半岛
   time_raw: 前1420-前1050
   labels:
     kind:
@@ -309,6 +363,9 @@ events:
 - id: d632f064-e6c0-41d1-a2e9-cb8e1292dd58
   title: 特洛伊战争
   time: -1192/-1182
+  places:
+  - 特洛伊
+  - 小亚细亚
   references:
   - https://baike.baidu.com/item/%E7%89%B9%E6%B4%9B%E4%BC%8A%E6%88%98%E4%BA%89/520#viewPageContent
   time_raw: 前1193年 - 前1183年
@@ -352,6 +409,9 @@ events:
 - id: 1910dbb6-1db3-42b6-bb3d-98889fb1bda6
   title: 居鲁士二世建立波斯帝国
   time: -0549
+  places:
+  - 波斯
+  - 帕萨尔加德
   people:
   - 居鲁士二世
   time_raw: 前550年
@@ -376,6 +436,9 @@ events:
 - id: 423ff64c-e41f-4caf-9ee4-97edfd7c643f
   title: 伯罗奔尼撒战争-十年战争
   time: -0430/-0420
+  places:
+  - 阿提卡
+  - 伯罗奔尼撒半岛
   time_raw: 公元前431～公元前421年
   labels:
     kind:
@@ -385,6 +448,9 @@ events:
 - id: c314b016-1e76-4418-a631-9cd9d7f83bf9
   title: 伯罗奔尼撒战争-西西里战争
   time: -0414/-0412
+  places:
+  - 西西里
+  - 叙拉古
   time_raw: 公元前415～公元前413
   labels:
     kind:
@@ -394,6 +460,9 @@ events:
 - id: be12e8d6-f40c-4ffc-8671-d502e0a37e12
   title: 伯罗奔尼撒战争-狄克利亚战争
   time: -0412/-0403
+  places:
+  - 阿提卡
+  - 狄克利亚
   time_raw: 公元前413～公元前404
   labels:
     kind:
@@ -404,6 +473,9 @@ events:
   title: 斯巴达称霸
   brief: 伯罗奔尼撒战争结束，雅典惨败，于公元前404年签订和约，斯巴达称霸全希腊。
   time: '-0403'
+  places:
+  - 斯巴达
+  - 希腊
   organizations:
   - 雅典
   - 斯巴达
@@ -417,6 +489,9 @@ events:
   title: 底比斯起义
   brief: 公元前379年后，底比斯起义，以民主方式重组同盟，并在泰伊拉(Tegyra,375BC)和留克特拉(371BC)击败斯巴达。此后10年中，底比斯是希腊第一军事强国。
   time: '{-0378,-0374,-0370}'
+  places:
+  - 底比斯
+  - 希腊
   organizations:
   - 底比斯
   time_raw: 公元前379年，公元前375年，公元前371年
@@ -428,6 +503,9 @@ events:
 - id: 05a0e87e-7390-4f71-a6e1-4de3d23a86bd
   title: 底比斯击败斯巴达，称霸希腊
   time: '-0370'
+  places:
+  - 底比斯
+  - 留克特拉
   organizations:
   - 底比斯
   time_raw: 前371年
@@ -439,6 +517,9 @@ events:
 - id: 64af799a-231d-4a44-bd8e-3f2bef8532c2
   title: 伊巴密浓达逝世，底比斯逐渐陷入混乱
   time: '-0361'
+  places:
+  - 底比斯
+  - 曼丁尼亚
   people:
   - 伊巴密浓达
   organizations:
@@ -452,6 +533,9 @@ events:
 - id: dd5e20ab-e807-4dd7-8fa8-7ceba12fc122
   title: 底比斯毁灭，希腊臣服亚历山大
   time: '-0334'
+  places:
+  - 底比斯
+  - 马其顿
   time_raw: 公元前335年
   labels:
     kind:
@@ -461,6 +545,9 @@ events:
 - id: ef8669bf-84b8-4b0b-87b6-a712ce00ae20
   title: 亚历山大病逝，亚历山大帝国分裂
   time: '-0322'
+  places:
+  - 巴比伦
+  - 亚历山大帝国
   people:
   - 亚历山大
   time_raw: 公元前323年
@@ -472,6 +559,10 @@ events:
 - id: 72d0f129-39a6-499e-91c1-314d2abe500e
   title: 第一次布匿战争
   time: -0263/-0240
+  places:
+  - 西西里
+  - 迦太基
+  - 地中海
   organizations:
   - 罗马
   - 迦太基
@@ -502,6 +593,9 @@ events:
   title: 第一次马其顿战争
   brief: 马其顿王国取得胜利
   time: -0213/-0204
+  places:
+  - 马其顿
+  - 希腊
   organizations:
   - 罗马
   - 马其顿
@@ -515,6 +609,9 @@ events:
   title: 第二次马其顿战争
   brief: 罗马大获全胜
   time: -0199/-0196
+  places:
+  - 马其顿
+  - 色萨利
   organizations:
   - 罗马
   - 马其顿
@@ -528,6 +625,9 @@ events:
   title: 第三次马其顿战争
   brief: 罗马取得胜利
   time: -0170/-0167
+  places:
+  - 马其顿
+  - 皮德纳
   organizations:
   - 罗马
   - 马其顿
@@ -541,6 +641,9 @@ events:
   title: 第四次马其顿战争
   brief: 罗马取得胜利，马其顿成为罗马的一个行省。
   time: -0150/-0145
+  places:
+  - 马其顿
+  - 罗马
   organizations:
   - 罗马
   - 马其顿
@@ -554,6 +657,9 @@ events:
   title: 第三次布匿战争
   brief: 罗马获胜，迦太基被屠城。据说罗马在迦太基的田野里撒了盐，让土地不能耕种，让任何生命都不能生存。迦太基也成了罗马的一个行省。
   time: -0148/-0145
+  places:
+  - 迦太基
+  - 北非
   organizations:
   - 罗马
   - 迦太基
@@ -566,6 +672,10 @@ events:
 - id: 96a26fba-b3b4-4d18-b77d-c68f416a267a
   title: 希腊化时代
   time: -0322/-0029
+  places:
+  - 希腊
+  - 西亚
+  - 埃及
   time_raw: 公元前323年-公元前30年
   labels:
     kind:
@@ -576,6 +686,9 @@ events:
   title: 罗马占领帕加马地区
   brief: 帕加马国王阿塔罗斯三世去世，遗嘱将王国遗赠给罗马；罗马随后镇压阿里斯托尼库斯起事。
   time: '-0132'
+  places:
+  - 帕加马
+  - 小亚细亚
   organizations:
   - 罗马
   - 帕加马
@@ -588,6 +701,9 @@ events:
 - id: 780789d0-a47f-4b10-9c72-8230ca0fb670
   title: 罗马征服塞琉古帝国
   time: '-0064'
+  places:
+  - 塞琉古帝国
+  - 叙利亚
   organizations:
   - 罗马
   - 塞琉古帝国
@@ -601,6 +717,8 @@ events:
   title: 前三头联盟
   brief: 公元前60年，克拉苏、恺撒、庞培共同控制罗马政局，史称“前三头联盟”
   time: -0059
+  places:
+  - 罗马
   people:
   - 克拉苏、恺撒、庞培
   organizations:
@@ -615,6 +733,9 @@ events:
 - id: b6c8a482-f37a-45aa-a9cd-7ba9b42864c2
   title: 克拉苏战死
   time: '-0052'
+  places:
+  - 卡莱
+  - 美索不达米亚
   people:
   - 克拉苏
   time_raw: 公元前53年
@@ -627,6 +748,9 @@ events:
   title: 恺撒击败庞培
   brief: 公元前48年，恺撒在内战中击败庞培，集军政大权于一身。
   time: '-0047'
+  places:
+  - 法萨卢斯
+  - 希腊
   people:
   - 恺撒
   organizations:
@@ -640,6 +764,8 @@ events:
 - id: 444c09a1-ffeb-4e12-851e-c131c6e1854e
   title: 恺撒遇刺
   time: '-0043'
+  places:
+  - 罗马
   people:
   - 恺撒
   time_raw: 公元前44年
@@ -652,6 +778,8 @@ events:
   title: 后三头联盟
   brief: 公元前43年，安东尼、雷必达、屋大维结盟，获得统治国家五年的权力，史称“后三头联盟”。
   time: '-0042'
+  places:
+  - 罗马
   people:
   - 安东尼、雷必达、屋大维
   time_raw: 公元前43年
@@ -664,6 +792,8 @@ events:
   title: 元老院向安东尼宣战
   brief: 后三头联盟后不久，元老院与公民大会以克利奥帕特拉七世侵吞罗马人民财产为由向其宣战。
   time: '-0031'
+  places:
+  - 罗马
   people:
   - 安东尼
   - 克利奥帕特拉七世
@@ -677,6 +807,9 @@ events:
   title: 屋大维打败安东尼
   brief: 公元前30年，屋大维打败了安东尼。安东尼逃回埃及，与埃及艳后相继自杀。
   time: -0029
+  places:
+  - 亚历山大港
+  - 埃及
   people:
   - 屋大维
   - 安东尼
@@ -691,6 +824,8 @@ events:
   title: 罗马共和国被罗马帝国取代
   brief: 公元前27年，元老院授予屋大维『奥古斯都』称号，建立元首制，罗马共和国被罗马帝国取代。
   time: '-0026'
+  places:
+  - 罗马
   people:
   - 屋大维
   organizations:
@@ -705,6 +840,9 @@ events:
 - id: eeda00f9-2b32-476c-8671-a45f4bc8969c
   title: 第三世纪危机
   time: 0235/0284
+  places:
+  - 罗马帝国
+  - 地中海
   organizations:
   - 罗马帝国
   references:
@@ -719,6 +857,9 @@ events:
   title: 戴克里先改元首制为君主制
   brief: 戴克里先把元首制改为君主制，并与293年实施“四帝共治制”
   time: 0284
+  places:
+  - 罗马
+  - 尼科米底亚
   people:
   - 戴克里先
   time_raw: 284年
@@ -730,6 +871,9 @@ events:
 - id: 4174e8eb-5238-4b71-b403-a578c59145e4
   title: 迈锡尼人定居伯罗奔尼撒半岛
   time: 约公元前1900年左右
+  places:
+  - 伯罗奔尼撒半岛
+  - 迈锡尼
   labels:
     kind:
     - event
@@ -738,6 +882,8 @@ events:
 - id: 48b02d0e-3f07-4f27-afc2-d3b44a9d5746
   title: 迈锡尼人立国
   time: '-1599'
+  places:
+  - 迈锡尼
   organizations:
   - 迈锡尼人
   time_raw: 公元前1600年
@@ -749,6 +895,9 @@ events:
 - id: 50d3c0d2-b249-4b2e-882c-ecedc711b1ec
   title: 马其顿王国
   time: -0799/-0145
+  places:
+  - 马其顿
+  - 佩拉
   time_raw: 前800年－前146年
   labels:
     kind:
@@ -759,6 +908,9 @@ events:
   title: 第一届古代奥运会举办
   brief: 传统上，以公元前776年第一次奥林匹克运动会的召开古希腊时期的开始。
   time: '-0775'
+  places:
+  - 奥林匹亚
+  - 希腊
   time_raw: 公元前776年
   labels:
     kind:
@@ -782,6 +934,9 @@ events:
   title: 斯巴达克斯起义
   brief: 色雷斯角斗士斯巴达克斯率奴隶起义，前71年被克拉苏镇压。
   time: -0072/-0070
+  places:
+  - 卡普阿
+  - 意大利
   time_raw: 公元前73年-公元前71年
   references:
   - https://zh.wikipedia.org/wiki/%E6%96%AF%E5%B7%B4%E8%BE%BE%E5%85%8B%E6%96%AF%E8%B5%B7%E4%B9%89
@@ -793,6 +948,9 @@ events:
 - id: f8f7324a-8399-4065-abfd-e8e884641659
   title: 多利亚人入侵
   time: -1099~
+  places:
+  - 希腊
+  - 伯罗奔尼撒半岛
   time_raw: 前1100年（估）
   labels:
     kind:
@@ -802,6 +960,10 @@ events:
 - id: 7f456bb1-1608-42cb-bc74-ed5757f1100f
   title: 四帝共治
   time: 0293
+  places:
+  - 罗马帝国
+  - 尼科米底亚
+  - 米兰
   people:
   - 戴克里先
   organizations:
@@ -815,6 +977,10 @@ events:
 - id: 14c2438f-6359-49d1-b70c-925600d2d4ad
   title: 西罗马帝国
   time: 0395/0476
+  places:
+  - 罗马
+  - 拉文纳
+  - 西欧
   organizations:
   - 西罗马帝国
   references:
@@ -829,6 +995,10 @@ events:
   title: 西哥特人掠夺罗马城并建国
   brief: 公元410年，日耳曼的西哥特人在领袖阿拉里克率领下，进入意大利，围攻罗马城。在城内奴隶的配合下打开城门，掠夺而去，此后在西罗马帝国境内建立西哥特王国。
   time: '0410'
+  places:
+  - 罗马
+  - 高卢
+  - 西班牙
   organizations:
   - 西哥特人
   - 西罗马帝国

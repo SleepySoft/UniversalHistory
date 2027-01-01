@@ -596,6 +596,10 @@ events:
 - id: 0eb6afd3-11fd-4a4c-b605-de7cb0b5c9c8
   title: 下埃及-法尤姆A文化
   time: -5449~/-4399
+  places:
+  - 埃及
+  - 下埃及
+  - 法尤姆
   time_raw: 约公元前5450年—前4400年
   labels:
     kind:
@@ -605,6 +609,10 @@ events:
 - id: 6e29f622-0257-4705-a5bd-55d8ce3322e4
   title: 下埃及-迈瑞姆达文化
   time: -4999~/-4099
+  places:
+  - 埃及
+  - 下埃及
+  - 尼罗河三角洲
   time_raw: 约公元前5000年—前4100年
   labels:
     kind:
@@ -614,6 +622,9 @@ events:
 - id: cf5537bb-9623-4e64-aa00-3d323be0f53e
   title: 下埃及-奥玛瑞文化
   time: -4599~/-4349
+  places:
+  - 埃及
+  - 下埃及
   time_raw: 约公元前4600年—前4350年
   labels:
     kind:
@@ -623,6 +634,9 @@ events:
 - id: cc090132-bc62-4a6e-b4dc-4c45e8b726ee
   title: 下埃及-马阿迪文化
   time: -3999~/-3199
+  places:
+  - 埃及
+  - 下埃及
   time_raw: 约公元前4000年—前3200年
   labels:
     kind:
@@ -632,6 +646,9 @@ events:
 - id: f59ccaa2-8034-4824-a6f8-ace203db0c9f
   title: 上埃及-塔斯亚巴达里文化
   time: -4499~/-3999
+  places:
+  - 埃及
+  - 上埃及
   time_raw: 约公元前4500年—前4000年
   labels:
     kind:
@@ -641,6 +658,9 @@ events:
 - id: 13fef51d-596d-45d8-b0ff-381f8d559652
   title: 上埃及-涅伽达一期阿姆拉特文化
   time: -4499~/-3999
+  places:
+  - 埃及
+  - 上埃及
   time_raw: 约公元前4500年—前4000年
   labels:
     kind:
@@ -650,6 +670,9 @@ events:
 - id: 79cfafdb-c16f-4b95-8c29-ca576bf540d6
   title: 上埃及-涅伽达二期格尔塞文化
   time: -3499~/-3299
+  places:
+  - 埃及
+  - 上埃及
   time_raw: 约公元前3500年—前3300年
   labels:
     kind:
@@ -659,6 +682,9 @@ events:
 - id: c68e6f10-0b20-4f4c-b955-ac680615f321
   title: 上埃及-涅伽达三期塞梅尼文化或前王朝时期
   time: -3299~/-3099
+  places:
+  - 埃及
+  - 上埃及
   time_raw: 约公元前3300年—前3100年
   labels:
     kind:

@@ -5,6 +5,9 @@ events:
   title: 萨帕塔
   brief: 墨西哥南部农民武装领导人，提出阿亚拉计划，要求向村社归还被侵占的土地。
   time: 1879/1919
+  places:
+  - 墨西哥
+  - 莫雷洛斯
   people:
   - 萨帕塔
   tags:
