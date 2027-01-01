@@ -116,6 +116,18 @@
   .file-tools input:not([hidden]) { flex:1; min-width:140px; padding:8px; border:1px solid var(--line); border-radius:6px; }
   #library-path,#owner-path { overflow-wrap:anywhere; font-size:12px; color:var(--muted); margin-bottom:8px; }
   #file-list .file-path { white-space:normal; overflow-wrap:anywhere; }
+  #file-list .file-item { padding:6px 8px; gap:8px; }
+  #file-list .file-name { font-weight:500; white-space:normal; overflow-wrap:anywhere; }
+  .file-folder > summary { display:flex; align-items:center; gap:9px; cursor:pointer;
+    padding:8px; border-radius:6px; font-weight:600; overflow-wrap:anywhere; list-style:none; }
+  .file-folder > summary::-webkit-details-marker { display:none; }
+  .file-folder > summary::before { content:""; width:6px; height:6px; flex:none;
+    border:solid var(--muted); border-width:0 1.5px 1.5px 0; transform:rotate(-45deg); }
+  .file-folder[open] > summary::before { transform:rotate(45deg); }
+  .file-folder > summary:hover, #file-list .file-item:hover { background:var(--accent-soft); }
+  .file-folder > summary small { margin-left:auto; color:var(--muted); font-weight:400; }
+  .file-folder > div { margin-left:11px; padding-left:6px; border-left:1px solid var(--line); }
+  .file-root > summary { color:var(--muted); font-size:12px; background:#f5f7fb; }
   .file-item,.thread-item,.row { display:flex; gap:10px; align-items:center; padding:10px 10px;
     border-bottom:1px solid #edf0f5; }
   .file-item:last-child { border-bottom:0; }
@@ -351,7 +363,9 @@
     </div>
     <p class="dialog-hint">Imports create editable copies. Opening a listed local file edits it in place.</p>
     <div class="file-tools"><button class="btn" id="local-list">Local library</button>
-      <input id="file-query" type="search" placeholder="Filter files" aria-label="Filter files"></div>
+      <input id="file-query" type="search" placeholder="Filter files" aria-label="Filter files">
+      <button class="btn" id="file-expand" hidden>Expand all</button>
+      <button class="btn" id="file-collapse" hidden>Collapse all</button></div>
     <div class="dialog-error" id="file-error"></div><div class="dialog-body" id="file-list"></div>
   </div>
 </div>
@@ -799,9 +813,9 @@ function formatFileSize(bytes) {
 function makeFileItem(file) {
   const row = document.createElement("div"); row.className = "file-item";
   const details = document.createElement("div"); details.className = "file-details";
-  details.innerHTML = `<div class="file-name"></div><div class="file-path"></div><div class="file-meta"></div>`;
+  details.innerHTML = `<div class="file-name"></div><div class="file-meta"></div>`;
   details.querySelector(".file-name").textContent = file.name;
-  details.querySelector(".file-path").textContent = file.location || file.path;
+  details.title = file.location || file.path;
   details.querySelector(".file-meta").textContent = `${file.format.toUpperCase()} · ${formatFileSize(file.size_bytes)}`;
   const action = document.createElement("button"); action.className = "btn";
   action.textContent = file.loaded ? tr("Reload") : tr("Load");
@@ -835,7 +849,7 @@ async function openFileDialog(target = null) {
 }
 async function refreshFiles() {
   fileError.textContent = ""; fileList.replaceChildren();
-  document.getElementById("file-query").value = "";
+  showFileTree([]);
   const loading = document.createElement("div"); loading.className = "dialog-empty"; loading.textContent = tr("Loading…");
   fileList.append(loading);
   try {
@@ -848,7 +862,11 @@ async function refreshFiles() {
       empty.textContent = tr("Create a file, import a copy or add a directory with --allow-root.");
       fileList.append(empty); return;
     }
-    for (const file of catalog.files) fileList.append(makeFileItem(file));
+    showFileTree(catalog.files.map(file => {
+      const location = file.location.replaceAll("\\", "/");
+      const root = location.slice(0, -file.path.length).replace(/\/$/, "") || "/";
+      return {root, path:file.path, row:makeFileItem(file)};
+    }));
   } catch (error) {
     fileError.textContent = localError(error); loading.textContent = tr("Unable to load the file list.");
   }

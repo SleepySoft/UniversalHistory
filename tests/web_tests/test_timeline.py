@@ -21,6 +21,41 @@ from universal_history.service.file_library import AllowedFileLibrary
 
 
 class TimelineTest(unittest.TestCase):
+    def test_library_folders(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            roots = [Path(tmp) / name for name in ("first", "second")]
+            for i, root in enumerate(roots):
+                folder = root / "China" / "Modern"
+                folder.mkdir(parents=True)
+                (folder / "events.yaml").write_text(
+                    f"events: [{{id: event{i}, title: Record{i}, time: '1949'}}]", encoding="utf8")
+            self.run_browser(create_app(file_library=AllowedFileLibrary(roots)),
+                             self.check_library_folders, locale="zh-CN")
+
+    def check_library_folders(self, page):
+        page.click("#toolbar [data-action=files]")
+        page.wait_for_selector("#file-list .file-root")
+        rows = page.locator("#file-list .file-item:visible")
+        self.assertEqual(rows.count(), 0)
+        page.locator("summary", has_text="China").first.click()
+        page.locator("summary:visible", has_text="Modern").click()
+        self.assertEqual(rows.count(), 1)
+        page.fill("#file-query", "events")
+        self.assertEqual(rows.count(), 2)
+        page.fill("#file-query", "missing")
+        self.assertTrue(page.locator("#file-list .dialog-empty").is_visible())
+        page.fill("#file-query", "")
+        self.assertEqual(rows.count(), 1)
+        page.click("#file-collapse")
+        self.assertEqual(rows.count(), 0)
+        page.click("#file-expand")
+        self.assertEqual(rows.count(), 2)
+        rows.last.locator("button").click()
+        page.wait_for_function("allEvents.length === 1 && allEvents[0].abstract === 'Record1'")
+        page.click("#toolbar [data-action=files]")
+        page.wait_for_selector("#file-list .loaded-badge")
+        self.assertEqual(rows.count(), 2)
+
     def test_context_file_placement(self):
         import json
         from universal_history.adapters import event_to_dict
@@ -1338,7 +1373,8 @@ class TimelineTest(unittest.TestCase):
         page.click("#ed-close")
         headers = {"Access-Control-Allow-Origin": "*"}
         page.route("https://example.test/api/list", lambda r: r.fulfill(
-            json={"files": [{"name": "published.json", "url": "download/1"}]}, headers=headers))
+            json={"files": [{"name": "published.json", "path": "History/published.json",
+                             "url": "download/1"}]}, headers=headers))
         page.route("https://example.test/api/download/1", lambda r: r.fulfill(
             json=[{"uuid": "p", "labels": {"title": ["Published"]}}], headers=headers))
         page.route("https://raw.githubusercontent.com/org/repo/main/raw.json", lambda r: r.fulfill(
@@ -1346,6 +1382,7 @@ class TimelineTest(unittest.TestCase):
         page.click("#toolbar [data-action=files]")
         page.fill("#remote-url", "https://example.test/api/list")
         page.click("#fetch-list")
+        page.locator("#file-list summary", has_text="History").click()
         page.get_by_text("Import copy", exact=True).click()
         page.wait_for_selector("#file-dialog", state="hidden")
         page.click("#toolbar [data-action=files]")

@@ -109,24 +109,25 @@ runFileAction(byId("fetch-list"), async () => {
     const link = file?.download_url || file?.url;
     if (!link || !/\.(his|json|ya?ml|md|txt)$/i.test(file.name)) continue;
     const target = remoteUrl(link, url);
+    const relative = (typeof file.path === "string" ? file.path : file.name).replaceAll("\\", "/");
+    const name = file.name.split(/[\\/]/).pop();
     const row = document.createElement("div");
     row.className = "file-item";
     const info = document.createElement("div");
     info.className = "file-details";
     const title = document.createElement("strong"), path = document.createElement("div");
-    title.textContent = file.name;
+    title.textContent = name;
     path.className = "file-path";
     path.textContent = target.origin + target.pathname;
     info.append(title, path);
     const action = document.createElement("button");
     action.className = "btn";
     action.textContent = tr("Import copy");
-    runFileAction(action, () => importRemote(target, file.name));
+    runFileAction(action, () => importRemote(target, name));
     row.append(info, action);
-    rows.push(row);
+    rows.push({path:relative, row});
   }
-  byId("file-query").value = "";
-  fileList.replaceChildren(...rows);
+  showFileTree(rows);
   if (!rows.length) fileList.textContent = tr("No supported files in this catalog.");
 });
 runFileAction(byId("create-file"), () => importCopy(byId("new-name").value.trim(), new Blob()));
@@ -152,7 +153,87 @@ byId("local-file").onchange = async event => {
   } catch (error) { fileError.textContent = localError(error); }
 };
 byId("local-list").onclick = refreshFiles;
-byId("file-query").oninput = event => {
-  const query = event.target.value.toLowerCase();
-  for (const row of fileList.children) row.style.display = row.textContent.toLowerCase().includes(query) ? "" : "none";
-};
+
+// Keep local folder choices while the dialog is closed. Search only changes the view.
+const localFolders = new Map();
+let rememberFolders = () => {};
+function showFileTree(entries) {
+  rememberFolders();
+  const query = byId("file-query");
+  query.value = "";
+  fileList.replaceChildren();
+  const root = {children:new Map(), files:[]};
+  const folders = [];
+  for (const entry of entries) {
+    const parts = entry.path.split("/").filter(Boolean);
+    parts.pop();
+    if (entry.root) parts.unshift(entry.root);
+    let parent = root;
+    for (const name of parts) {
+      if (!parent.children.has(name)) parent.children.set(name, {children:new Map(), files:[]});
+      parent = parent.children.get(name);
+    }
+    entry.search = [entry.root, entry.path, entry.row.textContent].join(" ").toLowerCase();
+    parent.files.push(entry);
+  }
+  const state = entries[0]?.root ? localFolders : new Map();
+  function render(node, container, prefix) {
+    for (const [name, child] of [...node.children].sort(([a],[b]) => a.localeCompare(b, undefined, {numeric:true}))) {
+      const folder = document.createElement("details");
+      const isRoot = state === localFolders && !prefix;
+      folder.className = isRoot ? "file-folder file-root" : "file-folder";
+      const key = prefix ? prefix + "/" + name : name;
+      const summary = document.createElement("summary");
+      const count = document.createElement("small");
+      summary.append(name, count);
+      const body = document.createElement("div");
+      folder.append(summary, body);
+      container.append(folder);
+      child.view = {folder, count, key, isRoot};
+      folders.push(child.view);
+      render(child, body, key);
+    }
+    for (const file of node.files) container.append(file.row);
+  }
+  render(root, fileList, "");
+  function filter(node, text) {
+    let total = 0;
+    for (const file of node.files) {
+      const match = file.search.includes(text);
+      file.row.style.display = match ? "" : "none";
+      if (match) total++;
+    }
+    for (const child of node.children.values()) {
+      const matches = filter(child, text);
+      const {folder, count, key, isRoot} = child.view;
+      count.textContent = matches;
+      folder.hidden = !matches;
+      folder.open = text ? !!matches : (state.get(key) ?? isRoot);
+      total += matches;
+    }
+    return total;
+  }
+  const empty = document.createElement("div");
+  empty.className = "dialog-empty";
+  empty.textContent = tr("No matching files");
+  if (entries.length) fileList.append(empty);
+  let searching = false;
+  rememberFolders = () => {
+    if (!searching) for (const {key, folder} of folders) state.set(key, folder.open);
+  };
+  query.oninput = () => {
+    const text = query.value.trim().toLowerCase();
+    if (text) rememberFolders();
+    searching = !!text;
+    empty.hidden = !!filter(root, text);
+    fileList.scrollTop = 0;
+  };
+  query.oninput();
+  for (const [id, open] of [["file-expand", true], ["file-collapse", false]]) {
+    const button = byId(id);
+    button.hidden = !folders.length;
+    button.onclick = () => {
+      for (const {folder} of folders) if (!folder.hidden) folder.open = open;
+    };
+  }
+}
