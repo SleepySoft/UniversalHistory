@@ -34,10 +34,15 @@ class ResearchTests(unittest.TestCase):
             workspace.load_events(records)
 
         self.assertEqual(len(workspace.events()), len(ids))
+        republic = {e.uuid: e for e in load_yaml(folder.parent / "近现代史/建国前.yaml")}
         for event in workspace.events():
             self.assertEqual(event.temporal.status, "resolved", event.title())
             self.assertLessEqual(event.since.value, event.until.value)
             for target in event.all_tags("related_events"):
+                if target in republic:
+                    self.assertEqual(event.first_tag("kind"), "person")
+                    self.assertIn(event.uuid, republic[target].all_tags("person_ids"))
+                    continue
                 self.assertIn(target, ids)
                 self.assertNotEqual(target, event.uuid)
             if event.first_tag("kind") == "person":

@@ -86,6 +86,33 @@ class TestDepot(TestCase):
         self.assertEqual([self.records[u].title() for u in by_code["W05"].all_tags("part_of")],
                          ["朝鲜战争"])
 
+    def test_modern_people_and_event_ownership(self):
+        folder = "中国史/近现代史/"
+        people = self.files[folder + "近现代人物.yaml"]
+        self.assertTrue(people)
+        modern = {p.uuid for p in people}
+        qing = {p.title() for p in self.files["中国史/历代史/11-清朝-人物.yaml"]}
+        self.assertFalse(qing.intersection(p.title() for p in people))
+        links = set()
+        for name in ("建国前", "建国后", "建国后战争与冲突"):
+            for event in self.files[folder + name + ".yaml"]:
+                ids = event.all_tags("person_ids")
+                self.assertEqual(len(ids), len(set(ids)))
+                self.assertEqual(event.all_tags("people"), [self.records[u].title() for u in ids])
+                for uid in ids:
+                    person = self.records[uid]
+                    self.assertEqual(person.first_tag("kind"), "person")
+                    self.assertIn(event.uuid, person.all_tags("related_events"))
+                    self.assertLessEqual(person.since.year, event.until.year)
+                    if person.first_tag("time_basis") == "生卒年":
+                        self.assertLessEqual(event.since.year, person.until.year)
+                    if uid in modern:
+                        links.add((uid, event.uuid))
+        for person in people:
+            self.assertTrue(person.all_tags("related_events"))
+            self.assertIn(person.first_tag("time_basis"), ("出生年", "生卒年"))
+        self.assertEqual(links, {(p.uuid, u) for p in people for u in p.all_tags("related_events")})
+
     def test_centuries(self):
         self.assertGreater(sum(e.since is not None and e.since.year <= 0
                                for e in self.records.values()), 50)

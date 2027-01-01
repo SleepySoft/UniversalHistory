@@ -1,0 +1,1877 @@
+version: 1
+document_id: ad4aef08-b0c0-54a1-9774-414fd4e5e3b3
+events:
+- id: 2c6ad8cb-dab5-5ddf-af9b-c99006df164a
+  title: 詹天佑
+  brief: 主持京张铁路勘测和施工，在关沟一带以折返线路克服陡坡。工程也让一批中国技术人员获得主持铁路建设的经验。
+  time: 1861/1919
+  people:
+  - 詹天佑
+  tags:
+  - 人物
+  - 工程
+  references:
+  - https://www.cflac.org.cn/new_zt/ku/2026/bnjj/rw/jz/p1/
+  related_events:
+  - 842b3782-4ceb-54ce-a489-e923a3e4fb6d
+  time_raw: 1861年—1919年
+  labels:
+    code:
+    - MP001
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 工程
+- id: 9556922f-755e-5226-bcc3-1e04946b7ddc
+  title: 蔡元培
+  brief: 任北京大学校长期间提倡思想自由、兼容并包。五四运动中奔走营救被捕学生，离京后引发挽留校长的行动。
+  time: 1868/1940
+  people:
+  - 蔡元培
+  tags:
+  - 人物
+  - 教育
+  references:
+  - https://www.dpm.org.cn/lemmas/241201.html
+  related_events:
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  time_raw: 1868年—1940年
+  labels:
+    code:
+    - MP043
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 教育
+- id: 9701dda7-5211-5224-acfa-4be4f0b46d81
+  title: 何香凝
+  brief: 参与国民党改组，推动妇女组织建设。抗战期间在海外筹集救济物资，后参加新政协，建国后主持侨务工作。
+  time: 1878/1972
+  people:
+  - 何香凝
+  tags:
+  - 人物
+  - 社会
+  references:
+  - https://www.cppcc.gov.cn/2011/09/28/ARTI1317197421328341.shtml
+  related_events:
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  time_raw: 1878年—1972年
+  labels:
+    code:
+    - MP042
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 社会
+- id: 75115c35-7f05-5c12-963c-507f3e9be150
+  title: 陈独秀
+  brief: 在上海创办《青年杂志》，后改名《新青年》。参与筹建中国共产党，虽未出席一大，仍获选为中央局书记。
+  time: 1879/1942
+  people:
+  - 陈独秀
+  tags:
+  - 人物
+  - 思想
+  references:
+  - https://www.xsg.pku.edu.cn/heros/revolutionist/detail/514.html
+  related_events:
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  - 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  time_raw: 1879年—1942年
+  labels:
+    code:
+    - MP004
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 思想
+- id: 8952442b-3fa8-510a-abaa-90834d269c14
+  title: 鲁迅
+  brief: 本名周树人。在《新青年》发表《狂人日记》，此后用小说、杂文和翻译介入社会讨论，使普通人的处境进入新文学。
+  time: 1881/1936
+  people:
+  - 鲁迅
+  tags:
+  - 人物
+  - 文学
+  references:
+  - https://www.dpm.org.cn/lemmas/241203.html
+  related_events:
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  time_raw: 1881年—1936年
+  labels:
+    code:
+    - MP006
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 文学
+    alias:
+    - 周树人
+- id: 443a2d4b-3e09-56a0-9881-5d090b0b6f50
+  title: 宋教仁
+  brief: 参与重组国民党，主张通过议会多数组织责任内阁。国会选举后在上海遇刺身亡，围绕权力交接的争议转为公开冲突。
+  time: 1882/1913
+  people:
+  - 宋教仁
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.chinamartyrs.gov.cn/x_lsynml/dycgmzzsq/202003/t20200326_38362.html
+  related_events:
+  - 9b81d609-8a80-5fbf-a75d-d2c61e39e49e
+  time_raw: 1882年—1913年
+  labels:
+    code:
+    - MP002
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: e1c02655-0025-59f0-b1bf-4b7a45498a91
+  title: 蔡锷
+  brief: 在云南参与辛亥革命，袁世凯称帝后参与发动护国战争，率部入川。地方军队由此直接影响中央政体的去留。
+  time: 1882/1916
+  people:
+  - 蔡锷
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://szzy.7lue.cn/read/1a0ee984fa9c5a8c237bd9367a608356/39a157ff6bcdc01f1d243997fe83340d.md
+  related_events:
+  - d3ebe2c1-07fa-520a-b955-552797bfa20c
+  time_raw: 1882年—1916年
+  labels:
+    code:
+    - MP003
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: b935d4da-bbca-588a-a626-e2164bc6abff
+  title: 拉贝
+  brief: 德国商人，南京安全区国际委员会主席。日军占领南京期间同其他留守人员安置难民、交涉制止暴行，日记留下同时代见证。
+  time: 1882/1950
+  people:
+  - 拉贝
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://rabe.nju.edu.cn/rwgs/yhlb/lbsp/index.html
+  related_events:
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  time_raw: 1882年—1950年
+  labels:
+    code:
+    - MP047
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+    alias:
+    - 约翰·拉贝
+- id: 1049d024-a151-585f-87d1-ed52d39cc9ad
+  title: 汪精卫
+  brief: 本名汪兆铭。1927年主持武汉国民政府分共。抗战中离开重庆，1940年在日本扶植下成立南京政权，使战时政治分裂加深。
+  time: 1883/1944
+  people:
+  - 汪精卫
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://zjdy.zjdafw.gov.cn/art/2012/9/12/art_25_16156.html
+  related_events:
+  - 0c370372-7ca6-53b9-a713-0202fdeacbae
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  time_raw: 1883年—1944年
+  labels:
+    code:
+    - MP015
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+    alias:
+    - 汪兆铭
+- id: 351d0146-b2ee-56c6-bd77-bb3cad5929ae
+  title: 董必武
+  brief: 作为武汉代表出席中共一大。此后从统一战线工作转入新国家制度建设，参加新政协，后任最高人民法院院长。
+  time: 1886/1975
+  people:
+  - 董必武
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.cppcc.gov.cn/2011/09/26/ARTI1317001118828583.shtml
+  related_events:
+  - 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  time_raw: 1886年—1975年
+  labels:
+    code:
+    - MP008
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: 60eb7b5c-7423-55c6-8ed0-b43655c549e0
+  title: 朱德
+  brief: 参加南昌起义，率部与毛泽东所部在井冈山会师。长征中任红军总司令，全面抗战时任八路军总指挥，建国后任全国人大常委会委员长。
+  time: 1886/1976
+  people:
+  - 朱德
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.bjwmb.gov.cn/kz2025/yxsj/10100302.html
+  related_events:
+  - b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  - d3660005-abfa-5894-8202-b84cb923f383
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1886年—1976年
+  labels:
+    code:
+    - MP014
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 840cd2fb-85d0-56cb-8bdb-8341dcf13d0d
+  title: 魏特琳
+  brief: 美国教育工作者。南京沦陷后在金陵女子文理学院收容和保护大批妇女儿童，日记记录了难民的处境和持续的侵害。
+  time: 1886/1941
+  people:
+  - 魏特琳
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://historymuseum.nju.edu.cn/info/1171/11981.htm
+  related_events:
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  time_raw: 1886年—1941年
+  labels:
+    code:
+    - MP048
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+    alias:
+    - 华群
+- id: d8be8872-0668-5bd9-b57b-f4e488ee471f
+  title: 蒋介石
+  brief: 从黄埔军校校长、北伐军总司令到国民政府军事领导人，经历清共、西安事变、抗日战争与内战。1949年赴台，次年在台恢复行使总统职权。
+  time: 1887/1975
+  people:
+  - 蒋介石
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dyshf.com/index.php?c=msg&id=3449
+  - https://www.huangpu.org.cn/zt/hplt/hpfyrw/201306/t20130606_4287424.html
+  related_events:
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  - 0c370372-7ca6-53b9-a713-0202fdeacbae
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 0ff1dfc6-3732-5822-afef-d10f46780793
+  - 8ebfa08f-ecce-59f9-8a54-fd6a4ba32f5d
+  - cc419520-7246-568e-8575-33c837ce6dbf
+  time_raw: 1887年—1975年
+  labels:
+    code:
+    - MP011
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+    alias:
+    - 蒋中正
+- id: 1e835509-9bcb-5f72-a300-dca4181a7441
+  title: 施洋
+  brief: 在武汉执业的律师，担任工会法律顾问，支持京汉铁路工人大罢工。罢工遭镇压后被捕遇害。
+  time: 1889/1923
+  people:
+  - 施洋
+  tags:
+  - 人物
+  - 工运
+  references:
+  - https://www.hbdsw.org.cn/hsdb/201411/t4542223.shtml
+  related_events:
+  - 8c37c692-d5c2-5159-896f-93e6e719023b
+  time_raw: 1889年—1923年
+  labels:
+    code:
+    - MP010
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 工运
+- id: b699d988-cbea-5d45-92d1-7baec1dd67e2
+  title: 梅贻琦
+  brief: 清华大学校长，任西南联大常委。在长沙、昆明迁校和战时办学中协调三校师资、经费与课程，维系大学教学。
+  time: 1889/1962
+  people:
+  - 梅贻琦
+  tags:
+  - 人物
+  - 教育
+  references:
+  - https://www.tsinghua.edu.cn/info/1335/2641.htm
+  related_events:
+  - e98f01fd-a9a7-530d-a9e8-11ce3b7f4e3e
+  time_raw: 1889年—1962年
+  labels:
+    code:
+    - MP018
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 教育
+- id: 45db8ca9-3dcc-5783-a6fa-db68ea016fae
+  title: 李大钊
+  brief: 在北京大学图书馆工作，在《新青年》等刊物介绍马克思主义，参与五四前后的思想动员与中共早期组织建设。没有出席中共一大。
+  time: 1889/1927
+  people:
+  - 李大钊
+  tags:
+  - 人物
+  - 思想
+  references:
+  - https://www.xsg.pku.edu.cn/heros/heroic/detail/1490.html
+  related_events:
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  time_raw: 1889年—1927年
+  labels:
+    code:
+    - MP044
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 思想
+- id: 8aff53d6-0057-5c76-9db4-9aeac2cdbd1a
+  title: 胡适
+  brief: 在《新青年》发表《文学改良刍议》，提倡用白话写作。后来任驻美大使和北京大学校长，经历了战时外交与战后复校。
+  time: 1891/1962
+  people:
+  - 胡适
+  tags:
+  - 人物
+  - 教育
+  references:
+  - https://jiashu.ruc.edu.cn/jsbl/mrjs/8d966c4062b54f758428aa7f6ec734d9.htm
+  related_events:
+  - 3684b01a-45a1-5b0b-9cba-528c849f14e8
+  time_raw: 1891年—1962年
+  labels:
+    code:
+    - MP005
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 教育
+- id: 535e9a86-f1bd-513d-8b82-87c264c4ab5d
+  title: 李宗仁
+  brief: 桂系将领，参加北伐。抗战时任第五战区司令长官，指挥包括台儿庄战役在内的徐州会战。1949年任代总统，晚年回到大陆。
+  time: 1891/1969
+  people:
+  - 李宗仁
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.huangpu.org.cn/hpjs/201209/t20120923_3116368.html
+  related_events:
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  - 577a8d61-750e-51d7-ae8c-dbc4e6a1e17f
+  time_raw: 1891年—1969年
+  labels:
+    code:
+    - MP019
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: bf996390-a980-5403-b0b4-afd7cf74f99c
+  title: 林祥谦
+  brief: 京汉铁路江岸机厂工人、工会江岸分会负责人。罢工遭镇压时被捕，拒绝下令复工，遭杀害。
+  time: 1892/1923
+  people:
+  - 林祥谦
+  tags:
+  - 人物
+  - 工运
+  references:
+  - https://www.hbdsw.org.cn/tbgz/zggcd/jcrw/202110/t4544129.shtml
+  related_events:
+  - 8c37c692-d5c2-5159-896f-93e6e719023b
+  time_raw: 1892年—1923年
+  labels:
+    code:
+    - MP009
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 工运
+- id: f942e03b-b186-533a-b77c-e0628d532c12
+  title: 刘伯承
+  brief: 与邓小平长期搭档，率中原野战军参加淮海战役，后率第二野战军渡江。建国后主持创办军事学院。
+  time: 1892/1986
+  people:
+  - 刘伯承
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/126780/7490151.html
+  related_events:
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  - 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  time_raw: 1892年—1986年
+  labels:
+    code:
+    - MP025
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 830e7f80-b687-53a7-9cb0-24c5e0994aa7
+  title: 毛泽东
+  brief: 从湖南农民运动、井冈山根据地到中共主要领导人，参与决定出兵朝鲜和中美接触。领导发动大跃进和文化大革命，对由此造成的严重后果负有主要责任。
+  time: 1893/1976
+  people:
+  - 毛泽东
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.dpm.org.cn/lemmas/245354.html
+  - https://www.cppcc.gov.cn/2011/06/27/ARTI1309159125046101.shtml
+  related_events:
+  - 684df3a6-300e-5fa2-afba-76f6f5a6f19b
+  - b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  - 6896e42a-bfd8-50c6-b4c6-54caf13758ad
+  - d3660005-abfa-5894-8202-b84cb923f383
+  - 8723b1f4-dfc2-5d17-8bf0-a4cb667d46f5
+  - 0ff1dfc6-3732-5822-afef-d10f46780793
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  - 685a125b-191b-503a-a601-540497711dd2
+  - 7f170449-7ff6-5fab-b30e-9243a0cfb767
+  - 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  - 7a40790d-129f-5855-9653-323efb4df31d
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1893年—1976年
+  labels:
+    code:
+    - MP007
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: 412ca90a-b801-5a28-88ad-d9d287acbeb6
+  title: 杨虎城
+  brief: 统率西北军第十七路军，与张学良共同发动西安事变。此后被长期关押，1949年在重庆遇害。
+  time: 1893/1949
+  people:
+  - 杨虎城
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.zjda.gov.cn/col/col1402425/index.html
+  related_events:
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  time_raw: 1893年—1949年
+  labels:
+    code:
+    - MP017
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: c9dc46de-28dd-5921-880a-d06d5cb58e1e
+  title: 宋庆龄
+  brief: 抗战中在香港发起保卫中国同盟，争取国际医疗和物资援助。1949年参加新政协，当选中央人民政府副主席，后长期参与妇女儿童福利工作。
+  time: 1893/1981
+  people:
+  - 宋庆龄
+  tags:
+  - 人物
+  - 救济
+  references:
+  - https://www.cppcc.gov.cn/2011/09/28/ARTI1317197421328349.shtml
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  time_raw: 1893年—1981年
+  labels:
+    code:
+    - MP041
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 救济
+- id: 261f0130-5354-5910-9635-b8136c3b3a59
+  title: 卢作孚
+  brief: 创办民生公司。武汉失守前后组织宜昌抢运，调度轮船分段运输，把工厂设备和人员送往川江上游，也参与难童转运。
+  time: 1893/1952
+  people:
+  - 卢作孚
+  tags:
+  - 人物
+  - 交通
+  references:
+  - https://cem.swu.edu.cn/info/1149/2913.htm
+  related_events:
+  - 7441a3b1-df1a-551c-bef3-04716b7d8ac7
+  time_raw: 1893年—1952年
+  labels:
+    code:
+    - MP046
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 交通
+- id: ad5b0cfa-3f6f-5dfe-9bfd-6c79353349ae
+  title: 叶挺
+  brief: 北伐时率独立团作战，后参加南昌起义。任新四军军长时在皖南事变中被扣押，1946年获释后因飞机失事遇难。
+  time: 1896/1946
+  people:
+  - 叶挺
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.mod.gov.cn/gfbw/gfjy_index/16119273.html
+  related_events:
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  - b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  - dfebbfe6-53e5-59d5-b818-08c6e6cbe106
+  time_raw: 1896年—1946年
+  labels:
+    code:
+    - MP021
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 2c5cfb71-c41f-5e50-87be-46b4498a43f3
+  title: 叶剑英
+  brief: 1976年同华国锋等采取行动逮捕四人帮。后来任全国人大常委会委员长，参与主持宪法修改工作。
+  time: 1897/1986
+  people:
+  - 叶剑英
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.cppcc.gov.cn/2011/09/26/ARTI1317001118828591.shtml
+  related_events:
+  - 75f743bf-b027-5835-8e12-7794f51da95d
+  - d5f69586-566d-5587-88b4-269fcbed748a
+  time_raw: 1897年—1986年
+  labels:
+    code:
+    - MP031
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 11cfea46-4a07-520e-aa6b-152b6d9dde01
+  title: 周恩来
+  brief: 早年任黄埔军校政治部主任，参与南昌起义和多次国共谈判。建国后任总理，参与中苏交涉、中美接触和中日邦交正常化。
+  time: 1898/1976
+  people:
+  - 周恩来
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.dpm.org.cn/lemmas/245352.html
+  related_events:
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
+  - b67499b9-85e9-5fe1-8b0f-0998b223e57d
+  - d3660005-abfa-5894-8202-b84cb923f383
+  - 8723b1f4-dfc2-5d17-8bf0-a4cb667d46f5
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  - 0ff1dfc6-3732-5822-afef-d10f46780793
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 1e4972ac-7af8-5af0-8941-62543710db3e
+  - 685a125b-191b-503a-a601-540497711dd2
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  - 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  time_raw: 1898年—1976年
+  labels:
+    code:
+    - MP013
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: de8c0c9b-3d75-5fcf-af83-955fd9075d2c
+  title: 彭德怀
+  brief: 参与指挥百团大战，后任中国人民志愿军司令员兼政治委员，在朝鲜停战协定上签字。庐山会议上反映大跃进问题后被撤去国防部长职务，文革中遭迫害。
+  time: 1898/1974
+  people:
+  - 彭德怀
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/126780/7490066.html
+  - https://www.forestry.gov.cn/c/www/dszl/47005.jhtml
+  related_events:
+  - 422399d5-7758-5165-9db4-bf7ad6e12a03
+  - 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - e681c71f-8c61-5027-a39d-8354353d5981
+  time_raw: 1898年—1974年
+  labels:
+    code:
+    - MP020
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: daa81daf-163e-51c8-96e5-6e819667e3fd
+  title: 项英
+  brief: 红军主力长征后留在南方坚持游击战争。任新四军副军长，皖南事变后在突围隐蔽期间遇害。
+  time: 1898/1941
+  people:
+  - 项英
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://yht.nanjing.gov.cn/rednanjing/hsbb/zt/yhyl/202504/t20250410_5123370.html
+  related_events:
+  - dfebbfe6-53e5-59d5-b818-08c6e6cbe106
+  time_raw: 1898年—1941年
+  labels:
+    code:
+    - MP022
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 93aed5c9-0e15-53d9-be09-3aba6413811f
+  title: 张闻天
+  brief: 曾用名洛甫。遵义会议后在中共中央负总责。庐山会议上批评大跃进中的问题，随后同彭德怀等受到批判。
+  time: 1900/1976
+  people:
+  - 张闻天
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.wxlx.gov.cn/doc/2016/08/22/1956992.shtml
+  related_events:
+  - 8723b1f4-dfc2-5d17-8bf0-a4cb667d46f5
+  - 7ac715ee-ec91-5bef-8be6-66ff0fdd2dce
+  time_raw: 1900年—1976年
+  labels:
+    code:
+    - MP016
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+    alias:
+    - 洛甫
+- id: 1b783dc9-ac78-5613-b434-07ee3d8530ed
+  title: 史良
+  brief: 律师，参加抗日救亡运动，因救国会案被捕，是七君子之一。建国后任司法部部长，参与推动婚姻法的贯彻和妇女权益保障。
+  time: 1900/1985
+  people:
+  - 史良
+  tags:
+  - 人物
+  - 法律
+  references:
+  - https://www.cppcc.gov.cn/2011/09/28/ARTI1317197350703271.shtml
+  - https://www.saac.gov.cn/daj/yaow/202004/5eb333c462844e3eafab4bdeac5f6c49.shtml
+  related_events:
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 79ca8c0b-2211-5a2f-b1db-9ebc9f0642b7
+  time_raw: 1900年—1985年
+  labels:
+    code:
+    - MP051
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 法律
+- id: a382a294-efbd-50cd-adae-a1856aa48960
+  title: 张学良
+  brief: 主政东北后宣布易帜。与杨虎城发动西安事变，要求停止内战、共同抗日。护送蒋介石回南京后长期遭软禁。
+  time: 1901/2001
+  people:
+  - 张学良
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://szzy.7lue.cn/read/fcdc7f28e76bc7877e1d17f9ba4c4f7b/d62d177b5a3c3bb3bd81b3525e737688.md
+  - https://www.12371.cn/2013/08/05/ARTI1375685361054241.shtml
+  related_events:
+  - 966ca6c0-49f2-58cc-a38a-9bd7f4ac2dfe
+  - d7f1b74d-57e8-55d6-9a05-70dd4587ec56
+  time_raw: 1901年—2001年
+  labels:
+    code:
+    - MP012
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 8f6f3f6c-ad31-5ea0-8c88-c2cc9c6daea0
+  title: 邓小平
+  brief: 任淮海战役总前委书记，建国后经历多次政治起落。复出后推动恢复高考、改革开放和中苏关系正常化，参与对越作战决策。1989年支持以军队平息抗议。
+  time: 1904/1997
+  people:
+  - 邓小平
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://cpc.people.com.cn/BIG5/n/2013/0814/c69682-22559800.html
+  - https://nsarchive.gwu.edu/news/china/2019-06-04/tiananmen-massacre-30th-anniversary-china-declassified
+  related_events:
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  - 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  - d72c5304-6a1d-5e16-894b-736c03aacb8c
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  - e9933e95-03b6-5e83-8986-322672a46a38
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  - 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  time_raw: 1904年—1997年
+  labels:
+    code:
+    - MP026
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: c829d404-004b-50c4-b497-e90bcdceb8b1
+  title: 柯西金
+  brief: 苏联部长会议主席。1969年中苏边境多次交火后，在北京机场与周恩来会谈，双方讨论避免局势进一步升级。
+  time: 1904/1980
+  people:
+  - 柯西金
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.infoplease.com/encyclopedia/history/bios/soviet-bloc/kosygin-alexei-nikolayevich
+  related_events:
+  - 407bcaf0-41eb-5438-adc1-43c21d1eed60
+  time_raw: 1904年—1980年
+  labels:
+    code:
+    - MP037
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: f81360fa-373c-5907-b9c5-ea8d9adb1880
+  title: 林徽因
+  brief: 战时随中国营造学社辗转西南，在四川李庄参与古建筑资料整理与研究。迁徙中保住的测绘资料，后来成为研究中国建筑史的重要依据。
+  time: 1904/1955
+  people:
+  - 林徽因
+  tags:
+  - 人物
+  - 建筑
+  references:
+  - https://www.tup.tsinghua.edu.cn/bookscenter/bookauthorbrief?id=10705901
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  time_raw: 1904年—1955年
+  labels:
+    code:
+    - MP045
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 建筑
+- id: 77ea1626-814e-515b-884c-082c50e04a96
+  title: 戴安澜
+  brief: 率中国远征军第二〇〇师入缅，参加同古保卫战。撤退途中负伤去世，其经历反映首次入缅作战中道路与救护的困难。
+  time: 1904/1942
+  people:
+  - 戴安澜
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.ww.gov.cn/zjww/wwmr/11657212.html
+  related_events:
+  - 5010418a-9ad0-5a5d-9003-a569970dd972
+  time_raw: 1904年—1942年
+  labels:
+    code:
+    - MP049
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 861037db-77c4-5f47-994c-2326164e2aba
+  title: 邓颖超
+  brief: 五四时期在天津组织女学生参加社会运动。参加新政协，参与婚姻法起草与讨论，主张保障妇女的婚姻自主权。
+  time: 1904/1992
+  people:
+  - 邓颖超
+  tags:
+  - 人物
+  - 妇女权益
+  references:
+  - https://www.cppcc.gov.cn/2011/09/26/ARTI1317001118734109.shtml
+  - https://www.saac.gov.cn/daj/yaow/202004/5eb333c462844e3eafab4bdeac5f6c49.shtml
+  related_events:
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  - 01b32f57-0b8e-5830-95a2-2ebe959b5395
+  - 79ca8c0b-2211-5a2f-b1db-9ebc9f0642b7
+  time_raw: 1904年—1992年
+  labels:
+    code:
+    - MP050
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 妇女权益
+- id: d272e7e5-98c7-50e2-9c07-8042e91162e9
+  title: 陈云
+  brief: 主持中央财经工作，组织调运米棉、统一财经，参与一五计划和粮食统购统销决策。经济调整时主张压缩建设规模、保障基本生活。
+  time: 1905/1995
+  people:
+  - 陈云
+  tags:
+  - 人物
+  - 经济
+  references:
+  - https://www.dswxyjy.org.cn/GB/423724/423731/index.html
+  related_events:
+  - 387363bd-a862-5876-8e23-371f21f20199
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  - 7d0d136f-7694-5e6c-821d-5aff4f66be2a
+  - f2d6ca29-b0c1-5c35-88d1-cfcc120259eb
+  time_raw: 1905年—1995年
+  labels:
+    code:
+    - MP027
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 经济
+- id: 7237c6a4-2caa-56e2-8722-2cc615d2406c
+  title: 许世友
+  brief: 广州军区司令员，1979年承担中越边境东线作战指挥。东线从广西方向展开，与云南方向的西线同时行动。
+  time: 1905/1985
+  people:
+  - 许世友
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.mod.gov.cn/2018gfbztlbmb/2019-09/20/content_4850807.htm
+  related_events:
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  time_raw: 1905年—1985年
+  labels:
+    code:
+    - MP065
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 47a3e85f-c06b-52a7-9765-139489f264d9
+  title: 林彪
+  brief: 率东北野战军参加辽沈、平津战役。后任国防部长，文革期间被写入党章为接班人，1971年在蒙古境内坠机身亡。
+  time: 1907/1971
+  people:
+  - 林彪
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/126780/7490123.html
+  related_events:
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  - 7a40790d-129f-5855-9653-323efb4df31d
+  time_raw: 1907年—1971年
+  labels:
+    code:
+    - MP023
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 0b3bed4d-df4a-525e-81a1-8d94aec2dc6b
+  title: 粟裕
+  brief: 长期在华东作战，参与筹划并指挥淮海战役，后参与指挥渡江战役。建国后曾任解放军总参谋长。
+  time: 1907/1984
+  people:
+  - 粟裕
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/127855/7536807.html
+  related_events:
+  - 15b0d3f2-2e00-513d-8039-dc7d6621d325
+  - 532a5f89-82a2-5f50-8c60-6b6d2d75de39
+  time_raw: 1907年—1984年
+  labels:
+    code:
+    - MP024
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 08e14123-8062-5662-bc8e-e987bc619876
+  title: 蒋经国
+  brief: 在台湾主政期间推动经济建设，也长期掌管情治系统。1987年台湾解除戒严，随后开放符合条件的居民赴大陆探亲。
+  time: 1910/1988
+  people:
+  - 蒋经国
+  tags:
+  - 人物
+  - 两岸
+  references:
+  - https://presidentialcck.drnh.gov.tw/index.php?act=Archive
+  - https://www.zjda.gov.cn/art/2012/8/27/art_1402420_13096745.html
+  related_events:
+  - 5aaef891-9f7f-5d9a-8da4-d051fb5bcce8
+  time_raw: 1910年—1988年
+  labels:
+    code:
+    - MP057
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 两岸
+- id: 57457fd5-b957-51b1-bec4-e4058f73f0cc
+  title: 邓华
+  brief: 志愿军首任副司令员之一，参与指挥抗美援朝多次战役。彭德怀回国后代理志愿军司令员兼政治委员，参与停战前的作战指挥。
+  time: 1910/1980
+  people:
+  - 邓华
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/127857/7537607.html
+  related_events:
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1910年—1980年
+  labels:
+    code:
+    - MP062
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: ccf1a9b4-31f8-56fb-8b9b-48f0a298c903
+  title: 张爱萍
+  brief: 参与指挥一江山岛战役，后来负责国防科技组织工作，担任中国首次核试验现场总指挥。沿其生平可对读两种不同的国防建设任务。
+  time: 1910/2003
+  people:
+  - 张爱萍
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/127857/7538535.html
+  - https://yjt.hunan.gov.cn/yjt/tszt/fdbnl/202102/t20210220_14520884.html
+  related_events:
+  - 4550819c-e687-5807-85e9-c686958f2fd0
+  - 17bd1976-44c2-5346-be8f-00e04ec797a8
+  time_raw: 1910年—2003年
+  labels:
+    code:
+    - MP067
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: b02c52ab-8e32-5846-8a11-a13523c0b651
+  title: 杨得志
+  brief: 抗美援朝期间率第十九兵团入朝，后任志愿军司令员。1979年从昆明军区指挥中越边境西线作战，次年出任解放军总参谋长。
+  time: 1911/1994
+  people:
+  - 杨得志
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/127857/7538144.html
+  related_events:
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  - d4e0e8db-5155-5ec2-901a-ba8733fd17db
+  time_raw: 1911年—1994年
+  labels:
+    code:
+    - MP066
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: ad99941b-50d5-5389-82b7-9b7518df8c4c
+  title: 尼克松
+  brief: 美国总统，1972年访华，与毛泽东会面并同周恩来会谈。上海公报记录两国立场及分歧，正式建交发生在他离任以后。
+  time: 1913/1994
+  people:
+  - 尼克松
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.dpm.org.cn/lemmas/245356.html
+  related_events:
+  - 8bf0d6a3-ef6d-55c3-8323-6ddd2450613e
+  time_raw: 1913年—1994年
+  labels:
+    code:
+    - MP028
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+    alias:
+    - 理查德·尼克松
+- id: bd10204a-b703-5b13-a129-eda677eed6de
+  title: 饶斌
+  brief: 第一汽车制造厂首任厂长，在长春组织建厂、人员培训和投产。后来主持第二汽车制造厂建设，工业技术与熟练工人随之向内地转移。
+  time: 1913/1987
+  people:
+  - 饶斌
+  tags:
+  - 人物
+  - 工业
+  references:
+  - https://www.cinn.cn/yc/2025/05-11/z1RQKl4k.html
+  related_events:
+  - 88bd995e-0cb8-5011-a114-57a079d035ff
+  - e51421e4-0b97-5d36-8502-cc8ba4dc2191
+  - 06999a9a-d453-5f4a-b8c4-03ae73f95c2b
+  time_raw: 1913年—1987年
+  labels:
+    code:
+    - MP052
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 工业
+- id: 01df297f-fb42-5545-8390-b1fda2b9f1dd
+  title: 钱三强
+  brief: 核物理学家，参与创建中国科学院近代物理研究所，组织人才培养和科研协作，为中国核工业起步提供科研基础。
+  time: 1913/1992
+  people:
+  - 钱三强
+  tags:
+  - 人物
+  - 科学
+  references:
+  - https://www.cas.cn/xzfc/202206/t20220630_4840013.shtml
+  related_events:
+  - 4550819c-e687-5807-85e9-c686958f2fd0
+  time_raw: 1913年—1992年
+  labels:
+    code:
+    - MP054
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 科学
+- id: 6909af89-88ec-55b5-87aa-0437e0f9da00
+  title: 洪学智
+  brief: 志愿军副司令员兼后方勤务司令部司令员。组织物资运输、抢修和伤员后送，从他的经历可以追踪铁路、公路与前线供应的关系。
+  time: 1913/2006
+  people:
+  - 洪学智
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://www.cppcc.gov.cn/2011/09/28/ARTI1317197311031181.shtml
+  related_events:
+  - 220a57d4-26b5-59cf-b02b-c167694829f6
+  time_raw: 1913年—2006年
+  labels:
+    code:
+    - MP063
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 7d6e408a-d08a-574d-8c98-36f0cbc6484c
+  title: 张国华
+  brief: 第十八军军长，参与指挥昌都战役。后来任西藏军区司令员，1962年负责中印边境东段作战指挥。
+  time: 1914/1972
+  people:
+  - 张国华
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://cpc.people.com.cn/GB/64162/126778/130393/7587513.html
+  related_events:
+  - 93d4e305-6c85-5eca-8b21-280e352a42b4
+  - 9525b57b-a29c-5c61-8ad0-a785eb099f8a
+  time_raw: 1914年—1972年
+  labels:
+    code:
+    - MP064
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: a06dcd0b-d739-5fb9-8e17-086b49ffc674
+  title: 胡耀邦
+  brief: 参与推动平反冤假错案，后任中共中央总书记。1987年辞职，1989年去世，悼念活动成为当年抗议的起点。
+  time: 1915/1989
+  people:
+  - 胡耀邦
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://sdaj.hunan.gov.cn/wszt/xxsl/xxrw/200609/t20060928_1977919.html
+  related_events:
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  time_raw: 1915年—1989年
+  labels:
+    code:
+    - MP032
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: 2ea68179-b160-543f-aaec-85ca17ee87ca
+  title: 万里
+  brief: 主政安徽期间推动放宽农村政策，在包产到户受到争议时支持基层试验。后在中央参与推动家庭承包制度推广。
+  time: 1916/2015
+  people:
+  - 万里
+  tags:
+  - 人物
+  - 改革
+  references:
+  - https://www.xinhuanet.com/politics/2015-07/22/c_1116008914.htm
+  related_events:
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  time_raw: 1916年—2015年
+  labels:
+    code:
+    - MP055
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 改革
+- id: f6841249-8cda-5679-bd39-f69a5c650b42
+  title: 田中角荣
+  brief: 日本首相，1972年率团访华，与周恩来等签署中日联合声明。邦交正常化为此后的经济与人员交流建立了外交基础。
+  time: 1918/1993
+  people:
+  - 田中角荣
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.dpm.org.cn/lemmas/245358.html
+  related_events:
+  - 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  time_raw: 1918年—1993年
+  labels:
+    code:
+    - MP029
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+- id: 005d07e8-bfc8-5b4d-8bc1-382f332e62fb
+  title: 赵紫阳
+  brief: 在四川推动农村经济调整，任国务院总理期间参与城市经济改革。1989年在如何处理抗议问题上与其他领导人发生分歧，后被撤职并长期软禁。
+  time: 1919/2005
+  people:
+  - 赵紫阳
+  tags:
+  - 人物
+  - 改革
+  references:
+  - https://www.cppcc.gov.cn/2011/09/28/ARTI1317197350703283.shtml
+  related_events:
+  - d9059e8f-42ee-5228-954c-21448bf1af60
+  - ce84b022-41e2-5280-9015-6ec16480f55d
+  - 79d8f252-6672-56fc-9a94-f94fd851cef0
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  time_raw: 1919年—2005年
+  labels:
+    code:
+    - MP033
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 改革
+- id: e2928fae-6d59-51ff-afdb-801038352745
+  title: 华国锋
+  brief: 周恩来逝世后任国务院总理，参与决定逮捕四人帮，随后任中共中央主席。主持十一届三中全会，经历领导层与政策重心的转换。
+  time: 1921/2008
+  people:
+  - 华国锋
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://paper.people.com.cn/hqrw/html/2008-09/16/content_114523.htm
+  related_events:
+  - 75f743bf-b027-5835-8e12-7794f51da95d
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  time_raw: 1921年—2008年
+  labels:
+    code:
+    - MP030
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+    alias:
+    - 苏铸
+- id: bd446cdb-7c57-55d6-9a20-4f2b4f602d96
+  title: 邓稼先
+  brief: 物理学家，长期从事核武器理论研究与科研组织工作，参加中国第一颗原子弹研制。相关工作长期保密，家庭也承受了长期分离。
+  time: 1924/1986
+  people:
+  - 邓稼先
+  tags:
+  - 人物
+  - 科学
+  references:
+  - https://www.93.gov.cn/syfc-lyys-zgkxyys-yg/221910.html
+  related_events:
+  - 4550819c-e687-5807-85e9-c686958f2fd0
+  time_raw: 1924年—1986年
+  labels:
+    code:
+    - MP053
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 科学
+- id: f4e0a095-30f7-5de1-92eb-d67e5f964acd
+  title: 江泽民
+  brief: 曾主政上海，1989年出任中共中央总书记。任内中共十四大明确社会主义市场经济体制改革目标，香港、澳门回归，中国加入世界贸易组织。
+  time: 1926/2022
+  people:
+  - 江泽民
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.moe.gov.cn/jyb_xwfb/moe_1946/2022fj/202212/t20221202_1014832.html
+  related_events:
+  - db994c14-8b79-5302-b1cd-393480db41fd
+  - 6cace7f1-edeb-5060-8dc1-2a67e34fd59c
+  - ca9473e1-b036-528e-8566-46f7d19721bf
+  - c7e9db38-528f-54f0-9df4-c347a73489e6
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  time_raw: 1926年—2022年
+  labels:
+    code:
+    - MP058
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: 79be9a48-06c1-5932-8df5-c6c91003263e
+  title: 李鹏
+  brief: 电力系统出身，1988年出任国务院总理。1989年代表国务院宣布在北京部分地区实行戒严，后任全国人大常委会委员长。
+  time: 1928/2019
+  people:
+  - 李鹏
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/yw_214049/4846830_2.html
+  related_events:
+  - 5ea76117-e6fb-5184-b5db-e89306ec9cbb
+  time_raw: 1928年—2019年
+  labels:
+    code:
+    - MP034
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 政治
+- id: ca67fb43-c0d9-5fbc-b36f-7909cf16137e
+  title: 朱镕基
+  brief: 在上海任职时参与推动浦东开发开放。任副总理、总理期间推动分税制、国企改革与加入世界贸易组织谈判，改革中的职工安置成为重要问题。
+  time: 1928/2026
+  people:
+  - 朱镕基
+  tags:
+  - 人物
+  - 经济
+  references:
+  - https://www.nopss.gov.cn/n1/2026/0819/c432288-40782177.html
+  - https://zrzyt.hunan.gov.cn/zrzyt/xjdsrw/202104/t20210425_16513894.html
+  related_events:
+  - db994c14-8b79-5302-b1cd-393480db41fd
+  - 9e347d0e-17b3-5f88-95f7-4ca451eac5b2
+  - ce446857-1273-52ee-bb84-736e5ce472a4
+  - 2b00b441-c684-56d8-b4cd-a031b8ab5230
+  time_raw: 1928年—2026年
+  labels:
+    code:
+    - MP059
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 经济
+- id: 11d8b94f-d58f-55d6-8390-ac2d056c2988
+  title: 袁隆平
+  brief: 在湖南安江农校任教期间开始农业试验，后来与各地育种团队共同推进杂交水稻研究和推广。种子繁育、田间管理与农民采用同样影响增产效果。
+  time: 1930/2021
+  people:
+  - 袁隆平
+  tags:
+  - 人物
+  - 农业
+  references:
+  - https://www.ccdi.gov.cn/toutiao/202105/t20210522_242423.html
+  - https://kjt.hunan.gov.cn/xxgk/gzdt/yw/202105/t20210523_19354956.html
+  related_events:
+  - 70801dfe-9458-5f3d-8149-3564d5033af6
+  time_raw: 1930年—2021年
+  labels:
+    code:
+    - MP056
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 农业
+- id: 2b0f0b25-9a5a-52d5-aa79-1a7b253b765d
+  title: 戈尔巴乔夫
+  brief: 苏共中央总书记，1989年访华并与邓小平会面。两国关系恢复正常，为进一步处理边界和经贸问题创造条件。
+  time: 1931/2022
+  people:
+  - 戈尔巴乔夫
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://www.cmcarchive.org/figures/mikhail-gorbachev
+  related_events:
+  - 839ac98c-c131-53d4-8ef5-a0795450404f
+  time_raw: 1931年—2022年
+  labels:
+    code:
+    - MP038
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 外交
+    alias:
+    - 米哈伊尔·戈尔巴乔夫
+- id: a19b3fc2-2e84-5341-bede-5e76f981fcac
+  title: 十四世达赖喇嘛
+  brief: 名丹增嘉措。1959年拉萨冲突期间离开西藏，赴印度，后在达兰萨拉生活。围绕西藏政治地位和自治问题，与中央政府长期存在分歧。
+  time: '1935'
+  people:
+  - 十四世达赖喇嘛
+  tags:
+  - 人物
+  - 宗教
+  references:
+  - https://data.nobelprize.org/resource/laureate/551
+  related_events:
+  - 9c309979-77e1-584e-ac60-4b6dafea7374
+  time_raw: 1935年
+  labels:
+    code:
+    - MP036
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 出生年
+    topic:
+    - 宗教
+    alias:
+    - 丹增嘉措
+- id: c069e050-2483-57a2-b5d6-272383660a14
+  title: 钟南山
+  brief: 呼吸病学专家。非典期间在广东参与临床救治和病因讨论，推动对传染性和诊疗经验的交流。2020年参与新冠疫情早期研判。
+  time: '1936'
+  people:
+  - 钟南山
+  tags:
+  - 人物
+  - 医疗
+  references:
+  - https://ysg.ckcest.cn/html/details/706/index.html
+  related_events:
+  - d2540170-40ad-5425-9175-1f65b3bdbca1
+  time_raw: 1936年
+  labels:
+    code:
+    - MP060
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 出生年
+    topic:
+    - 医疗
+- id: e9a88553-6bf2-58c2-b6c0-abd1fa51a8f5
+  title: 佩洛西
+  brief: 美国国会众议员，曾任众议长。2022年以众议长身份率团访问台湾，随后台海周边军事活动升级。
+  time: '1940'
+  people:
+  - 佩洛西
+  tags:
+  - 人物
+  - 外交
+  references:
+  - https://history.house.gov/People/Detail/19519?current_search_qs=%3FAsianPacificAmericansInCongress%3Dfalse%26BlackAmericansInCongress%3Dfalse%26Command%3DCongress%26CongressNumberList%3D119%26ContinentalCongress%3Dfalse%26CurrentPage%3D3%26HispanicAmericansInCongress%3Dfalse%26Leadership%3D%26Office%3D%26Party%3D%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cFalse%252c119%252cLastName%26ResultType%3DList%26SearchIn%3DLastName%26ShowNonMember%3Dfalse%26SortOrder%3DLastName%26State%3D%26Term%3DSearch%26WomenInCongress%3Dfalse
+  - https://www.cmcarchive.org/figures/nancy-pelosi
+  related_events:
+  - c08a2e7b-ca70-5f96-8fd4-460c59c2080d
+  time_raw: 1940年
+  labels:
+    code:
+    - MP040
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 出生年
+    topic:
+    - 外交
+    alias:
+    - 南希·佩洛西
+- id: e69e5d11-fd48-5a7b-840a-01da2b383a19
+  title: 邵云环
+  brief: 新华社驻贝尔格莱德记者，在南联盟遭空袭期间从当地发回报道。1999年五月在中国驻南联盟使馆遭轰炸时遇难。
+  time: 1951/1999
+  people:
+  - 邵云环
+  tags:
+  - 人物
+  - 新闻
+  references:
+  - https://news.sina.com.cn/china/2000-05-06/87357.html
+  - https://www.chinamartyrs.gov.cn/x_xwzx/zhzx/202205/t20220507_60342.html
+  related_events:
+  - 853d20f8-0fbb-5892-8988-976456856709
+  time_raw: 1951年—1999年
+  labels:
+    code:
+    - MP068
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 新闻
+- id: bc07d59f-b2d6-5ffa-8227-14bd03b7e9d3
+  title: 习近平
+  brief: 2012年出任中共中央总书记，次年出任国家主席。任内中央政治局通过八项规定，2013年出访中亚和东南亚时分别提出陆上和海上丝路倡议。
+  time: '1953'
+  people:
+  - 习近平
+  tags:
+  - 人物
+  - 政治
+  references:
+  - https://www.mod.gov.cn/gfbw/qwfb/16208209.html
+  related_events:
+  - fa2c1a4c-0227-5af2-b164-f59accd61d35
+  - 8c908a41-495a-5e8b-b6c9-55355bb4d310
+  time_raw: 1953年
+  labels:
+    code:
+    - MP035
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 出生年
+    topic:
+    - 政治
+- id: 126c3ee1-1763-5f0a-a79a-a12ae63a4027
+  title: 王伟
+  brief: 中国海军航空兵飞行员。2001年四月在南海执行任务时所驾战斗机与美军侦察机相撞，跳伞后失踪，后被追认为烈士。
+  time: 1968/2001
+  people:
+  - 王伟
+  tags:
+  - 人物
+  - 军事
+  references:
+  - https://news.cctv.cn/news/special/zt1/crash/4238.html
+  - https://hi.people.com.cn/n2/2021/0623/c231190-34789809.html
+  related_events:
+  - 6184edfb-8931-5a85-a330-f1dfeee9432c
+  time_raw: 1968年—2001年
+  labels:
+    code:
+    - MP039
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 军事
+- id: 53f69fc1-1856-5346-aa0c-06fbad793049
+  title: 许杏虎
+  brief: 光明日报驻贝尔格莱德记者，在当地报道北约空袭期间的城市生活和战争影响，与妻子朱颖一同在使馆遭轰炸时遇难。
+  time: 1968/1999
+  people:
+  - 许杏虎
+  tags:
+  - 人物
+  - 新闻
+  references:
+  - https://www.jsw.com.cn/2017/1109/1422230.shtml
+  - https://www.chinamartyrs.gov.cn/x_xwzx/zhzx/202205/t20220507_60342.html
+  related_events:
+  - 853d20f8-0fbb-5892-8988-976456856709
+  time_raw: 1968年—1999年
+  labels:
+    code:
+    - MP069
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 新闻
+- id: 0e24aa1c-8a1d-5910-acbd-0360d1333609
+  title: 朱颖
+  brief: 光明日报美术编辑，在贝尔格莱德协助前方报道工作。1999年五月在中国驻南联盟使馆遭轰炸时遇难。
+  time: 1971/1999
+  people:
+  - 朱颖
+  tags:
+  - 人物
+  - 新闻
+  references:
+  - https://wapbaike.baidu.com/item/%E6%9C%B1%E9%A2%96/6305
+  - https://www.chinamartyrs.gov.cn/x_xwzx/zhzx/202205/t20220507_60342.html
+  related_events:
+  - 853d20f8-0fbb-5892-8988-976456856709
+  time_raw: 1971年—1999年
+  labels:
+    code:
+    - MP070
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 新闻
+- id: 1a750602-7917-5d14-a560-6b83e3faa0b8
+  title: 黄文秀
+  brief: 2018年到广西百色市乐业县百坭村任驻村第一书记，走访贫困户，组织发展产业、改善交通。次年在返村途中遭遇山洪遇难。
+  time: 1989/2019
+  people:
+  - 黄文秀
+  tags:
+  - 人物
+  - 扶贫
+  references:
+  - https://www.12371.cn/2019/06/24/ARTI1561344873803264.shtml
+  - https://www.sdcourt.gov.cn/wfhtqfy/443068/443077/7293841/index.html
+  related_events:
+  - 8ad9e6ab-61fd-5080-8099-d585bf4d3328
+  time_raw: 1989年—2019年
+  labels:
+    code:
+    - MP061
+    review:
+    - 待复核
+    kind:
+    - person
+    time_basis:
+    - 生卒年
+    topic:
+    - 扶贫

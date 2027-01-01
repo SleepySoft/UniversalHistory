@@ -730,6 +730,7 @@ events:
   - https://zh.wikipedia.org/wiki/%E5%AE%B9%E9%96%8E
   related_events:
   - 4c9e723d-8c26-5e1c-9671-2db9c1be826e
+  - e06e3bdd-340f-5099-8e99-981bbd371b00
   time_raw: 1828年—1912年
   labels:
     kind:
@@ -1070,6 +1071,10 @@ events:
   - 304ef74c-e923-59ea-bb76-82b8159d71ec
   - 8a60690c-db02-5187-8229-385435e2c2ed
   - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  - c6b6fb2e-5d13-59ad-b3b7-6d56c7e18f07
+  - 9b81d609-8a80-5fbf-a75d-d2c61e39e49e
+  - c62f2cd9-2372-535c-8126-bebd0e0619ec
+  - d3ebe2c1-07fa-520a-b955-552797bfa20c
   time_raw: 1859年—1916年
   labels:
     kind:
@@ -1099,6 +1104,9 @@ events:
   - af5080fd-d419-5740-a3a5-5f53fef5f3c9
   - 8a60690c-db02-5187-8229-385435e2c2ed
   - 8d8555e8-d049-5118-9972-da59e270eade
+  - c6b6fb2e-5d13-59ad-b3b7-6d56c7e18f07
+  - 9b81d609-8a80-5fbf-a75d-d2c61e39e49e
+  - 042fe2e4-4f32-5f0f-93d0-25f6335d72da
   time_raw: 1866年—1925年
   labels:
     kind:
@@ -1258,6 +1266,7 @@ events:
   - 1a9f8b6e-997d-5d74-9a2a-ea63a12e87aa
   - ae6de29a-b9e9-5e75-90a4-9ed5a468b13e
   - c25ab279-bff4-5f45-808a-8e24ad2d0541
+  - 96995c04-c121-52a5-aec8-2760fa1b5eed
   time_raw: 1906年—1967年
   labels:
     kind:
