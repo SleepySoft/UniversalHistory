@@ -1,93 +1,5182 @@
 version: 1
 document_id: 53819124-7323-5b96-8b6f-5e52a4d4fa25
 events:
+- id: 7d805fcb-857f-42c0-b17b-590fb5e69b88
+  title: 武汉早期病例的回溯发病窗口
+  brief: 2021年联合研究汇集174例2019年12月发病的确诊或临床诊断病例，表中最早为12月8日。回溯样本和发病日期仍有不确定性，无法据此指定首位感染者或疫情起始日。美国疾控中心年表将12月12日列作一组患者出现症状的日期。
+  time: 2019-12
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 监测
+  references:
+  - https://www.who.int/docs/default-source/coronaviruse/who-convened-global-study-of-origins-of-sars-cov-2-china-part-joint-report.pdf
+  - https://cdn.who.int/media/docs/default-source/documents/epp/sago/independent-assessment-of-the-origins-of-sars-cov-2-by-sago.pdf?download=true
+  - https://www.cdc.gov/museum/timeline/covid19.html/
+  time_raw: 2019年12月
+  labels:
+    kind:
+    - event
+    code:
+    - WH01
+    time_basis:
+    - 回溯
+    topic:
+    - 监测
+    importance:
+    - 主要
+    review:
+    - 待复核
+    legacy_title:
+    - COVID-19 疫情开始
+    legacy_time:
+    - '[2019-12-12]'
+- id: 89d0f1b1-d021-545c-be4d-fa919ab5e677
+  title: 张继先所在医院上报不明原因肺炎
+  brief: 张继先把接诊的三例异常肺炎报告给湖北省中西医结合医院。医院上报江汉区疾控中心，临床观察由此进入公共卫生调查。
+  time: '2019-12-27'
+  people:
+  - 张继先
+  places:
+  - 武汉
+  - 江汉区
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 医疗
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 7d805fcb-857f-42c0-b17b-590fb5e69b88
+  time_raw: 2019年12月27日
+  labels:
+    kind:
+    - event
+    code:
+    - WH02
+    time_basis:
+    - 报告
+    topic:
+    - 医疗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6cbdf19c-4e04-591d-962c-ed36c4b68268
+  title: 武汉市卫健委向医疗机构发出紧急通知
+  brief: 多家医院发现类似病例后，市卫健委要求报送不明原因肺炎救治情况、开展排查。系统内通知先于次日面向社会的通报。
+  time: '2019-12-30'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 监测
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 89d0f1b1-d021-545c-be4d-fa919ab5e677
+  time_raw: 2019年12月30日
+  labels:
+    kind:
+    - event
+    code:
+    - WH03
+    time_basis:
+    - 通知
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 58ed41b5-5635-52bd-8c22-ac2f57d84c66
+  title: 李文亮在同学群提醒防护
+  brief: 武汉市中心医院医生李文亮把收到的病例信息转发给同学，提醒注意防护。消息中曾使用非典的说法，病原当时尚未确定。
+  time: '2019-12-30'
+  people:
+  - 李文亮
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 预警
+  references:
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 6cbdf19c-4e04-591d-962c-ed36c4b68268
+  - 729071db-ec8c-55ee-979e-049565dcbf48
+  time_raw: 2019年12月30日
+  labels:
+    kind:
+    - event
+    code:
+    - WH04
+    time_basis:
+    - 行动
+    topic:
+    - 预警
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f7296617-d9cd-587f-90f6-7b5f5d6ccc7a
+  title: 世卫组织驻华代表处注意到武汉肺炎通报
+  brief: 驻华代表处从武汉卫健委网站获悉聚集性肺炎并上报区域办事处。世卫组织随后向中方索取进一步信息。
+  time: '2019-12-31'
+  places:
+  - 北京
+  - 武汉
+  tags:
+  - 主要
+  - 全球应对
+  - 预警
+  references:
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON229
+  related_events:
+  - d7fa2828-905d-5ec4-982f-2115d834ed1c
+  - 5e9a2ae5-d701-5153-827c-62fcaca0b053
+  time_raw: 2019年12月31日
+  labels:
+    kind:
+    - event
+    code:
+    - GL01
+    time_basis:
+    - 监测
+    topic:
+    - 预警
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d7fa2828-905d-5ec4-982f-2115d834ed1c
+  title: 武汉首次公开通报27例肺炎病例
+  brief: 通报提到华南海鲜市场，表示当时未发现明显人传人现象和医务人员感染。27例是初步调查的肺炎病例，不等于后来按核酸检测确认的病例。
+  time: '2019-12-31'
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 监测
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON229
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 6cbdf19c-4e04-591d-962c-ed36c4b68268
+  - f7296617-d9cd-587f-90f6-7b5f5d6ccc7a
+  time_raw: 2019年12月31日
+  labels:
+    kind:
+    - event
+    code:
+    - WH05
+    time_basis:
+    - 通报
+    topic:
+    - 监测
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 2100fd25-4039-55c1-acdd-a1687864f629
+  title: 华南海鲜市场休市
+  brief: 市场关闭并开展环境处置，调查人员追查病例共同暴露史。病例同市场有关联，不能单凭这一点确定病毒最初从何处进入人群。
+  time: '2020-01-01'
+  places:
+  - 武汉
+  - 华南海鲜市场
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 市场
+  references:
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON233/
+  - https://www.jianghan.gov.cn/ztzl/jlxkgc/dsj/202301/t20230103_2123259.shtml
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - d7fa2828-905d-5ec4-982f-2115d834ed1c
+  time_raw: 2020年1月1日
+  labels:
+    kind:
+    - event
+    code:
+    - WH06
+    time_basis:
+    - 生效
+    topic:
+    - 市场
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 729071db-ec8c-55ee-979e-049565dcbf48
+  title: 李文亮因群内信息受到警方训诫
+  brief: 警方就微信群信息对李文亮作出训诫。此后争议集中在医务人员应怎样报告尚未查明的危险，以及警方有无充分依据。
+  time: '2020-01-03'
+  people:
+  - 李文亮
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 预警
+  references:
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.whxinzhou.gov.cn/xwzx_29/zwyw/202004/t20200428_1178981.shtml
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 58ed41b5-5635-52bd-8c22-ac2f57d84c66
+  - b08934b0-eebf-5cb8-8d49-915ce732499a
+  - edaacdac-7c6c-581d-9c51-3356d0d658d7
+  time_raw: 2020年1月3日
+  labels:
+    kind:
+    - event
+    code:
+    - WH07
+    time_basis:
+    - 行动
+    topic:
+    - 预警
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3ef5df12-e651-5f08-9635-dc2208defa4d
+  title: 武汉通报排查发现44例不明原因肺炎
+  brief: 武汉扩大排查，通报病例增至44例。世卫组织1月5日的首份疫情通报采用截至1月3日的这一数字。
+  time: '2020-01-03'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 监测
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON229
+  related_events:
+  - d7fa2828-905d-5ec4-982f-2115d834ed1c
+  - 5e9a2ae5-d701-5153-827c-62fcaca0b053
+  time_raw: 2020年1月3日
+  labels:
+    kind:
+    - event
+    code:
+    - WH08
+    time_basis:
+    - 通报
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 5e9a2ae5-d701-5153-827c-62fcaca0b053
+  title: 世卫组织首次发布武汉肺炎疫情通报
+  brief: 通报采用截至1月3日中方提供的44例资料，其中11人重症。同一天武汉本地公布的数据更新得更快。
+  time: '2020-01-05'
+  places:
+  - 日内瓦
+  - 武汉
+  tags:
+  - 次要
+  - 全球应对
+  - 预警
+  references:
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON229
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 3ef5df12-e651-5f08-9635-dc2208defa4d
+  - 8f9d8117-8cd2-5bad-b57f-7b933491dca8
+  time_raw: 2020年1月5日
+  labels:
+    kind:
+    - event
+    code:
+    - GL02
+    time_basis:
+    - 发布
+    topic:
+    - 预警
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 8f9d8117-8cd2-5bad-b57f-7b933491dca8
+  title: 武汉更新排查结果至59例
+  brief: 实验室检测已排除流感、禽流感和非典等病因。此时按症状和调查条件筛查，后续锁定新病原后病例范围再次变化。
+  time: '2020-01-05'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 监测
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - 3ef5df12-e651-5f08-9635-dc2208defa4d
+  time_raw: 2020年1月5日
+  labels:
+    kind:
+    - event
+    code:
+    - WH09
+    time_basis:
+    - 通报
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 68ab0ba0-ccc7-554e-9ae1-ed14d9d409d2
+  title: 中国疾控中心分离出新型冠状病毒
+  brief: 送检样本的病原鉴定取得进展。分离病毒、专家评估以及向社会发布初步结论分属不同日期。
+  time: '2020-01-07'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 病原
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON233/
+  related_events:
+  - 8f9d8117-8cd2-5bad-b57f-7b933491dca8
+  - fe3c5270-964d-5b61-bf21-9747d54b8a36
+  time_raw: 2020年1月7日
+  labels:
+    kind:
+    - event
+    code:
+    - WH10
+    time_basis:
+    - 研究
+    topic:
+    - 病原
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: fe3c5270-964d-5b61-bf21-9747d54b8a36
+  title: 专家组公布新型冠状病毒初步鉴定结果
+  brief: 国家卫健委专家评估组把武汉不明原因肺炎的病原初步判定为一种新型冠状病毒。随后可用针对性检测重新核对病例。
+  time: '2020-01-09'
+  places:
+  - 武汉
+  - 北京
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 病原
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 68ab0ba0-ccc7-554e-9ae1-ed14d9d409d2
+  - d4e32021-a93b-571b-8ff2-cb491a3eada9
+  time_raw: 2020年1月9日
+  labels:
+    kind:
+    - event
+    code:
+    - WH11
+    time_basis:
+    - 通报
+    topic:
+    - 病原
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0169613c-570d-5310-87d1-e5f643a6361c
+  title: 武汉首份死亡通报所述患者去世
+  brief: 武汉卫健委后来披露，这名61岁患者因重症肺炎、呼吸衰竭入院，于9日晚去世。此处按死亡发生日期记录，11日才面向社会通报。
+  time: '2020-01-09'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  references:
+  - https://mi-jch.com/wp-content/uploads/2020/01/4e1e304c7397d5ae98e6331fbe7c80ad.pdf
+  - https://wjw.hubei.gov.cn/bmdt/dtyw/202001/t20200111_1910442.shtml
+  related_events:
+  - 7b3e501d-86cc-5ba0-9296-4215fb62ff94
+  time_raw: 2020年1月9日
+  labels:
+    kind:
+    - event
+    code:
+    - WH41
+    time_basis:
+    - 发生
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d4e32021-a93b-571b-8ff2-cb491a3eada9
+  title: 新冠病毒基因序列向国际科研界共享
+  brief: 世卫组织11日发布收到序列的消息，12日的中方时间线记录向世卫组织提交基因组信息。研究人员据此开发针对新病毒的核酸检测。
+  time: 2020-01-11/2020-01-12
+  places:
+  - 中国
+  - 全球
+  tags:
+  - 主要
+  - 全球应对
+  - 科研
+  references:
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - 68ab0ba0-ccc7-554e-9ae1-ed14d9d409d2
+  - fe3c5270-964d-5b61-bf21-9747d54b8a36
+  time_raw: 2020年1月11日—2020年1月12日
+  labels:
+    kind:
+    - event
+    code:
+    - GL03
+    time_basis:
+    - 发布
+    topic:
+    - 科研
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7b3e501d-86cc-5ba0-9296-4215fb62ff94
+  title: 武汉通报41例初步确诊和首例死亡
+  brief: 按新的病原检测结果，武汉通报41例，其中1人死亡。此前59例为排查对象，数字下降无法证明感染在减少，死亡发生日也早于通报日。
+  time: '2020-01-11'
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 医疗
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/dtyw/202001/t20200111_1910442.shtml
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON233/
+  related_events:
+  - 8f9d8117-8cd2-5bad-b57f-7b933491dca8
+  - fe3c5270-964d-5b61-bf21-9747d54b8a36
+  time_raw: 2020年1月11日
+  labels:
+    kind:
+    - event
+    code:
+    - WH12
+    time_basis:
+    - 通报
+    topic:
+    - 医疗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: feffc5c0-5910-5830-ba0d-62b9907f70fd
+  title: 泰国报告首例武汉输入病例
+  brief: 来自武汉的旅客入境时发热，送医检测后确诊。这是世卫组织记录的中国境外首例确诊报告，口岸筛查成为早期发现病例的一条途径。
+  time: '2020-01-13'
+  places:
+  - 曼谷
+  - 武汉
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON234
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 7b3e501d-86cc-5ba0-9296-4215fb62ff94
+  - 4b1f5f7e-86a0-51bc-a451-057130a3e5dd
+  time_raw: 2020年1月13日
+  labels:
+    kind:
+    - event
+    code:
+    - EX01
+    time_basis:
+    - 报告
+    topic:
+    - 传播
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4b1f5f7e-86a0-51bc-a451-057130a3e5dd
+  title: 世卫组织介绍早期人传人证据的局限
+  brief: 社交媒体转述中方初步调查未见明确人传人证据。同日技术简报指出家庭内有限传播存在可能，也需要为更广泛传播做准备。
+  time: '2020-01-14'
+  places:
+  - 日内瓦
+  - 武汉
+  tags:
+  - 次要
+  - 全球应对
+  - 预警
+  references:
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - ab8b134c-fbf1-5326-90cf-08fc6e4037af
+  - 1225659c-d199-5e66-82d8-d17725e4b8be
+  time_raw: 2020年1月14日
+  labels:
+    kind:
+    - event
+    code:
+    - GL04
+    time_basis:
+    - 发布
+    topic:
+    - 预警
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: ab8b134c-fbf1-5326-90cf-08fc6e4037af
+  title: 武汉卫健委表示不能排除有限人传人
+  brief: 市卫健委在问答中提到家庭聚集，认为尚无明确人传人证据，同时保留有限传播的可能。持续人传人的风险仍在调查。
+  time: '2020-01-15'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 传播
+  references:
+  - https://wjw.wuhan.gov.cn/gsgg/202004/t20200430_1199594.shtml
+  - https://www.cneb.gov.cn/2020/01/15/ARTI1579043375951341.shtml
+  related_events:
+  - d7fa2828-905d-5ec4-982f-2115d834ed1c
+  - 4b1f5f7e-86a0-51bc-a451-057130a3e5dd
+  time_raw: 2020年1月15日
+  labels:
+    kind:
+    - event
+    code:
+    - WH13
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 622e918f-98b9-56fe-9b5d-b36f3a5dd819
+  title: 日本公布首例新冠病毒感染
+  brief: 患者在武汉停留期间发热，回日本后就诊并接受检测。没有到访华南海鲜市场的记录，调查转向其接触史。
+  time: '2020-01-16'
+  places:
+  - 神奈川
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON236
+  related_events:
+  - feffc5c0-5910-5830-ba0d-62b9907f70fd
+  - 0ca0c704-e27b-5236-a42e-08359323cf2f
+  time_raw: 2020年1月16日
+  labels:
+    kind:
+    - event
+    code:
+    - EX02
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: db96b8db-b679-5db6-ae6b-c85addb5aeb2
+  title: 武汉扩大到69所医院主动筛查
+  brief: 检测方法优化后，武汉开始在69所二级以上医院的发热门诊和留观患者中主动筛查。发现病例的机会随筛查范围一起改变。
+  time: '2020-01-16'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 检测
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - fe3c5270-964d-5b61-bf21-9747d54b8a36
+  - 7b3e501d-86cc-5ba0-9296-4215fb62ff94
+  time_raw: 2020年1月16日
+  labels:
+    kind:
+    - event
+    code:
+    - WH14
+    time_basis:
+    - 行动
+    topic:
+    - 检测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3596608e-55d3-5f68-98de-a4095bc8a85d
+  title: 百步亭社区举行万家宴
+  brief: 社区分会场展示居民制作的菜品，活动如期举行。事后市长回应举行聚集活动的决策，现有记录不足以把某批感染归因于这次活动。
+  time: '2020-01-18'
+  places:
+  - 武汉
+  - 百步亭
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 社区
+  references:
+  - https://www.nhc.gov.cn/wjw/mtbd/202003/8fcafffde72e4bb994fe3897fbd41a53.shtml
+  - https://www.cneb.gov.cn/2020/01/22/ARTI1579648811845850.shtml
+  related_events:
+  - ab8b134c-fbf1-5326-90cf-08fc6e4037af
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  time_raw: 2020年1月18日
+  labels:
+    kind:
+    - event
+    code:
+    - WH15
+    time_basis:
+    - 行动
+    topic:
+    - 社区
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d3219365-98d2-505b-8342-bd52ee9c6a62
+  title: 高级别专家组赴武汉研判传播方式
+  brief: 专家组实地了解家庭聚集和医务人员感染等情况。按事后公布的时间线，专家组在19日深夜形成存在人传人的判断。
+  time: 2020-01-18/2020-01-19
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 传播
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  - https://www.sjzlq.gov.cn/columns/757a5248-a337-4f80-8267-974d8af52611/202006/17/1c60f538-79b7-4eaf-930e-7c80f6e1d0ea.html
+  related_events:
+  - ab8b134c-fbf1-5326-90cf-08fc6e4037af
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  time_raw: 2020年1月18日—2020年1月19日
+  labels:
+    kind:
+    - event
+    code:
+    - WH16
+    time_basis:
+    - 调查
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 55a14b9b-17b0-5fb5-8531-2bca9621d592
+  title: 中国将新冠肺炎纳入乙类传染病并采取甲类措施
+  brief: 国家卫健委公告将疾病纳入法定管理，同时纳入检疫传染病管理。疾病分类与实际采用的防控措施从一开始就是两个层次。
+  time: '2020-01-20'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 法规
+  references:
+  - https://ka.sz.gov.cn/ztzl/kazxd/ywjj/content/post_6757321.html
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  - d2540170-40ad-5425-9175-1f65b3bdbca1
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2020年1月20日
+  labels:
+    kind:
+    - event
+    code:
+    - CN01
+    time_basis:
+    - 发布
+    topic:
+    - 法规
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  title: 钻石公主号航程与横滨检疫
+  brief: 邮轮从横滨启航，停靠多地后返航。横滨检疫时船上有2666名乘客和1045名船员。时间段截至入港时船上人员全部离船，岸上隔离和随访仍在继续。
+  time: 2020-01-20/2020-03-01
+  places:
+  - 横滨
+  - 香港
+  - 那霸
+  tags:
+  - 主要
+  - 钻石公主号
+  - 邮轮
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://wwwnc.cdc.gov/eid/article/26/11/20-1165_article
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  related_events:
+  - 9ef6108a-e97a-5517-8a18-a490c03e15f3
+  - 348df52b-0626-548a-9816-8079185d57e5
+  - 30833fd8-70f7-52a5-a2a1-966af0c4b14e
+  time_raw: 2020年1月20日—2020年3月1日
+  labels:
+    kind:
+    - event
+    code:
+    - DP01
+    time_basis:
+    - 阶段
+    topic:
+    - 邮轮
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 14efa6cd-9758-51dc-adea-76987b8d9228
+  title: 韩国报告首例输入病例
+  brief: 一名武汉旅客19日抵达仁川机场，检疫发现发热后送医隔离。韩国次日向世卫组织报告实验室确认结果。
+  time: '2020-01-20'
+  places:
+  - 仁川
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/emergencies/disease-outbreak-news/item/2020-DON238
+  related_events:
+  - 4e657a6a-496f-5e16-9839-7e76b3349af7
+  time_raw: 2020年1月20日
+  labels:
+    kind:
+    - event
+    code:
+    - EX03
+    time_basis:
+    - 报告
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 1225659c-d199-5e66-82d8-d17725e4b8be
+  title: 世卫组织赴武汉考察后确认存在人传人
+  brief: 代表团20日至21日访问武汉，22日公布现场调查结果。医护人员感染提示医疗机构可能成为传播场所，传播范围仍在调查。
+  time: 2020-01-20/2020-01-22
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 全球应对
+  - 传播
+  references:
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  - af3f41eb-0364-5964-b8fd-7c1e7eb98738
+  time_raw: 2020年1月20日—2020年1月22日
+  labels:
+    kind:
+    - event
+    code:
+    - GL05
+    time_basis:
+    - 调查
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  title: 钟南山公开确认人传人与医务人员感染
+  brief: 高级别专家组公开确认人传人，并讨论医务人员感染。风险提示由关注市场暴露扩大到患者接触、家庭传播与医院防护。
+  time: '2020-01-20'
+  people:
+  - 钟南山
+  places:
+  - 武汉
+  - 北京
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 传播
+  references:
+  - https://www.cneb.gov.cn/2020/01/21/ARTI1579537386587830.shtml
+  - https://wjw.fujian.gov.cn/xxgk/gzdt/wsjsyw/202001/t20200121_5185100.htm
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - d3219365-98d2-505b-8342-bd52ee9c6a62
+  - 55a14b9b-17b0-5fb5-8531-2bca9621d592
+  - 1225659c-d199-5e66-82d8-d17725e4b8be
+  time_raw: 2020年1月20日
+  labels:
+    kind:
+    - event
+    code:
+    - WH17
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 5209a647-4c80-564c-8300-259bc17904a4
+  title: 美国公布华盛顿州首例输入病例
+  brief: 患者从武汉返回美国后出现症状，主动就医并提供旅行史。此时发现病例主要依靠旅行史与症状筛查。
+  time: '2020-01-21'
+  places:
+  - 华盛顿州
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://archive.cdc.gov/www_cdc_gov/media/releases/2020/p0121-novel-coronavirus-travel-case.html
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6922e1.htm
+  related_events:
+  - 29d1f536-3014-5f13-88ad-81a81c95a9af
+  time_raw: 2020年1月21日
+  labels:
+    kind:
+    - event
+    code:
+    - EX04
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 4f1d144d-b030-5b76-90eb-bddccfcfa509
+  title: 台湾通报首例境外输入病例
+  brief: 台湾在将新冠疾病纳入法定传染病管理后，确认首例从武汉返回的输入病例。入境筛查与医院通报并行开展。
+  time: '2020-01-21'
+  places:
+  - 台湾
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.cdc.gov.tw/Category/Page/vleOMKqwuEbIMgqaTeXG8A?ccms_cs=1
+  related_events:
+  - 3beeeb2c-1133-5ffc-981d-958f73158201
+  time_raw: 2020年1月21日
+  labels:
+    kind:
+    - event
+    code:
+    - EX33
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: af3f41eb-0364-5964-b8fd-7c1e7eb98738
+  title: 世卫组织首次紧急委员会会议未达成共识
+  brief: 委员对是否已构成国际关注的突发公共卫生事件意见分歧。总干事当时未宣布进入该状态，决定短期内重新评估。
+  time: 2020-01-22/2020-01-23
+  places:
+  - 日内瓦
+  tags:
+  - 次要
+  - 全球应对
+  - 政策
+  references:
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-statement-on-the-advice-of-the-ihr-emergency-committee-on-novel-coronavirus
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  - 5b5e8e85-d13e-5382-8f8e-59355c919ae0
+  time_raw: 2020年1月22日—2020年1月23日
+  labels:
+    kind:
+    - event
+    code:
+    - GL06
+    time_basis:
+    - 会议
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: c08440ea-f663-5f28-a7bf-79734bcc0ac1
+  title: 武汉发布公共场所佩戴口罩通告
+  brief: 市政府要求公共场所经营管理者落实佩戴口罩措施，防控要求从医疗机构扩展到居民日常出入的公共空间。
+  time: '2020-01-22'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 防护
+  references:
+  - https://www.wuhan.gov.cn/zwgk/xxgk/zfgb/202005/P020200514568796432082.pdf
+  related_events:
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  time_raw: 2020年1月22日
+  labels:
+    kind:
+    - event
+    code:
+    - WH18
+    time_basis:
+    - 通知
+    topic:
+    - 防护
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 4a77488e-945d-59f6-9546-b1473f5a94cd
+  title: 中国大陆各省份陆续启动一级响应
+  brief: 各省份先后启动重大突发公共卫生事件最高级别应急响应。各地据本地形势决定停运、停业等具体措施，响应等级相同并不意味着限制完全相同。
+  time: 2020-01-23/2020-01-29
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 应急
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  - 3560c6af-58de-409c-98a5-b254bb01d279
+  time_raw: 2020年1月23日—2020年1月29日
+  labels:
+    kind:
+    - event
+    code:
+    - CN02
+    time_basis:
+    - 阶段
+    topic:
+    - 应急
+    importance:
+    - 主要
+    review:
+    - 待复核
 - id: 78a77be2-8d88-451a-905c-62210486e72f
   title: 武汉封城
+  brief: 1月23日10时起，公交、地铁、轮渡、长途客运暂停，机场和火车站离汉通道关闭。市内交通随后分步恢复，4月8日零时解除离汉通道管控。此段按离汉限制计，共76天。
   time: 2020-01-23/2020-04-08
-  time_raw: '[2020-01-23 ] - [2020-04-08 ]'
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 交通
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202001/t20200123_2014470.shtml
+  - https://www.whxinzhou.gov.cn/xwzx_29/zwyw/202004/t20200428_1177297.shtml
+  - https://www.cac.gov.cn/2021-04/10/c_1619634703443930.htm
+  - https://www.huangpi.gov.cn/ywdt/hpyw/202004/t20200420_1036249.html
+  related_events:
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  - f688f070-f45a-5955-b510-ba0f11a99880
+  - 9f6b905d-56c4-5632-8dab-0d937a4efddf
+  time_raw: 2020年1月23日—2020年4月8日
   labels:
     kind:
     - event
+    code:
+    - WH19
+    time_basis:
+    - 阶段
+    topic:
+    - 交通
+    importance:
+    - 主要
     review:
-    - 出处待核
-- id: 7d805fcb-857f-42c0-b17b-590fb5e69b88
-  title: COVID-19 疫情开始
-  time: '2019-12-12'
-  time_raw: '[2019-12-12]'
-  labels:
-    kind:
-    - event
-    review:
-    - 出处待核
-- id: 5c20e73c-26b7-438a-a307-09c5b48b96bd
-  title: 上海关闭非必要的公共设施
-  time: '2020-01-25'
-  time_raw: '[2020-01-25]'
-  labels:
-    kind:
-    - event
-    review:
-    - 出处待核
-- id: 3560c6af-58de-409c-98a5-b254bb01d279
-  title: 上海启动一级响应机制
+    - 待复核
+    legacy_title:
+    - 武汉封城
+    legacy_time:
+    - '[2020-01-23 ] - [2020-04-08 ]'
+- id: 45b37748-aaf7-5f80-9a55-b865815f9de0
+  title: 法国通报欧洲区域首批三例确诊
+  brief: 法国向世卫组织通报三例有中国旅行史的病例，分别在波尔多和巴黎就医。一个月后欧洲多地才陆续识别出较大本地传播链。
   time: '2020-01-24'
-  time_raw: '[2020-01-24]'
+  places:
+  - 巴黎
+  - 波尔多
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/europe/news/item/25-01-2019-2019-ncov-outbreak-first-cases-confirmed-in-europe
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  - 8748f6aa-1d11-5e3f-8fc6-3ade7b72f445
+  time_raw: 2020年1月24日
   labels:
     kind:
     - event
+    code:
+    - EX05
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
     review:
-    - 出处待核
+    - 待复核
+- id: 3560c6af-58de-409c-98a5-b254bb01d279
+  title: 上海启动重大突发公共卫生事件一级响应
+  brief: 上海宣布启动一级响应，各区和部门开展联防联控。公共场馆、旅客运输和企业复工随后分别出台安排。
+  time: '2020-01-24'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 应急
+  references:
+  - https://www.shanghai.gov.cn/nw48519/20200826/0001-48519_1423561.html
+  - https://www.cneb.gov.cn/2020/01/24/ARTI1579863139208231.shtml
+  related_events:
+  - 4a77488e-945d-59f6-9546-b1473f5a94cd
+  - 82ade298-0c4a-54ba-8ffb-d6405b192f5c
+  time_raw: 2020年1月24日
+  labels:
+    kind:
+    - event
+    code:
+    - SH01
+    time_basis:
+    - 生效
+    topic:
+    - 应急
+    importance:
+    - 次要
+    review:
+    - 待复核
+    legacy_title:
+    - 上海启动一级响应机制
+    legacy_time:
+    - '[2020-01-24]'
+- id: 5c20e73c-26b7-438a-a307-09c5b48b96bd
+  title: 上海公共文化场馆陆续临时闭馆
+  brief: 文化和旅游部门回顾，自1月24日起上海各级公共文化场馆采取暂时闭馆措施，图书馆、博物馆等转向线上服务。各场馆实际闭馆时间有差异。
+  time: '2020-01-24'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 文化
+  references:
+  - https://www.mct.gov.cn/preview/whzx/qgwhxxlb/sh/202002/t20200217_850846.htm
+  related_events:
+  - 3560c6af-58de-409c-98a5-b254bb01d279
+  time_raw: 2020年1月24日
+  labels:
+    kind:
+    - event
+    code:
+    - SH02
+    time_basis:
+    - 生效
+    topic:
+    - 文化
+    importance:
+    - 次要
+    review:
+    - 待复核
+    legacy_title:
+    - 上海关闭非必要的公共设施
+    legacy_time:
+    - '[2020-01-25]'
+- id: 8edeba1b-87a2-523b-b84f-8300f59adb22
+  title: 首批军队医疗队驰援武汉
+  brief: 除夕，多支军队医疗队从外地出发驰援武汉。外地医护人员与本地医院协作，缓解感染病房和重症救治的人力压力。
+  time: '2020-01-24'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.nhc.gov.cn/xcs/fkdt/202001/781e9289aba645c7b73ca7756d77d765.shtml
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  time_raw: 2020年1月24日
+  labels:
+    kind:
+    - event
+    code:
+    - WH20
+    time_basis:
+    - 行动
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9ef6108a-e97a-5517-8a18-a490c03e15f3
+  title: 一名钻石公主号乘客在香港离船
+  brief: 这名乘客在香港结束航程，邮轮继续航行。他后来确诊成为启动船上调查的线索，现有资料不能据此断定他是船上唯一传染源。
+  time: '2020-01-25'
+  places:
+  - 香港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 邮轮
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://wwwnc.cdc.gov/eid/article/26/11/20-1165_article
+  related_events:
+  - 955446d4-1c83-59d8-b3c9-adf8a8be0c0a
+  time_raw: 2020年1月25日
+  labels:
+    kind:
+    - event
+    code:
+    - DP02
+    time_basis:
+    - 行程
+    topic:
+    - 邮轮
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 5990dc06-7876-59d5-9947-24b2fb8ec7af
+  title: 澳大利亚确认维多利亚州首例输入病例
+  brief: 一名从武汉经广州抵达墨尔本的男子确诊。卫生部门开始追踪同机旅客和接触人员。
+  time: '2020-01-25'
+  places:
+  - 墨尔本
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.health.gov.au/ministers/the-hon-greg-hunt-mp/media/first-confirmed-case-of-novel-coronavirus-in-australia?language=en
+  related_events:
+  - feffc5c0-5910-5830-ba0d-62b9907f70fd
+  time_raw: 2020年1月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX06
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: bb4cb89b-61ad-5b96-9dd5-167a9128f817
+  title: 加拿大安大略省公布首例初步阳性
+  brief: 一名从武汉返回的旅客就医后，省实验室得到初步阳性结果。省方发布消息时仍待国家实验室复核。
+  time: '2020-01-25'
+  places:
+  - 多伦多
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.canada.ca/en/public-health/news/2020/01/statement-by-the-minister-of-health-on-the-first-presumptive-confirmed-traveled-related-case-of-new-coronavirus-in-canada.html
+  related_events:
+  - 5209a647-4c80-564c-8300-259bc17904a4
+  time_raw: 2020年1月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX07
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
 - id: e88b88e0-e343-4435-9ab1-2866348f64ab
-  title: 上海暂停所有跨省客运服务
+  title: 上海省际客运站班车及省际包车停运
+  brief: 上海交通部门公布省际道路客运暂停方案，范围包括省际客运站的到发班车和省际包车，不能扩展解释为铁路、民航全部停运。
   time: '2020-01-26'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 交通
+  references:
+  - https://m.bjnews.com.cn/detail/158002571815645.html
+  related_events:
+  - 3560c6af-58de-409c-98a5-b254bb01d279
   time_raw: 2020年1月26日
   labels:
     kind:
     - event
+    code:
+    - SH03
+    time_basis:
+    - 通知
+    topic:
+    - 交通
+    importance:
+    - 次要
     review:
-    - 出处待核
-- id: acc18023-a972-4084-9179-d490767615b5
-  title: 上海要求所有企业不得早于2月9日复工
+    - 待复核
+    legacy_title:
+    - 上海暂停所有跨省客运服务
+    legacy_time:
+    - 2020年1月26日
+- id: 22a41eb1-55d4-5123-8b12-c63eba9d081c
+  title: 工信部通报湖北医用防护服供应缺口
+  brief: 湖北一线的医用防护服需求远高于当时国内日常产量。春节复产、跨省调拨和境外采购成为紧急任务。
+  time: '2020-01-26'
+  places:
+  - 武汉
+  - 湖北
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 保障
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.cneb.gov.cn/2020/01/26/ARTI1580023658969647.shtml
+  - https://www.mee.gov.cn/zcwj/gwywj/202001/t20200131_761120.shtml
+  related_events:
+  - 8edeba1b-87a2-523b-b84f-8300f59adb22
+  time_raw: 2020年1月26日
+  labels:
+    kind:
+    - event
+    code:
+    - WH37
+    time_basis:
+    - 通报
+    topic:
+    - 保障
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: ec9f1ab9-ec2e-56c2-832a-385895f34116
+  title: 春节假期延长，学校推迟春季开学
+  brief: 国务院办公厅将春节假期延至2月2日，教育部部署延期开学。返程、到岗与返校的安排开始分开，各地另定具体时间。
   time: '2020-01-27'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 教育
+  references:
+  - https://www.nhc.gov.cn/bgt/gwywj2/202001/8571fedf85a44eaf9e8a7115cbdeedcd.shtml
+  - https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202001/t20200127_416672.html
+  - https://politics.people.com.cn/n1/2020/0128/c1001-31563379.html
+  related_events:
+  - 4a77488e-945d-59f6-9546-b1473f5a94cd
+  - acc18023-a972-4084-9179-d490767615b5
   time_raw: 2020年1月27日
   labels:
     kind:
     - event
+    code:
+    - CN03
+    time_basis:
+    - 通知
+    topic:
+    - 教育
+    importance:
+    - 次要
     review:
-    - 出处待核
-- id: ab2b16e8-f69a-4e42-831e-650462ba8d47
-  title: 上海开始实施分区管控措施
-  time: '2022-03-28'
-  time_raw: 2022年3月28日
+    - 待复核
+- id: acc18023-a972-4084-9179-d490767615b5
+  title: 上海宣布延迟企业复工和学校开学
+  brief: 一般企业不得早于2月9日24时复工。城市运行、防疫、居民生活必需等行业例外，企业到岗时间和学校开学时间也分开规定。
+  time: '2020-01-27'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 就业
+  references:
+  - https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63451.html
+  related_events:
+  - ec9f1ab9-ec2e-56c2-832a-385895f34116
+  - 4e021fa8-0225-4a3b-b411-2f31985ecf0b
+  time_raw: 2020年1月27日
   labels:
     kind:
     - event
+    code:
+    - SH04
+    time_basis:
+    - 通知
+    topic:
+    - 就业
+    importance:
+    - 次要
     review:
-    - 出处待核
-- id: d57cf57b-4a1d-4189-809e-a2129b9bc148
-  title: 上海封城
-  time: 2022-04-01/2022-06-01
-  time_raw: 2022年4月1日 - 2022年6月1日
+    - 待复核
+    legacy_title:
+    - 上海要求所有企业不得早于2月9日复工
+    legacy_time:
+    - 2020年1月27日
+- id: 3beeeb2c-1133-5ffc-981d-958f73158201
+  title: 台湾确认首例本地家庭传播病例
+  brief: 与境外输入病例相关的家庭接触者确诊。首例本地病例发生于输入病例的接触网络，不能据此推断已有普遍的社区传播。
+  time: '2020-01-28'
+  places:
+  - 台湾
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.cdc.gov.tw/Category/Page/vleOMKqwuEbIMgqaTeXG8A?ccms_cs=1
+  related_events:
+  - 4f1d144d-b030-5b76-90eb-bddccfcfa509
+  - ab8b134c-fbf1-5326-90cf-08fc6e4037af
+  time_raw: 2020年1月28日
   labels:
     kind:
     - event
+    code:
+    - EX34
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
     review:
-    - 出处待核
-- id: 16755410-d16a-48f0-816a-cb0280e6b7a1
-  title: 全国解除动态清零政策
-  time: '2022-12-07'
-  time_raw: 2022年12月7日
+    - 待复核
+- id: 641b8426-30eb-5f22-979f-a26b26d23424
+  title: 印度喀拉拉邦报告首例输入病例
+  brief: 在武汉求学的学生返乡后确诊，邦政府组织隔离和接触者追踪。此后各地疫情的时间和规模差异很大。
+  time: '2020-01-30'
+  places:
+  - 喀拉拉邦
+  - 武汉
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/india/news-room/feature-stories/detail/responding-to-COVID-19---learnings-from-kerala
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC7647904/
+  related_events:
+  - 3c81a8b1-b988-574c-8a4b-b1a15b9d6533
+  - cbb89ce9-c1c6-532a-8351-6b725b822db9
+  time_raw: 2020年1月30日
   labels:
     kind:
     - event
+    code:
+    - EX08
+    time_basis:
+    - 报告
+    topic:
+    - 传播
+    importance:
+    - 次要
     review:
-    - 出处待核
+    - 待复核
+- id: 5b5e8e85-d13e-5382-8f8e-59355c919ae0
+  title: 世卫组织宣布构成国际关注的突发公共卫生事件
+  brief: 再次召开紧急委员会后，总干事依据《国际卫生条例》作出决定，要求各国加强监测和应对准备。当时并未建议普遍限制旅行和贸易。
+  time: '2020-01-30'
+  places:
+  - 日内瓦
+  - 全球
+  tags:
+  - 主要
+  - 全球应对
+  - 政策
+  references:
+  - https://www.who.int/news-room/detail/30-01-2020-statement-on-the-second-meeting-of-the-international-health-regulations-%282005%29-emergency-committee-regarding-the-outbreak-of-novel-coronavirus-%282019-ncov%29
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - af3f41eb-0364-5964-b8fd-7c1e7eb98738
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2020年1月30日
+  labels:
+    kind:
+    - event
+    code:
+    - GL07
+    time_basis:
+    - 宣布
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 768e2ce5-c99f-5332-ae9f-0c45430d1ac0
+  title: 俄罗斯公布境内首两例确诊
+  brief: 俄罗斯副总理通报，外贝加尔边疆区和秋明州各发现一例感染，两名患者接受隔离治疗。两地相距遥远，首批报告并未集中在首都。
+  time: '2020-01-31'
+  places:
+  - 俄罗斯
+  - 外贝加尔边疆区
+  - 秋明州
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://tass.com/society/1115101/amp
+  related_events:
+  - 5b5e8e85-d13e-5382-8f8e-59355c919ae0
+  - 641b8426-30eb-5f22-979f-a26b26d23424
+  time_raw: 2020年1月31日
+  labels:
+    kind:
+    - event
+    code:
+    - EX43
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 1372cffa-b274-503c-90bb-21210aa349d3
+  title: 武汉居民依靠社区团购买菜
+  brief: 封闭管理下，超市和农业企业按套餐集货，社区汇总需求、接货分发。居民能否拿到菜还取决于末端运力和志愿者人手。
+  time: 2020-02
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 民生
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://sw.wuhan.gov.cn/xwdt/mtbd/202004/t20200423_1077567.shtml
+  - https://www.whxinzhou.gov.cn/xwzx_29/zwyw/202004/t20200428_1172050.shtml
+  related_events:
+  - 63452496-904a-529f-9823-b85ed1163ca0
+  - 375db116-ca51-570d-87cf-604b832e1c72
+  time_raw: 2020年2月
+  labels:
+    kind:
+    - event
+    code:
+    - WH39
+    time_basis:
+    - 阶段
+    topic:
+    - 民生
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 955446d4-1c83-59d8-b3c9-adf8a8be0c0a
+  title: 香港确认离船乘客感染
+  brief: 香港确认此前下船的乘客感染。日本厚生劳动省记录，日方于次日经国际卫生条例渠道获悉，邮轮此前已经停靠多个港口。
+  time: '2020-02-01'
+  places:
+  - 香港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 邮轮
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://wwwnc.cdc.gov/eid/article/26/11/20-1165_article
+  related_events:
+  - 9ef6108a-e97a-5517-8a18-a490c03e15f3
+  - 0ca0c704-e27b-5236-a42e-08359323cf2f
+  time_raw: 2020年2月1日
+  labels:
+    kind:
+    - event
+    code:
+    - DP03
+    time_basis:
+    - 确诊
+    topic:
+    - 邮轮
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: bf8df024-aeb7-5596-a646-80041031e1ec
+  title: 武汉部署四类人员分类集中管理
+  brief: 确诊患者、疑似患者、不能排除感染的发热患者和密切接触者需要不同的收治或隔离地点。社区排查之后，床位和转运能力成为关键。
+  time: '2020-02-02'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 收治
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.cac.gov.cn/2020-06/07/c_1593081469323726.htm
+  related_events:
+  - 883d7e6b-d2b1-58ea-9193-1e2ed1d63240
+  time_raw: 2020年2月2日
+  labels:
+    kind:
+    - event
+    code:
+    - WH21
+    time_basis:
+    - 行动
+    topic:
+    - 收治
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 0ca0c704-e27b-5236-a42e-08359323cf2f
+  title: 横滨检疫人员登上钻石公主号
+  brief: 船舶原有的临时检疫证明失效。当晚20时40分，横滨检疫所开始登船检疫，原定下船行程被打断。起初优先检查有症状者和接触者。
+  time: '2020-02-03'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 检疫
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://wwwnc.cdc.gov/eid/article/26/11/20-1165_article
+  related_events:
+  - 955446d4-1c83-59d8-b3c9-adf8a8be0c0a
+  - 348df52b-0626-548a-9816-8079185d57e5
+  time_raw: 2020年2月3日
+  labels:
+    kind:
+    - event
+    code:
+    - DP04
+    time_basis:
+    - 行动
+    topic:
+    - 检疫
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 348df52b-0626-548a-9816-8079185d57e5
+  title: 首批31份检测结果中10人阳性
+  brief: 4日晚检出阳性，5日早晨厚生劳动大臣通报首批结果，阳性者被转往岸上医疗机构。首批受检者经过筛选，比例不能外推至全船。
+  time: 2020-02-04/2020-02-05
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 检测
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00199.html
+  related_events:
+  - 0ca0c704-e27b-5236-a42e-08359323cf2f
+  - 9a0505f8-5835-56b2-807e-d36173d83565
+  time_raw: 2020年2月4日—2020年2月5日
+  labels:
+    kind:
+    - event
+    code:
+    - DP05
+    time_basis:
+    - 通报
+    topic:
+    - 检测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: b014d8db-b224-5970-9146-40e87ae10648
+  title: 火神山医院收治首批患者
+  brief: 医院2月2日交付，随后接收首批确诊患者。工程完工和真正能接诊之间，还要完成人员进驻与病区准备。
+  time: '2020-02-04'
+  places:
+  - 武汉
+  - 火神山医院
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.wuhan.gov.cn/ztzl/22zt/yxcsbns/202210/t20221008_2053262.shtml
+  - https://www.mod.gov.cn/gfbw/jsxd/jy/4859638.html
+  - https://wjw.wuhan.gov.cn/ztzl_28/fk/fkdt/202004/t20200430_1196955.shtml
+  related_events:
+  - bf8df024-aeb7-5596-a646-80041031e1ec
+  - 621c0615-7150-54a3-af39-accf80d7bda4
+  time_raw: 2020年2月4日
+  labels:
+    kind:
+    - event
+    code:
+    - WH22
+    time_basis:
+    - 收治
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9a0505f8-5835-56b2-807e-d36173d83565
+  title: 乘客原则上在客舱内隔离14天
+  brief: 乘客留在客舱，部分人继续与同舱者共同生活。船员仍要送餐、清洁和维持运行。19日开始按条件解除检疫，同舱密接者另算观察期。
+  time: 2020-02-05/2020-02-19
+  places:
+  - 横滨港
+  tags:
+  - 主要
+  - 钻石公主号
+  - 隔离
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  - https://wwwnc.cdc.gov/eid/article/26/11/20-1165_article
+  related_events:
+  - 348df52b-0626-548a-9816-8079185d57e5
+  - 86b27820-e5c7-523b-b8f5-cb06a9dd985d
+  - d31fe823-d510-5f1d-a7ee-1907d1131e94
+  time_raw: 2020年2月5日—2020年2月19日
+  labels:
+    kind:
+    - event
+    code:
+    - DP06
+    time_basis:
+    - 阶段
+    topic:
+    - 隔离
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 883d7e6b-d2b1-58ea-9193-1e2ed1d63240
+  title: 武汉方舱医院集中收治轻症患者
+  brief: 体育馆和会展场所改建为临时医院。轻症患者集中隔离观察，病情加重者转院，定点医院得以集中救治重症。16家方舱累计收治约1.2万人。
+  time: 2020-02-05/2020-03-10
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 医疗
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/mtjj/mtgz/202003/t20200312_2179786.shtml
+  - https://wjw.wuhan.gov.cn/ztzl_28/fk/fkdt/202004/t20200430_1197145.shtml
+  related_events:
+  - bf8df024-aeb7-5596-a646-80041031e1ec
+  - 5e96c7ac-1f25-5afd-9363-f0aee2d35f05
+  time_raw: 2020年2月5日—2020年3月10日
+  labels:
+    kind:
+    - event
+    code:
+    - WH23
+    time_basis:
+    - 阶段
+    topic:
+    - 医疗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b08934b0-eebf-5cb8-8d49-915ce732499a
+  title: 李文亮去世，国家监委派出调查组
+  brief: 李文亮感染后救治无效去世。国家监委宣布派调查组赴武汉，调查群众反映的情况，早期预警和训诫过程受到公开审视。
+  time: '2020-02-07'
+  people:
+  - 李文亮
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 预警
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 729071db-ec8c-55ee-979e-049565dcbf48
+  - edaacdac-7c6c-581d-9c51-3356d0d658d7
+  time_raw: 2020年2月7日
+  labels:
+    kind:
+    - event
+    code:
+    - WH24
+    time_basis:
+    - 行动
+    topic:
+    - 预警
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 621c0615-7150-54a3-af39-accf80d7bda4
+  title: 雷神山医院交付并接收患者
+  brief: 第二座新建传染病专科医院接收首批患者。两座专科医院与改建的方舱承担不同收治任务，共同扩大床位供给。
+  time: '2020-02-08'
+  places:
+  - 武汉
+  - 雷神山医院
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://wjw.wuhan.gov.cn/ztzl_28/fk/fkdt/202004/t20200430_1197067.shtml
+  - https://www.wuhan.gov.cn/ztzl/22zt/yxcsbns/202210/t20221008_2053262.shtml
+  related_events:
+  - b014d8db-b224-5970-9146-40e87ae10648
+  - 883d7e6b-d2b1-58ea-9193-1e2ed1d63240
+  time_raw: 2020年2月8日
+  labels:
+    kind:
+    - event
+    code:
+    - WH25
+    time_basis:
+    - 收治
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 86b27820-e5c7-523b-b8f5-cb06a9dd985d
+  title: 船员早期确诊集中在餐饮岗位和同一甲板
+  brief: 截至当日确诊的20名船员中，15人从事餐饮服务，16人住在第三层甲板。两组人员重叠，工作和住宿接触都需调查，不能推断食物是传播媒介。
+  time: '2020-02-09'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 职业暴露
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6911e2.htm
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6913a5.htm
+  related_events:
+  - 9a0505f8-5835-56b2-807e-d36173d83565
+  - fe4bf2f1-d5ff-581c-8aba-512e890b5a4e
+  time_raw: 2020年2月9日
+  labels:
+    kind:
+    - event
+    code:
+    - DP07
+    time_basis:
+    - 统计
+    topic:
+    - 职业暴露
+    importance:
+    - 次要
+    review:
+    - 待复核
 - id: 4e021fa8-0225-4a3b-b411-2f31985ecf0b
-  title: 上海企业逐步恢复工作
+  title: 上海一般企业进入分批复工阶段
+  brief: 延迟复工期限届满后，部分企业恢复现场办公，另一些企业错峰或远程办公。轨道交通客流仍明显低于常态。
   time: '2020-02-10'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 就业
+  references:
+  - https://www.jingan.gov.cn/rmtzx/003008/003008002/20200210/53eaab3f-2cc5-4c23-b9ee-5c807683fdf1.html
+  - https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63451.html
+  - https://www.shio.gov.cn/TrueCMS/shxwbgs/2020n_2y_wdsl/content/9af76c4a-73e5-4404-b9b8-165bc6fdcd30.html
+  related_events:
+  - acc18023-a972-4084-9179-d490767615b5
   time_raw: 2020年2月10日
   labels:
     kind:
     - event
+    code:
+    - SH05
+    time_basis:
+    - 行动
+    topic:
+    - 就业
+    importance:
+    - 次要
     review:
-    - 出处待核
+    - 待复核
+    legacy_title:
+    - 上海企业逐步恢复工作
+    legacy_time:
+    - 2020年2月10日
+- id: 1800518f-2a28-5ecd-89a6-181cf0a15222
+  title: 杭州健康码上线
+  brief: 居民申报健康与行程信息后以不同颜色显示通行状态。复工与人员流动逐渐依赖数字凭证，异地互认、信息纠错和无智能手机者出行成为治理问题。
+  time: '2020-02-11'
+  places:
+  - 杭州
+  tags:
+  - 次要
+  - 中国防控
+  - 数字治理
+  references:
+  - https://www.zjzx.gov.cn/zxyw/content_89957
+  - https://www.cac.gov.cn/2020-02/16/c_1583402314064163.htm
+  related_events:
+  - 4e021fa8-0225-4a3b-b411-2f31985ecf0b
+  - 384eb80d-2abb-551e-98e7-240e48b879a7
+  time_raw: 2020年2月11日
+  labels:
+    kind:
+    - event
+    code:
+    - CN04
+    time_basis:
+    - 行动
+    topic:
+    - 数字治理
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: db1c9127-7427-5e98-a5f0-f23975fc5c75
+  title: 日本设立船上现场对策本部
+  brief: 厚生劳动省组织现场协调，处理医疗需求、药品供应、检测和人员转运。长期停留使慢性病用药和非感染性急症同样需要处理。
+  time: '2020-02-11'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 医疗
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - 0ca0c704-e27b-5236-a42e-08359323cf2f
+  time_raw: 2020年2月11日
+  labels:
+    kind:
+    - event
+    code:
+    - DP08
+    time_basis:
+    - 行动
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f72cb375-1df3-5aa0-acfa-866ea4487341
+  title: 新冠肺炎获正式疾病名称 COVID-19
+  brief: 世卫组织公布疾病名 COVID-19，国际病毒分类委员会将致病病毒命名为 SARS-CoV-2。疾病与病毒各有名称。
+  time: '2020-02-11'
+  places:
+  - 日内瓦
+  tags:
+  - 次要
+  - 全球应对
+  - 命名
+  references:
+  - https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19/
+  - https://www.who.int/europe/emergencies/situations/covid-19
+  related_events:
+  - fe3c5270-964d-5b61-bf21-9747d54b8a36
+  time_raw: 2020年2月11日
+  labels:
+    kind:
+    - event
+    code:
+    - GL08
+    time_basis:
+    - 发布
+    topic:
+    - 命名
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 63452496-904a-529f-9823-b85ed1163ca0
+  title: 武汉住宅小区实行封闭管理
+  brief: 市级通告把管理范围扩展到全市住宅小区，确诊或疑似患者所在单元加强管理。居民出入、生活配送和就医协调更多依赖社区。
+  time: '2020-02-11'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 社区
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202002/t20200211_2023650.shtml
+  - https://www.cneb.gov.cn/2020/02/11/ARTI1581351555781984.shtml
+  related_events:
+  - bf8df024-aeb7-5596-a646-80041031e1ec
+  time_raw: 2020年2月11日
+  labels:
+    kind:
+    - event
+    code:
+    - WH26
+    time_basis:
+    - 生效
+    topic:
+    - 社区
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 0d074de7-925a-5474-a44a-b992c5d58d00
+  title: 湖北将临床诊断病例纳入当日新增确诊
+  brief: 2月13日公布的前一日数据中，湖北新增确诊14840例，其中临床诊断13332例。统计纳入此前积累的病例，图上跳升不能解释为当天新感染人数。
+  time: '2020-02-12'
+  places:
+  - 湖北
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 诊断
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/dtyw/202002/t20200213_2025581.shtml
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202002/t20200214_2027471.shtml
+  - https://www.who.int/news-room/detail/13-02-2020-remarks-by-dr-michael-ryan-executive-director-who-health-emergencies-programme-at-media-briefing-on-covid-19-on-13-february-2020
+  related_events:
+  - db96b8db-b679-5db6-ae6b-c85addb5aeb2
+  - 69db72eb-0756-53a6-a7a2-33c920bfbef8
+  time_raw: 2020年2月12日
+  labels:
+    kind:
+    - event
+    code:
+    - WH27
+    time_basis:
+    - 统计
+    topic:
+    - 诊断
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bc2bd14f-96d2-5308-83f2-3b088d6a30df
+  title: 55名乘客先行转至陆上继续检疫
+  brief: 日本结合年龄、基础病和舱室环境筛选健康风险较高者。检测阴性并愿意转移的乘客分四批前往政府安排的住宿设施，离船后仍受观察。
+  time: 2020-02-14/2020-02-17
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 转运
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - 9a0505f8-5835-56b2-807e-d36173d83565
+  time_raw: 2020年2月14日—2020年2月17日
+  labels:
+    kind:
+    - event
+    code:
+    - DP09
+    time_basis:
+    - 阶段
+    topic:
+    - 转运
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 87279ac6-db8b-50cd-80c3-27f77f7fb054
+  title: 埃及确认非洲首例报告病例
+  brief: 非洲大陆首次报告确诊，早期输入病例的发现依赖各国实验室检测和旅行史调查。大陆各地的监测覆盖程度不同。
+  time: '2020-02-14'
+  places:
+  - 埃及
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.afro.who.int/covid-19-africa-marking-six-months-response
+  - https://www.afro.who.int/sites/default/files/2023-07/WHO%20AFRO%20COVID_19_RESPONSE%20QUARTERLY%20Bulletin..pdf
+  related_events:
+  - 47b6a0ee-4044-51dd-b960-6fe7c069b4eb
+  - e05944a1-8ee5-51d1-9cf8-669d36c259b3
+  time_raw: 2020年2月14日
+  labels:
+    kind:
+    - event
+    code:
+    - EX09
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: c4f44a80-2a5d-5b1b-9dc5-cd9aa0cadfe2
+  title: 国家卫健委通报武汉已有1102名医务人员确诊
+  brief: 截至2月11日24时，全国报告1716名医务人员确诊，其中武汉1102人。职业身份统计无法单独确定每个人是在医院还是在社区感染。
+  time: '2020-02-14'
+  places:
+  - 武汉
+  - 湖北
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 职业暴露
+  references:
+  - https://www.cneb.gov.cn/2020/02/14/ARTI1581665399087306.shtml
+  related_events:
+  - 1905e94b-1d42-541c-a526-0ceddb05ffeb
+  - 22a41eb1-55d4-5123-8b12-c63eba9d081c
+  time_raw: 2020年2月14日
+  labels:
+    kind:
+    - event
+    code:
+    - WH42
+    time_basis:
+    - 通报
+    topic:
+    - 职业暴露
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: ee49c939-436b-543c-8dfb-c5574b5ccd81
+  title: 多国以包机接回邮轮人员
+  brief: 近千人由包机接回各自国家，其中329人返回美国并接受隔离或医学观察。跨国转运使离船人数、各国入境人数和船上病例数不能直接相加。
+  time: 2020-02-16/2020-02-23
+  places:
+  - 横滨
+  - 日本
+  - 美国
+  tags:
+  - 次要
+  - 钻石公主号
+  - 跨境
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  - https://archive.cdc.gov/www_cdc_gov/media/releases/2020/s0218-update-diamond-princess.html
+  related_events:
+  - 9a0505f8-5835-56b2-807e-d36173d83565
+  time_raw: 2020年2月16日—2020年2月23日
+  labels:
+    kind:
+    - event
+    code:
+    - DP10
+    time_basis:
+    - 阶段
+    topic:
+    - 跨境
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: c7eac445-21d3-56e6-acef-7631746fa45e
+  title: 中国与世卫组织联合考察疫情
+  brief: 联合考察组分赴多地，2月22日至23日在武汉走访医疗机构和社区。报告记录当时的病例分布、救治分工和防控经验。
+  time: 2020-02-16/2020-02-24
+  places:
+  - 北京
+  - 广东
+  - 四川
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 调查
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.who.int/publications/i/item/report-of-the-who-china-joint-mission-on-coronavirus-disease-2019-%28Covid-19%29
+  - https://www.who.int/news/item/29-06-2020-COVIDtimeline
+  related_events:
+  - 883d7e6b-d2b1-58ea-9193-1e2ed1d63240
+  - 1225659c-d199-5e66-82d8-d17725e4b8be
+  time_raw: 2020年2月16日—2020年2月24日
+  labels:
+    kind:
+    - event
+    code:
+    - WH40
+    time_basis:
+    - 阶段
+    topic:
+    - 调查
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 27f09c29-33bc-53ee-ae30-34b51aa4b44e
+  title: 武汉开展三天集中拉网排查
+  brief: 社区逐户排查确诊、疑似、发热和密切接触人员，需把发现的人员与检测、转运、收治和隔离床位对接。
+  time: 2020-02-17/2020-02-19
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 社区
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.mem.gov.cn/xw/gdyj/202002/t20200222_344656.shtml
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202002/t20200223_2145618.shtml
+  related_events:
+  - bf8df024-aeb7-5596-a646-80041031e1ec
+  - 63452496-904a-529f-9823-b85ed1163ca0
+  time_raw: 2020年2月17日—2020年2月19日
+  labels:
+    kind:
+    - event
+    code:
+    - WH38
+    time_basis:
+    - 阶段
+    topic:
+    - 社区
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 4e657a6a-496f-5e16-9839-7e76b3349af7
+  title: 韩国大邱教会聚集性疫情浮现
+  brief: 当地一名确诊者此前参加新天地教会活动。沿活动名单扩大检测后发现大量关联病例，病例增长同时反映聚集传播和主动筛查。
+  time: '2020-02-18'
+  places:
+  - 大邱
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://wwwnc.cdc.gov/eid/article/27/11/20-3779_article
+  - https://www.who.int/news-room/feature-stories/detail/republic-of-korea-success-against-covid-19-based-on-innovation-and-public-trust
+  related_events:
+  - 14efa6cd-9758-51dc-adea-76987b8d9228
+  - e66f7e1f-74d3-5253-a088-ab6d1a46b760
+  time_raw: 2020年2月18日
+  labels:
+    kind:
+    - event
+    code:
+    - EX10
+    time_basis:
+    - 发现
+    topic:
+    - 传播
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d31fe823-d510-5f1d-a7ee-1907d1131e94
+  title: 970名乘客分批结束检疫下船
+  brief: 日本核对检测、症状和密切接触情况后，分别准许443人、274人和253人结束检疫。这个数字不包括已经送医或改到岸上继续检疫的人员。
+  time: 2020-02-19/2020-02-21
+  places:
+  - 横滨港
+  tags:
+  - 主要
+  - 钻石公主号
+  - 下船
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  related_events:
+  - 9a0505f8-5835-56b2-807e-d36173d83565
+  - f35bdd68-6f15-50d2-b3f4-6ce132c92204
+  time_raw: 2020年2月19日—2020年2月21日
+  labels:
+    kind:
+    - event
+    code:
+    - DP11
+    time_basis:
+    - 阶段
+    topic:
+    - 下船
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 984fb93c-862e-5728-8802-abfa199dcc79
+  title: 伊朗报告首两例病例，患者均死亡
+  brief: 最早报告即出现死亡病例，提示只追踪入境时有症状者可能漏掉此前的传播。邻国随后也报告与伊朗旅行有关的病例。
+  time: '2020-02-19'
+  places:
+  - 伊朗
+  - 库姆
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://extranet.who.int/uhcpartnership/story/islamic-republic-iran-tackles-covid-19-enhancing-primary-health-care
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-mission-briefing-on-covid-19---26-february-2020
+  related_events:
+  - e66f7e1f-74d3-5253-a088-ab6d1a46b760
+  time_raw: 2020年2月19日
+  labels:
+    kind:
+    - event
+    code:
+    - EX11
+    time_basis:
+    - 报告
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 69db72eb-0756-53a6-a7a2-33c920bfbef8
+  title: 第六版诊疗方案统一各省诊断分类
+  brief: 新方案不再单列湖北省的临床诊断类别，全国统一采用疑似和确诊分类。比较不同日期的新增数字，需要同时看当时适用的诊断标准。
+  time: '2020-02-19'
+  places:
+  - 中国大陆
+  - 湖北
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 诊断
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202002/t20200220_2142206.shtml
+  - https://www.cneb.gov.cn/2020/02/19/ARTI1582091268440188.shtml
+  related_events:
+  - 0d074de7-925a-5474-a44a-b992c5d58d00
+  time_raw: 2020年2月19日
+  labels:
+    kind:
+    - event
+    code:
+    - WH28
+    time_basis:
+    - 发布
+    topic:
+    - 诊断
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: fe4bf2f1-d5ff-581c-8aba-512e890b5a4e
+  title: 检测扩大到此前无症状的船员
+  brief: 有症状船员此前已接受检查。日方从14日起扩大船员健康检查，20日起对其余船员全面采样检测，船员的检疫进度落后于乘客。
+  time: '2020-02-20'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 检测
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - 86b27820-e5c7-523b-b8f5-cb06a9dd985d
+  - d4ab2eac-3112-53a3-afe4-97d10665f8fe
+  time_raw: 2020年2月20日
+  labels:
+    kind:
+    - event
+    code:
+    - DP12
+    time_basis:
+    - 行动
+    topic:
+    - 检测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: cbb9cf5a-bba3-57b1-9acf-492cd57215f3
+  title: 日本通报两名钻石公主号乘客死亡
+  brief: 两名八十多岁的乘客在送医后死亡。大批乘客获准下船时，重症患者的治疗仍在继续。
+  time: '2020-02-20'
+  places:
+  - 日本
+  - 横滨
+  tags:
+  - 次要
+  - 钻石公主号
+  - 医疗
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.gov-online.go.jp/prg/prg20303.html
+  - https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001820120200220015.htm
+  related_events:
+  - d31fe823-d510-5f1d-a7ee-1907d1131e94
+  - 5d876516-a5ba-5b70-87ac-119d65543e91
+  time_raw: 2020年2月20日
+  labels:
+    kind:
+    - event
+    code:
+    - DP17
+    time_basis:
+    - 通报
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  title: 意大利北部本地传播引发聚集性疫情警报
+  brief: 意大利北部在没有明确中国旅行联系的患者中发现感染，医院和社区追踪揭示更多病例。防控从拦截输入转向限制疫区流动。
+  time: '2020-02-21'
+  places:
+  - 伦巴第
+  - 威尼托
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.ecdc.europa.eu/en/publications-data/outbreak-novel-coronavirus-disease-2019-covid-19-situation-italy
+  related_events:
+  - bfe5486e-a350-59ca-bd3b-081827d843f1
+  - 3dbb69c8-1637-5d1f-aa72-e01f94b9d1ae
+  time_raw: 2020年2月21日
+  labels:
+    kind:
+    - event
+    code:
+    - EX12
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f35bdd68-6f15-50d2-b3f4-6ce132c92204
+  title: 89名密切接触乘客转到陆上继续检疫
+  brief: 因2月5日后同舱者检出阳性等原因被判为密切接触者的乘客，由自卫队协助转往住宿设施。最后一次接触时间影响其解除检疫日期。
+  time: '2020-02-22'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 隔离
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - d31fe823-d510-5f1d-a7ee-1907d1131e94
+  time_raw: 2020年2月22日
+  labels:
+    kind:
+    - event
+    code:
+    - DP13
+    time_basis:
+    - 行动
+    topic:
+    - 隔离
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3dbb69c8-1637-5d1f-aa72-e01f94b9d1ae
+  title: 巴西在圣保罗确认拉丁美洲首例报告病例
+  brief: 患者此前到访意大利北部，返回圣保罗后检测阳性。欧洲疫区与南美之间的航线成为输入路径之一。
+  time: '2020-02-26'
+  places:
+  - 圣保罗
+  - 伦巴第
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.paho.org/en/node/69303
+  - https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia/saude-brasil-2020-2021_situacao-de-saude-diante-da-covid-19.pdf/%40%40download/file
+  related_events:
+  - 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  - 7eddf4c9-335e-5f76-95ba-397c8fa40a40
+  time_raw: 2020年2月26日
+  labels:
+    kind:
+    - event
+    code:
+    - EX13
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 29d1f536-3014-5f13-88ad-81a81c95a9af
+  title: 美国通报加州一例来源不明的感染
+  brief: 患者没有已知的相关旅行史或确诊接触史，引起对社区传播的警觉。后续回溯发现病毒在更早时已进入当地社区。
+  time: '2020-02-26'
+  places:
+  - 加利福尼亚州
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://archive.cdc.gov/www_cdc_gov/media/releases/2020/s0226-Covid-19-spread.html
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6922e1.htm
+  related_events:
+  - 5209a647-4c80-564c-8300-259bc17904a4
+  - 31b5e35d-8e44-506a-9c3f-1a03fa010490
+  time_raw: 2020年2月26日
+  labels:
+    kind:
+    - event
+    code:
+    - EX14
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: e66f7e1f-74d3-5253-a088-ab6d1a46b760
+  title: 中国以外单日新增报告病例首次超过中国
+  brief: 世卫组织称前一天收到的中国境外新增报告数首次超过中国。各国检测能力、病例定义和报送延迟会影响比较。
+  time: '2020-02-26'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 全球应对
+  - 传播
+  references:
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-mission-briefing-on-covid-19---26-february-2020
+  related_events:
+  - 4e657a6a-496f-5e16-9839-7e76b3349af7
+  - 984fb93c-862e-5728-8802-abfa199dcc79
+  - 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  time_raw: 2020年2月26日
+  labels:
+    kind:
+    - event
+    code:
+    - GL10
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d4ab2eac-3112-53a3-afe4-97d10665f8fe
+  title: 235名船员分批转往陆上检疫
+  brief: 2月27日、28日和3月1日分别转移91、82、62名船员。该统计不含靠港后登船、随后也在住宿设施接受观察的两名医疗人员。
+  time: 2020-02-27/2020-03-01
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 船员
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - fe4bf2f1-d5ff-581c-8aba-512e890b5a4e
+  - 082bcfb6-f826-5c36-8b12-8248db061388
+  time_raw: 2020年2月27日—2020年3月1日
+  labels:
+    kind:
+    - event
+    code:
+    - DP14
+    time_basis:
+    - 阶段
+    topic:
+    - 船员
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 47b6a0ee-4044-51dd-b960-6fe7c069b4eb
+  title: 尼日利亚确认撒哈拉以南非洲首例报告病例
+  brief: 一名从意大利抵达拉各斯的旅客在尼日利亚于27日确诊，卫生部门28日公布。当地启动接触者追踪，跨洲输入病例出现于多个交通枢纽。
+  time: '2020-02-27'
+  places:
+  - 拉各斯
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.afro.who.int/sites/default/files/2023-07/WHO%20AFRO%20COVID_19_RESPONSE%20QUARTERLY%20Bulletin..pdf
+  - https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/nigeria-health-sector-bulletin-february-2020.pdf?download=true
+  related_events:
+  - 87279ac6-db8b-50cd-80c3-27f77f7fb054
+  - e05944a1-8ee5-51d1-9cf8-669d36c259b3
+  time_raw: 2020年2月27日
+  labels:
+    kind:
+    - event
+    code:
+    - EX15
+    time_basis:
+    - 确认
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 082bcfb6-f826-5c36-8b12-8248db061388
+  title: 横滨入港时的乘客和船员全部离船
+  brief: 包括船长在内，返抵横滨时在船的人员至此全部离船。现场对策本部结束驻船，离船者的治疗和健康观察依各自情况继续。
+  time: '2020-03-01'
+  places:
+  - 横滨港
+  tags:
+  - 次要
+  - 钻石公主号
+  - 下船
+  part_of:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  references:
+  - https://www.mhlw.go.jp/content/10900000/000627363.pdf
+  related_events:
+  - d4ab2eac-3112-53a3-afe4-97d10665f8fe
+  time_raw: 2020年3月1日
+  labels:
+    kind:
+    - event
+    code:
+    - DP15
+    time_basis:
+    - 行动
+    topic:
+    - 下船
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: bfe5486e-a350-59ca-bd3b-081827d843f1
+  title: 意大利把限制出行措施扩至全国
+  brief: 3月9日签署的法令次日实施。原用于北部部分地区的限制扩大到全国，工作、健康等必要事由仍可出行。
+  time: '2020-03-10'
+  places:
+  - 意大利
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.protezionecivile.gov.it/it/notizia/emergenza-coronavirus--firmato-nuovo-dpcm-con-misure-su-tutto-il-territorio-nazionale/
+  related_events:
+  - 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  time_raw: 2020年3月10日
+  labels:
+    kind:
+    - event
+    code:
+    - EX16
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 5e96c7ac-1f25-5afd-9363-f0aee2d35f05
+  title: 武汉最后一批方舱医院休舱
+  brief: 随着在舱患者减少，其余患者转到定点医院继续治疗。全部方舱休舱与全市在院患者清零之间仍相隔一个多月。
+  time: '2020-03-10'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/mtjj/mtgz/202003/t20200312_2179786.shtml
+  - https://wjw.wuhan.gov.cn/ztzl_28/fk/fkdt/202004/t20200430_1197145.shtml
+  related_events:
+  - 883d7e6b-d2b1-58ea-9193-1e2ed1d63240
+  - 459a2d10-9e48-5871-8640-a7af41dd7204
+  time_raw: 2020年3月10日
+  labels:
+    kind:
+    - event
+    code:
+    - WH29
+    time_basis:
+    - 行动
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  title: 世卫组织将新冠疫情描述为大流行
+  brief: 全球已有114个国家报告超过11.8万例病例。世卫组织强调传播范围和严重性，呼吁检测、隔离、治疗和追踪接触者。
+  time: '2020-03-11'
+  places:
+  - 全球
+  - 日内瓦
+  tags:
+  - 主要
+  - 全球应对
+  - 传播
+  references:
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020
+  - https://www.who.int/news-room/detail/27-04-2020-who-timeline---covid-19/
+  related_events:
+  - 5b5e8e85-d13e-5382-8f8e-59355c919ae0
+  - e66f7e1f-74d3-5253-a088-ab6d1a46b760
+  - 876b3d82-c938-59e8-820e-b46fedf2ec64
+  time_raw: 2020年3月11日
+  labels:
+    kind:
+    - event
+    code:
+    - GL09
+    time_basis:
+    - 宣布
+    topic:
+    - 传播
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 876b3d82-c938-59e8-820e-b46fedf2ec64
+  title: 世卫组织称欧洲成为当时疫情中心
+  brief: 欧洲每天报告的病例迅速增加，区域累计病例和死亡人数均已超过除中国和欧洲以外其他地区的总和。多个国家陆续限制人员流动。
+  time: '2020-03-13'
+  places:
+  - 欧洲
+  tags:
+  - 次要
+  - 全球应对
+  - 传播
+  references:
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-mission-briefing-on-covid-19---13-march-2020
+  related_events:
+  - 9e828707-ffdc-5fd2-b393-8d06c4d0f471
+  - bfe5486e-a350-59ca-bd3b-081827d843f1
+  - 2d64fe42-b8fb-5db0-ba02-fbdcdfdc7aa6
+  time_raw: 2020年3月13日
+  labels:
+    kind:
+    - event
+    code:
+    - GL11
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 2d64fe42-b8fb-5db0-ba02-fbdcdfdc7aa6
+  title: 西班牙宣布警戒状态并限制出行
+  brief: 中央政府通过法令限制居民在公共道路通行，保留采购食品、就医、工作及照护他人等例外。
+  time: '2020-03-14'
+  places:
+  - 西班牙
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.lamoncloa.gob.es/lang/en/presidente/intervenciones/paginas/2020/20200313state-emergency.aspx
+  related_events:
+  - bfe5486e-a350-59ca-bd3b-081827d843f1
+  - 8748f6aa-1d11-5e3f-8fc6-3ade7b72f445
+  time_raw: 2020年3月14日
+  labels:
+    kind:
+    - event
+    code:
+    - EX17
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 8748f6aa-1d11-5e3f-8fc6-3ade7b72f445
+  title: 法国首次全国限制出行生效
+  brief: 总统前一晚宣布措施，17日中午开始大幅限制非必要出行和聚会。必要工作、采购和医疗活动仍有例外。
+  time: '2020-03-17'
+  places:
+  - 法国
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.elysee.fr/emmanuel-macron/2020/03/16/adresse-aux-francais-covid19
+  related_events:
+  - 45b37748-aaf7-5f80-9a55-b865815f9de0
+  - 3938d548-687e-5373-aae2-4ba0a09b4062
+  time_raw: 2020年3月17日
+  labels:
+    kind:
+    - event
+    code:
+    - EX18
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d709998b-90cc-56c8-bed3-988ebdba48ec
+  title: 湖北报告当日无新增确诊病例
+  brief: 次日公布的3月18日数据中，湖北包括武汉在内未报告新增确诊。单日零报告、解除交通限制和在院患者清零分别发生在不同日期。
+  time: '2020-03-18'
+  places:
+  - 湖北
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 监测
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.cneb.gov.cn/2020/03/19/ARTI1584580381402285.shtml
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202003/t20200320_2185793.shtml
+  related_events:
+  - 5e96c7ac-1f25-5afd-9363-f0aee2d35f05
+  - f688f070-f45a-5955-b510-ba0f11a99880
+  time_raw: 2020年3月18日
+  labels:
+    kind:
+    - event
+    code:
+    - WH36
+    time_basis:
+    - 统计
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 31b5e35d-8e44-506a-9c3f-1a03fa010490
+  title: 美国加利福尼亚州发布全州居家令
+  brief: 州长要求居民留在住所，维持关键基础设施等必要活动除外。美国各州分别决定具体限制及实施时间。
+  time: '2020-03-19'
+  places:
+  - 加利福尼亚州
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.news.caloes.ca.gov/governor-gavin-newsom-issues-stay-at-home-order/
+  related_events:
+  - 29d1f536-3014-5f13-88ad-81a81c95a9af
+  - 732fb612-d340-5674-adc1-9ad9e139da38
+  - 9bc37d10-ad12-515a-bc94-2e9ebef37f5b
+  time_raw: 2020年3月19日
+  labels:
+    kind:
+    - event
+    code:
+    - EX19
+    time_basis:
+    - 发布
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: edaacdac-7c6c-581d-9c51-3356d0d658d7
+  title: 武汉警方撤销对李文亮的训诫并致歉
+  brief: 国家监委调查组公布调查结果，武汉警方撤销训诫书并向家属道歉。此节点记录纠错决定，旧有训诫记录仍保留。
+  time: '2020-03-19'
+  people:
+  - 李文亮
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 纠错
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.ccdi.gov.cn/toutiao/202003/t20200319_213880.html
+  - https://www.whxinzhou.gov.cn/xwzx_29/zwyw/202004/t20200428_1178981.shtml
+  - https://www.hncourt.gov.cn/public/detail.php?id=180308
+  related_events:
+  - 729071db-ec8c-55ee-979e-049565dcbf48
+  - b08934b0-eebf-5cb8-8d49-915ce732499a
+  time_raw: 2020年3月19日
+  labels:
+    kind:
+    - event
+    code:
+    - WH30
+    time_basis:
+    - 通报
+    topic:
+    - 纠错
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 732fb612-d340-5674-adc1-9ad9e139da38
+  title: 纽约州暂停非必要企业现场办公
+  brief: 纽约州的暂停措施要求非必要企业现场人员减少至零，禁止非必要聚集。远程工作和必要服务得以继续。
+  time: '2020-03-22'
+  places:
+  - 纽约州
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.governor.ny.gov/news/governor-cuomo-signs-new-york-state-pause-executive-order
+  related_events:
+  - 31b5e35d-8e44-506a-9c3f-1a03fa010490
+  - 9bc37d10-ad12-515a-bc94-2e9ebef37f5b
+  time_raw: 2020年3月22日
+  labels:
+    kind:
+    - event
+    code:
+    - EX20
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 30833fd8-70f7-52a5-a2a1-966af0c4b14e
+  title: 美国疾控中心汇总邮轮上712人检测阳性
+  brief: 美国疾控中心在线发表调查，3711名乘客和船员中712人检测阳性，其中331人在检测当时没有症状。部分人随后可能发病，不能将这331人全部算作始终无症状。
+  time: '2020-03-23'
+  places:
+  - 横滨港
+  tags:
+  - 主要
+  - 钻石公主号
+  - 统计
+  references:
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  - https://pubmed.ncbi.nlm.nih.gov/36194155/
+  related_events:
+  - 59ea5afc-1b60-51e6-9d11-0d1742fc0a64
+  - 86b27820-e5c7-523b-b8f5-cb06a9dd985d
+  time_raw: 2020年3月23日
+  labels:
+    kind:
+    - event
+    code:
+    - DP16
+    time_basis:
+    - 发布
+    topic:
+    - 统计
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 4ab19b07-674a-5326-af62-ad853e0d5617
+  title: 英国首相发布居家要求
+  brief: 电视讲话要求公众留在家中，保留购买必需品、锻炼、就医及无法在家完成的必要工作等例外。此处记讲话日期，后续法规另计。
+  time: '2020-03-23'
+  places:
+  - 英国
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.gov.uk/government/speeches/pm-address-to-the-nation-on-coronavirus-23-march-2020
+  related_events:
+  - 7959c9e0-5d64-5e10-81be-d3a03501a1bb
+  - 6e602ee5-6f7a-5585-9a9f-b960221e4ec3
+  time_raw: 2020年3月23日
+  labels:
+    kind:
+    - event
+    code:
+    - EX21
+    time_basis:
+    - 宣布
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 82ade298-0c4a-54ba-8ffb-d6405b192f5c
+  title: 上海应急响应由一级调为二级
+  brief: 本地新增确诊连续多日下降后，上海下调应急响应级别，仍保留对境外输入风险的防范措施。
+  time: '2020-03-24'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 应急
+  references:
+  - https://www.shanghai.gov.cn/nw48635/20200826/0001-48635_64496.html
+  related_events:
+  - 3560c6af-58de-409c-98a5-b254bb01d279
+  - fe386e43-1b6f-539c-bc3a-6ca2b3f67636
+  time_raw: 2020年3月24日
+  labels:
+    kind:
+    - event
+    code:
+    - SH06
+    time_basis:
+    - 生效
+    topic:
+    - 应急
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3c81a8b1-b988-574c-8a4b-b1a15b9d6533
+  title: 印度全国开始为期21天的封锁
+  brief: 政府在前一晚宣布全国限制人员流动，交通、生产和服务大幅暂停，食品、医疗等必要服务除外。21天是最初公布的期限。
+  time: '2020-03-25'
+  places:
+  - 印度
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=200655
+  related_events:
+  - 641b8426-30eb-5f22-979f-a26b26d23424
+  - cbb89ce9-c1c6-532a-8351-6b725b822db9
+  time_raw: 2020年3月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX22
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 03e43204-8f05-542c-9325-b221f9bc21b8
+  title: 新西兰深夜进入四级警戒
+  brief: 当地时间23时59分全国转入最高警戒级别，家庭成员留在共同生活圈内，非必要营业场所关闭。
+  time: '2020-03-25'
+  places:
+  - 新西兰
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://nzhistory.govt.nz/new-zealand-enters-nationwide-lockdown-fight-against-covid-19
+  related_events:
+  - 5990dc06-7876-59d5-9947-24b2fb8ec7af
+  - 3c81a8b1-b988-574c-8a4b-b1a15b9d6533
+  time_raw: 2020年3月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX23
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f688f070-f45a-5955-b510-ba0f11a99880
+  title: 武汉部分公交与地铁分步复运
+  brief: 25日起117条公交线路恢复运营，28日起部分轨道交通线路恢复。市内通勤先于离汉通道全面恢复。
+  time: 2020-03-25/2020-03-28
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 交通
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://fgw.wuhan.gov.cn/xwzx/mtgz/202004/t20200416_1011241.html
+  related_events:
+  - 9f6b905d-56c4-5632-8dab-0d937a4efddf
+  time_raw: 2020年3月25日—2020年3月28日
+  labels:
+    kind:
+    - event
+    code:
+    - WH31
+    time_basis:
+    - 阶段
+    topic:
+    - 交通
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 2ee1df39-6442-52ff-9646-6b36a3528727
+  title: 南非开始全国封锁
+  brief: 政府宣布从26日午夜起实行初定21天的全国封锁，要求居民留在家中，保留医疗、食品供应等必要服务。
+  time: '2020-03-26'
+  places:
+  - 南非
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.sanews.gov.za/south-africa/president-ramaphosa-announces-nationwide-lockdown
+  related_events:
+  - 87279ac6-db8b-50cd-80c3-27f77f7fb054
+  - e05944a1-8ee5-51d1-9cf8-669d36c259b3
+  time_raw: 2020年3月26日
+  labels:
+    kind:
+    - event
+    code:
+    - EX24
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: fe386e43-1b6f-539c-bc3a-6ca2b3f67636
+  title: 中国暂时停止持部分有效签证及居留许可的外国人入境
+  brief: 外交部与国家移民管理局26日宣布，28日零时起暂停部分原有证件的入境效力，外交、公务等类别有例外。跨境就业、留学和团聚受到影响。
+  time: '2020-03-28'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 边境
+  references:
+  - https://www.mfa.gov.cn/web/wjbxw_673019/202003/t20200326_390074.shtml
+  related_events:
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  time_raw: 2020年3月28日
+  labels:
+    kind:
+    - event
+    code:
+    - CN06
+    time_basis:
+    - 生效
+    topic:
+    - 边境
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 8c8e1b84-1462-5724-9cfb-2e942ded67ad
+  title: 中国开始每日公布无症状感染者情况
+  brief: 新增、转为确诊和仍在医学观察的人数单列公布。检测时没有症状者可能随后发病，不能直接将其与累计确诊数相加。
+  time: '2020-04-01'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 监测
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202004/t20200401_2199011.shtml
+  - https://society.people.com.cn/n1/2020/0331/c1008-31656284.html
+  related_events:
+  - a50c981a-fde7-5909-880c-21e30fd9012d
+  - 30833fd8-70f7-52a5-a2a1-966af0c4b14e
+  - 255c667e-ed7b-513e-8a35-377a5ac6789b
+  time_raw: 2020年4月1日
+  labels:
+    kind:
+    - event
+    code:
+    - CN05
+    time_basis:
+    - 统计
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 5d6bd3c9-6ad7-5c3c-8d30-7bf4ccc88c40
+  title: 世卫组织疫情报告记录全球累计病例超过百万
+  brief: 第75期疫情报告显示全球累计报告病例已超过100万，死亡超过5万。此处取报告日期，实时仪表盘与各国汇总越过门槛的时间略有差异。
+  time: '2020-04-04'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 全球应对
+  - 统计
+  references:
+  - https://www.who.int/docs/default-source/coronaviruse/situation-reports/20200404-sitrep-75-COVID-19.pdf
+  related_events:
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  - 876b3d82-c938-59e8-820e-b46fedf2ec64
+  time_raw: 2020年4月4日
+  labels:
+    kind:
+    - event
+    code:
+    - GL12
+    time_basis:
+    - 通报
+    topic:
+    - 统计
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: fd8437a0-2d20-5e54-ad51-f6f13b0b440e
+  title: 新加坡实施阻断措施，客工宿舍疫情突出
+  brief: 大部分工作场所暂停现场办公，学校转向居家学习。密集居住的外籍劳工宿舍出现集中传播，需要另行检测、分区和隔离。
+  time: 2020-04-07/2020-06-01
+  places:
+  - 新加坡
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.mof.gov.sg/news-resources/newsroom/temporary-relief-measures-for-property-sector-due-to-coronavirus-disease-2019-covid-19-pandemic/
+  - https://www.mom.gov.sg/newsroom/press-releases/2020/0407-inter-agency-taskforce-to-support-fws-and-dormitory-operators-during-circuit-breaker-period
+  related_events:
+  - a03b0c04-ad76-51cb-b56c-8cab64111a1f
+  time_raw: 2020年4月7日—2020年6月1日
+  labels:
+    kind:
+    - event
+    code:
+    - EX25
+    time_basis:
+    - 阶段
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 7595dc5d-c166-5fdc-a64d-5bea7dd49a05
+  title: 日本首次进入紧急事态
+  brief: 4月7日先覆盖东京、大阪等七个都府县，16日扩大到全国。随后按地区分批解除，5月25日解除最后一批地区的紧急事态。
+  time: 2020-04-07/2020-05-25
+  places:
+  - 东京
+  - 大阪
+  - 日本
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.fdma.go.jp/laws/tutatsu/items/0417jimurennraku.pdf
+  - https://www.fdma.go.jp/publication/hakusho/r2/items/r2_all.pdf?ver=1743033600015
+  - https://japan.kantei.go.jp/ongoingtopics/_00027.html
+  related_events:
+  - 622e918f-98b9-56fe-9b5d-b36f3a5dd819
+  - cad1e994-1bf6-55f4-b248-2af4030d2897
+  time_raw: 2020年4月7日—2020年5月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX26
+    time_basis:
+    - 阶段
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9f6b905d-56c4-5632-8dab-0d937a4efddf
+  title: 武汉解除离汉通道管控
+  brief: 零时起恢复离汉通行，符合条件的人员可以乘车出城。跨城流动重启后，社区防控和医疗救治仍在继续。
+  time: '2020-04-08'
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 交通
+  part_of:
+  - 78a77be2-8d88-451a-905c-62210486e72f
+  references:
+  - https://www.whxinzhou.gov.cn/xwzx_29/zwyw/202004/t20200428_1177297.shtml
+  - https://www.cac.gov.cn/2021-04/10/c_1619634703443930.htm
+  related_events:
+  - f688f070-f45a-5955-b510-ba0f11a99880
+  time_raw: 2020年4月8日
+  labels:
+    kind:
+    - event
+    code:
+    - WH32
+    time_basis:
+    - 生效
+    topic:
+    - 交通
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 8beafc73-1204-554d-8bb8-b28b55f0c4eb
+  title: 全球停课高峰波及约15.7亿名学生
+  brief: 联合国教科文组织统计，这几天超过190个国家停课，受影响者超过全球学习者的九成。学校转向远程教学后，家中有无电脑和网络直接影响学习机会。
+  time: 2020-04-16/2020-04-19
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 全球应对
+  - 教育
+  references:
+  - https://courier.unesco.org/en/articles/education-unprecedented-crisis
+  related_events:
+  - ec9f1ab9-ec2e-56c2-832a-385895f34116
+  - fd8437a0-2d20-5e54-ad51-f6f13b0b440e
+  - 7959c9e0-5d64-5e10-81be-d3a03501a1bb
+  time_raw: 2020年4月16日—2020年4月19日
+  labels:
+    kind:
+    - event
+    code:
+    - GL17
+    time_basis:
+    - 统计
+    topic:
+    - 教育
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: af6d9dab-2406-548b-9e76-73ae4dd71bcb
+  title: 武汉订正确诊和死亡累计数
+  brief: 武汉回查医院、社区及相关登记后，确诊累计数核增325例至50333例，确诊病例死亡数核增1290例至3869例。核增部分涉及此前漏报等情况。
+  time: '2020-04-17'
+  places:
+  - 武汉
+  tags:
+  - 主要
+  - 武汉与湖北
+  - 纠错
+  references:
+  - https://wjw.wuhan.gov.cn/ztzl_28/fk/yqtb/202004/t20200430_1198387.shtml
+  related_events:
+  - 0d074de7-925a-5474-a44a-b992c5d58d00
+  time_raw: 2020年4月17日
+  labels:
+    kind:
+    - event
+    code:
+    - WH33
+    time_basis:
+    - 统计
+    topic:
+    - 纠错
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 5d876516-a5ba-5b70-87ac-119d65543e91
+  title: 钻石公主号病例随访累计报告14人死亡
+  brief: 后续研究按4月24日截点汇总712例确诊、14例死亡。美国疾控中心3月报告记录9例死亡。两次统计的随访时间不同。
+  time: '2020-04-24'
+  places:
+  - 日本
+  - 横滨
+  tags:
+  - 次要
+  - 钻石公主号
+  - 统计
+  references:
+  - https://pubmed.ncbi.nlm.nih.gov/36194155/
+  - https://www.cdc.gov/mmwr/volumes/69/wr/mm6912e3.htm
+  related_events:
+  - 30833fd8-70f7-52a5-a2a1-966af0c4b14e
+  - cbb9cf5a-bba3-57b1-9acf-492cd57215f3
+  time_raw: 2020年4月24日
+  labels:
+    kind:
+    - event
+    code:
+    - DP18
+    time_basis:
+    - 统计
+    topic:
+    - 统计
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 459a2d10-9e48-5871-8640-a7af41dd7204
+  title: 武汉在院新冠肺炎患者清零
+  brief: 当时武汉定点医院的在院新冠肺炎患者数降至零。这个指标描述住院收治情况，无法据此排除社区仍有感染者。
+  time: '2020-04-26'
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 医疗
+  references:
+  - https://hbj.wuhan.gov.cn/hjsj/ztzl/kjyq/wmzxd/202004/t20200427_1128861.html
+  related_events:
+  - 5e96c7ac-1f25-5afd-9363-f0aee2d35f05
+  - a50c981a-fde7-5909-880c-21e30fd9012d
+  time_raw: 2020年4月26日
+  labels:
+    kind:
+    - event
+    code:
+    - WH34
+    time_basis:
+    - 通报
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: e25ee192-9e5a-5ea7-895b-fe8d792c7d43
+  title: 国务院联防联控机制印发常态化防控意见
+  brief: 各地在恢复生产生活的同时，继续监测重点场所、发现病例、追踪接触者和分区处置。地方暴发后可再次收紧措施。
+  time: '2020-05-07'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 政策
+  references:
+  - https://www.mee.gov.cn/zcwj/gwywj/202005/t20200511_778558.shtml
+  related_events:
+  - 9f6b905d-56c4-5632-8dab-0d937a4efddf
+  - d83dfd89-87bd-5501-8777-e9665cf47228
+  time_raw: 2020年5月7日
+  labels:
+    kind:
+    - event
+    code:
+    - CN07
+    time_basis:
+    - 发布
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: e05944a1-8ee5-51d1-9cf8-669d36c259b3
+  title: 莱索托报告首例，疫情报告覆盖非洲各国
+  brief: 莱索托成为非洲最后一个报告首例的国家。从埃及首报到此时约三个月，各国实际传播起点无法用首报日直接推算。
+  time: '2020-05-13'
+  places:
+  - 莱索托
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.afro.who.int/sites/default/files/2023-07/WHO%20AFRO%20COVID_19_RESPONSE%20QUARTERLY%20Bulletin..pdf
+  related_events:
+  - 87279ac6-db8b-50cd-80c3-27f77f7fb054
+  - 47b6a0ee-4044-51dd-b960-6fe7c069b4eb
+  - 2ee1df39-6442-52ff-9646-6b36a3528727
+  time_raw: 2020年5月13日
+  labels:
+    kind:
+    - event
+    code:
+    - EX27
+    time_basis:
+    - 报告
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: a50c981a-fde7-5909-880c-21e30fd9012d
+  title: 武汉集中开展全市核酸排查
+  brief: 据6月2日湖北发布会，武汉集中检测9899828人，报告检出300名无症状感染者。集中筛查反映特定窗口内的检测结果，与居民出现症状后主动就诊的样本不同。
+  time: 2020-05-14/2020-06-01
+  places:
+  - 武汉
+  tags:
+  - 次要
+  - 武汉与湖北
+  - 检测
+  references:
+  - https://wjw.hubei.gov.cn/bmdt/ztzl/fkxxgzbdgrfyyq/fkdt/202006/t20200603_2376489.shtml
+  - https://www.ccdi.gov.cn/toutiao/202006/t20200602_219348.html
+  related_events:
+  - 459a2d10-9e48-5871-8640-a7af41dd7204
+  - 8c8e1b84-1462-5724-9cfb-2e942ded67ad
+  time_raw: 2020年5月14日—2020年6月1日
+  labels:
+    kind:
+    - event
+    code:
+    - WH35
+    time_basis:
+    - 阶段
+    topic:
+    - 检测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: b0cad268-2d0e-51ff-bf99-b50dba9e83b2
+  title: 世卫组织更新公众口罩建议
+  brief: 在社区传播广泛、难以保持距离的环境，世卫组织建议政府鼓励公众佩戴口罩。这项建议与检测、通风、保持距离等措施配合使用。
+  time: '2020-06-05'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 防护
+  references:
+  - https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---5-june-2020
+  related_events:
+  - c08440ea-f663-5f28-a7bf-79734bcc0ac1
+  - 813f8bfd-e712-5132-a0c3-a238d32dc29f
+  time_raw: 2020年6月5日
+  labels:
+    kind:
+    - event
+    code:
+    - VR01
+    time_basis:
+    - 发布
+    topic:
+    - 防护
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: d83dfd89-87bd-5501-8777-e9665cf47228
+  title: 北京新发地市场暂时休市
+  brief: 关联病例调查和市场检测发现风险后，批发市场休市并排查相关人员。蔬菜水果等交易转移到临时场地，防控与城市保供同时推进。
+  time: '2020-06-13'
+  places:
+  - 北京
+  - 新发地
+  tags:
+  - 次要
+  - 中国防控
+  - 市场
+  references:
+  - https://www.beijing.gov.cn/ywdt/yaowen/202006/t20200613_1924428.html
+  - https://www.beijing.gov.cn/ywdt/gzdt/202006/t20200613_1924478.html
+  - https://www.who.int/news/item/13-06-2020-a-cluster-of-covid-19-in-beijing-people-s-republic-of-china
+  related_events:
+  - e25ee192-9e5a-5ea7-895b-fe8d792c7d43
+  - 2100fd25-4039-55c1-acdd-a1687864f629
+  time_raw: 2020年6月13日
+  labels:
+    kind:
+    - event
+    code:
+    - CN08
+    time_basis:
+    - 生效
+    topic:
+    - 市场
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: e7248790-1f70-51f3-b50b-ebd26c7ada1b
+  title: 英国试验公布地塞米松初步结果
+  brief: 随机试验初步结果显示，需要吸氧或机械通气的住院患者死亡风险下降。未接受呼吸支持的人群没有显示同样获益，结论有明确的患者范围。
+  time: '2020-06-16'
+  places:
+  - 英国
+  tags:
+  - 次要
+  - 医学与变异
+  - 医疗
+  references:
+  - https://www.who.int/news-room/detail/16-06-2020-who-welcomes-preliminary-results-about-dexamethasone-use-in-treating-critically-ill-covid-19-patients
+  related_events:
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  time_raw: 2020年6月16日
+  labels:
+    kind:
+    - event
+    code:
+    - VR02
+    time_basis:
+    - 发布
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 0d845a01-48db-5380-abf5-129f613cf9e0
+  title: 世卫组织通报美洲区域每天报告约十万例
+  brief: 美洲成为全球报告病例的主要来源之一。泛美卫生组织强调各国需要协调监测、防疫措施与恢复开放的节奏，避免疫情反复。
+  time: '2020-07-07'
+  places:
+  - 美洲
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/news-room/feature-stories/detail/the-americas-strong-coordination-across-countries-needed-to-curb-spread-of-covid-19
+  related_events:
+  - 3dbb69c8-1637-5d1f-aa72-e01f94b9d1ae
+  - 732fb612-d340-5674-adc1-9ad9e139da38
+  - 5d6bd3c9-6ad7-5c3c-8d30-7bf4ccc88c40
+  time_raw: 2020年7月7日
+  labels:
+    kind:
+    - event
+    code:
+    - EX29
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 0bf057dd-9753-5c12-a0d9-9a54e6d54d40
+  title: 越南岘港再次发现社区病例
+  brief: 在较长时间没有发现本地病例后，岘港出现没有明确境外旅行史的病例。当地医疗机构和跨省旅行者成为追踪重点。
+  time: '2020-07-25'
+  places:
+  - 岘港
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 传播
+  references:
+  - https://www.who.int/docs/default-source/wpro---documents/countries/viet-nam/covid-19/vnm-moh-who-covid-19-sitrep2.pdf
+  related_events:
+  - d83dfd89-87bd-5501-8777-e9665cf47228
+  time_raw: 2020年7月25日
+  labels:
+    kind:
+    - event
+    code:
+    - EX28
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3938d548-687e-5373-aae2-4ba0a09b4062
+  title: 法国宣布第二轮全国封锁
+  brief: 病例与住院压力重新上升，总统宣布30日起再次限制出行。学校原则上保持开放，与春季措施有所不同。
+  time: '2020-10-28'
+  places:
+  - 法国
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.elysee.fr/emmanuel-macron/2020/10/28/adresse-aux-francais-28-octobre
+  related_events:
+  - 8748f6aa-1d11-5e3f-8fc6-3ade7b72f445
+  time_raw: 2020年10月28日
+  labels:
+    kind:
+    - event
+    code:
+    - EX30
+    time_basis:
+    - 宣布
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 60f7eb69-ca95-517d-9ef0-9a83dcb891b9
+  title: 英国启动辉瑞新冠疫苗公众接种
+  brief: 考文垂医院为首批优先接种者注射疫苗。全国接种计划先覆盖高龄人群和卫生照护人员，实际覆盖率需要逐步积累。
+  time: '2020-12-08'
+  places:
+  - 考文垂
+  - 英国
+  tags:
+  - 次要
+  - 医学与变异
+  - 疫苗
+  references:
+  - https://www.gov.uk/government/news/uk-marks-one-year-since-deploying-worlds-first-covid-19-vaccine
+  related_events:
+  - 410a0826-7916-5af0-8db1-9dc34523e304
+  time_raw: 2020年12月8日
+  labels:
+    kind:
+    - event
+    code:
+    - VR12
+    time_basis:
+    - 接种
+    topic:
+    - 疫苗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 77ad5d1e-9c79-5cbb-8a55-209fd8de2274
+  title: 英国公布新变异株风险并宣布增设第四级限制
+  brief: 英国政府介绍东南部病例增长与新变异株的关联，宣布伦敦等地次日起执行更严格限制。这一谱系后来被称为阿尔法。
+  time: '2020-12-19'
+  places:
+  - 伦敦
+  - 英格兰
+  tags:
+  - 次要
+  - 医学与变异
+  - 变异
+  references:
+  - https://www.gov.uk/government/speeches/prime-ministers-statement-on-coronavirus-covid-19-19-december-2020
+  related_events:
+  - 7959c9e0-5d64-5e10-81be-d3a03501a1bb
+  - 267f7df9-d20c-54d9-8ae6-8731bb445354
+  time_raw: 2020年12月19日
+  labels:
+    kind:
+    - event
+    code:
+    - VR11
+    time_basis:
+    - 宣布
+    topic:
+    - 变异
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: aa14ce4a-5bb3-5208-8c14-cc3283db0d99
+  title: 中国公布首款国产新冠疫苗附条件上市
+  brief: 国务院联防联控机制发布会上公布国药中生北京公司灭活疫苗获附条件批准，并说明全民免费接种安排。这里采用发布会日期，前期已有重点人群紧急使用。
+  time: '2020-12-31'
+  places:
+  - 北京
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 疫苗
+  references:
+  - https://most.gov.cn/xwzx/twzb/fbh201231/twzbwzsl/202101/t20210107_172146.html
+  - https://www.cneb.gov.cn/2020/12/31/ARTI1609385813767616.shtml
+  related_events:
+  - 410a0826-7916-5af0-8db1-9dc34523e304
+  time_raw: 2020年12月31日
+  labels:
+    kind:
+    - event
+    code:
+    - CN09
+    time_basis:
+    - 通报
+    topic:
+    - 疫苗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 410a0826-7916-5af0-8db1-9dc34523e304
+  title: 世卫组织首次将新冠疫苗列入紧急使用清单
+  brief: 辉瑞与生物新技术公司合作的疫苗通过世卫组织紧急使用评估，为各国监管审批和国际机构采购提供依据。各国实际开打时间不同。
+  time: '2020-12-31'
+  places:
+  - 全球
+  tags:
+  - 主要
+  - 医学与变异
+  - 疫苗
+  references:
+  - https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-covid-19-vaccine-and-emphasizes-need-for-equitable-global-access
+  related_events:
+  - 60f7eb69-ca95-517d-9ef0-9a83dcb891b9
+  - 1c5740d5-67d0-5428-9395-ae941b1805da
+  - aa14ce4a-5bb3-5208-8c14-cc3283db0d99
+  time_raw: 2020年12月31日
+  labels:
+    kind:
+    - event
+    code:
+    - VR03
+    time_basis:
+    - 批准
+    topic:
+    - 疫苗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7eddf4c9-335e-5f76-95ba-397c8fa40a40
+  title: 巴西亚马孙州马瑙斯出现医用氧气危机
+  brief: 新一轮住院需求激增，医院氧气告急，病人需跨地区转运。当地交通和供氧能力限制了实际可用的救治床位。
+  time: 2021-01
+  places:
+  - 马瑙斯
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 医疗
+  references:
+  - https://www.paho.org/pt/noticias/15-1-2021-opas-envia-equipe-manaus-para-apoiar-acoes-controle-da-covid-19-no-municipio-e
+  - https://www.paho.org/sites/default/files/2021-01/director-remarks-covid-19-january-19-2021-en.pdf
+  related_events:
+  - 3dbb69c8-1637-5d1f-aa72-e01f94b9d1ae
+  - cbb89ce9-c1c6-532a-8351-6b725b822db9
+  time_raw: 2021年1月
+  labels:
+    kind:
+    - event
+    code:
+    - EX32
+    time_basis:
+    - 阶段
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 7959c9e0-5d64-5e10-81be-d3a03501a1bb
+  title: 英国宣布英格兰再次全国封锁
+  brief: 新变异株传播与住院压力上升，政府要求英格兰居民居家，多数中小学学生转向远程学习。英国其他地区另定规则。
+  time: '2021-01-04'
+  places:
+  - 英格兰
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.gov.uk/government/news/prime-minister-announces-national-lockdown
+  related_events:
+  - 4ab19b07-674a-5326-af62-ad853e0d5617
+  - 77ad5d1e-9c79-5cbb-8a55-209fd8de2274
+  time_raw: 2021年1月4日
+  labels:
+    kind:
+    - event
+    code:
+    - EX31
+    time_basis:
+    - 宣布
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 1c5740d5-67d0-5428-9395-ae941b1805da
+  title: 加纳接收疫苗实施计划首批国际配送疫苗
+  brief: 60万剂印度生产的牛津与阿斯利康疫苗运抵加纳，标志着新冠疫苗实施计划（COVAX）开始跨国配送。运抵、开始接种和完成全程接种需分别统计。
+  time: '2021-02-24'
+  places:
+  - 阿克拉
+  - 印度
+  tags:
+  - 次要
+  - 医学与变异
+  - 疫苗
+  references:
+  - https://www.who.int/news/item/24-02-2021-covid-19-vaccine-doses-shipped-by-the-covax-facility-head-to-ghana-marking-beginning-of-global-rollout
+  related_events:
+  - 410a0826-7916-5af0-8db1-9dc34523e304
+  - 9a7f6ea9-b116-5ba0-99ef-01ca9d134901
+  time_raw: 2021年2月24日
+  labels:
+    kind:
+    - event
+    code:
+    - VR04
+    time_basis:
+    - 到货
+    topic:
+    - 疫苗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 813f8bfd-e712-5132-a0c3-a238d32dc29f
+  title: 世卫组织发布室内通风路线图
+  brief: 路线图分别讨论医疗机构、非住宅和住宅中的通风评估及改善办法。室内空气交换成为与人员密度、接触时长共同考虑的防控因素。
+  time: '2021-03-01'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 防护
+  references:
+  - https://www.who.int/publications/i/item/9789240021280
+  related_events:
+  - b0cad268-2d0e-51ff-bf99-b50dba9e83b2
+  - 86b27820-e5c7-523b-b8f5-cb06a9dd985d
+  time_raw: 2021年3月1日
+  labels:
+    kind:
+    - event
+    code:
+    - VR07
+    time_basis:
+    - 发布
+    topic:
+    - 防护
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: cbb89ce9-c1c6-532a-8351-6b725b822db9
+  title: 印度第二波疫情中多地医院缺氧
+  brief: 重症患者迅速增加，医用氧气生产、装瓶、运输和医院储存各环节承压。调运氧气和向医院配置制氧设备同时展开。
+  time: 2021-04/2021-05
+  places:
+  - 印度
+  - 新德里
+  tags:
+  - 主要
+  - 各地传播与政策
+  - 医疗
+  references:
+  - https://www.unicef.org/press-releases/geneva-palais-briefing-note-impact-deadly-covid-19-surge-children-india-and
+  - https://www.who.int/southeastasia/news/detail/28-04-2021-address-critical-gaps-urgently-who
+  related_events:
+  - 641b8426-30eb-5f22-979f-a26b26d23424
+  - 3c81a8b1-b988-574c-8a4b-b1a15b9d6533
+  - 7eddf4c9-335e-5f76-95ba-397c8fa40a40
+  time_raw: 2021年4月—2021年5月
+  labels:
+    kind:
+    - event
+    code:
+    - EX35
+    time_basis:
+    - 阶段
+    topic:
+    - 医疗
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e5e7dd22-2027-5d3c-901e-cd9eac1adb42
+  title: 国药和科兴两款疫苗先后获世卫组织紧急使用认证
+  brief: 5月7日国药北京生物制品研究所疫苗列入清单，6月1日科兴疫苗列入清单。两款灭活疫苗由此具备参与更多国际采购的条件。
+  time: 2021-05-07/2021-06-01
+  places:
+  - 中国
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 疫苗
+  references:
+  - https://www.who.int/news/item/07-05-2021-who-lists-additional-covid-19-vaccine-for-emergency-use-and-issues-interim-policy-recommendations
+  - https://www.who.int/news/item/01-06-2021-who-validates-sinovac-covid-19-vaccine-for-emergency-use-and-issues-interim-policy-recommendations/
+  related_events:
+  - aa14ce4a-5bb3-5208-8c14-cc3283db0d99
+  - 410a0826-7916-5af0-8db1-9dc34523e304
+  - 1c5740d5-67d0-5428-9395-ae941b1805da
+  time_raw: 2021年5月7日—2021年6月1日
+  labels:
+    kind:
+    - event
+    code:
+    - VR10
+    time_basis:
+    - 阶段
+    topic:
+    - 疫苗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 267f7df9-d20c-54d9-8ae6-8731bb445354
+  title: 世卫组织启用希腊字母标记重要变异株
+  brief: 阿尔法、贝塔、伽马和德尔塔等名称用于公众沟通，减少以国家命名造成的污名。科研仍使用谱系编号，命名日与首次检出日不同。
+  time: '2021-05-31'
+  places:
+  - 全球
+  tags:
+  - 主要
+  - 医学与变异
+  - 变异
+  references:
+  - https://www.who.int/news/item/31-05-2021-who-announces-simple-easy-to-say-labels-for-sars-cov-2-variants-of-interest-and-concern
+  related_events:
+  - 77ad5d1e-9c79-5cbb-8a55-209fd8de2274
+  - c39b80e1-1178-5190-bc59-33e00ca395cf
+  - f2c7b4ab-51f6-5b1a-ae67-017b1730b0f5
+  time_raw: 2021年5月31日
+  labels:
+    kind:
+    - event
+    code:
+    - VR05
+    time_basis:
+    - 发布
+    topic:
+    - 变异
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 6e602ee5-6f7a-5585-9a9f-b960221e4ec3
+  title: 英格兰进入解除限制第四步
+  brief: 多数社交接触人数和场所容量的法定限制取消，口罩要求更多转向个人判断。阳性人员的法定自我隔离义务仍然保留。
+  time: '2021-07-19'
+  places:
+  - 英格兰
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.gov.uk/government/news/prime-minister-urges-caution-as-england-moves-to-step-4
+  related_events:
+  - 4ab19b07-674a-5326-af62-ad853e0d5617
+  - b5785997-ae77-5630-85ed-ec77b0808246
+  time_raw: 2021年7月19日
+  labels:
+    kind:
+    - event
+    code:
+    - EX36
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f2c7b4ab-51f6-5b1a-ae67-017b1730b0f5
+  title: 南京禄口机场工作人员筛查发现阳性
+  brief: 机场工作人员定期检测发现阳性，随后确认涉及德尔塔变异株。关联病例跨省出现，口岸作业人员和旅行者的活动轨迹成为排查重点。
+  time: '2021-07-20'
+  places:
+  - 南京
+  - 禄口国际机场
+  tags:
+  - 次要
+  - 中国防控
+  - 传播
+  references:
+  - https://www.cneb.gov.cn/2021/08/02/ARTI1627873901112572.shtml
+  - https://www.qb.gd.gov.cn/ztzl/zzcckjyq/gddt/content/post_537874.html
+  related_events:
+  - e25ee192-9e5a-5ea7-895b-fe8d792c7d43
+  - 267f7df9-d20c-54d9-8ae6-8731bb445354
+  time_raw: 2021年7月20日
+  labels:
+    kind:
+    - event
+    code:
+    - CN10
+    time_basis:
+    - 发现
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 744d3c9a-cc8c-5e39-b4a1-d7200c8d1b27
+  title: 世卫组织发布新冠后状况临床病例定义
+  brief: 专家共识为研究和随访提供共同口径，关注感染后通常约三个月仍存在、持续至少两个月且不能由其他诊断解释的症状，例如疲劳或认知困难。
+  time: '2021-10-06'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 医疗
+  references:
+  - https://www.who.int/publications/i/item/who-2019-ncov-post_covid-19_condition-Clinical_case_definition-2021.1
+  related_events:
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2021年10月6日
+  labels:
+    kind:
+    - event
+    code:
+    - VR06
+    time_basis:
+    - 发布
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 8f9e85bc-9575-5cfb-b1b4-7ee6305afd72
+  title: 全球共享的近期测序样本中德尔塔占绝大多数
+  brief: 世卫组织第67期周报显示，过去60天提交并纳入统计的序列中约99.8%为德尔塔。各地测序和上传能力不同，这个比例仅代表纳入的序列。
+  time: '2021-11-23'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 变异
+  references:
+  - https://www.who.int/docs/default-source/coronaviruse/situation-reports/20211123_weekly_epi_update_67.pdf
+  related_events:
+  - 267f7df9-d20c-54d9-8ae6-8731bb445354
+  - f2c7b4ab-51f6-5b1a-ae67-017b1730b0f5
+  - c39b80e1-1178-5190-bc59-33e00ca395cf
+  time_raw: 2021年11月23日
+  labels:
+    kind:
+    - event
+    code:
+    - VR13
+    time_basis:
+    - 发布
+    topic:
+    - 变异
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: c39b80e1-1178-5190-bc59-33e00ca395cf
+  title: 世卫组织将奥密克戎列为关切变异株
+  brief: 南非24日向世卫组织报告新谱系，技术咨询组26日评估后命名为奥密克戎。首先报告的国家并不必然是变异株起源地。
+  time: '2021-11-26'
+  places:
+  - 南非
+  - 全球
+  tags:
+  - 主要
+  - 医学与变异
+  - 变异
+  references:
+  - https://www.who.int/news/item/26-11-2021-classification-of-omicron-%28b.1.1.529%29-SARS-cov-2-variant-of-concern
+  related_events:
+  - 267f7df9-d20c-54d9-8ae6-8731bb445354
+  - 3178f210-459e-5014-9ff2-4da6c4e591df
+  - dc9977db-ca38-504b-a0bc-12d8c507bb48
+  - ab2b16e8-f69a-4e42-831e-650462ba8d47
+  time_raw: 2021年11月26日
+  labels:
+    kind:
+    - event
+    code:
+    - VR08
+    time_basis:
+    - 宣布
+    topic:
+    - 变异
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 532ceb74-f347-57fb-a3b1-39206eeb3884
+  title: 联防联控机制公开解释动态清零
+  brief: 发布会将动态清零表述为出现本土疫情后快速发现和处置传播链。此处记政策解释日期，不能据此推定全国从这一天才开始采取相关措施。
+  time: '2021-12-11'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 政策
+  references:
+  - https://www.nhc.gov.cn/xcs/fkdt/202112/92968eaf09fa4823b200c6fef8da1b6b.shtml
+  - https://www.news.cn/tech/2021-12/13/c_1128156732.htm
+  related_events:
+  - f2c7b4ab-51f6-5b1a-ae67-017b1730b0f5
+  - 0e965f81-3b34-5470-a18f-288797e5dea6
+  - 4223886b-43bb-5953-9ddb-6f0e2cc22328
+  time_raw: 2021年12月11日
+  labels:
+    kind:
+    - event
+    code:
+    - CN11
+    time_basis:
+    - 发布
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0e965f81-3b34-5470-a18f-288797e5dea6
+  title: 西安实行全市小区和单位封闭管理
+  brief: 当地疫情出现多条传播链，城市出行和小区出入受限，核酸筛查同步进行。保障居民买菜、就医和必要通勤成为执行中的重要任务。
+  time: '2021-12-23'
+  places:
+  - 西安
+  tags:
+  - 次要
+  - 中国防控
+  - 社区
+  references:
+  - https://www.cneb.gov.cn/yjxw/gnxw/20211227/t20211227_525699907.html
+  related_events:
+  - 532ceb74-f347-57fb-a3b1-39206eeb3884
+  - ab2b16e8-f69a-4e42-831e-650462ba8d47
+  time_raw: 2021年12月23日
+  labels:
+    kind:
+    - event
+    code:
+    - CN12
+    time_basis:
+    - 生效
+    topic:
+    - 社区
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: dc9977db-ca38-504b-a0bc-12d8c507bb48
+  title: 香港第五波疫情中高龄人群死亡集中
+  brief: 奥密克戎传播期间，死亡高度集中在高龄人群。按年龄与接种情况分组的资料显示，较低的老年接种覆盖与重症防护缺口值得单独考察。
+  time: 2022-01/2022-03
+  places:
+  - 香港
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 医疗
+  references:
+  - https://portugues.cdc.gov/mmwr/volumes/71/wr/mm7115e1.htm
+  - https://www.cdc.gov/mmwr/volumes/71/wr/mm7115e1.htm
+  related_events:
+  - c39b80e1-1178-5190-bc59-33e00ca395cf
+  - 13212554-5f94-5281-b1fb-9326be36aa8a
+  time_raw: 2022年1月—2022年3月
+  labels:
+    kind:
+    - event
+    code:
+    - EX38
+    time_basis:
+    - 阶段
+    topic:
+    - 医疗
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 3178f210-459e-5014-9ff2-4da6c4e591df
+  title: 世卫组织周报记录跨年新增病例激增
+  brief: 在奥密克戎快速扩散的背景下，2021年12月27日至2022年1月2日这一周全球新增报告病例较前一周增长约七成。节假日会影响检测和报送。
+  time: '2022-01-06'
+  places:
+  - 全球
+  tags:
+  - 次要
+  - 医学与变异
+  - 传播
+  references:
+  - https://www.who.int/publications/m/item/weekly-epidemiological-update-on-covid-19---6-january-2022
+  - https://www.who.int/News-Room/Feature-Stories/Detail/One-Year-since-the-Emergence-of-Omicron
+  related_events:
+  - c39b80e1-1178-5190-bc59-33e00ca395cf
+  - dc9977db-ca38-504b-a0bc-12d8c507bb48
+  time_raw: 2022年1月6日
+  labels:
+    kind:
+    - event
+    code:
+    - VR09
+    time_basis:
+    - 通报
+    topic:
+    - 传播
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: b5785997-ae77-5630-85ed-ec77b0808246
+  title: 英格兰结束确诊后法定自我隔离
+  brief: 检测阳性者不再负有法定自我隔离义务，政府仍建议感染者留在家中。法律义务和卫生建议在这一步分开。
+  time: '2022-02-24'
+  places:
+  - 英格兰
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.gov.uk/government/publications/covid-19-response-living-with-covid-19/covid-19-response-living-with-covid-19
+  related_events:
+  - 6e602ee5-6f7a-5585-9a9f-b960221e4ec3
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  time_raw: 2022年2月24日
+  labels:
+    kind:
+    - event
+    code:
+    - EX37
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f7b24ca6-6f15-5172-9e56-a6d0434cb433
+  title: 中国公布抗原检测应用试行方案
+  brief: 方案提出在核酸检测基础上引入抗原检测，覆盖基层就诊、隔离观察和有自测需求的社区居民。家庭自测逐步成为发现感染的另一种途径。
+  time: '2022-03-11'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 检测
+  references:
+  - https://wsjkj.yangling.gov.cn/zfxxgk/fdzdgknr/gkwj/1503664712728162305.html
+  - https://wsjk.ln.gov.cn/wsjk/ztzl/qlzhxxgzbdfyyqfkgz/fkdt/BFB8CEB2DDC74C87B50F9021A8190983/index.shtml
+  related_events:
+  - 255c667e-ed7b-513e-8a35-377a5ac6789b
+  time_raw: 2022年3月11日
+  labels:
+    kind:
+    - event
+    code:
+    - CN13
+    time_basis:
+    - 发布
+    topic:
+    - 检测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: ab2b16e8-f69a-4e42-831e-650462ba8d47
+  title: 上海开始分区分批筛查，浦东等先行封控
+  brief: 上海先在浦东、浦南及毗邻区域开展封控筛查，随后轮到浦西。首轮通告所列时间与后来各小区实际解除管理的时间不同。
+  time: '2022-03-28'
+  places:
+  - 上海
+  - 浦东
+  tags:
+  - 主要
+  - 上海
+  - 检测
+  references:
+  - https://www.shanghai.gov.cn/sjzccs/20220327/613eda924f814a4ab4b25642f0e668c5.html
+  - https://www.shanghai.gov.cn/nw12344/20220331/e7847f76666d4365b984999570c64130.html
+  related_events:
+  - d57cf57b-4a1d-4189-809e-a2129b9bc148
+  - c39b80e1-1178-5190-bc59-33e00ca395cf
+  time_raw: 2022年3月28日
+  labels:
+    kind:
+    - event
+    code:
+    - SH07
+    time_basis:
+    - 生效
+    topic:
+    - 检测
+    importance:
+    - 主要
+    review:
+    - 待复核
+    legacy_title:
+    - 上海开始实施分区管控措施
+    legacy_time:
+    - 2022年3月28日
+- id: d57cf57b-4a1d-4189-809e-a2129b9bc148
+  title: 上海浦西封控启动至全市有序恢复通行
+  brief: 浦西启动筛查时，浦东等地转入后续分区管理。各区实际限制和持续时间不同。本段按浦西启动至全市恢复通行的政策窗口绘制。
+  time: 2022-04-01/2022-06-01
+  places:
+  - 上海
+  - 浦西
+  tags:
+  - 主要
+  - 上海
+  - 社区
+  references:
+  - https://www.shanghai.gov.cn/sjzccs/20220327/613eda924f814a4ab4b25642f0e668c5.html
+  - https://www.shanghai.gov.cn/nw12344/20220331/e7847f76666d4365b984999570c64130.html
+  - https://www.shanghai.gov.cn/nw12344/20220530/ccfdd516456b4c8b855f203d4de9016f.html
+  related_events:
+  - ab2b16e8-f69a-4e42-831e-650462ba8d47
+  - 472e7716-c6e1-55d1-9b3c-1569fd196997
+  - 375db116-ca51-570d-87cf-604b832e1c72
+  - d2f0460f-ba62-5563-b3ee-ee717e3e4b3b
+  time_raw: 2022年4月1日—2022年6月1日
+  labels:
+    kind:
+    - event
+    code:
+    - SH08
+    time_basis:
+    - 阶段
+    topic:
+    - 社区
+    importance:
+    - 主要
+    review:
+    - 待复核
+    legacy_title:
+    - 上海封城
+    legacy_time:
+    - 2022年4月1日 - 2022年6月1日
+- id: 472e7716-c6e1-55d1-9b3c-1569fd196997
+  title: 上海划分封控区、管控区和防范区
+  brief: 社区按一定时间内检出阳性感染者的情况动态划分，居民能否下楼、能否出小区因区域和后续检测结果而异。
+  time: '2022-04-11'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 社区
+  part_of:
+  - d57cf57b-4a1d-4189-809e-a2129b9bc148
+  references:
+  - https://www.shanghai.gov.cn/nw12344/20220412/d73a9b0e79b848c9afd0663505083c62.html
+  - https://www.shanghai.gov.cn/nw9820/20220420/223d2c98f4174e0191a3f48bcf93826a.html
+  related_events:
+  - ab2b16e8-f69a-4e42-831e-650462ba8d47
+  time_raw: 2022年4月11日
+  labels:
+    kind:
+    - event
+    code:
+    - SH09
+    time_basis:
+    - 行动
+    topic:
+    - 社区
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 375db116-ca51-570d-87cf-604b832e1c72
+  title: 上海通报配送运力与社区保供措施
+  brief: 封控期间从仓库到小区再到住户的配送出现困难。市政府介绍骑手返岗、整批配送至小区门口以及面向独居老人等群体的生活物资支持。
+  time: '2022-04-16'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 民生
+  part_of:
+  - d57cf57b-4a1d-4189-809e-a2129b9bc148
+  references:
+  - https://www.shanghai.gov.cn/nw9820/20220416/eb9d1a366e4a46b6a7671749d6a36471.html
+  - https://www.shqp.gov.cn/shqp/jzdt/20220411/918616.html
+  time_raw: 2022年4月16日
+  labels:
+    kind:
+    - event
+    code:
+    - SH10
+    time_basis:
+    - 通报
+    topic:
+    - 民生
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 0c51cba7-04f7-5479-b035-3b52b1c2421f
+  title: 世卫组织估算疫情头两年全球超额死亡约1490万
+  brief: 估算比较2020至2021年实际死亡与无疫情情形下的预期死亡，区间约1330万至1660万。既包括感染死亡也包括医疗中断等间接影响，不能与确诊死亡简单相加。
+  time: '2022-05-05'
+  places:
+  - 全球
+  tags:
+  - 主要
+  - 全球应对
+  - 统计
+  references:
+  - https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021
+  related_events:
+  - d909462e-5fb3-5066-aa8b-b3e0189fc3be
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2022年5月5日
+  labels:
+    kind:
+    - event
+    code:
+    - GL14
+    time_basis:
+    - 发布
+    topic:
+    - 统计
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d2f0460f-ba62-5563-b3ee-ee717e3e4b3b
+  title: 上海有序恢复小区出入及公共交通
+  brief: 零时起，除中高风险地区和封控区、管控区等外，上海恢复住宅小区出入和公共交通运行，部分场所仍有防疫要求。
+  time: '2022-06-01'
+  places:
+  - 上海
+  tags:
+  - 次要
+  - 上海
+  - 交通
+  references:
+  - https://www.shanghai.gov.cn/nw12344/20220530/ccfdd516456b4c8b855f203d4de9016f.html
+  - https://www.shanghai.gov.cn/nw9822/20220531/7e008abca04e48a980eea735e49948a9.html
+  related_events:
+  - d57cf57b-4a1d-4189-809e-a2129b9bc148
+  - 472e7716-c6e1-55d1-9b3c-1569fd196997
+  time_raw: 2022年6月1日
+  labels:
+    kind:
+    - event
+    code:
+    - SH11
+    time_basis:
+    - 生效
+    topic:
+    - 交通
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: f1ee2441-6171-500a-9d5d-4e30425d6d97
+  title: 第九版防控方案缩短入境人员和密接隔离期
+  brief: 隔离管理从14天集中隔离加7天居家健康监测，缩短为7天集中隔离加3天居家健康监测。风险区域和检测安排也随之调整。
+  time: '2022-06-28'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 隔离
+  references:
+  - https://www.nhc.gov.cn/jkj/c100063/202206/6626a15d34d84910ac1c4d5bb8c28a5d.shtml
+  - https://www.nhc.gov.cn/jkj/c100063/202206/43d498a7de214a5fac8c24b58cf44902.shtml
+  - https://www.news.cn/politics/2022-06/28/c_1128785513.htm
+  related_events:
+  - fe386e43-1b6f-539c-bc3a-6ca2b3f67636
+  - 4223886b-43bb-5953-9ddb-6f0e2cc22328
+  time_raw: 2022年6月28日
+  labels:
+    kind:
+    - event
+    code:
+    - CN14
+    time_basis:
+    - 发布
+    topic:
+    - 隔离
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 4223886b-43bb-5953-9ddb-6f0e2cc22328
+  title: 优化防控二十条公布
+  brief: 密接和入境人员调整为5天集中隔离加3天居家隔离，不再判定次密接，风险区由三类改为高、低两类。核酸、隔离和风险区管理仍保留。
+  time: '2022-11-11'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 隔离
+  references:
+  - https://app.www.gov.cn/govdata/gov/202211/11/494135/article.html
+  - https://app.www.gov.cn/govdata/gov/202211/12/494162/article.html
+  related_events:
+  - f1ee2441-6171-500a-9d5d-4e30425d6d97
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  time_raw: 2022年11月11日
+  labels:
+    kind:
+    - event
+    code:
+    - CN16
+    time_basis:
+    - 发布
+    topic:
+    - 隔离
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f1e65432-1c75-5de8-bc7c-f6a38037ed50
+  title: 乌鲁木齐一栋住宅楼发生火灾
+  brief: 火灾造成10人死亡、9人受伤。居民疏散和消防通道问题引发公众关注，事故经过与网上流传的归因应分开查证。
+  time: '2022-11-24'
+  places:
+  - 乌鲁木齐
+  tags:
+  - 次要
+  - 中国防控
+  - 民生
+  references:
+  - https://wjw.xinjiang.gov.cn/hfpc/aqsc/202211/792526fbff054ce2bfd807d4843f07a7.shtml
+  - https://www.xinjiang.gov.cn/xinjiang/xwfb/202301/28b1863558ba4eff8608863c1eee46e1.shtml
+  related_events:
+  - adbcb4e2-e05a-5857-90ab-e24a49615b47
+  time_raw: 2022年11月24日
+  labels:
+    kind:
+    - event
+    code:
+    - CN15
+    time_basis:
+    - 事故
+    topic:
+    - 民生
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: adbcb4e2-e05a-5857-90ab-e24a49615b47
+  title: 上海、北京等地出现悼念和反对防疫限制的集会
+  brief: 上海乌鲁木齐中路等地有人悼念火灾遇难者，部分参与者举起白纸，提出解除封控等不同诉求。各地集会和政策调整的时间先后不足以证明单一因果。
+  time: 2022-11-26/2022-11-27
+  places:
+  - 上海
+  - 北京
+  tags:
+  - 次要
+  - 中国防控
+  - 社会
+  references:
+  - https://www.hrw.org/news/2023/01/12/china-unprecedented-nationwide-protests-against-abuses
+  - https://www.hrw.org/news/2022/11/28/china-respect-right-peaceful-protest
+  related_events:
+  - f1e65432-1c75-5de8-bc7c-f6a38037ed50
+  - 4223886b-43bb-5953-9ddb-6f0e2cc22328
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  time_raw: 2022年11月26日—2022年11月27日
+  labels:
+    kind:
+    - event
+    code:
+    - CN17
+    time_basis:
+    - 行动
+    topic:
+    - 社会
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 16755410-d16a-48f0-816a-cb0280e6b7a1
+  title: 新十条缩小核酸查验和集中隔离范围
+  brief: 除特定场所外不再普遍查验核酸证明和健康码，跨地区流动不再落地检，具备条件的无症状感染者和轻症患者可居家隔离。法定管理措施另在次年调整。
+  time: '2022-12-07'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 政策
+  references:
+  - https://app.www.gov.cn/govdata/gov/202212/07/495010/article.html
+  related_events:
+  - 4223886b-43bb-5953-9ddb-6f0e2cc22328
+  - 384eb80d-2abb-551e-98e7-240e48b879a7
+  - 255c667e-ed7b-513e-8a35-377a5ac6789b
+  - a42eadc3-d7eb-53ef-aac8-5d0081181bc4
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2022年12月7日
+  labels:
+    kind:
+    - event
+    code:
+    - CN18
+    time_basis:
+    - 发布
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+    legacy_title:
+    - 全国解除动态清零政策
+    legacy_time:
+    - 2022年12月7日
+- id: 384eb80d-2abb-551e-98e7-240e48b879a7
+  title: 通信行程卡服务下线
+  brief: 用于查询近期到访地区的通信行程卡停止服务。行程卡和各地健康码由不同系统提供，前者下线不能等同于所有健康码同时停用。
+  time: '2022-12-13'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 数字治理
+  references:
+  - https://www.cneb.gov.cn/yjxw/gnxw/20221212/t20221212_526092248.html
+  related_events:
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  - 1800518f-2a28-5ecd-89a6-181cf0a15222
+  time_raw: 2022年12月13日
+  labels:
+    kind:
+    - event
+    code:
+    - CN19
+    time_basis:
+    - 生效
+    topic:
+    - 数字治理
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 255c667e-ed7b-513e-8a35-377a5ac6789b
+  title: 中国不再公布无症状感染者数量
+  brief: 大范围核酸筛查减少，很多没有症状的人不再接受检测。当局说明难以准确掌握总数，前后的日通报序列由此失去直接可比性。
+  time: '2022-12-14'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 监测
+  references:
+  - https://www.ndcpa.gov.cn/jbkzzx/c100009/common/content/content_1656337260014800896.html
+  - https://app.www.gov.cn/govdata/gov/202212/14/495305/article.html
+  related_events:
+  - 8c8e1b84-1462-5724-9cfb-2e942ded67ad
+  - f7b24ca6-6f15-5172-9e56-a6d0434cb433
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  - a45a61e3-6584-5d1c-afc1-796b3dedf61d
+  time_raw: 2022年12月14日
+  labels:
+    kind:
+    - event
+    code:
+    - CN20
+    time_basis:
+    - 统计
+    topic:
+    - 监测
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: a45a61e3-6584-5d1c-afc1-796b3dedf61d
+  title: 全国发热门诊就诊人次达到本轮报告峰值
+  brief: 中国疾控中心后续汇总显示，全国发热门诊和诊室当日就诊286.7万人次。该指标体现门诊负荷，同一人可能多次就诊，也有人未到医院。
+  time: '2022-12-23'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 就医
+  references:
+  - https://www.jyg.gov.cn/wjw/xwdt/bmdt/art/2023/art_f8d3a993724045e19105b3942ab563a6.html
+  related_events:
+  - 255c667e-ed7b-513e-8a35-377a5ac6789b
+  - 7aa1510f-d943-58c6-9dab-91810d34ead8
+  time_raw: 2022年12月23日
+  labels:
+    kind:
+    - event
+    code:
+    - CN22
+    time_basis:
+    - 统计
+    topic:
+    - 就医
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: a42eadc3-d7eb-53ef-aac8-5d0081181bc4
+  title: 公布新冠病毒感染乙类乙管总体方案
+  brief: 方案明确自2023年1月8日起解除甲类防控措施，取消入境后全员核酸检测和集中隔离。这里记录方案公布，正式实施另见建国后事件N65。
+  time: '2022-12-26'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 法规
+  references:
+  - https://www.ndcpa.gov.cn/jbkzzx/c100081/common/content/content_1715174894301736960.html
+  - https://www.ndcpa.gov.cn/jbkzzx/c100012/common/content/content_1657005115697860608.html
+  related_events:
+  - 55a14b9b-17b0-5fb5-8531-2bca9621d592
+  - 16755410-d16a-48f0-816a-cb0280e6b7a1
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2022年12月26日
+  labels:
+    kind:
+    - event
+    code:
+    - CN21
+    time_basis:
+    - 发布
+    topic:
+    - 法规
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7aa1510f-d943-58c6-9dab-91810d34ead8
+  title: 全国在院新冠感染者和重症患者报告数达到本轮峰值
+  brief: 后续监测汇总显示，当日在院新冠病毒感染者162.5万人，其中重症患者12.8万人。住院负荷高点晚于发热门诊，不能把住院日期当作感染发生日。
+  time: '2023-01-05'
+  places:
+  - 中国大陆
+  tags:
+  - 主要
+  - 中国防控
+  - 住院
+  references:
+  - https://www.jyg.gov.cn/wjw/xwdt/bmdt/art/2023/art_f8d3a993724045e19105b3942ab563a6.html
+  related_events:
+  - a45a61e3-6584-5d1c-afc1-796b3dedf61d
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2023年1月5日
+  labels:
+    kind:
+    - event
+    code:
+    - CN23
+    time_basis:
+    - 统计
+    topic:
+    - 住院
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bc110d5f-f5d7-5c4c-a4a0-84b48365700e
+  title: 中国口岸取消入境人员全员核酸检测
+  brief: 海关停止对入境人员普遍采样，仍要求申报入境前48小时内核酸结果，对有症状等情形另作处置。口岸查验与国内社区措施的调整时间不同。
+  time: '2023-01-08'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 出入境
+  references:
+  - https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2023/art_0ce0625e8ef24da68b5d2a9c47e2c8e1.html
+  - https://www.ndcpa.gov.cn/jbkzzx/c100081/common/content/content_1715174894301736960.html
+  related_events:
+  - fe386e43-1b6f-539c-bc3a-6ca2b3f67636
+  - f1ee2441-6171-500a-9d5d-4e30425d6d97
+  - a42eadc3-d7eb-53ef-aac8-5d0081181bc4
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2023年1月8日
+  labels:
+    kind:
+    - event
+    code:
+    - CN25
+    time_basis:
+    - 生效
+    topic:
+    - 出入境
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 2a4f0911-95e9-57b5-b3bf-2e5f2c979ad7
+  title: 中国公布约一个月内在院新冠感染相关死亡统计
+  brief: 2022年12月8日至2023年1月12日，医疗机构累计报告在院相关死亡59938例，包括新冠感染导致呼吸衰竭5503例和基础疾病合并感染54435例。这一口径不含院外死亡。
+  time: '2023-01-14'
+  places:
+  - 中国大陆
+  tags:
+  - 次要
+  - 中国防控
+  - 统计
+  references:
+  - https://www.ndcpa.gov.cn/jbkzzx/c100009/common/content/content_1656335986737352704.html
+  - https://english.www.gov.cn/statecouncil/ministries/202301/15/content_WS63c34c70c6d0a757729e579d.html
+  related_events:
+  - a45a61e3-6584-5d1c-afc1-796b3dedf61d
+  - 7aa1510f-d943-58c6-9dab-91810d34ead8
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2023年1月14日
+  labels:
+    kind:
+    - event
+    code:
+    - CN24
+    time_basis:
+    - 通报
+    topic:
+    - 统计
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: a03b0c04-ad76-51cb-b56c-8cab64111a1f
+  title: 新加坡下调疫情警戒至绿色
+  brief: 新加坡结束疫情急性阶段的多项措施，解除公共交通口罩要求，医疗及照护场所仍按风险管理。
+  time: '2023-02-13'
+  places:
+  - 新加坡
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.moh.gov.sg/newsroom/singapore-to-exit-acute-phase-of-pandemic/
+  related_events:
+  - fd8437a0-2d20-5e54-ad51-f6f13b0b440e
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2023年2月13日
+  labels:
+    kind:
+    - event
+    code:
+    - EX39
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 13212554-5f94-5281-b1fb-9326be36aa8a
+  title: 香港撤销强制佩戴口罩要求
+  brief: 公共交通及室内外公共场所的法定口罩要求取消。医院和院舍等高风险场所仍可另行要求佩戴口罩。
+  time: '2023-03-01'
+  places:
+  - 香港
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.news.gov.hk/eng/2023/02/20230228/20230228_095007_996.html?name=covid19
+  related_events:
+  - dc9977db-ca38-504b-a0bc-12d8c507bb48
+  - a03b0c04-ad76-51cb-b56c-8cab64111a1f
+  time_raw: 2023年3月1日
+  labels:
+    kind:
+    - event
+    code:
+    - EX40
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  title: 世卫组织结束新冠国际公共卫生紧急状态
+  brief: 总干事接受紧急委员会建议，认定新冠疫情不再构成国际关注的突发公共卫生事件，要求把监测、防治与长期卫生体系衔接。病毒仍在传播。
+  time: '2023-05-05'
+  places:
+  - 全球
+  - 日内瓦
+  tags:
+  - 主要
+  - 全球应对
+  - 政策
+  references:
+  - https://www.who.int/europe/news-room/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-%282005%29-emergency-committee-regarding-the-coronavirus-disease-%28covid-19%29-pandemic
+  related_events:
+  - 5b5e8e85-d13e-5382-8f8e-59355c919ae0
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  time_raw: 2023年5月5日
+  labels:
+    kind:
+    - event
+    code:
+    - GL13
+    time_basis:
+    - 宣布
+    topic:
+    - 政策
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: cad1e994-1bf6-55f4-b248-2af4030d2897
+  title: 日本将新冠感染改列第五类传染病
+  brief: 日本调整传染病分类，政府不再统一要求感染者限制外出，病例监测由逐例报告转向定点报告。
+  time: '2023-05-08'
+  places:
+  - 日本
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://www.mhlw.go.jp/stf/corona5rui.html
+  related_events:
+  - 7595dc5d-c166-5fdc-a64d-5bea7dd49a05
+  - 0356f1f3-7c81-5850-b079-02fb84885763
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2023年5月8日
+  labels:
+    kind:
+    - event
+    code:
+    - EX41
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9ecedafd-03ac-54d5-9bf4-dc3a5370ba25
+  title: 美国联邦新冠公共卫生紧急状态结束
+  brief: 联邦卫生部门的紧急状态到期，部分检测支付安排和数据报告要求改变。该日期与各州的居家令解除日期、世卫组织决定分别计算。
+  time: '2023-05-11'
+  places:
+  - 美国
+  tags:
+  - 次要
+  - 各地传播与政策
+  - 政策
+  references:
+  - https://archive.cdc.gov/www_cdc_gov/coronavirus/2019-ncov/your-health/end-of-phe.html
+  related_events:
+  - 9bc37d10-ad12-515a-bc94-2e9ebef37f5b
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  time_raw: 2023年5月11日
+  labels:
+    kind:
+    - event
+    code:
+    - EX42
+    time_basis:
+    - 生效
+    topic:
+    - 政策
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: 9a7f6ea9-b116-5ba0-99ef-01ca9d134901
+  title: 世界卫生大会通过大流行协定
+  brief: 各成员国就大流行预防、准备、应对和公平获取卫生产品达成框架。通过文本之后仍需就病原体获取与惠益分享附件开展工作，生效另有程序。
+  time: '2025-05-20'
+  places:
+  - 日内瓦
+  tags:
+  - 次要
+  - 全球应对
+  - 制度
+  references:
+  - https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics?facet=app&mode=light
+  related_events:
+  - e6ead6bc-bff6-5e71-9443-15c1aacccbd4
+  - 1c5740d5-67d0-5428-9395-ae941b1805da
+  time_raw: 2025年5月20日
+  labels:
+    kind:
+    - event
+    code:
+    - GL15
+    time_basis:
+    - 通过
+    topic:
+    - 制度
+    importance:
+    - 次要
+    review:
+    - 待复核
+- id: a1f35bdf-6cca-5ecc-ad4d-0c7a3edee51b
+  title: 世卫组织专家组公布新冠病毒起源评估
+  brief: 专家组认为现有证据的权重支持动物向人溢出，但早期病例、动物和实验室等关键资料仍不完整。首次发现聚集性病例的地点不能据此认定为病毒起源地。
+  time: '2025-06-27'
+  places:
+  - 全球
+  - 武汉
+  tags:
+  - 次要
+  - 全球应对
+  - 调查
+  references:
+  - https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19
+  - https://cdn.who.int/media/docs/default-source/documents/epp/sago/independent-assessment-of-the-origins-of-sars-cov-2-by-sago.pdf?download=true
+  related_events:
+  - 7d805fcb-857f-42c0-b17b-590fb5e69b88
+  - 2100fd25-4039-55c1-acdd-a1687864f629
+  time_raw: 2025年6月27日
+  labels:
+    kind:
+    - event
+    code:
+    - GL16
+    time_basis:
+    - 发布
+    topic:
+    - 调查
+    importance:
+    - 次要
+    review:
+    - 待复核

@@ -31,8 +31,37 @@ class TestDepot(TestCase):
             self.assertEqual(Path(event.source), ROOT / r["新文件"])
             if event.uuid != r["原UUID"]:
                 self.assertIn(r["原UUID"], event.all_tags("legacy_ids"))
-        self.assertEqual(len(self.files["专题史/公共卫生史/COVID-19疫情.yaml"]), 10)
+        covid = self.files["专题史/公共卫生史/COVID-19疫情.yaml"]
+        self.assertEqual({e.uuid for e in covid if e.first_tag("legacy_time")},
+                         {e.uuid for e in covid} & migrated)
+        self.assertEqual(len({e.uuid for e in covid} & migrated), 10)
         self.assertTrue(all(e.title() for e in self.records.values()))
+
+    def test_covid_chronology(self):
+        folder = "专题史/公共卫生史/"
+        events = self.files[folder + "COVID-19疫情.yaml"]
+        by_code = {e.first_tag("code"): e for e in events}
+        self.assertEqual(len(by_code), len(events))
+        with (ROOT / folder / "COVID-19来源登记.csv").open(encoding="utf-8-sig") as stream:
+            sources = {r["资料链接"]: set(r["关联编号"].split()) for r in csv.DictReader(stream)}
+        citations = {}
+        for code, event in by_code.items():
+            self.assertTrue(code and event.has_time() and event.brief(), code)
+            self.assertTrue(event.first_tag("time_basis") and event.all_tags("references"), code)
+            for url in event.all_tags("references"):
+                citations.setdefault(url, set()).add(code)
+            for uid in event.all_tags("part_of"):
+                parent = self.records[uid]
+                self.assertLessEqual(parent.since, event.since, code)
+                self.assertLessEqual(event.until, parent.until, code)
+        self.assertEqual(sources, citations)
+        self.assertEqual(by_code["WH01"].time_text(), "2019年12月")
+        self.assertLess(by_code["WH41"].since, by_code["WH12"].since)
+        self.assertLess(by_code["DP04"].since, by_code["DP06"].since)
+        self.assertEqual(by_code["DP01"].until, by_code["DP15"].until)
+        for code, linked in (("CN21", "N65"), ("EX19", "US52")):
+            self.assertIn(linked, [self.records[u].first_tag("code")
+                                   for u in by_code[code].all_tags("related_events")])
 
     def test_roundtrip_and_links(self):
         for name, events in self.files.items():
