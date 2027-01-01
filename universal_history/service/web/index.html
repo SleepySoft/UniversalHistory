@@ -76,13 +76,11 @@
   .field { margin-bottom:11px; }
   .field label { display:block; margin-bottom:4px; color:var(--muted); font-size:12px; }
   .field input,.field textarea,.field select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  #ed-uuid { background:var(--panel,#f5f7fb); color:var(--muted); font:12px monospace; }
   .field textarea { min-height:78px; resize:vertical; }
   .field-row { display:flex; gap:8px; align-items:center; }
   #time-preview { display:block; color:var(--muted); overflow-wrap:anywhere; }
-  .field-row input[type=text] { flex:1; min-width:0; }
-  .field-row label { white-space:nowrap; }
   .field-row input[type=checkbox] { width:auto; }
-  .field-row label { display:flex; gap:4px; align-items:center; margin:0; }
   .radio-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; }
   .radio-grid label { display:flex; align-items:center; gap:3px; font-size:12px; }
   .actions { display:flex; gap:8px; padding:12px 14px; border-top:1px solid var(--line); background:var(--panel-soft); }
@@ -284,8 +282,9 @@
       <div id="page-details" class="editor-page active"></div>
       <div id="page-content" class="editor-page"></div>
       <div id="page-form" class="editor-page">
+        <div class="field"><label for="ed-uuid">UUID</label><input id="ed-uuid" readonly placeholder="Assigned on save"></div>
         <div class="field"><label>Title</label><input id="ed-title" placeholder="Optional · defaults to the first line" type="text"></div>
-        <div class="field"><label>Time</label><div class="field-row"><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><label><input id="lock-time" type="checkbox">Lock</label></div><small id="time-preview" aria-live="polite"></small></div>
+        <div class="field"><label>Time</label><input id="ed-time" placeholder="Optional · leave blank if unknown" type="text"><small id="time-preview" aria-live="polite"></small></div>
         <div class="field"><label for="ed-event">Markdown</label>
           <textarea id="ed-event" placeholder="Write or paste your source here…"></textarea>
           <div id="note-preview" class="markdown" hidden></div>
@@ -305,11 +304,10 @@
           <label><input name="ed-focus" type="radio" value="organization">Org</label>
           <label><input name="ed-focus" type="radio" value="event" checked>Event</label>
         </div></div>
-        <div class="field"><label>Location</label><div class="field-row"><input id="ed-location" type="text" list="geo-names"><datalist id="geo-names"></datalist><label><input id="lock-location" type="checkbox">Lock</label></div></div>
-        <div class="field"><label>People</label><div class="field-row"><input id="ed-people" type="text"><label><input id="lock-people" type="checkbox">Lock</label></div></div>
-        <div class="field"><label>Organization</label><div class="field-row"><input id="ed-organization" type="text"><label><input id="lock-organization" type="checkbox">Lock</label></div></div>
-        <div class="field"><label>Tags</label><div class="field-row"><input id="ed-tags" type="text"><label><input id="lock-tags" type="checkbox">Lock</label></div></div>
-        <div class="field"><label>UUID</label><input id="ed-uuid" readonly></div>
+        <div class="field"><label>Location</label><input id="ed-location" type="text" list="geo-names"><datalist id="geo-names"></datalist></div>
+        <div class="field"><label>People</label><input id="ed-people" type="text"></div>
+        <div class="field"><label>Organization</label><input id="ed-organization" type="text"></div>
+        <div class="field"><label>Tags</label><input id="ed-tags" type="text"></div>
         </details>
       </div>
       <div id="page-labels" class="editor-page"><div id="label-table"></div><button class="btn" id="add-label">Add Label</button></div>
@@ -464,7 +462,6 @@ let selected = null;
 let editorDirty = false;
 let loadingEditor = false;
 let editorTab = "details";
-let savedLockedValues = {};
 let managerSelection = null;
 let quickThread = null;
 let contextThread = null;
@@ -1338,7 +1335,7 @@ async function loadEventIntoEditor(event, editMode) {
   showOwner();
   renderDetails(event);
   sourceSelect.disabled = !!event.uuid;
-  document.getElementById("ed-uuid").value = event.uuid || "(new)";
+  document.getElementById("ed-uuid").value = event.uuid || "";
   document.getElementById("ed-time").value = (event.labels?.time || []).join(", ");
   previewTime(event.temporal);
   document.getElementById("ed-location").value = (event.labels?.location || []).join(", ");
@@ -1544,15 +1541,8 @@ function openEditorForNew(source, presetTime = "") {
   const writable = sourceOptions().filter(key => owners.get(key));
   if (!writable.length) { openFileDialog(); return; }
   if (!owners.get(source)) source = writable.length === 1 ? writable[0] : "";
-  savedLockedValues = {};
-  for (const [id, label] of [["lock-time", "time"], ["lock-location", "location"],
-    ["lock-people", "people"], ["lock-organization", "organization"], ["lock-tags", "tags"]]) {
-    const value = document.getElementById(`ed-${label}`).value.trim();
-    if (document.getElementById(id).checked && value) savedLockedValues[label] = value;
-  }
   const event = { uuid: "", source, since: null, until: null, focus_label: "event", labels: {}, dirty: !!presetTime };
-  for (const [label, value] of Object.entries(savedLockedValues)) event.labels[label] = [value];
-  if (presetTime && !savedLockedValues.time) event.labels.time = [presetTime];
+  if (presetTime) event.labels.time = [presetTime];
   selected = null;
   editor.classList.add("open"); resize();
   loadEventIntoEditor(event, true);

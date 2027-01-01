@@ -316,6 +316,9 @@ class TimelineTest(unittest.TestCase):
         page.click("#create-file")
         page.wait_for_selector("#ed-title")
         source = page.input_value("#ed-source")
+        self.assertEqual(page.locator("#page-form input").first.get_attribute("id"), "ed-uuid")
+        self.assertFalse(page.locator("#ed-uuid").is_editable())
+        self.assertEqual(page.locator("#page-form input[type=checkbox]").count(), 0)
         page.fill("#ed-title", "My unsaved draft")
         page.fill("#ed-time", "2004-03-01")
         page.click("#toolbar [data-action=filter]")
@@ -373,6 +376,8 @@ class TimelineTest(unittest.TestCase):
         page.click("#ed-edit")
         page.fill("#ed-title", "Edited locally")
         uid = page.input_value("#ed-uuid")
+        self.assertTrue(uid)
+        self.assertFalse(page.locator("#ed-uuid").is_editable())
         event = page.request.get(page.url + "api/events/" + uid).json()
         event["labels"]["title"] = ["Updated elsewhere"]
         self.assertTrue(page.request.post(page.url + "api/events?persist=true", data=event).ok)

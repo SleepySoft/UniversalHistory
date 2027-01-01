@@ -102,6 +102,7 @@ i18n.register("zh-CN", "简体中文", {
   "Labels": "字段",
   "Title": "标题",
   "Time": "时间",
+  "Assigned on save": "保存时自动生成",
   "Lock": "锁定",
   "Preview": "预览",
   "Analyze with AI": "AI 分析",
