@@ -42,7 +42,9 @@
 
 下面是界面的截图，你能看到我上面提到的所有特性：
 
-![](docs/ui-main.png)
+![](docs/ui-main-1.png)
+
+![](docs/ui-main-2.png)
 
 ## 使用说明
 

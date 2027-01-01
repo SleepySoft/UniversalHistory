@@ -41,7 +41,9 @@ In other words, you do not need to edit files by hand; just discuss with AI, and
 
 Below is a screenshot of the interface, showing all the features I mentioned above:
 
-![](docs/ui-main.png)
+![](docs/ui-main-1.png)
+
+![](docs/ui-main-2.png)
 
 ## Usage Instructions
 
