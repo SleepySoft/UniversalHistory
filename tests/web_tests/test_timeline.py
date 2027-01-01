@@ -252,15 +252,25 @@ class TimelineTest(unittest.TestCase):
                 page.click("#geo-expand")
                 page.click("#geo-expand")
                 self.assertEqual(panel.bounding_box(), moved)
-                grip = page.locator("#geo-grip").bounding_box()
-                page.mouse.move(grip["x"] + 4, grip["y"] + 4)
-                page.mouse.down()
-                page.mouse.move(grip["x"] - 20, grip["y"] - 20)
-                page.mouse.up()
-                resized = panel.bounding_box()
-                for axis, length in (("x", "width"), ("y", "height")):
-                    self.assertAlmostEqual(resized[axis] + resized[length], moved[axis] + moved[length], delta=1)
-                    self.assertAlmostEqual(resized[length], moved[length] + 20, delta=2)
+                for corner in ("nw", "ne", "sw", "se"):
+                    grip = panel.locator(f'[data-corner="{corner}"]').bounding_box()
+                    x, y = grip["x"] + 8, grip["y"] + 8
+                    page.mouse.move(x, y)
+                    page.mouse.down()
+                    self.assertEqual(page.evaluate("getComputedStyle(document.body).userSelect"), "none")
+                    for delta in (20, -15, 0):
+                        dx = -delta if "w" in corner else delta
+                        dy = -delta if "n" in corner else delta
+                        page.mouse.move(x + dx, y + dy, steps=3)
+                        resized = panel.bounding_box()
+                        self.assertAlmostEqual(resized["width"], moved["width"] + delta, delta=1)
+                        self.assertAlmostEqual(resized["height"], moved["height"] + delta, delta=1)
+                        self.assertAlmostEqual(resized["x"], moved["x"] + (dx if "w" in corner else 0), delta=1)
+                        self.assertAlmostEqual(resized["y"], moved["y"] + (dy if "n" in corner else 0), delta=1)
+                    page.mouse.up()
+                    self.assertFalse(page.evaluate("getSelection().toString() || document.body.classList.contains('geo-resizing')"))
+            elif mode != "off":
+                self.assertEqual(page.locator("#geo-panel > [data-corner]:visible").count(), int(mode == "split"))
         page.select_option("#geo-scope", "year")
         page.evaluate("timeline.goTo(timeline.fromYear(1853))")
         page.wait_for_selector('.hm-dot[title*="天京"]')
