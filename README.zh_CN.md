@@ -53,6 +53,133 @@
 
 ## 以下是AI的说明
 
+## 部署与运行
+
+### 1. 本机源码运行
+
+要求 Python 3.10+。在项目根目录执行：
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -e ".[test]"
+python -m universal_history
+```
+
+Linux / macOS：
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e ".[test]"
+python -m universal_history
+```
+
+随后打开 <http://127.0.0.1:8000/>。仅运行服务时可将 `.[test]` 改为 `.`。安装完成后也可以直接运行 `universal-history` 或 `universal-history-server`，入口参数相同。
+
+默认只监听本机 `127.0.0.1:8000`。在没有指定文件、`--allow-root` 和 `--library-dir` 且监听本机时，程序会把项目自带的 `depot/` 作为可浏览文件库列出，但不会自动加载；在“打开文件”中选中后才会载入。默认文件库写入 `~/.universal-history/files`，用于新建文件和导入副本；可用 `--library-dir PATH` 指定其他可写目录。
+
+### 2. 命令行参数
+
+```bash
+python -m universal_history [选项] [要立刻载入的 .yaml/.json 文件...]
+
+  --host HOST           监听地址，默认 127.0.0.1
+  --port PORT           监听端口，默认 8000
+  --allow-root PATH     向网页文件库开放目录；可重复指定
+  --library-dir PATH    新建和导入副本的保存目录
+  files                 启动时直接载入的文件，可传多个
+```
+
+示例：
+
+```bash
+# 本机，仅开放指定的资料目录和一个独立资料库
+python -m universal_history --host 127.0.0.1 --port 8000 --allow-root "D:\HistoryData\depot" --library-dir "D:\HistoryData\library"
+
+# 启动时直接载入两个文件
+python -m universal_history depot/中国史/皇帝/01-秦汉三国皇帝.yaml depot/中国史/皇帝/06-元明清皇帝.yaml
+```
+
+注意：
+
+- `--host 0.0.0.0` 或非本机地址不会自动开放项目 `depot/`；需要文件库时请显式传 `--allow-root`，或启动时传入文件。
+- `--allow-root` 中的文件可被网页编辑并**原地写回**，请只开放愿意让页面修改的目录，重要资料先备份或使用副本。
+- 服务没有内置用户认证和权限隔离，所有连接的浏览器共享同一个 Workspace。不要把 `--host 0.0.0.0` 直接暴露到公网；需要对外发布时，放在 VPN、内网或带认证和 HTTPS 的反向代理之后，并确保反向代理支持 WebSocket（`/ws`）。
+- 新建文件、从设备/URL 导入的文件都是服务端副本，单文件上限 16 MiB；YAML 频繁编辑时每文件约 500 条较合适，接近 1,000 条可按主题拆分。
+
+### 3. 后台长期运行（systemd 样例）
+
+发布到 Linux 服务器时可使用独立的非特权用户和 systemd 管理。以下只是样例，路径和用户请按实际部署修改：
+
+```ini
+[Unit]
+Description=UniversalHistory web service
+After=network.target
+
+[Service]
+User=history
+WorkingDirectory=/opt/UniversalHistory
+ExecStart=/opt/UniversalHistory/.venv/bin/python -m universal_history \
+  --host 127.0.0.1 --port 8000 \
+  --allow-root /opt/UniversalHistory/depot \
+  --library-dir /var/lib/universal-history/files
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+
+保存为 `/etc/systemd/system/universal-history.service` 后执行 `systemctl daemon-reload` 和 `systemctl enable --now universal-history`。程序本身只监听本机，公网入口交给带认证的反向代理；反向代理需转发 `/ws` 的 WebSocket 升级头。
+
+### 4. PyInstaller 打包
+
+需要发布独立可执行目录时：
+
+```bash
+python -m pip install pyinstaller
+pyinstaller packaging/service.spec --distpath dist --workpath build -y
+```
+
+Windows 产物为 `dist\universal-history-server\universal-history-server.exe`，Linux 为 `dist/universal-history-server/universal-history-server`。打包目录包含网页前端、`SKILL/` 和 `depot/`；运行参数与上面的模块入口相同。发布前请在干净目录中实际启动一次，确认静态页面、文件库和 `/ws` 均正常。
+
+### 5. 发布前检查与备份
+
+- 运行全量测试：`python -m unittest discover -s tests -v`（浏览器测试另见 [Web 测试指南](docs/testing.md)）。
+- 确认 `--allow-root` 只开放需要的目录、资料库目录可写且已有备份；`*.layout.yaml` 会与数据文件同目录自动生成，备份/迁移时不要漏掉。
+- 如需“AI 分析”，设置 `UH_AI_URL`、`UH_AI_MODEL` 和可选的 `UH_AI_KEY`；只在用户主动触发时发送正文。命令行脚本使用 `UH_URL` 指向服务地址（默认 `http://127.0.0.1:8000`）。
+- 升级前停止服务并备份 `depot/`、导入资料库和布局文件，更新代码/依赖后重启。外部直接改磁盘文件不会触发网页 Live，需重启服务或通过网页/API 写入。
+
+## 操作说明
+
+### 打开与保存
+
+1. 浏览器打开工作台后，点击 **Open files**（或 Ctrl+O）。**Local library** 列出已授权目录，可按文件名或路径搜索；选中文件后可单独加载或“加载并合并显示”。
+2. 文件默认不自动载入。加载后时间轴定位到主要时段；按 **Home** 返回主要时段，按 **Ctrl+0** 或点击“全部时段”查看全景。
+3. 在文件库可 **Create file** 新建 `.his`、`.json`、`.yaml`、`.yml`；新建或导入 `.md`/`.txt` 时会自动生成同名 YAML 标注文件。
+4. **Import from device**、**Import URL**、**Browse API** 都是导入可编辑副本，不会回写设备原件或远端；副本保存在 `--library-dir`。
+5. 在线索内双击事件编辑，右键可快速录入或删除；已有事件锁定所属文件，详情区显示实际路径。网页会先检查磁盘冲突，避免静默覆盖外部改动。
+
+### 时间轴与线索
+
+- 按 **G** 打开时间跳转，输入 `前221`、`1368-01-23` 或 `1368/1644` 后回车；勾选“保持当前缩放”只移动中心。
+- 拖动画布平移，**Ctrl+滚轮**围绕光标缩放；**Rotate timeline** 切换横纵方向；**Layout & sources** 管理线索两侧、排序、权重和合并/拆分。
+- **View → 地图与地域线索** 打开空间视图；工具栏“地图”下拉框切换浮动、并排、仅地图或仅时间轴。点击地点可看该地点的独立时间轴；现代街道瓦片需联网，自建图层保存在当前站点浏览器中，可导出 GeoJSON。
+- 顶部按钮可切换简体中文/英文；**Live** 实时更新按 UUID 增量刷新，拖动或打开对话框时暂缓，暂停期间会缓存变化。
+- **Filter** 生成内存中的筛选线索；筛选结果不能直接写回文件，编辑请回到原始线索。
+
+### Agent 与批量录入
+
+仓库提供 [事件录入 Skill](SKILL/universal-history-entry/SKILL.md) 和独立命令脚本。脚本只要求 Python 3.10+，工作目录为项目根目录：
+
+```bash
+python SKILL/universal-history-entry/scripts/uh.py sources
+python SKILL/universal-history-entry/scripts/uh.py search 赤壁 --start 200年 --end 220年
+python SKILL/universal-history-entry/scripts/uh.py batch --source 中国史.yaml events.json
+```
+
+`add` 和 `batch` 默认只预览；核对目标路径、日期和重复项后，在命令末尾加 `--commit` 才会写入。服务不在默认地址时，在子命令前加 `--url http://127.0.0.1:端口` 或设置 `UH_URL`。网页入口的“实时更新”只跟随本服务工作区内的变更，直接改磁盘文件后需重启服务再重新打开文件。
+
 [COVID-19 专题](./depot/专题史/公共卫生史/COVID-19导读.md)收录 169 条待复核记录。可在文件库打开“专题史 → 公共卫生史 → COVID-19疫情”，或按[交错年表](./depot/专题史/公共卫生史/COVID-19年表.md)对照武汉、钻石公主号、各地传播与政策变化。
 
 [世界史导读](depot/世界史/README.md)按各国自己的历史转折划分近现代史，事件与人物分文件，可分别加载或合并显示。近现代史与跨国专题共收录 382 条[事件](depot/世界史/交错年表.md)和 78 位[人物](depot/世界史/人物索引.md)，均待复核。
