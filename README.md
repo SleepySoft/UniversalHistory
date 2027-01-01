@@ -1,5 +1,7 @@
 # UniversalHistory
 
+The [modern world history guide](depot/世界史/README.md) covers 204 draft events across five files for the United States, Japan, Imperial Russia, the Soviet Union and the Russian Federation. Load them separately or merge them into a single thread.
+
 The [Chinese history guide](depot/中国史/README.md) connects dynastic timelines with modern China before and after 1949. Load the separate conflict chronology alongside domestic history. The [biographical guide](depot/中国史/近现代史/人物阅读表.md) links people across 1949. The 304 new records are research drafts.
 
 UniversalHistory runs independently. The default local server lists its [YAML collections](depot/) without loading them. Explicit files, library paths, allowed roots or a different bind address disable this default.

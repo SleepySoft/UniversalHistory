@@ -1,0 +1,1679 @@
+version: 1
+document_id: bf0b582a-eeb6-5434-9337-b7487d27f5aa
+events:
+- id: 4785b9d3-f4c8-5cc8-b67c-22660d770f5f
+  title: 佩里舰队来航与日美和亲条约
+  brief: 美国以舰队施压，幕府同意开放下田和箱馆供船只停靠补给。如何应对外压成为各藩挑战幕府权威的焦点。
+  time: 1853/1854
+  places:
+  - 浦贺
+  - 神奈川
+  tags:
+  - 主要
+  - 外交
+  - 开港
+  references:
+  - https://history.state.gov/milestones/1830-1860/opening-to-japan
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - aa3c2cc2-44cf-58b6-8288-7828bf2ddd17
+  time_raw: 1853年—1854年
+  labels:
+    kind:
+    - event
+    code:
+    - JP01
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: abec8779-1403-5bba-9b72-912dbab62da9
+  title: 幕府签订日美修好通商条约
+  brief: 条约安排开港通商并给予美国领事裁判权，限制日本关税自主。未经朝廷同意签约加深幕末政治分裂。
+  time: '1858'
+  places:
+  - 江户
+  tags:
+  - 主要
+  - 贸易
+  - 外交
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://history.state.gov/milestones/1830-1860/opening-to-japan
+  related_events:
+  - 4785b9d3-f4c8-5cc8-b67c-22660d770f5f
+  - 1fca4f7e-3257-509a-a5a2-46a925af2f3c
+  time_raw: 1858年
+  labels:
+    kind:
+    - event
+    code:
+    - JP02
+    topic:
+    - 贸易
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 08c6e165-10a9-5faf-961d-784839218409
+  title: 明治维新与戊辰战争
+  brief: 倒幕派以天皇名义组织新政府，在内战中击败旧幕府势力。接管政权后，如何统一各藩财税和军队成为首要问题。
+  time: 1868/1869
+  places:
+  - 京都
+  - 江户
+  - 箱馆
+  tags:
+  - 主要
+  - 制度
+  - 战争
+  references:
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - abec8779-1403-5bba-9b72-912dbab62da9
+  - c3a2df0e-b9dc-5bfa-ace4-5e6bf0b61e1d
+  time_raw: 1868年—1869年
+  labels:
+    kind:
+    - event
+    code:
+    - JP03
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 848332de-66a9-5b13-a575-fd3cddd238c2
+  title: 废藩置县
+  brief: 明治政府撤销藩，派官员管理府县，削弱原藩主对财政和兵源的控制，为全国推行新制度创造条件。
+  time: '1871'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 制度
+  - 地方治理
+  references:
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - 08c6e165-10a9-5faf-961d-784839218409
+  time_raw: 1871年
+  labels:
+    kind:
+    - event
+    code:
+    - JP04
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 71aab772-dfa8-54f6-a0ea-dc3a94414024
+  title: 官营富冈制丝厂开工
+  brief: 政府引入法国设备和技术人员，招募女工学习机械缫丝。受训工人把技术带往各地，生丝出口成为工业化的重要资金来源。
+  time: '1872'
+  places:
+  - 群马
+  - 富冈
+  tags:
+  - 次主要
+  - 工业
+  - 劳工
+  references:
+  - https://www.mlit.go.jp/tagengo-db/en/H30-00385.html
+  - https://cupola.gettysburg.edu/ghj/vol19/iss1/5/
+  related_events:
+  - b4ee403a-8567-5847-b064-2c0b1554e5a3
+  time_raw: 1872年
+  labels:
+    kind:
+    - event
+    code:
+    - JP50
+    topic:
+    - 工业
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 789d5604-ad34-5f8d-8f27-ca2c81f74daf
+  title: 征兵令推行全国征兵
+  brief: 政府从平民中征集兵员，武士逐渐失去军役特权。家庭担忧劳力被征走，部分地区出现反对征兵的骚动。
+  time: '1873'
+  places:
+  - 日本
+  tags:
+  - 次主要
+  - 军事
+  - 社会
+  references:
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  - https://calhoun.nps.edu/server/api/core/bitstreams/6b7c3c4f-f4a9-4a26-8356-6cb13784a6bb/content
+  related_events:
+  - 848332de-66a9-5b13-a575-fd3cddd238c2
+  - 3ab7447f-1961-5d4c-a560-342ac5314e39
+  time_raw: 1873年
+  labels:
+    kind:
+    - event
+    code:
+    - JP05
+    topic:
+    - 军事
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 00c44966-601c-5d4b-a0d3-74c1b8523973
+  title: 地税改革改以货币纳税
+  brief: 政府按地价向土地所有者征收货币税，中央收入趋于稳定。收成不佳或米价下跌时，农户仍须筹钱纳税。
+  time: '1873'
+  places:
+  - 日本
+  tags:
+  - 次主要
+  - 财政
+  - 农村
+  references:
+  - https://1884.ucsd.edu/archives/landtax1873.html
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  related_events:
+  - 848332de-66a9-5b13-a575-fd3cddd238c2
+  time_raw: 1873年
+  labels:
+    kind:
+    - event
+    code:
+    - JP06
+    topic:
+    - 财政
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 575ce74a-55a5-57ae-8fb9-666c793031f8
+  title: 自由民权运动推动开设国会承诺
+  brief: 士族和地方人士通过请愿、结社与起草宪法要求参政。政府一面限制集会，一面承诺到1890年召开国会。
+  time: 1874/1881
+  places:
+  - 东京
+  - 高知
+  tags:
+  - 次主要
+  - 权利
+  - 制度
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - 848332de-66a9-5b13-a575-fd3cddd238c2
+  - 8d6bd43c-2594-5720-8ee2-956476d7f47d
+  time_raw: 1874年—1881年
+  labels:
+    kind:
+    - event
+    code:
+    - JP07
+    topic:
+    - 权利
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 3ab7447f-1961-5d4c-a560-342ac5314e39
+  title: 西南战争
+  brief: 西乡隆盛率不满改革的士族起兵，政府军获胜。有组织的士族武装挑战由此走向终结。
+  time: '1877'
+  places:
+  - 鹿儿岛
+  - 熊本
+  tags:
+  - 次主要
+  - 战争
+  - 士族
+  references:
+  - https://www.ndl.go.jp/modern/e/cha1/description11.html
+  related_events:
+  - 789d5604-ad34-5f8d-8f27-ca2c81f74daf
+  time_raw: 1877年
+  labels:
+    kind:
+    - event
+    code:
+    - JP09
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: fbec7546-1234-50e0-9bbb-92870392399f
+  title: 日本废琉球藩设冲绳县
+  brief: 日本政府派员接管首里，琉球国王尚泰被迫离开。原先处于中日关系交汇处的王国被纳入日本行政体系。
+  time: '1879'
+  places:
+  - 首里
+  - 冲绳
+  tags:
+  - 次主要
+  - 扩张
+  - 地方治理
+  references:
+  - https://ndlsearch.ndl.go.jp/books/R000000025-I048910006859108
+  related_events:
+  - 848332de-66a9-5b13-a575-fd3cddd238c2
+  - d3e6f7e7-0e11-51d0-b4b8-77ce2689f742
+  time_raw: 1879年
+  labels:
+    kind:
+    - event
+    code:
+    - JP08
+    topic:
+    - 扩张
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 8d6bd43c-2594-5720-8ee2-956476d7f47d
+  title: 明治宪法颁布与帝国议会开会
+  brief: 宪法确立天皇统治权，议会参与立法和预算审议。众议院选举受性别和纳税资格限制，内阁无须依赖议会多数产生。
+  time: 1889/1890
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 制度
+  - 议会
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  related_events:
+  - 575ce74a-55a5-57ae-8fb9-666c793031f8
+  time_raw: 1889年—1890年
+  labels:
+    kind:
+    - event
+    code:
+    - JP10
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 77f2a272-f0b5-5715-a99d-f82eef3408a3
+  title: 日本与英国议定撤销领事裁判权
+  brief: 新通商航海条约约定在过渡期后取消英国领事裁判权。日本在争取条约平等的同时向朝鲜半岛扩张。
+  time: '1894'
+  places:
+  - 伦敦
+  tags:
+  - 次主要
+  - 外交
+  - 司法
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - abec8779-1403-5bba-9b72-912dbab62da9
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  time_raw: 1894年
+  labels:
+    kind:
+    - event
+    code:
+    - JP11
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 86122ca9-e2e7-54d0-90ae-d416b9a88e70
+  title: 日本政府正式对清宣战
+  brief: 丰岛海战和成欢之战已经发生，日本以诏书正式对清宣战。开战日与正式宣战日有别，朝鲜半岛和黄海战事随后扩大。
+  time: '1894-08-01'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 战争
+  - 外交
+  part_of:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  references:
+  - https://www.jacar.go.jp/english/exhibition/nichiro/18940801.htm
+  - https://www.jacar.go.jp/english/exhibition/jacarbl-fsjwar-e/about/p002.html
+  - https://visualizingcultures.mit.edu/throwing_off_asia_01/pdf/toa3_essay.pdf
+  related_events:
+  - 77f2a272-f0b5-5715-a99d-f82eef3408a3
+  - 961b443b-e579-5a36-aef6-a329803a9334
+  time_raw: 1894年8月1日
+  labels:
+    kind:
+    - event
+    code:
+    - JP57
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e4b44d32-41af-5ec3-a394-3a2095f56921
+  title: 日本设台湾总督府实行殖民统治
+  brief: 清政府割让台湾后，日本以总督府统合军政，在各地抵抗中推进占领。殖民统治延续至战败。
+  time: '1895'
+  places:
+  - 台北
+  tags:
+  - 主要
+  - 殖民
+  - 军事
+  references:
+  - https://www.japanpitt.pitt.edu/sites/default/files/japanese_imperialism_and_colonialism.pdf
+  - https://afe.easia.columbia.edu/special/japan_1750_meiji.htm
+  - https://www.loc.gov/resource/gdcwdl.wdl_02880/
+  related_events:
+  - 8a1f9a2b-6dea-5e84-a866-c0060604c2ac
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  - a0c214e1-d6a0-5184-917a-bda41652204d
+  - 46585350-d401-58cc-961b-f3348d1c2607
+  time_raw: 1895年
+  labels:
+    kind:
+    - event
+    code:
+    - JP12
+    topic:
+    - 殖民
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 961b443b-e579-5a36-aef6-a329803a9334
+  title: 俄法德干涉还辽
+  brief: 三国施压要求日本放弃马关条约取得的辽东半岛。日本接受交还并索取赎辽费，俄国随后又在辽东取得租借权益。
+  time: '1895'
+  places:
+  - 东京
+  - 辽东半岛
+  tags:
+  - 主要
+  - 外交
+  - 扩张
+  references:
+  - https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+  - https://visualizingcultures.mit.edu/throwing_off_asia_01/pdf/toa3_essay.pdf
+  related_events:
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  - bc80bfa0-59ad-531b-ac87-056cfb0bb21c
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  time_raw: 1895年
+  labels:
+    kind:
+    - event
+    code:
+    - JP51
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f7c80aa0-4a6c-5b1e-b504-257f0c36b262
+  title: 英日同盟缔结
+  brief: 英国和日本围绕东亚利益约定中立与援助条件。日本与俄国争夺朝鲜和中国东北权益时，第三国介入的风险随之变化。
+  time: '1902'
+  places:
+  - 伦敦
+  tags:
+  - 次主要
+  - 外交
+  - 同盟
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+  related_events:
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  time_raw: 1902年
+  labels:
+    kind:
+    - event
+    code:
+    - JP13
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 98e4ded0-81db-504c-adaf-359e6d06f966
+  title: 日俄战争
+  brief: 日俄争夺在朝鲜和中国东北的支配地位，战火波及中国居民。日本取得军事优势，两国在美国斡旋下议和。
+  time: 1904-02/1905-09-05
+  places:
+  - 旅顺
+  - 奉天
+  - 对马海峡
+  tags:
+  - 主要
+  - 战争
+  - 扩张
+  references:
+  - https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://www.jacar.go.jp/english/exhibition/nichiro/19040210.htm
+  related_events:
+  - f7c80aa0-4a6c-5b1e-b504-257f0c36b262
+  - 418e7f45-5d19-5484-a9e6-a962913584de
+  - bc80bfa0-59ad-531b-ac87-056cfb0bb21c
+  - 6bf47bdd-f898-56ed-bd92-4a060bf70547
+  time_raw: 1904年2月—1905年9月5日
+  labels:
+    kind:
+    - event
+    code:
+    - JP14
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 22beafba-3336-5fe0-8813-98366a6dd527
+  title: 日俄签订朴次茅斯和约
+  brief: 俄国承认日本在朝鲜的优势地位，同意转让旅大租借权益与南满铁路相关权益。未获赔款引发东京抗议。
+  time: '1905-09-05'
+  places:
+  - 朴次茅斯
+  tags:
+  - 主要
+  - 外交
+  - 殖民
+  part_of:
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  references:
+  - https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+  related_events:
+  - b515391d-2337-41f7-a96a-c38b4bc3da2a
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  time_raw: 1905年9月5日
+  labels:
+    kind:
+    - event
+    code:
+    - JP15
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: f60164a6-d7c4-500d-800d-a9734f01c59f
+  title: 日本设立南满洲铁道株式会社
+  brief: 日本把从俄国取得的铁路权益交给特殊公司经营。满铁逐渐把运输、矿业、城市管理和调查活动连接起来。
+  time: '1906'
+  places:
+  - 大连
+  - 中国东北
+  tags:
+  - 次主要
+  - 殖民
+  - 铁路
+  references:
+  - https://blogs.loc.gov/international-collections/2019/02/south-manchurian-railway-company-publications-in-the-japanese-collection/
+  - https://archives.gettysburg.edu/repositories/4/archival_objects/35477
+  related_events:
+  - 22beafba-3336-5fe0-8813-98366a6dd527
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - bc80bfa0-59ad-531b-ac87-056cfb0bb21c
+  time_raw: 1906年
+  labels:
+    kind:
+    - event
+    code:
+    - JP52
+    topic:
+    - 殖民
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5f04d21c-9b42-57e0-9889-c89a779df630
+  title: 日本对德宣战并攻占青岛
+  brief: 日本利用欧洲大战出兵山东，在英军协助下攻占德租青岛。德国在山东的权益归属后来成为巴黎和会争议。
+  time: '1914'
+  places:
+  - 青岛
+  - 山东
+  tags:
+  - 次主要
+  - 战争
+  - 扩张
+  references:
+  - https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/85/32/2021758532/2021758532.pdf
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - c62f2cd9-2372-535c-8126-bebd0e0619ec
+  - db6c0d9b-ae98-5c14-92fe-2932a5de1f72
+  - b8927da4-2987-5d9e-94cd-46b3f61bc095
+  time_raw: 1914年
+  labels:
+    kind:
+    - event
+    code:
+    - JP16
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 66548b22-e708-5021-87e6-f42b7c6e9638
+  title: 米骚动与原敬组阁
+  brief: 米价飙升，引发从沿海村镇蔓延到城市的抗议。寺内内阁辞职后，原敬依托众议院多数党组阁。
+  time: '1918'
+  places:
+  - 富山
+  - 东京
+  tags:
+  - 次主要
+  - 民生
+  - 政党
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://www.ndl.go.jp/modern/e/cha3/
+  - https://www.ndl.go.jp/modern/e/cha3/description06.html
+  related_events:
+  - 8e7f58ba-fe55-5a25-9c76-27290a3e8b57
+  - 00c9cfad-47d5-57d9-a7f7-d9c15a528810
+  time_raw: 1918年
+  labels:
+    kind:
+    - event
+    code:
+    - JP17
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 8e7f58ba-fe55-5a25-9c76-27290a3e8b57
+  title: 日本出兵西伯利亚至撤出海参崴
+  brief: 日本以支援捷克斯洛伐克军团等理由向俄国远东派兵，持续驻军加重财政负担。1922年撤出海参崴，北萨哈林驻军另计。
+  time: 1918-08/1922-10
+  places:
+  - 海参崴
+  - 西伯利亚
+  tags:
+  - 次主要
+  - 战争
+  - 干涉
+  part_of:
+  - 3d6437ac-8dd3-55f4-8438-83a12790b600
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://history.state.gov/historicaldocuments/frus1918Russiav02/d73
+  related_events:
+  - 66548b22-e708-5021-87e6-f42b7c6e9638
+  time_raw: 1918年8月—1922年10月
+  labels:
+    kind:
+    - event
+    code:
+    - JP53
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 4ed47d51-4a23-5d63-8019-3ae96c673cc7
+  title: 关东大地震与震后暴力
+  brief: 地震和火灾摧毁大片城区。关于投毒和纵火的谣言扩散，朝鲜人、中国人等遭到杀害。
+  time: '1923-09-01'
+  places:
+  - 东京
+  - 横滨
+  tags:
+  - 次主要
+  - 灾害
+  - 社会
+  references:
+  - https://www.ndl.go.jp/modern/e/cha3/description11.html
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  time_raw: 1923年9月1日
+  labels:
+    kind:
+    - event
+    code:
+    - JP19
+    topic:
+    - 灾害
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 00c9cfad-47d5-57d9-a7f7-d9c15a528810
+  title: 男子普选与治安维持法并行
+  brief: 政府取消众议院男性选民的纳税门槛，同时以治安维持法打击意图改变国体或否定私有财产制度的结社。
+  time: '1925'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 权利
+  - 政党
+  references:
+  - https://www.ndl.go.jp/modern/e/cha3/description13.html
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - 66548b22-e708-5021-87e6-f42b7c6e9638
+  - 1611ed28-0117-585b-8271-9a376c8aa00e
+  time_raw: 1925年
+  labels:
+    kind:
+    - event
+    code:
+    - JP20
+    topic:
+    - 权利
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b4ee403a-8567-5847-b064-2c0b1554e5a3
+  title: 恢复金本位与昭和恐慌
+  brief: 日本按旧平价恢复黄金出口，世界萧条又压低生丝等出口品价格。养蚕农户收入锐减，政府次年重新禁止黄金出口。
+  time: 1930/1931
+  places:
+  - 日本
+  tags:
+  - 次主要
+  - 金融
+  - 农村
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://afe.easia.columbia.edu/main_pop/kpct/ct_japan.htm
+  related_events:
+  - 2b15cc03-2c31-546a-a0ff-5d822716be33
+  time_raw: 1930年—1931年
+  labels:
+    kind:
+    - event
+    code:
+    - JP18
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 1611ed28-0117-585b-8271-9a376c8aa00e
+  title: 五一五事件中首相犬养毅被杀
+  brief: 海军青年军官等闯入首相官邸行刺。继任内阁由海军将领斋藤实主持，连续由政党领袖组阁的局面中断。
+  time: '1932'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 政治
+  - 军事
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://www.ndl.go.jp/modern/e/cha4/description01.html
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - 96995c04-c121-52a5-aec8-2760fa1b5eed
+  - 00c9cfad-47d5-57d9-a7f7-d9c15a528810
+  time_raw: 1932年
+  labels:
+    kind:
+    - event
+    code:
+    - JP21
+    topic:
+    - 政治
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: cd63f762-6f64-5a02-80c7-99c80c25b784
+  title: 日本宣布退出国际联盟
+  brief: 国联拒绝承认日本扶植的伪满洲国，日本发出退会通知。多边外交未能制止对中国东北的侵占。
+  time: '1933'
+  places:
+  - 日内瓦
+  - 东京
+  tags:
+  - 主要
+  - 外交
+  - 侵略
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://history.state.gov/milestones/1921-1936/mukden-incident
+  related_events:
+  - f22b8540-5288-509e-afe2-885d9e8cf226
+  - 96995c04-c121-52a5-aec8-2760fa1b5eed
+  time_raw: 1933年
+  labels:
+    kind:
+    - event
+    code:
+    - JP22
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 67063c84-eab7-5e34-91ec-e4aa936bd7a5
+  title: 二二六事变
+  brief: 陆军青年军官率部占据东京要地，杀害多名重臣。兵变虽被镇压，军方对内阁人事的影响反而加强。
+  time: 1936-02
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 军事
+  - 政治
+  references:
+  - https://www.ndl.go.jp/modern/e/cha4/description07.html
+  related_events:
+  - 1611ed28-0117-585b-8271-9a376c8aa00e
+  - e195e876-4281-5431-a15d-f364bb4b986a
+  time_raw: 1936年2月
+  labels:
+    kind:
+    - event
+    code:
+    - JP23
+    topic:
+    - 军事
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e195e876-4281-5431-a15d-f364bb4b986a
+  title: 国家总动员法颁布
+  brief: 侵华战争扩大后，政府取得以敕令调配物资、资金和劳动力的广泛权限，战时管制深入企业与家庭。
+  time: '1938'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 战争
+  - 劳工
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 416ea6cb-ac36-5d16-8d49-72200ad61825
+  - adca7b62-33e9-5d7c-b000-5c5a1fa83968
+  time_raw: 1938年
+  labels:
+    kind:
+    - event
+    code:
+    - JP24
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: d0d45b83-9d5f-53b0-ae84-8507fd3c3da4
+  title: 日德意签署三国同盟条约
+  brief: 三国承诺在特定条件下相互援助，试图威慑美国介入。欧洲战争和东亚战场由此在同盟关系上连接起来。
+  time: 1940-09
+  places:
+  - 柏林
+  tags:
+  - 次主要
+  - 外交
+  - 同盟
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://www.nationalww2museum.org/war/articles/path-pearl-harbor
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 575565ea-6260-5b53-97ed-8bac41baf466
+  time_raw: 1940年9月
+  labels:
+    kind:
+    - event
+    code:
+    - JP26
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e538ecb3-d940-52b2-9c19-bf9eddf1b180
+  title: 苏日签订中立条约
+  brief: 两国约定在对方遭第三国进攻时保持中立，暂时缓解彼此边境压力。苏联得以集中应对西线，日本继续谋划南进。
+  time: '1941-04-13'
+  places:
+  - 莫斯科
+  tags:
+  - 次主要
+  - 外交
+  - 战争
+  references:
+  - https://avalon.law.yale.edu/wwii/s1.asp
+  related_events:
+  - 26e880a0-e816-59b5-b467-be8a0e5b3ecb
+  - b7ade219-3302-5dc7-815f-4a73db03cb6b
+  - 22b2f537-b612-5ef0-b1d2-6c3df369b372
+  - 575565ea-6260-5b53-97ed-8bac41baf466
+  time_raw: 1941年4月13日
+  labels:
+    kind:
+    - event
+    code:
+    - JP54
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 575565ea-6260-5b53-97ed-8bac41baf466
+  title: 日军进驻法属印度支那南部
+  brief: 日本取得进一步南进的基地。美国冻结日本资产，石油进口受阻，日本决策层在撤兵谈判和夺取资源区之间选择战争。
+  time: 1941-07
+  places:
+  - 西贡
+  tags:
+  - 次主要
+  - 战争
+  - 能源
+  references:
+  - https://www.ndl.go.jp/modern/e/utility/chronology.html
+  - https://history.state.gov/milestones/1937-1945/pearl-harbor
+  related_events:
+  - d0d45b83-9d5f-53b0-ae84-8507fd3c3da4
+  - 38f9b2d4-ec31-51df-978a-49058952f897
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  time_raw: 1941年7月
+  labels:
+    kind:
+    - event
+    code:
+    - JP27
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 38f9b2d4-ec31-51df-978a-49058952f897
+  title: 日军偷袭珍珠港
+  brief: 按夏威夷当地日期，日本舰载机袭击美国太平洋舰队。美国次日对日宣战，日本未能摧毁当时不在港内的航母。
+  time: '1941-12-07'
+  places:
+  - 夏威夷
+  - 珍珠港
+  tags:
+  - 主要
+  - 海军
+  - 战争
+  part_of:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/pearl-harbor
+  - https://history.state.gov/milestones/1937-1945/pearl-harbor
+  related_events:
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  time_raw: 1941年12月7日
+  labels:
+    kind:
+    - event
+    code:
+    - JP28
+    topic:
+    - 海军
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  title: 太平洋战争
+  brief: 日本对美英等国开战并迅速占领东南亚多地。海空力量消耗、商船损失和盟军反攻逐步切断资源运输，平民遭受占领、饥饿和轰炸。
+  time: 1941-12-07/1945-09-02
+  places:
+  - 太平洋
+  - 东南亚
+  tags:
+  - 主要
+  - 战争
+  - 占领
+  references:
+  - https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific
+  - https://www.nationalww2museum.org/war/articles/path-pearl-harbor
+  related_events:
+  - 8a20218d-bef1-5fd0-a977-b74d16cd707a
+  - 7fcff6ac-2a95-5f8d-bdd5-fc784a22a274
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1941年12月7日—1945年9月2日
+  labels:
+    kind:
+    - event
+    code:
+    - JP25
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 45f39f24-6d68-5268-a985-a471e83c0090
+  title: 中途岛海战
+  brief: 美军利用破译情报组织伏击，日本损失四艘主力航母，继续向中太平洋扩张的能力受到重创。
+  time: 1942-06
+  places:
+  - 中途岛
+  tags:
+  - 次主要
+  - 海军
+  - 战争
+  part_of:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  references:
+  - https://www.nationalww2museum.org/war/articles/battle-midway
+  related_events:
+  - 38f9b2d4-ec31-51df-978a-49058952f897
+  time_raw: 1942年6月
+  labels:
+    kind:
+    - event
+    code:
+    - JP29
+    topic:
+    - 海军
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 98ebf6ca-c2db-57da-96f0-46735a696165
+  title: 冲绳战役
+  brief: 美军登陆，日军依托坑道抵抗。居民在炮火、征用和日军胁迫下遭受重大伤亡，美军取得逼近日本本土的基地。
+  time: 1945-04/1945-06
+  places:
+  - 冲绳
+  tags:
+  - 次主要
+  - 战争
+  - 平民
+  part_of:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  references:
+  - https://www.war.gov/News/Feature-Stories/Story/Article/2130718/remembering-the-battle-of-okinawa/
+  - https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific
+  related_events:
+  - fbec7546-1234-50e0-9bbb-92870392399f
+  time_raw: 1945年4月—1945年6月
+  labels:
+    kind:
+    - event
+    code:
+    - JP30
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7ecc7423-199d-519d-af91-cf8e1671f585
+  title: 美国向广岛和长崎投下原子弹
+  brief: 两次核爆造成大规模平民死亡，幸存者长期承受烧伤和辐射后果。其间苏联对日宣战，日本决策层面临多重冲击。
+  time: 1945-08-06/1945-08-09
+  places:
+  - 广岛
+  - 长崎
+  tags:
+  - 主要
+  - 核武器
+  - 平民
+  part_of:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  references:
+  - https://www.un.org/en/observances/end-nuclear-tests-day/history
+  - https://visit.archives.gov/whats-on/explore-exhibits/atomic-bombing-hiroshima-and-nagasaki
+  related_events:
+  - 22b2f537-b612-5ef0-b1d2-6c3df369b372
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1945年8月6日—1945年8月9日
+  labels:
+    kind:
+    - event
+    code:
+    - JP31
+    topic:
+    - 核武器
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b732f69e-e449-52e8-af8c-c46f72c27a37
+  title: 日本天皇广播宣布接受波茨坦公告
+  brief: 前一日日本政府通告接受盟国条件，天皇录音次日播出。各战区的停火、解除武装和正式受降仍需分别落实。
+  time: '1945-08-15'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 战争
+  - 政权
+  part_of:
+  - 84adbc5b-acf1-5f2a-9ee1-1b3e602d7b0f
+  references:
+  - https://history.state.gov/historicaldocuments/frus1945v06/d488
+  - https://www1.udel.edu/History-old/figal/Hist370/text/handout16.pdf
+  - https://www.archives.gov/milestone-documents/surrender-of-japan
+  related_events:
+  - 7ecc7423-199d-519d-af91-cf8e1671f585
+  - 22b2f537-b612-5ef0-b1d2-6c3df369b372
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  time_raw: 1945年8月15日
+  labels:
+    kind:
+    - event
+    code:
+    - JP58
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 14205033-6685-5899-96d2-31ddd371afb4
+  title: 盟军占领日本与战后改革
+  brief: 以美国为主导的占领当局通过日本政府推进非军事化、土地改革和民主化。冷战加深后，经济恢复与安全合作的优先级上升。
+  time: 1945-09-02/1952-04-28
+  places:
+  - 东京
+  - 日本
+  tags:
+  - 主要
+  - 制度
+  - 占领
+  references:
+  - https://history.state.gov/milestones/1945-1952/japan-reconstruction
+  - https://www.ndl.go.jp/constitution/e/outline/00outline.html
+  related_events:
+  - 7eeeeded-906e-5202-ab5f-5ad0eb50e5cd
+  - cc112b16-43d9-416e-8bca-a99cb5c19972
+  time_raw: 1945年9月2日—1952年4月28日
+  labels:
+    kind:
+    - event
+    code:
+    - JP32
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 46d1d8dc-2bdd-524c-b99e-fb50499fe601
+  title: 第二次农地改革立法
+  brief: 政府扩大收购地主出租土地的范围，再出售给实际耕作者。许多佃农成为自耕农，地主在乡村的支配力下降。
+  time: '1946'
+  places:
+  - 日本
+  tags:
+  - 次主要
+  - 土地
+  - 农村
+  part_of:
+  - 14205033-6685-5899-96d2-31ddd371afb4
+  references:
+  - https://www.archives.go.jp/ayumi/kobetsu/s21_1946_05.html
+  - https://history.state.gov/milestones/1945-1952/japan-reconstruction
+  related_events:
+  - 00c44966-601c-5d4b-a0d3-74c1b8523973
+  time_raw: 1946年
+  labels:
+    kind:
+    - event
+    code:
+    - JP55
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9e00845b-9b04-5c84-82fe-afba256d5082
+  title: 日本国宪法施行
+  brief: 新宪法确立主权在民、象征天皇和基本人权保障。第九条规定放弃战争，后来成为自卫力量权限争论的核心。
+  time: '1947-05-03'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 制度
+  - 权利
+  part_of:
+  - 14205033-6685-5899-96d2-31ddd371afb4
+  references:
+  - https://www.ndl.go.jp/constitution/e/etc/history.html
+  - https://www.ndl.go.jp/constitution/e/outline/00outline.html
+  related_events:
+  - 8d6bd43c-2594-5720-8ee2-956476d7f47d
+  time_raw: 1947年5月3日
+  labels:
+    kind:
+    - event
+    code:
+    - JP33
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c7825069-23dc-5937-9838-e4af93983dbc
+  title: 旧金山和约与日美安保条约生效
+  brief: 和约结束日本本土的盟军占领，安保条约允许美军继续驻扎。冲绳等地仍由美国施政，中国两岸政府均未参加和会。
+  time: 1951/1952
+  places:
+  - 旧金山
+  - 日本
+  tags:
+  - 主要
+  - 外交
+  - 同盟
+  references:
+  - https://history.state.gov/milestones/1945-1952/japan-reconstruction
+  - https://www.mofa.go.jp/policy/postwar/pamph60.pdf
+  related_events:
+  - 14205033-6685-5899-96d2-31ddd371afb4
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  time_raw: 1951年—1952年
+  labels:
+    kind:
+    - event
+    code:
+    - JP34
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 9e4e9a5b-485b-530c-a65b-864ab8bc6e51
+  title: 保守政党合并与五五年体制形成
+  brief: 社会党左右两派统一后，保守阵营合并成自由民主党。自民党长期执政，社会党成为主要在野力量。
+  time: '1955'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 政治
+  - 政党
+  references:
+  - https://www.ndl.go.jp/modern/e/cha6/
+  related_events:
+  - 9e00845b-9b04-5c84-82fe-afba256d5082
+  time_raw: 1955年
+  labels:
+    kind:
+    - event
+    code:
+    - JP35
+    topic:
+    - 政治
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 410ef5a9-6ab1-577e-8566-d82ff7dfcb0a
+  title: 日本经济高速增长期
+  brief: 设备投资、技术引进和人口向城市转移推动制造业扩张。家庭消费升级，住房紧张和工业污染同时积累，石油冲击后增速放缓。
+  time: 1955/1973
+  places:
+  - 日本
+  - 太平洋工业带
+  tags:
+  - 主要
+  - 经济
+  - 工业
+  references:
+  - https://afe.easia.columbia.edu/main_pop/kpct/kp_1950-2000.htm
+  - https://afe.easia.columbia.edu/main_pop/kpct/ct_japan.htm
+  - https://www.imes.boj.or.jp/research/papers/english/me22-s1-6.pdf
+  related_events:
+  - 5c787de7-d960-43b2-8f6f-268c6e54d867
+  - 8eae0feb-3fd3-5c73-949f-38c814d2fd52
+  time_raw: 1955年—1973年
+  labels:
+    kind:
+    - event
+    code:
+    - JP36
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c09e7ba3-32a9-5a1f-b746-df3e582be58c
+  title: 水俣病正式报告
+  brief: 医院报告异常神经系统疾病。工厂废水中的甲基汞经鱼贝类进入人体，患者及渔民经历长期的病因调查和赔偿争取。
+  time: '1956'
+  places:
+  - 熊本
+  - 水俣湾
+  tags:
+  - 次主要
+  - 民生
+  - 环境
+  references:
+  - https://www.env.go.jp/en/chemi/hs/minamata2002/summary.html
+  related_events:
+  - 410ef5a9-6ab1-577e-8566-d82ff7dfcb0a
+  time_raw: 1956年
+  labels:
+    kind:
+    - event
+    code:
+    - JP37
+    topic:
+    - 民生
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a1641410-4d1c-57dc-8a11-8a96e094d593
+  title: 日美修订安保条约与安保斗争
+  brief: 新约明确美国防卫日本的义务。反对卷入战争和抗议国会表决程序的群众走上街头，条约生效后岸内阁辞职。
+  time: '1960'
+  places:
+  - 东京
+  - 华盛顿
+  tags:
+  - 主要
+  - 外交
+  - 社会运动
+  references:
+  - https://visualizingcultures.mit.edu/tokyo_1960/anp2_essay01.html
+  - https://www.mofa.go.jp/policy/postwar/pamph60.pdf
+  related_events:
+  - c7825069-23dc-5937-9838-e4af93983dbc
+  - 9e4e9a5b-485b-530c-a65b-864ab8bc6e51
+  time_raw: 1960年
+  labels:
+    kind:
+    - event
+    code:
+    - JP38
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 847140ae-aa52-5de2-86fa-2c8a7c8c2290
+  title: 东海道新干线通车
+  brief: 东京奥运会前高速铁路投入运营，扩大东海道走廊的客运能力，东京与大阪之间商务往来更加便利。
+  time: '1964'
+  places:
+  - 东京
+  - 大阪
+  tags:
+  - 次主要
+  - 交通
+  - 城市
+  references:
+  - https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201810/201810_02_en.html
+  related_events:
+  - 410ef5a9-6ab1-577e-8566-d82ff7dfcb0a
+  time_raw: 1964年
+  labels:
+    kind:
+    - event
+    code:
+    - JP39
+    topic:
+    - 交通
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 39ac2ac7-8cf8-5f7d-9748-5d0a4d661838
+  title: 日韩邦交正常化
+  brief: 两国以基本条约和配套协定建立外交关系并安排经济合作。殖民时期受害者的个人请求权如何处理，后来仍有争议。
+  time: '1965'
+  places:
+  - 东京
+  - 首尔
+  tags:
+  - 次主要
+  - 外交
+  - 殖民
+  references:
+  - https://www.presidency.ucsb.edu/documents/statement-the-president-the-treaty-basic-relations-between-japan-and-korea
+  - https://www.mofa.go.jp/policy/postwar/pamph60.pdf
+  related_events:
+  - b515391d-2337-41f7-a96a-c38b4bc3da2a
+  - c7825069-23dc-5937-9838-e4af93983dbc
+  time_raw: 1965年
+  labels:
+    kind:
+    - event
+    code:
+    - JP40
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d3e6f7e7-0e11-51d0-b4b8-77ce2689f742
+  title: 冲绳施政权归还日本
+  brief: 美国把施政权交还日本，驻日美军基地继续集中在冲绳。土地使用、噪声和安全负担持续影响地方政治。
+  time: '1972'
+  places:
+  - 冲绳
+  tags:
+  - 次主要
+  - 外交
+  - 军事
+  references:
+  - https://www.presidency.ucsb.edu/documents/statement-occasion-signing-agreement-between-the-united-states-and-japan-about-the
+  - https://www.mofa.go.jp/policy/postwar/pamph60.pdf
+  related_events:
+  - 98ebf6ca-c2db-57da-96f0-46735a696165
+  - c7825069-23dc-5937-9838-e4af93983dbc
+  time_raw: 1972年
+  labels:
+    kind:
+    - event
+    code:
+    - JP41
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5ce78aed-1ee9-5c89-b6e5-ab4af891dce0
+  title: 中日和平友好条约签署
+  brief: 两国在邦交正常化后以条约确认和平解决争端和反对霸权等原则，为随后长期经济与技术合作提供外交基础。
+  time: '1978-08-12'
+  places:
+  - 北京
+  tags:
+  - 主要
+  - 外交
+  - 贸易
+  references:
+  - https://www.cn.emb-japan.go.jp/itpr_zh/bunken_1978joyaku.html
+  related_events:
+  - 68af54a5-eb49-5962-86c2-7d6344cd93fe
+  - 346ee4e5-da86-5d8e-9439-7e5abdf18f7d
+  time_raw: 1978年8月12日
+  labels:
+    kind:
+    - event
+    code:
+    - JP56
+    topic:
+    - 外交
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 153cb5cd-9b3e-5c70-817a-01e1074a7f72
+  title: 日元升值与资产泡沫兴衰
+  brief: 广场协议后日元迅速升值，宽松信贷和土地抵押相互推动股价与地价上涨。股市先转跌，地价随后回落，银行坏账逐渐暴露。
+  time: 1985/1991
+  places:
+  - 东京
+  - 日本
+  tags:
+  - 主要
+  - 金融
+  - 土地
+  references:
+  - https://www.imes.boj.or.jp/research/papers/english/me22-s1-6.pdf
+  - https://www.boj.or.jp/en/about/press/koen_2016/ko160523a.htm
+  related_events:
+  - 410ef5a9-6ab1-577e-8566-d82ff7dfcb0a
+  time_raw: 1985年—1991年
+  labels:
+    kind:
+    - event
+    code:
+    - JP42
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: cd61e314-d318-598f-a3f2-62c6a1805190
+  title: 细川联合内阁结束自民党连续执政
+  brief: 自民党分裂并失去众议院多数，多个在野党联合推举细川护熙组阁。此后联合执政成为常见安排。
+  time: '1993'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 政治
+  - 政党
+  references:
+  - https://japan.kantei.go.jp/past_cabinet/079.html
+  - https://japan.kantei.go.jp/past_cabinet/index.html
+  related_events:
+  - 9e4e9a5b-485b-530c-a65b-864ab8bc6e51
+  time_raw: 1993年
+  labels:
+    kind:
+    - event
+    code:
+    - JP43
+    topic:
+    - 政治
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 80280c54-0e73-5a6e-92f6-d1d0558fbecf
+  title: 日本银行实施零利率政策
+  brief: 资产负债表修复和银行坏账压低信贷需求，央行把短期利率引向接近零的水平，常规降息余地趋于耗尽。
+  time: '1999'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 金融
+  - 通缩
+  references:
+  - https://www.boj.or.jp/en/about/press/koen_2016/ko160523a.htm
+  - https://www.imes.boj.or.jp/research/papers/english/me22-s1-6.pdf
+  related_events:
+  - 153cb5cd-9b3e-5c70-817a-01e1074a7f72
+  time_raw: 1999年
+  labels:
+    kind:
+    - event
+    code:
+    - JP44
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 35ab870b-9147-59f0-aa81-a3599270b9d7
+  title: 东日本大地震、海啸与福岛核事故
+  brief: 强震引发海啸，沿海聚落受毁，福岛第一核电站失去关键冷却能力。避难、除污和重建成为跨年度难题。
+  time: '2011-03-11'
+  places:
+  - 宫城
+  - 岩手
+  - 福岛
+  tags:
+  - 主要
+  - 灾害
+  - 能源
+  references:
+  - https://www.reconstruction.go.jp/english/topics/GEJE/
+  - https://www.reconstruction.go.jp/files/user/english/topics/Progress_to_date/202009_Pamphlet_fukkonojokyototorikumi_English.pdf
+  related_events:
+  - c09e7ba3-32a9-5a1f-b746-df3e582be58c
+  time_raw: 2011年3月11日
+  labels:
+    kind:
+    - event
+    code:
+    - JP45
+    topic:
+    - 灾害
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 2c7a1618-50a0-58d6-9a31-7246b944d574
+  title: 日本银行启动量化质化宽松
+  brief: 央行扩大长期国债等资产购买，试图改变物价持续低迷的预期。政策操作从短期利率转向基础货币规模。
+  time: '2013'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 金融
+  - 通缩
+  references:
+  - https://www.boj.or.jp/en/mopo/outline/ref_qqe.htm
+  related_events:
+  - 80280c54-0e73-5a6e-92f6-d1d0558fbecf
+  time_raw: 2013年
+  labels:
+    kind:
+    - event
+    code:
+    - JP46
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 454545b5-0ed1-56a8-9c23-c37db7154727
+  title: 日本国会通过安保相关法
+  brief: 立法允许在政府认定危及日本存立等条件下有限行使集体自卫权，扩大自卫队与盟友协作范围，引发合宪性争议。
+  time: '2015'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 军事
+  - 制度
+  references:
+  - https://www.mod.go.jp/en/d_act/kokusai_heiwa/pdf/legislationpeaceandsecurity.pdf
+  related_events:
+  - 9e00845b-9b04-5c84-82fe-afba256d5082
+  - a1641410-4d1c-57dc-8a11-8a96e094d593
+  time_raw: 2015年
+  labels:
+    kind:
+    - event
+    code:
+    - JP47
+    topic:
+    - 军事
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7cf091c9-ca19-5ae9-aaf9-2541cc9571e8
+  title: 日本修订国家安全保障战略
+  brief: 政府提出发展反击能力并加强远程防卫装备。防卫政策如何受专守防卫原则约束再次成为争论焦点。
+  time: '2022'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 军事
+  - 外交
+  references:
+  - https://www.mod.go.jp/en/d_policy/basis/strategy/index.html
+  related_events:
+  - 454545b5-0ed1-56a8-9c23-c37db7154727
+  - f2c4f8b8-2718-5653-81f3-938eb2056c17
+  time_raw: 2022年
+  labels:
+    kind:
+    - event
+    code:
+    - JP48
+    topic:
+    - 军事
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 5eba1bef-bb22-520a-bcbc-2250eeef441f
+  title: 日本银行宣布结束负利率政策
+  brief: 日本银行认为工资与物价形成良性循环的可能性上升，结束负利率和收益率曲线控制框架，重新以短期利率为主要工具。
+  time: '2024-03-19'
+  places:
+  - 东京
+  tags:
+  - 次主要
+  - 金融
+  - 工资
+  references:
+  - https://www.boj.or.jp/en/mopo/mpmdeci/state_2024/k240319a.htm
+  related_events:
+  - 2c7a1618-50a0-58d6-9a31-7246b944d574
+  time_raw: 2024年3月19日
+  labels:
+    kind:
+    - event
+    code:
+    - JP49
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 59b502cd-e1fa-5ca1-b81b-89e0ce7bd078
+  title: 日本银行决定加息至约0.5%
+  brief: 在工资和物价继续上涨的预期下，日本银行提高短期政策利率目标，企业借贷和浮动利率房贷的成本面临上升压力。
+  time: '2025-01-24'
+  places:
+  - 东京
+  tags:
+  - 主要
+  - 金融
+  - 工资
+  references:
+  - https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/k250124a.htm
+  related_events:
+  - 5eba1bef-bb22-520a-bcbc-2250eeef441f
+  time_raw: 2025年1月24日
+  labels:
+    kind:
+    - event
+    code:
+    - JP59
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核

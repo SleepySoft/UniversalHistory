@@ -1,0 +1,617 @@
+version: 1
+document_id: 872add51-fab4-58c2-b98c-9243667eeb5b
+events:
+- id: 0eb06011-8475-585d-83bf-8c91b2f77393
+  title: 俄罗斯共和国通过国家主权宣言
+  brief: 仍属苏联的俄罗斯共和国宣布本共和国宪法和法律在境内优先。联盟中央与最大加盟共和国开始直接争夺立法和资源支配权。
+  time: '1990-06-12'
+  places:
+  - 莫斯科
+  tags:
+  - 次主要
+  - 联邦
+  - 制度
+  references:
+  - https://seventeenmoments.web.illinois.edu/1991-2/eltsin-and-russian-sovereignty/eltsin-and-russian-sovereignty-texts/russian-state-sovereignty/
+  related_events:
+  - a86d75af-184c-5533-8cda-4c03e85d07c6
+  - ce58f571-405c-5149-b21a-9b18fd031a8a
+  time_raw: 1990年6月12日
+  labels:
+    kind:
+    - event
+    code:
+    - RF01
+    topic:
+    - 联邦
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e8aa3ecd-487f-5d5e-9be0-b80096bfbfae
+  title: 俄罗斯通知联合国延续苏联席位
+  brief: 叶利钦致函联合国秘书长，说明俄罗斯延续苏联在联合国包括安理会的成员资格，承担有关权利和义务。
+  time: '1991-12-24'
+  places:
+  - 纽约
+  tags:
+  - 次主要
+  - 外交
+  - 国际秩序
+  references:
+  - https://www.un.org/en/about-us/member-states/russian-federation
+  related_events:
+  - 6b905fae-85a2-5aa0-ba55-3aa86be211d9
+  - d6aa1613-090e-5eca-ad1b-696ce30322a9
+  time_raw: 1991年12月24日
+  labels:
+    kind:
+    - event
+    code:
+    - RF02
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: c0d4cc11-592b-5c2c-99cb-2983065efcd4
+  title: 俄罗斯放开大部分商品价格
+  brief: 政府试图以市场定价缓解短缺。商品重新出现在货架上，但价格急涨，家庭多年积蓄的购买力大幅缩水。
+  time: '1992'
+  places:
+  - 俄罗斯
+  tags:
+  - 主要
+  - 经济
+  - 民生
+  references:
+  - https://www.brookings.edu/wp-content/uploads/1994/01/1994_bpeamicro_joskow.pdf
+  - https://www.gao.gov/assets/gao-01-8.pdf
+  related_events:
+  - 6b905fae-85a2-5aa0-ba55-3aa86be211d9
+  time_raw: 1992年
+  labels:
+    kind:
+    - event
+    code:
+    - RF03
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0a40b876-78cc-5c97-90e7-25a3e53b3671
+  title: 俄罗斯推行私有化券计划
+  brief: 居民领券后可以投资企业或基金，也可出售。急需现金的家庭往往低价卖券，企业内部人得以集中控制权。
+  time: 1992/1994
+  places:
+  - 俄罗斯
+  tags:
+  - 次主要
+  - 经济
+  - 产权
+  references:
+  - https://www.gao.gov/assets/gao-01-8.pdf
+  - https://www.brookings.edu/wp-content/uploads/1994/01/1994_bpeamicro_joskow.pdf
+  related_events:
+  - c0d4cc11-592b-5c2c-99cb-2983065efcd4
+  time_raw: 1992年—1994年
+  labels:
+    kind:
+    - event
+    code:
+    - RF04
+    topic:
+    - 经济
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 433f0c90-3ada-5ea1-b160-0b76c1a1ef97
+  title: 总统与议会武装对峙及新宪法通过
+  brief: 叶利钦宣布解散议会，议会反对并另立代总统。十月军队炮击议会大厦，十二月公投通过的新宪法赋予总统广泛权力。
+  time: '1993'
+  places:
+  - 莫斯科
+  tags:
+  - 主要
+  - 制度
+  - 政治
+  references:
+  - https://1997-2001.state.gov/background_notes/russia_0697_bgn.html
+  related_events:
+  - c0d4cc11-592b-5c2c-99cb-2983065efcd4
+  time_raw: 1993年
+  labels:
+    kind:
+    - event
+    code:
+    - RF05
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 0e9a22da-89cc-5623-9e5e-8aa5d582cea2
+  title: 第一次车臣战争
+  brief: 俄军进入寻求独立的车臣，城市战造成大量平民伤亡与流离失所。停火协议安排撤军，把最终地位问题留待以后。
+  time: 1994/1996
+  places:
+  - 格罗兹尼
+  - 哈萨维尤尔
+  tags:
+  - 主要
+  - 战争
+  - 联邦
+  references:
+  - https://1997-2001.state.gov/background_notes/russia_0697_bgn.html
+  - https://www.cfr.org/backgrounders/instability-russias-north-caucasus-region
+  related_events:
+  - 433f0c90-3ada-5ea1-b160-0b76c1a1ef97
+  time_raw: 1994年—1996年
+  labels:
+    kind:
+    - event
+    code:
+    - RF06
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: a10ff6db-a2c0-5241-a19f-39e31b2be161
+  title: 俄罗斯国债与卢布危机
+  brief: 低油价、税收困难和短债滚动融资压力叠加，政府重组部分国内债务，卢布大幅贬值。银行和依赖进口的家庭直接承受损失。
+  time: 1998-08
+  places:
+  - 莫斯科
+  tags:
+  - 主要
+  - 金融
+  - 民生
+  references:
+  - https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml
+  related_events:
+  - 0a40b876-78cc-5c97-90e7-25a3e53b3671
+  time_raw: 1998年8月
+  labels:
+    kind:
+    - event
+    code:
+    - RF07
+    topic:
+    - 金融
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: a883cd28-327f-5a5b-9dff-59c322fef81c
+  title: 第二次车臣战争爆发与俄军重占格罗兹尼
+  brief: 武装人员进入达吉斯坦后，俄军再次进攻车臣并重占首府。此处只标常规攻势阶段，此后游击战和反叛乱行动延续多年。
+  time: 1999/2000
+  places:
+  - 达吉斯坦
+  - 格罗兹尼
+  tags:
+  - 主要
+  - 战争
+  - 联邦
+  references:
+  - https://www.cfr.org/backgrounders/instability-russias-north-caucasus-region
+  - https://media.defense.gov/2024/Jul/29/2003514000/-1/-1/0/20240726_CHECHNYA_1991-2000.PDF
+  related_events:
+  - 0e9a22da-89cc-5623-9e5e-8aa5d582cea2
+  - 682d5317-e7d1-53b1-ad59-ee81727a8934
+  time_raw: 1999年—2000年
+  labels:
+    kind:
+    - event
+    code:
+    - RF08
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 682d5317-e7d1-53b1-ad59-ee81727a8934
+  title: 叶利钦辞职与普京首次当选总统
+  brief: 叶利钦在1999年最后一天辞职，总理普京代行总统职务，次年赢得总统选举。恢复中央控制力成为新政府的重点。
+  time: 1999/2000
+  places:
+  - 莫斯科
+  tags:
+  - 主要
+  - 政治
+  - 政权
+  references:
+  - https://nsarchive.gwu.edu/briefing-book/russia-programs/2024-03-21/putins-first-election-march-2000
+  - https://www.cfr.org/articles/hello-welcome-back-vladimir-putin-russian-president
+  related_events:
+  - a883cd28-327f-5a5b-9dff-59c322fef81c
+  - 433f0c90-3ada-5ea1-b160-0b76c1a1ef97
+  time_raw: 1999年—2000年
+  labels:
+    kind:
+    - event
+    code:
+    - RF09
+    topic:
+    - 政治
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e00778cc-cac4-5d7f-9bf6-032708e03aba
+  title: 危机后经济恢复与能源出口增长
+  brief: 贬值使部分本国产品更有竞争力，随后油价上涨带动出口、财政收入和消费。对能源行情的依赖也使外部冲击更容易传入国内。
+  time: 1999/2008
+  places:
+  - 俄罗斯
+  tags:
+  - 主要
+  - 经济
+  - 能源
+  references:
+  - https://www.elibrary.imf.org/view/journals/001/2007/164/article-A001-en.xml
+  - https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml
+  related_events:
+  - a10ff6db-a2c0-5241-a19f-39e31b2be161
+  time_raw: 1999年—2008年
+  labels:
+    kind:
+    - event
+    code:
+    - RF11
+    topic:
+    - 经济
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 892f6a4c-5453-59e9-8de6-25c813c92e19
+  title: 设立联邦管区和总统全权代表
+  brief: 总统在最初七个联邦管区任命全权代表，督促地方执行联邦法律。中央对地区领导人和地方立法的监督加强。
+  time: '2000'
+  places:
+  - 俄罗斯
+  tags:
+  - 次主要
+  - 制度
+  - 地方治理
+  references:
+  - https://www.brookings.edu/articles/governing-russia-putins-federal-dilemmas/
+  related_events:
+  - 682d5317-e7d1-53b1-ad59-ee81727a8934
+  - 0eb06011-8475-585d-83bf-8c91b2f77393
+  time_raw: 2000年
+  labels:
+    kind:
+    - event
+    code:
+    - RF10
+    topic:
+    - 制度
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: a4785d7c-d722-5f02-873f-d05447b61890
+  title: 俄格战争与俄承认南奥塞梯、阿布哈兹独立
+  brief: 南奥塞梯周边战斗升级为俄格两军直接交战，居民大批逃离。停火后俄方承认两地独立，格鲁吉亚拒绝接受。
+  time: 2008-08
+  places:
+  - 南奥塞梯
+  - 阿布哈兹
+  - 格鲁吉亚
+  tags:
+  - 主要
+  - 战争
+  - 边界
+  references:
+  - https://www.un.org/sg/en/content/former-secretary-general/statements/2008-08-09/statement-attributable-the-spokesperson-for-the-secretary-general-the-situation-georgia
+  - https://www.un.org/sg/en/content/former-secretary-general/statements/2008-08-26/statement-attributable-the-spokesperson-for-the-secretary-general-georgia
+  related_events:
+  - 7b7b9c0e-edd6-57d2-8d4b-39b9ba8f9138
+  time_raw: 2008年8月
+  labels:
+    kind:
+    - event
+    code:
+    - RF12
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: aba0e88f-946b-56d2-a1a6-765384f5239c
+  title: 杜马选举争议、抗议与普京重任总统
+  brief: 杜马选举舞弊指控引发多轮示威。担任总理四年的普京再次当选总统，梅德韦杰夫转任总理。
+  time: 2011/2012
+  places:
+  - 莫斯科
+  tags:
+  - 次主要
+  - 政治
+  - 选举
+  references:
+  - https://odihr.osce.org/sites/default/files/f/documents/2/c/90461.pdf
+  - https://www.cfr.org/articles/hello-welcome-back-vladimir-putin-russian-president
+  related_events:
+  - 682d5317-e7d1-53b1-ad59-ee81727a8934
+  time_raw: 2011年—2012年
+  labels:
+    kind:
+    - event
+    code:
+    - RF13
+    topic:
+    - 政治
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 7b7b9c0e-edd6-57d2-8d4b-39b9ba8f9138
+  title: 俄罗斯吞并克里米亚
+  brief: 俄军控制半岛要地，当地举行公投，俄方随后宣布并入。联合国大会第68/262号决议重申乌克兰领土完整，认定公投不能改变半岛地位。
+  time: 2014-03
+  places:
+  - 克里米亚
+  - 塞瓦斯托波尔
+  tags:
+  - 主要
+  - 战争
+  - 边界
+  references:
+  - https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf?ln=en
+  - https://www.cfr.org/articles/ukraines-struggle-independence-russias-shadow
+  - https://digitallibrary.un.org/record/767565?ln=en
+  related_events:
+  - 6b905fae-85a2-5aa0-ba55-3aa86be211d9
+  - 1a7c98bd-48d6-589b-95c8-0b6c34e66ceb
+  time_raw: 2014年3月
+  labels:
+    kind:
+    - event
+    code:
+    - RF14
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 1a7c98bd-48d6-589b-95c8-0b6c34e66ceb
+  title: 顿巴斯武装冲突爆发
+  brief: 获俄罗斯支持的武装力量夺取政府建筑，乌克兰政府出兵应对。战线穿过人口密集的工业区，居民长期面临炮击和迁徙。
+  time: 2014-04
+  places:
+  - 顿涅茨克
+  - 卢甘斯克
+  tags:
+  - 主要
+  - 战争
+  - 民生
+  references:
+  - https://www.cfr.org/articles/ukraines-struggle-independence-russias-shadow
+  - https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine
+  related_events:
+  - 7b7b9c0e-edd6-57d2-8d4b-39b9ba8f9138
+  - fecaa3b9-614f-5c6f-b817-5bdf69d70e85
+  time_raw: 2014年4月
+  labels:
+    kind:
+    - event
+    code:
+    - RF15
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: fecaa3b9-614f-5c6f-b817-5bdf69d70e85
+  title: 明斯克协议执行措施达成
+  brief: 协议把停火、撤出重武器、地方选举和恢复边界控制联系起来。各方对履行顺序和安全条件分歧严重，战斗未能长期停止。
+  time: 2015-02
+  places:
+  - 明斯克
+  - 顿巴斯
+  tags:
+  - 次主要
+  - 外交
+  - 停火
+  references:
+  - https://peacemaker.un.org/en/node/8827
+  - https://www.cfr.org/articles/ukraines-struggle-independence-russias-shadow
+  related_events:
+  - 1a7c98bd-48d6-589b-95c8-0b6c34e66ceb
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2015年2月
+  labels:
+    kind:
+    - event
+    code:
+    - RF16
+    topic:
+    - 外交
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 617672f5-36cb-5735-a0ef-4f55123b7dba
+  title: 俄罗斯修宪调整总统任期规则
+  brief: 修正案调整国家机构权限并设置任期计算例外，使符合条件的现任或前任总统可不计修宪前已任届数再次参选。
+  time: '2020'
+  places:
+  - 俄罗斯
+  tags:
+  - 主要
+  - 制度
+  - 政治
+  references:
+  - https://www.venice.coe.int/webforms/documents/default.aspx?pdffile=CDL-REF%282020%29066-e
+  related_events:
+  - 433f0c90-3ada-5ea1-b160-0b76c1a1ef97
+  - aba0e88f-946b-56d2-a1a6-765384f5239c
+  time_raw: 2020年
+  labels:
+    kind:
+    - event
+    code:
+    - RF17
+    topic:
+    - 制度
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  title: 俄罗斯全面入侵乌克兰
+  brief: 俄军从多个方向越境进攻，战事从顿巴斯扩大到乌克兰多地。联合国大会通过第ES-11/1号决议，要求俄罗斯撤军。日期只标全面入侵开始。
+  time: '2022-02-24'
+  places:
+  - 乌克兰
+  - 基辅
+  - 哈尔科夫
+  tags:
+  - 主要
+  - 战争
+  - 国际秩序
+  references:
+  - https://mandates.un.org/mandate/A/RES/ES-11/1
+  - https://dppa.un.org/en/speeches-and-statements/three-years-since-russias-full-scale-invasion-of-ukraine-dicarlo-calls
+  related_events:
+  - 1a7c98bd-48d6-589b-95c8-0b6c34e66ceb
+  - fecaa3b9-614f-5c6f-b817-5bdf69d70e85
+  time_raw: 2022年2月24日
+  labels:
+    kind:
+    - event
+    code:
+    - RF18
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: a5f26cc3-dddb-5bc5-9035-d365d5d78722
+  title: 欧盟决定将部分俄银行排除出SWIFT
+  brief: 欧盟禁止向指定俄罗斯银行提供金融报文服务。跨境付款需要寻找其他渠道，措施并未切断所有俄罗斯银行的对外结算。
+  time: 2022-03
+  places:
+  - 布鲁塞尔
+  - 俄罗斯
+  tags:
+  - 次主要
+  - 金融
+  - 制裁
+  references:
+  - https://ec.europa.eu/commission/presscorner/detail/en/ip_22_1484
+  - https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/
+  related_events:
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2022年3月
+  labels:
+    kind:
+    - event
+    code:
+    - RF19
+    topic:
+    - 金融
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 1dcfd1c1-d38d-50a1-b53c-0108b3444910
+  title: 黑海粮食倡议实施与终止
+  brief: 联合国和土耳其斡旋，乌克兰港口恢复一定规模的海运粮食出口。俄罗斯退出后相关安全安排终止，进口国再次面临运输风险。
+  time: 2022-07/2023-07
+  places:
+  - 伊斯坦布尔
+  - 敖德萨
+  - 黑海
+  tags:
+  - 次主要
+  - 粮食
+  - 外交
+  references:
+  - https://www.un.org/en/black-sea-grain-initiative/faq
+  - https://www.un.org/black-sea-grain-initiative
+  - https://unsdg.un.org/latest/stories/un-chief-regrets-russia%E2%80%99s-decision-withdraw-grain-deal
+  related_events:
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2022年7月—2023年7月
+  labels:
+    kind:
+    - event
+    code:
+    - RF20
+    topic:
+    - 粮食
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: e553f6f8-a513-5c18-b4c6-89a6095ea396
+  title: 俄罗斯宣布吞并乌克兰四州
+  brief: 俄方在占领区组织所谓公投并宣布并入四州，当时并未实际控制各州全部领土。联合国大会谴责这一企图并要求撤销相关决定。
+  time: 2022-09
+  places:
+  - 顿涅茨克
+  - 卢甘斯克
+  - 扎波罗热
+  - 赫尔松
+  tags:
+  - 次主要
+  - 战争
+  - 边界
+  references:
+  - https://mandates.un.org/mandate/A/RES/ES-11/4
+  related_events:
+  - 7b7b9c0e-edd6-57d2-8d4b-39b9ba8f9138
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2022年9月
+  labels:
+    kind:
+    - event
+    code:
+    - RF21
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 56b7afd6-4e0c-5e85-af22-a9f0bc298ba7
+  title: 俄军集中打击乌克兰能源设施
+  brief: 发电和输电设施遭到多轮袭击，停电进一步影响供水、供暖和医疗。能源系统修复与居民过冬保障成为紧迫问题。
+  time: '2024'
+  places:
+  - 乌克兰
+  tags:
+  - 次主要
+  - 战争
+  - 民生
+  references:
+  - https://ukraine.un.org/en/278995-attacks-ukraine%E2%80%99s-electricity-infrastructure-threaten-key-aspects-life-winter-approaches-%E2%80%93
+  related_events:
+  - 25f6222e-69b0-5cc0-9bb5-699664e125d3
+  time_raw: 2024年
+  labels:
+    kind:
+    - event
+    code:
+    - RF22
+    topic:
+    - 战争
+    importance:
+    - 次主要
+    review:
+    - 待复核

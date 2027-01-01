@@ -1,0 +1,402 @@
+version: 1
+document_id: e6500d4c-d96b-537a-a438-c122693684ca
+events:
+- id: 49316f52-6431-5c7d-b93d-8a5d6c25b67a
+  title: 北方战争结束与俄罗斯帝国宣告成立
+  brief: 彼得一世在对瑞典的战争中夺得波罗的海出海口，战后接受皇帝称号。新都圣彼得堡成为联通西欧的港口和权力中心。
+  time: '1721'
+  places:
+  - 圣彼得堡
+  - 波罗的海
+  tags:
+  - 主要
+  - 建国
+  - 战争
+  references:
+  - https://www.prlib.ru/history/619684
+  time_raw: 1721年
+  labels:
+    kind:
+    - event
+    code:
+    - RU01
+    topic:
+    - 建国
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 7e8bd4a6-d27e-592c-99cf-bf7d93729155
+  title: 拿破仑侵俄与法军撤退
+  brief: 法军深入俄境并占领莫斯科，却未能迫使沙皇议和。补给困难、俄军追击和严寒使撤退演变成灾难。
+  time: '1812'
+  places:
+  - 斯摩棱斯克
+  - 莫斯科
+  - 别列津纳河
+  tags:
+  - 主要
+  - 战争
+  - 后勤
+  references:
+  - https://www.prlib.ru/history/618922
+  - https://www.prlib.ru/node/619764
+  related_events:
+  - 49316f52-6431-5c7d-b93d-8a5d6c25b67a
+  time_raw: 1812年
+  labels:
+    kind:
+    - event
+    code:
+    - RU02
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 53cf6a7f-62d8-5794-865c-90aa0f208523
+  title: 十二月党人起义
+  brief: 部分军官利用皇位继承危机发动起义，试图改变专制制度。起义被镇压，废除农奴制和改革政体的诉求仍在流传。
+  time: '1825'
+  places:
+  - 圣彼得堡
+  tags:
+  - 次主要
+  - 政治
+  - 军事
+  references:
+  - https://www.prlib.ru/history/619844
+  related_events:
+  - 7e8bd4a6-d27e-592c-99cf-bf7d93729155
+  time_raw: 1825年
+  labels:
+    kind:
+    - event
+    code:
+    - RU03
+    topic:
+    - 政治
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: d12f6eb2-6490-5696-8e45-eb9b82017c49
+  title: 克里米亚战争
+  brief: 俄国与奥斯曼帝国开战，英法等国介入。围城战暴露俄军交通和补给弱点，巴黎和约限制俄国在黑海的军事力量。
+  time: 1853/1856
+  places:
+  - 塞瓦斯托波尔
+  - 克里米亚
+  tags:
+  - 主要
+  - 战争
+  - 外交
+  references:
+  - https://www.prlib.ru/history/619634
+  - https://www.prlib.ru/history/619130
+  related_events:
+  - 327d755a-fb94-563b-a02c-aaac5631df02
+  time_raw: 1853年—1856年
+  labels:
+    kind:
+    - event
+    code:
+    - RU04
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: e8a17ca7-4df5-521a-b062-06c14ae16c2a
+  title: 俄军在海参崴设立军哨
+  brief: 俄国向日本海沿岸推进并设立军哨，同年中俄北京条约划定乌苏里江以东地区归属。港口后来成为俄国远东海军基地。
+  time: '1860'
+  places:
+  - 海参崴
+  tags:
+  - 次主要
+  - 扩张
+  - 港口
+  references:
+  - https://www.prlib.ru/history/619354
+  - https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs064.pdf
+  - https://hd.housedivided.dickinson.edu/node/32392
+  related_events:
+  - 83618943-a1da-5407-a63a-b2ab3a99f729
+  - 034325f4-403c-5964-ace7-0d6fada7900d
+  - 418e7f45-5d19-5484-a9e6-a962913584de
+  time_raw: 1860年
+  labels:
+    kind:
+    - event
+    code:
+    - RU07
+    topic:
+    - 扩张
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 327d755a-fb94-563b-a02c-aaac5631df02
+  title: 亚历山大二世宣布废除农奴制
+  brief: 原属地主的农奴获得人身自由，取得份地却往往需要承担赎金，村社仍限制土地处置。法律解放没有消除农村贫困。
+  time: '1861'
+  places:
+  - 俄罗斯帝国
+  tags:
+  - 主要
+  - 土地
+  - 改革
+  references:
+  - https://www.prlib.ru/history/619069
+  - https://library.law.yale.edu/news/monuments-imperial-russian-law-emancipation-serfs
+  related_events:
+  - d12f6eb2-6490-5696-8e45-eb9b82017c49
+  - c29f7c7f-d4fd-566c-933f-a996afbb1160
+  time_raw: 1861年
+  labels:
+    kind:
+    - event
+    code:
+    - RU05
+    topic:
+    - 土地
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: c29f7c7f-d4fd-566c-933f-a996afbb1160
+  title: 地方自治和司法改革
+  brief: 地方自治机构开始分担道路、学校和医疗事务，司法改革引入公开审判与陪审制度。贵族在地方仍占优势。
+  time: '1864'
+  places:
+  - 俄罗斯帝国
+  tags:
+  - 次主要
+  - 制度
+  - 改革
+  references:
+  - https://www.prlib.ru/history/618939
+  - https://orb.binghamton.edu/dissertation_and_theses/196/
+  related_events:
+  - 327d755a-fb94-563b-a02c-aaac5631df02
+  time_raw: 1864年
+  labels:
+    kind:
+    - event
+    code:
+    - RU06
+    topic:
+    - 制度
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 0221581a-f84b-5ea3-8670-6169153ab223
+  title: 亚历山大二世遇刺
+  brief: 民意党成员以炸弹刺杀沙皇。亚历山大三世继位后加强警察和行政控制，改革与革命两条道路的冲突加深。
+  time: '1881'
+  places:
+  - 圣彼得堡
+  tags:
+  - 次主要
+  - 政治
+  - 社会运动
+  references:
+  - https://history.state.gov/historicaldocuments/frus1881/d617
+  - https://www.prlib.ru/item/459605
+  related_events:
+  - 327d755a-fb94-563b-a02c-aaac5631df02
+  - c29f7c7f-d4fd-566c-933f-a996afbb1160
+  time_raw: 1881年
+  labels:
+    kind:
+    - event
+    code:
+    - RU08
+    topic:
+    - 政治
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 418e7f45-5d19-5484-a9e6-a962913584de
+  title: 西伯利亚大铁路建设
+  brief: 铁路分段向太平洋延伸，便利移民、运粮和调兵。早期捷径经过中国东北，直到阿穆尔线建成才有全程在俄境内的线路。
+  time: 1891/1916
+  places:
+  - 车里雅宾斯克
+  - 海参崴
+  - 西伯利亚
+  tags:
+  - 主要
+  - 交通
+  - 移民
+  references:
+  - https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/development/trans-siberian-railroad
+  related_events:
+  - e8a17ca7-4df5-521a-b062-06c14ae16c2a
+  - 4cf0b273-56f5-5284-8c09-cd6d2ed1d1e5
+  time_raw: 1891年—1916年
+  labels:
+    kind:
+    - event
+    code:
+    - RU09
+    topic:
+    - 交通
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: bc80bfa0-59ad-531b-ac87-056cfb0bb21c
+  title: 俄国取得中东铁路筑路权与旅大租借权
+  brief: 俄国先取得经中国东北修筑铁路的权利，又租借旅顺、大连湾。铁路和军港把俄国远东利益进一步引向辽东。
+  time: 1896/1898
+  places:
+  - 哈尔滨
+  - 旅顺
+  - 大连
+  tags:
+  - 次主要
+  - 扩张
+  - 铁路
+  references:
+  - https://www.prlib.ru/item/687662
+  - https://www.prlib.ru/afisha/1183640
+  - https://www.loc.gov/collections/meeting-of-frontiers/articles-and-essays/development/trans-siberian-railroad
+  related_events:
+  - 418e7f45-5d19-5484-a9e6-a962913584de
+  - 07cc0146-15d7-5c8d-bbb4-b25705bcccd0
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  time_raw: 1896年—1898年
+  labels:
+    kind:
+    - event
+    code:
+    - RU10
+    topic:
+    - 扩张
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 9f6de9ca-1419-56e5-8a9e-cd93cbc8b6d6
+  title: 俄国第一次革命与国家杜马出现
+  brief: 请愿群众遭军队射击后，罢工、农村骚动和军队哗变扩大。沙皇承诺民权与议会，随后解散杜马并改变选举规则。
+  time: 1905/1907
+  places:
+  - 圣彼得堡
+  - 莫斯科
+  tags:
+  - 主要
+  - 革命
+  - 议会
+  references:
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958467/pdf/1914-1918-Online-revolution_of_1905_russian_empire-2014-10-08.pdf
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958240/pdf/1914-1918-Online-duma-2014-10-08.pdf
+  related_events:
+  - 98e4ded0-81db-504c-adaf-359e6d06f966
+  - 53cf6a7f-62d8-5794-865c-90aa0f208523
+  time_raw: 1905年—1907年
+  labels:
+    kind:
+    - event
+    code:
+    - RU11
+    topic:
+    - 革命
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: 74b36de2-de88-5a48-809a-319cfd30d6aa
+  title: 斯托雷平土地改革启动
+  brief: 政府允许农户退出村社、把份地转为私人持有，鼓励形成独立农场。土地不足和贫富差距仍困扰乡村。
+  time: '1906'
+  places:
+  - 俄罗斯帝国
+  tags:
+  - 次主要
+  - 土地
+  - 农业
+  references:
+  - https://www.prlib.ru/history/619744
+  - https://tile.loc.gov/storage-services/master/frd/frdcstdy/ru/russiacountrystu00curt/russiacountrystu00curt.pdf
+  related_events:
+  - 327d755a-fb94-563b-a02c-aaac5631df02
+  - 9f6de9ca-1419-56e5-8a9e-cd93cbc8b6d6
+  time_raw: 1906年
+  labels:
+    kind:
+    - event
+    code:
+    - RU12
+    topic:
+    - 土地
+    importance:
+    - 次主要
+    review:
+    - 待复核
+- id: 16f3b094-e944-5d42-a8f6-173aac8b539c
+  title: 帝俄参加第一次世界大战
+  brief: 总动员抽走农村劳力，前线损失与铁路拥塞加重城市供应困难。沙皇亲任最高统帅后更直接地承担战败责任。
+  time: 1914-08/1917-03
+  places:
+  - 东普鲁士
+  - 加利西亚
+  - 彼得格勒
+  tags:
+  - 主要
+  - 战争
+  - 民生
+  references:
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959446/pdf/1914-1918-Online-russian_empire-2014-11-30.pdf
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959681/pdf/1914-1918-Online-revolutions_russian_empire-2014-10-08.pdf
+  related_events:
+  - 9f6de9ca-1419-56e5-8a9e-cd93cbc8b6d6
+  - 5f84e6c5-7353-5137-be78-499f901edb2f
+  - b8927da4-2987-5d9e-94cd-46b3f61bc095
+  time_raw: 1914年8月—1917年3月
+  labels:
+    kind:
+    - event
+    code:
+    - RU13
+    topic:
+    - 战争
+    importance:
+    - 主要
+    review:
+    - 待复核
+- id: b99a6048-a5d5-5f65-8051-9b7fb7e363f6
+  title: 二月革命与尼古拉二世退位
+  brief: 俄历二月，女工示威、罢工和驻军倒戈使沙皇失去首都控制。临时政府与工兵代表苏维埃并立，战争和土地问题悬而未决。
+  time: 1917-03
+  places:
+  - 彼得格勒
+  - 普斯科夫
+  tags:
+  - 主要
+  - 革命
+  - 政权
+  references:
+  - https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959681/pdf/1914-1918-Online-revolutions_russian_empire-2014-10-08.pdf
+  - https://origins.osu.edu/connecting-history/international-womens-day
+  related_events:
+  - 16f3b094-e944-5d42-a8f6-173aac8b539c
+  - 5f84e6c5-7353-5137-be78-499f901edb2f
+  time_raw: 1917年3月
+  labels:
+    kind:
+    - event
+    code:
+    - RU14
+    topic:
+    - 革命
+    importance:
+    - 主要
+    review:
+    - 待复核

@@ -8,6 +8,13 @@ from universal_history.chrono.projection import project
 from universal_history.service.file_library import AllowedFileLibrary
 
 ROOT = Path(__file__).resolve().parents[1] / "depot"
+WORLD_PATHS = {
+    "US": "世界史/美国/美国近现代事件.yaml",
+    "JP": "世界史/日本/日本近现代事件.yaml",
+    "RU": "世界史/俄罗斯/帝俄近代事件.yaml",
+    "SU": "世界史/苏联/苏联事件.yaml",
+    "RF": "世界史/俄罗斯/俄罗斯联邦事件.yaml",
+}
 
 
 class TestDepot(TestCase):
@@ -86,6 +93,31 @@ class TestDepot(TestCase):
         self.assertEqual([self.records[u].title() for u in by_code["W05"].all_tags("part_of")],
                          ["朝鲜战争"])
 
+    def test_modern_world_events(self):
+        by_code = {}
+        for prefix, path in WORLD_PATHS.items():
+            for event in self.files[path]:
+                code = event.first_tag("code")
+                self.assertRegex(code, "^" + prefix + r"[0-9]+$")
+                self.assertNotIn(code, by_code)
+                by_code[code] = event
+                self.assertEqual(event.first_tag("kind"), "event")
+                self.assertTrue(event.has_time() and event.brief(), code)
+                self.assertLessEqual(event.since, event.until, code)
+                self.assertTrue(event.all_tags("references"), code)
+                for uid in event.all_tags("part_of"):
+                    parent = self.records[uid]
+                    self.assertLessEqual(parent.since, event.since, code)
+                    self.assertLessEqual(event.until, parent.until, code)
+                    self.assertNotEqual((parent.since, parent.until), (event.since, event.until), code)
+
+        for code, target in [("RU14", "SU01"), ("SU36", "RF02"), ("JP25", "US27"),
+                             ("JP14", "RU10"), ("US60", "N29"), ("JP51", "Q109")]:
+            related = by_code[code].all_tags("related_events")
+            self.assertIn(target, [self.records[u].first_tag("code") for u in related])
+        self.assertEqual(by_code["SU01"].since.month, 11)
+        self.assertEqual(by_code["RU14"].since.month, 3)
+
     def test_modern_people_and_event_ownership(self):
         folder = "中国史/近现代史/"
         people = list(self.files[folder + "近现代人物.yaml"])
@@ -100,8 +132,9 @@ class TestDepot(TestCase):
         qing = {p.title() for p in self.files["中国史/历代史/11-清朝-人物.yaml"]}
         self.assertFalse(qing.intersection(p.title() for p in people))
         links = set()
-        for name in ("建国前", "建国后", "建国后战争与冲突"):
-            for event in self.files[folder + name + ".yaml"]:
+        paths = [folder + name + ".yaml" for name in ("建国前", "建国后", "建国后战争与冲突")]
+        for path in paths + list(WORLD_PATHS.values()):
+            for event in self.files[path]:
                 ids = event.all_tags("person_ids")
                 self.assertEqual(len(ids), len(set(ids)))
                 self.assertEqual(event.all_tags("people"), [self.records[u].title() for u in ids])
