@@ -3,44 +3,105 @@ document_id: fa617ee6-0bf0-57d1-b89a-5bdb6a96bce3
 events:
 - id: c7060f2a-90db-4c39-8f69-2e6638e00e8f
   title: 耶稣诞生，基督教建立
-  brief: 现代学界一般认为耶稣生于约公元前4年，具体年份尚有争议；公元纪年以传统推定的耶稣诞生年为公元1年，不存在公元0年。
+  brief: 现代学界一般认为耶稣生于约公元前4年，具体年份尚有争议；公元纪年以传统推定的耶稣诞生年为公元1年，不存在公元0年。其传道活动集中在加利利和犹太地区，遇难后门徒在耶路撒冷形成弥赛亚运动，逐渐从犹太教中分化。
   time: '-0003'
+  places:
+  - 伯利恒
+  - 耶路撒冷
+  - 加利利
   people:
   - 耶稣
   organizations:
   - 基督教
+  tags:
+  - 基督教
+  - 源流
+  references:
+  - https://www.britannica.com/biography/Jesus
+  - https://www.britannica.com/topic/Christianity
+  related_events:
+  - 1ca3ec46-4a21-5fc7-aaf7-9ed7fa6462c6
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  - a9a585c8-6a7a-5b9f-b5e4-50145f9580aa
   time_raw: 约公元前4年
   labels:
     kind:
     - event
     review:
     - 出处待核
+    code:
+    - RC01
 - id: 98617a2a-d6fb-4100-848b-95fd82c1ddd1
   title: 旧约开始编写
-  time: 公元前1500年左右
+  brief: 希伯来圣经（塔纳赫）由律法、先知书和文集组成；传统称摩西五经始于约公元前1500年，学界一般将其成书放在公元前一千纪，经历多阶段口传、编辑和正典化，约在公元2世纪前后定型。
+  time: -1499~
+  places:
+  - 以色列
+  - 耶路撒冷
+  tags:
+  - 犹太教
+  - 经典
+  references:
+  - https://en.wikipedia.org/wiki/Hebrew_Bible
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - a2e90833-b2f0-579c-a316-3500da4e17cd
+  - ef59b988-a267-41b4-afdb-373e09b1594d
+  time_raw: 公元前1500年左右
   labels:
     kind:
     - event
     review:
     - 出处待核
+    code:
+    - RJ02
 - id: ef59b988-a267-41b4-afdb-373e09b1594d
   title: 犹太教产生
+  brief: 传统叙事以亚伯拉罕与上帝立约、出埃及和西奈启示为起点；现代史学通常把以色列宗教的形成放在公元前第二千纪末至前一千纪，经历王国时期、巴比伦之囚和第二圣殿时期逐步成形。
   time: '-1999'
+  places:
+  - 以色列
+  - 耶路撒冷
   organizations:
   - 犹太教
+  tags:
+  - 犹太教
+  - 源流
   references:
-  - https://baike.baidu.com/item/%E7%8A%B9%E5%A4%AA%E6%95%99
+  - https://www.britannica.com/topic/Judaism
+  - https://en.wikipedia.org/wiki/Judaism
+  related_events:
+  - 98617a2a-d6fb-4100-848b-95fd82c1ddd1
+  - a2e90833-b2f0-579c-a316-3500da4e17cd
   time_raw: 公元前2000年
   labels:
     kind:
     - event
     review:
     - 待复核
+    code:
+    - RJ01
 - id: 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
   title: 伊斯兰教建立
+  brief: 7世纪初，穆罕默德在阿拉伯半岛麦加和麦地那传播一神信仰；622年希吉拉成为伊斯兰历元年，632年后经阿拉伯征服和哈里发国家扩展为跨洲宗教。
   time: 7世纪~
+  places:
+  - 麦加
+  - 麦地那
   organizations:
   - 伊斯兰教
+  tags:
+  - 伊斯兰教
+  - 源流
+  references:
+  - https://www.britannica.com/topic/Islam
+  related_events:
+  - 1dfb4205-58aa-4251-8b37-72f27f0f3571
+  - 9ab92a0d-b450-52ee-b50d-438bd556dbcb
+  - bb2404f7-9d11-5d4d-94bf-2ed2610c2824
+  - d60e2818-4128-550d-81ab-326467fcb597
+  - dcb5609b-f00b-582a-aa37-8f95081d5182
   time_raw: 约7世纪
   labels:
     kind:
@@ -49,11 +110,25 @@ events:
     - 出处待核
     original_time:
     - 七世纪初
+    code:
+    - RI01
 - id: 1dfb4205-58aa-4251-8b37-72f27f0f3571
   title: 穆罕默德
+  brief: 麦加商人，约610年报告首次接受启示，622年迁往麦地那（希吉拉），632年去世前统一阿拉伯半岛大部；伊斯兰教传统以他为最后先知。
   time: 0570~/0632-06-08
+  places:
+  - 麦加
+  - 麦地那
   people:
   - 穆罕默德
+  tags:
+  - 伊斯兰教
+  - 人物
+  references:
+  - https://www.britannica.com/biography/Muhammad
+  related_events:
+  - 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  - 9ab92a0d-b450-52ee-b50d-438bd556dbcb
   time_raw: 约570年－632年6月8日
   focus: people
   labels:
@@ -61,25 +136,68 @@ events:
     - person
     review:
     - 出处待核
+    code:
+    - RIP01
 - id: 22cf7d48-79e4-4c2a-996a-e910d4711f86
   title: 东正教创立
+  brief: 1054年罗马教宗使节与君士坦丁堡牧首互相绝罚，东西教会大分裂；东部教会形成以东正教为主的牧首共融体系。此前431年以弗所公会议和451年迦尔西顿公会议已使东方教会、东方正统教会与帝国教会分流。
   time: 11世纪
+  places:
+  - 君士坦丁堡
+  - 罗马
   people:
   - 东罗马
   organizations:
   - 东正教
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://www.britannica.com/topic/Eastern-Orthodoxy
+  - https://en.wikipedia.org/wiki/East%E2%80%93West_Schism
+  related_events:
+  - 1d86562a-73d2-5d16-beb5-70cae8fad0ca
+  - 49b54934-5a89-5edb-a4e9-9cf933c4b35f
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - 7a26f685-be6e-555c-868e-ecfdeff85ad2
+  - c7060f2a-90db-4c39-8f69-2e6638e00e8f
   focus: organization
   labels:
     kind:
     - event
     review:
     - 出处待核
+    code:
+    - RC02
 - id: 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
   title: 新教诞生
-  brief: 通常以1517年马丁·路德发表《九十五条论纲》为宗教改革和新教兴起的起点；1529年施派尔帝国议会的抗议者得名“Protestant”。
+  brief: 通常以1517年马丁·路德发表《九十五条论纲》为宗教改革和新教兴起的起点；1529年施派尔帝国议会的抗议者得名“Protestant”。此后形成信义宗、归正宗、安立甘宗、再洗礼派等分支。
   time: '1517'
+  places:
+  - 维滕贝格
+  - 欧洲
   organizations:
   - 新教
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://www.britannica.com/topic/Protestantism
+  - https://en.wikipedia.org/wiki/Reformation
+  related_events:
+  - 0415cc9e-b4b2-576a-9ac4-1358c8d805a4
+  - 13122f86-e37a-5b7f-b810-2997e63fd8d1
+  - 1d86562a-73d2-5d16-beb5-70cae8fad0ca
+  - 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  - 4774c45a-f8d1-52cc-a491-00ec31b2ca5c
+  - 6cc957b5-457d-52b7-8a39-2fb71822bef3
+  - 6fceb744-20b2-5776-a9a3-8ffd8fc2b384
+  - 7a2ff734-6aac-5779-a174-07781e431bce
+  - bd4ec4a7-e0dc-5710-8e82-e7ddda4002ff
+  - d89432e4-4f4e-545e-92dc-a87611e118d1
+  - db499638-e2da-5a1d-bd93-de56d8185036
+  - dde85bcc-52db-5b39-b76a-f572d3868f05
+  - e51bd9f3-e848-518d-a67e-c00d2aa09111
   time_raw: 1517年
   focus: organization
   labels:
@@ -87,11 +205,26 @@ events:
     - event
     review:
     - 出处待核
+    code:
+    - RC03
 - id: 58468c42-0a06-4cd3-b3e1-abfd9f4c8fe2
   title: 佛教创立
+  brief: 传统纪年称释迦牟尼约公元前565年（一说前563年）出生，现代学界多将佛陀活动期定在公元前5至前4世纪；佛教在恒河流域沙门思潮中形成，后分为部派与大乘传统。
   time: '-0564'
+  places:
+  - 印度
+  - 恒河流域
   organizations:
   - 佛教
+  tags:
+  - 佛教
+  - 源流
+  references:
+  - https://www.britannica.com/topic/Buddhism
+  - https://en.wikipedia.org/wiki/Buddhism
+  related_events:
+  - 6052a317-bffb-5f1e-85fa-1d36d3da1b96
+  - f2904d03-87da-515b-ba53-491abb6a31b2
   time_raw: 公元前565年
   focus: organization
   labels:
@@ -99,3 +232,2130 @@ events:
     - event
     review:
     - 出处待核
+    code:
+    - RB01
+- id: a2e90833-b2f0-579c-a316-3500da4e17cd
+  title: 巴比伦之囚与第二圣殿时期
+  brief: 前586年新巴比伦攻陷耶路撒冷、毁第一圣殿，犹太精英被掳巴比伦；前539年波斯灭巴比伦后允许部分人返回，前516年重建第二圣殿。流散与圣殿并存，律法、会堂和文士传统逐渐成为宗教核心。
+  time: -0585/0070
+  places:
+  - 耶路撒冷
+  - 巴比伦
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Babylonian_captivity
+  - https://en.wikipedia.org/wiki/Second_Temple_Judaism
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - 8ecca0cf-f7fe-52d4-b4e5-06a82fa793a3
+  - 98617a2a-d6fb-4100-848b-95fd82c1ddd1
+  - ef59b988-a267-41b4-afdb-373e09b1594d
+  time_raw: 公元前586年—公元70年
+  labels:
+    kind:
+    - event
+    code:
+    - RJ03
+    review:
+    - 待复核
+- id: 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  title: 第二圣殿毁灭与拉比犹太教兴起
+  brief: 罗马军队镇压犹太起义并毁耶路撒冷第二圣殿；以法利赛传统为基础的拉比在雅夫内等地建立律法学校，以《托拉》《塔木德》和会堂崇拜取代圣殿祭祀，拉比犹太教成为主流。
+  time: '0070'
+  places:
+  - 耶路撒冷
+  - 雅夫内
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Rabbinic_Judaism
+  - https://en.wikipedia.org/wiki/Second_Temple_Judaism
+  related_events:
+  - 1ca3ec46-4a21-5fc7-aaf7-9ed7fa6462c6
+  - 8d4ad320-6ff8-5a41-a25f-3fb9d2c76c16
+  - 8ecca0cf-f7fe-52d4-b4e5-06a82fa793a3
+  - 98617a2a-d6fb-4100-848b-95fd82c1ddd1
+  - a2e90833-b2f0-579c-a316-3500da4e17cd
+  - c7060f2a-90db-4c39-8f69-2e6638e00e8f
+  - fbd78336-39fa-502b-9f62-5a409792cc32
+  time_raw: 公元70年
+  labels:
+    kind:
+    - event
+    code:
+    - RJ04
+    review:
+    - 待复核
+- id: fbd78336-39fa-502b-9f62-5a409792cc32
+  title: 卡拉派与拉比犹太教分叉
+  brief: 8世纪巴比伦的安南·本·大卫等强调只依《希伯来圣经》，拒绝拉比口传律法与《塔木德》，形成卡拉派；卡拉派在中东、拜占庭和东欧延续至今，与拉比犹太教长期并存。
+  time: '0760'
+  places:
+  - 巴格达
+  - 耶路撒冷
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Karaite_Judaism
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  time_raw: 8世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RJ05
+    review:
+    - 待复核
+- id: 8d4ad320-6ff8-5a41-a25f-3fb9d2c76c16
+  title: 卡巴拉与《光辉之书》
+  brief: 12—13世纪普罗旺斯和伊比利亚犹太教发展卡巴拉神秘主义；《光辉之书》（Zohar）约13世纪末在卡斯蒂利亚成书，以象征释经阐述流溢界与神圣统一，成为后世卡巴拉核心经典。
+  time: '1280'
+  places:
+  - 普罗旺斯
+  - 卡斯蒂利亚
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Kabbalah
+  - https://en.wikipedia.org/wiki/Zohar
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - c5bacf56-8425-5ef1-a46b-b85a2fdd5d95
+  time_raw: 13世纪末
+  labels:
+    kind:
+    - event
+    code:
+    - RJ06
+    review:
+    - 待复核
+- id: c5bacf56-8425-5ef1-a46b-b85a2fdd5d95
+  title: 哈西德运动兴起
+  brief: 18世纪中叶，巴尔·谢姆·托夫在东欧传播强调虔诚体验、喜乐与普通民众宗教参与的哈西德运动；它发展出众多宫廷式宗派，并与强调律法学术的米特纳格德派形成张力。
+  time: '1740'
+  places:
+  - 乌克兰
+  - 东欧
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Hasidic_Judaism
+  related_events:
+  - 7f976be1-4867-5a1f-ab31-b07896b38447
+  - 8d4ad320-6ff8-5a41-a25f-3fb9d2c76c16
+  time_raw: 18世纪中叶
+  labels:
+    kind:
+    - event
+    code:
+    - RJ07
+    review:
+    - 待复核
+- id: 7f976be1-4867-5a1f-ab31-b07896b38447
+  title: 改革派犹太教兴起
+  brief: 犹太启蒙运动（哈斯卡拉）和欧洲解放推动礼仪与教义改革；19世纪初德国出现改革派，调整礼拜语言与仪式、弱化复国期待，强调普世伦理；正统派随后组织反制。
+  time: '1810'
+  places:
+  - 德国
+  - 汉堡
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Reform_Judaism
+  related_events:
+  - a9fd82bf-a75c-589a-b3f6-b0b4953b1647
+  - c5bacf56-8425-5ef1-a46b-b85a2fdd5d95
+  time_raw: 19世纪初
+  labels:
+    kind:
+    - event
+    code:
+    - RJ08
+    review:
+    - 待复核
+- id: a9fd82bf-a75c-589a-b3f6-b0b4953b1647
+  title: 保守派与重建派形成
+  brief: 保守派以1886年纽约犹太神学院成立为制度化标志，既承认真理与启示的历史性，又坚持犹太律法的约束；20世纪莫迪凯·卡普兰思想催生重建派，1968年成立拉比学院，将犹太教视为不断演化的文明。
+  time: '1886'
+  places:
+  - 纽约
+  - 美国
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Conservative_Judaism
+  - https://en.wikipedia.org/wiki/Reconstructionist_Judaism
+  related_events:
+  - 7f976be1-4867-5a1f-ab31-b07896b38447
+  time_raw: 1886年；重建派1968年
+  labels:
+    kind:
+    - event
+    code:
+    - RJ09
+    review:
+    - 待复核
+- id: 8ecca0cf-f7fe-52d4-b4e5-06a82fa793a3
+  title: 撒玛利亚宗教与犹太教分流
+  brief: 撒玛利亚人尊摩西五经为圣典、在基利心山敬拜，传统上自认北国以色列后裔；第二圣殿时期与耶路撒冷犹大社群围绕圣殿地点和律法解释分歧固定，成为独立宗教社群。
+  time: '-0330'
+  places:
+  - 撒玛利亚
+  - 基利心山
+  tags:
+  - 犹太教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Samaritanism
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - a2e90833-b2f0-579c-a316-3500da4e17cd
+  time_raw: 约公元前4世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RJ10
+    review:
+    - 待复核
+- id: 1ca3ec46-4a21-5fc7-aaf7-9ed7fa6462c6
+  title: 耶路撒冷会议与外邦人皈依
+  brief: 约公元49年耶路撒冷会议讨论外邦皈依者是否必须受割礼并守摩西律法；保罗坚持外邦信徒因信称义、无需完全遵守律法，推动基督教从犹太弥赛亚运动发展为跨族群宗教。
+  time: 0049
+  places:
+  - 耶路撒冷
+  - 安条克
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Council_of_Jerusalem
+  related_events:
+  - 1d6ba2f8-1c17-5d1f-9edc-9795b947b947
+  - c7060f2a-90db-4c39-8f69-2e6638e00e8f
+  time_raw: 约公元49年
+  labels:
+    kind:
+    - event
+    code:
+    - RC04
+    review:
+    - 待复核
+- id: a9a585c8-6a7a-5b9f-b5e4-50145f9580aa
+  title: 尼西亚公会议与三位一体
+  brief: 325年尼西亚公会议由君士坦丁召集，谴责阿里乌派“圣子被造”观点，确认圣子与圣父同质（homoousios），为尼西亚信经奠定基础；381年君士坦丁堡公会议进一步确认三位一体教义。
+  time: '0325'
+  places:
+  - 尼西亚
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/First_Council_of_Nicaea
+  related_events:
+  - 4a86e141-f1eb-56b6-bd4d-dfd5eb61968a
+  - c7060f2a-90db-4c39-8f69-2e6638e00e8f
+  time_raw: 325年
+  labels:
+    kind:
+    - event
+    code:
+    - RC05
+    review:
+    - 待复核
+- id: 4a86e141-f1eb-56b6-bd4d-dfd5eb61968a
+  title: 以弗所公会议与东方教会分离
+  brief: 431年以弗所公会议谴责君士坦丁堡牧首聂斯脱里对基督位格的表述；其支持者形成东方教会（聂斯脱里派），在萨珊波斯立足并传至中亚、印度和中国，与罗马帝国教会分道。
+  time: '0431'
+  places:
+  - 以弗所
+  - 波斯
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Council_of_Ephesus
+  - https://en.wikipedia.org/wiki/Church_of_the_East
+  related_events:
+  - 7a26f685-be6e-555c-868e-ecfdeff85ad2
+  - a9a585c8-6a7a-5b9f-b5e4-50145f9580aa
+  time_raw: 431年
+  labels:
+    kind:
+    - event
+    code:
+    - RC06
+    review:
+    - 待复核
+- id: 7a26f685-be6e-555c-868e-ecfdeff85ad2
+  title: 迦尔西顿公会议与东方正统教会分离
+  brief: 451年迦尔西顿公会议确认基督具有完全神性与完全人性、位格合一；拒绝该定义的一性论教会（科普特、叙利亚、亚美尼亚、埃塞俄比亚等）分离，形成东方正统教会。
+  time: '0451'
+  places:
+  - 迦尔西顿
+  - 亚历山大港
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Council_of_Chalcedon
+  - https://en.wikipedia.org/wiki/Oriental_Orthodoxy
+  related_events:
+  - 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  - 4a86e141-f1eb-56b6-bd4d-dfd5eb61968a
+  time_raw: 451年
+  labels:
+    kind:
+    - event
+    code:
+    - RC07
+    review:
+    - 待复核
+- id: 49b54934-5a89-5edb-a4e9-9cf933c4b35f
+  title: 第四次十字军与东西教会决裂
+  brief: 1204年第四次十字军攻陷君士坦丁堡并建立拉丁帝国，东正教牧首流亡尼西亚；屠掠与强行改造拉丁教会加剧1054年以来的东西分裂，使双方关系长期敌对。
+  time: '1204'
+  places:
+  - 君士坦丁堡
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Fourth_Crusade
+  related_events:
+  - 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  time_raw: 1204年
+  labels:
+    kind:
+    - event
+    code:
+    - RC08
+    review:
+    - 待复核
+- id: 6cc957b5-457d-52b7-8a39-2fb71822bef3
+  title: 胡斯派与宗教改革前驱
+  brief: 1415年扬·胡斯被康斯坦茨公会议处决，波希米亚胡斯派运动激化；温和派与塔博尔派、波希米亚兄弟会等分化，部分诉求被天主教会部分接纳，成为16世纪宗教改革的重要前驱。
+  time: '1415'
+  places:
+  - 布拉格
+  - 波希米亚
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Hussites
+  related_events:
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - bd4ec4a7-e0dc-5710-8e82-e7ddda4002ff
+  time_raw: 1415年
+  labels:
+    kind:
+    - event
+    code:
+    - RC09
+    review:
+    - 待复核
+- id: bd4ec4a7-e0dc-5710-8e82-e7ddda4002ff
+  title: 路德宗与《奥格斯堡信纲》
+  brief: 马丁·路德1517年发表《九十五条论纲》后，宗教改革在德意志展开；1530年梅兰希顿起草《奥格斯堡信纲》呈交查理五世，路德宗形成独立信仰告白，1555年《奥格斯堡和约》给予帝国法律承认。
+  time: '1530'
+  places:
+  - 奥格斯堡
+  - 维滕贝格
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Augsburg_Confession
+  - https://en.wikipedia.org/wiki/Lutheranism
+  related_events:
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - 6cc957b5-457d-52b7-8a39-2fb71822bef3
+  - db499638-e2da-5a1d-bd93-de56d8185036
+  - dde85bcc-52db-5b39-b76a-f572d3868f05
+  time_raw: 1530年
+  labels:
+    kind:
+    - event
+    code:
+    - RC10
+    review:
+    - 待复核
+- id: dde85bcc-52db-5b39-b76a-f572d3868f05
+  title: 瑞士宗教改革与归正宗
+  brief: 慈运理在苏黎世、加尔文在日内瓦推动宗教改革；加尔文1536年首版《基督教要义》，强调圣经权威、因信称义与预定论，形成归正宗（改革宗），后经长老制传播到尼德兰、苏格兰和北美。
+  time: '1536'
+  places:
+  - 苏黎世
+  - 日内瓦
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Calvinism
+  - https://en.wikipedia.org/wiki/Reformation_in_Switzerland
+  related_events:
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - bd4ec4a7-e0dc-5710-8e82-e7ddda4002ff
+  - e51bd9f3-e848-518d-a67e-c00d2aa09111
+  time_raw: 1536年
+  labels:
+    kind:
+    - event
+    code:
+    - RC11
+    review:
+    - 待复核
+- id: e51bd9f3-e848-518d-a67e-c00d2aa09111
+  title: 再洗礼派与激进宗教改革
+  brief: 1525年苏黎世再洗礼派要求成人洗礼、政教分离和脱离国家教会，遭路德宗、归正宗与天主教当局共同迫害；其后形成门诺派、阿米什人、哈特派等重洗派传统。
+  time: '1525'
+  places:
+  - 苏黎世
+  - 明斯特
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Anabaptism
+  related_events:
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - dde85bcc-52db-5b39-b76a-f572d3868f05
+  time_raw: 1525年
+  labels:
+    kind:
+    - event
+    code:
+    - RC12
+    review:
+    - 待复核
+- id: db499638-e2da-5a1d-bd93-de56d8185036
+  title: 英国国教与安立甘宗
+  brief: 1534年英国议会通过《至尊法案》，亨利八世与罗马教廷决裂并自任英国教会首脑；安立甘宗在礼仪与主教制上保留传统，在教义上吸收改革思想，后来内部产生清教徒、高教会派与低教会派。
+  time: '1534'
+  places:
+  - 伦敦
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Church_of_England
+  - https://en.wikipedia.org/wiki/Anglicanism
+  related_events:
+  - 0415cc9e-b4b2-576a-9ac4-1358c8d805a4
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - bd4ec4a7-e0dc-5710-8e82-e7ddda4002ff
+  - d89432e4-4f4e-545e-92dc-a87611e118d1
+  time_raw: 1534年
+  labels:
+    kind:
+    - event
+    code:
+    - RC13
+    review:
+    - 待复核
+- id: 0415cc9e-b4b2-576a-9ac4-1358c8d805a4
+  title: 浸礼会与公理会形成
+  brief: 17世纪清教徒中，主张会众自治的公理会和主张信徒成人洗礼的浸礼会从英国国教与清教运动分出；1609年浸礼会在阿姆斯特丹形成，1620年公理会随“五月花号”到北美，成为英美新教重要分支。
+  time: '1609'
+  places:
+  - 阿姆斯特丹
+  - 普利茅斯
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Baptists
+  - https://en.wikipedia.org/wiki/Congregational_church
+  related_events:
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - 6fceb744-20b2-5776-a9a3-8ffd8fc2b384
+  - db499638-e2da-5a1d-bd93-de56d8185036
+  time_raw: 1609年
+  labels:
+    kind:
+    - event
+    code:
+    - RC14
+    review:
+    - 待复核
+- id: 6fceb744-20b2-5776-a9a3-8ffd8fc2b384
+  title: 公谊会（贵格会）成立
+  brief: 乔治·福克斯在英格兰北部传播“内在之光”体验，建立公谊会（贵格会）；该会拒绝专职教士与圣礼、主张和平主义与宗教宽容，并成为废奴和妇女权利运动的重要力量。
+  time: '1652'
+  places:
+  - 英格兰
+  - 伦敦
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Quakers
+  related_events:
+  - 0415cc9e-b4b2-576a-9ac4-1358c8d805a4
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  time_raw: 1652年
+  labels:
+    kind:
+    - event
+    code:
+    - RC15
+    review:
+    - 待复核
+- id: 1d86562a-73d2-5d16-beb5-70cae8fad0ca
+  title: 俄罗斯旧礼仪派分裂
+  brief: 1650—60年代莫斯科牧首尼康推行礼仪与文本改革，引发部分神职人员和信徒反对；1666—67年莫斯科大公会议谴责旧礼仪派，俄罗斯东正教会与旧礼仪派分裂，后者又分为有祭司派与无祭司派。
+  time: '1666'
+  places:
+  - 莫斯科
+  - 俄罗斯
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Old_Believers
+  related_events:
+  - 22cf7d48-79e4-4c2a-996a-e910d4711f86
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  time_raw: 1666年
+  labels:
+    kind:
+    - event
+    code:
+    - RC16
+    review:
+    - 待复核
+- id: d89432e4-4f4e-545e-92dc-a87611e118d1
+  title: 卫理宗形成
+  brief: 约翰·卫斯理1738年经历福音皈依后，在圣公会内部组织巡回布道与小组复兴运动；1784年美国卫理公会独立成会，强调圣洁生活、平信徒讲道与海外传教，后分化为多个卫理宗派。
+  time: '1738'
+  places:
+  - 伦敦
+  - 牛津
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Methodism
+  related_events:
+  - 13122f86-e37a-5b7f-b810-2997e63fd8d1
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - db499638-e2da-5a1d-bd93-de56d8185036
+  time_raw: 1738年
+  labels:
+    kind:
+    - event
+    code:
+    - RC17
+    review:
+    - 待复核
+- id: 4774c45a-f8d1-52cc-a491-00ec31b2ca5c
+  title: 后期圣徒运动与摩门教
+  brief: 1830年约瑟·斯密在纽约州出版《摩门经》并组织“基督的教会”；信徒西迁犹他后形成耶稣基督后期圣徒教会，另有重组派/社区基督教会等分支，成为美国本土起源的重要新宗教。
+  time: '1830'
+  places:
+  - 纽约
+  - 犹他
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Mormonism
+  - https://en.wikipedia.org/wiki/Latter_Day_Saint_movement
+  related_events:
+  - 13122f86-e37a-5b7f-b810-2997e63fd8d1
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - 7a2ff734-6aac-5779-a174-07781e431bce
+  time_raw: 1830年
+  labels:
+    kind:
+    - event
+    code:
+    - RC18
+    review:
+    - 待复核
+- id: 7a2ff734-6aac-5779-a174-07781e431bce
+  title: 基督复临安息日会
+  brief: 19世纪中叶米勒派复临运动预言落空后，怀爱伦等人在新英格兰继续发展；1863年正式组织基督复临安息日会，守星期六安息日、强调健康改革与末世预言，形成全球性教派。
+  time: '1863'
+  places:
+  - 密歇根
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Seventh-day_Adventist_Church
+  related_events:
+  - 4774c45a-f8d1-52cc-a491-00ec31b2ca5c
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  time_raw: 1863年
+  labels:
+    kind:
+    - event
+    code:
+    - RC19
+    review:
+    - 待复核
+- id: 13122f86-e37a-5b7f-b810-2997e63fd8d1
+  title: 五旬节运动兴起
+  brief: 1906年洛杉矶阿苏萨街复兴强调说方言、神医和圣灵充满，迅速传播到北美、拉美、非洲和亚洲，形成五旬节派；20世纪后半叶又影响主流宗派的灵恩运动，是全球增长最快的基督教分支之一。
+  time: '1906'
+  places:
+  - 洛杉矶
+  tags:
+  - 基督教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Pentecostalism
+  related_events:
+  - 4774c45a-f8d1-52cc-a491-00ec31b2ca5c
+  - 4f0c5ee8-86dd-445d-b4bd-c7037005c5a2
+  - d89432e4-4f4e-545e-92dc-a87611e118d1
+  time_raw: 1906年
+  labels:
+    kind:
+    - event
+    code:
+    - RC20
+    review:
+    - 待复核
+- id: 9ab92a0d-b450-52ee-b50d-438bd556dbcb
+  title: 希吉拉与麦地那共同体
+  brief: 622年穆罕默德率信众从麦加迁往麦地那（希吉拉），建立以宗教契约为纽带的穆斯林共同体（乌玛）；伊斯兰历以该年为元年，632年穆罕默德去世前阿拉伯半岛大部接受其权威。
+  time: '0622'
+  places:
+  - 麦加
+  - 麦地那
+  tags:
+  - 伊斯兰教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Hijra_(Islam)
+  related_events:
+  - 1dfb4205-58aa-4251-8b37-72f27f0f3571
+  - 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  time_raw: 622年
+  labels:
+    kind:
+    - event
+    code:
+    - RI02
+    review:
+    - 待复核
+- id: d60e2818-4128-550d-81ab-326467fcb597
+  title: 第一次内战与哈里发继承危机
+  brief: 656年第三任哈里发奥斯曼遇刺，阿里继位；穆阿维叶等要求为奥斯曼复仇，爆发骆驼之战等内战。围绕先知家族与圣门弟子谁有资格领导共同体的争论，成为逊尼派与什叶派分化的起点。
+  time: '0656'
+  places:
+  - 麦地那
+  - 巴士拉
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/First_Fitna
+  related_events:
+  - 68780fc2-494b-5459-97a9-65f566818e3d
+  - 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  time_raw: 656年
+  labels:
+    kind:
+    - event
+    code:
+    - RI03
+    review:
+    - 待复核
+- id: 68780fc2-494b-5459-97a9-65f566818e3d
+  title: 隋芬战役与哈瓦利吉派
+  brief: 657年隋芬战役中，阿里接受仲裁以结束与穆阿维叶的冲突，一部分坚持继续战斗的阿里派脱离，被称为哈瓦利吉派（出走者）；哈瓦利吉派主张任何虔诚穆斯林皆可为哈里发，后又分化出伊巴德派等分支。
+  time: '0657'
+  places:
+  - 隋芬
+  - 叙利亚
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Battle_of_Siffin
+  - https://en.wikipedia.org/wiki/Kharijites
+  related_events:
+  - 22ae0ea1-47c7-51f3-a698-c38f6c64f30c
+  - d60e2818-4128-550d-81ab-326467fcb597
+  time_raw: 657年
+  labels:
+    kind:
+    - event
+    code:
+    - RI04
+    review:
+    - 待复核
+- id: 22ae0ea1-47c7-51f3-a698-c38f6c64f30c
+  title: 倭马亚王朝与什叶派分野
+  brief: 661年阿里遇刺后，穆阿维叶建立倭马亚王朝并定都大马士革；逊尼派逐渐接受哈里发制度与公议，支持阿里家族的什叶派在库法等地坚持其继承权，两者在礼拜、教法和政治神学上逐步制度化。
+  time: '0661'
+  places:
+  - 大马士革
+  - 库法
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Umayyad_Caliphate
+  - https://en.wikipedia.org/wiki/Shia_Islam
+  related_events:
+  - 68780fc2-494b-5459-97a9-65f566818e3d
+  - b8cd2a70-10ef-51a3-89dd-bfb706a150f7
+  - bb2404f7-9d11-5d4d-94bf-2ed2610c2824
+  time_raw: 661年
+  labels:
+    kind:
+    - event
+    code:
+    - RI05
+    review:
+    - 待复核
+- id: b8cd2a70-10ef-51a3-89dd-bfb706a150f7
+  title: 什叶派诸支形成
+  brief: 8世纪中叶，什叶派在伊玛目继承问题上分化：宰德派支持阿里曾孙宰德起义；伊斯玛仪派承认第六伊玛目长子伊斯玛仪；十二伊玛目派承认第十二伊玛目隐遁。隐遁与伊玛目学成为各支核心。
+  time: '0765'
+  places:
+  - 库法
+  - 麦地那
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Shia_Islam
+  - https://en.wikipedia.org/wiki/Isma%27ilism
+  - https://en.wikipedia.org/wiki/Zaydism
+  related_events:
+  - 22ae0ea1-47c7-51f3-a698-c38f6c64f30c
+  - 6736b927-427e-5ad0-a7aa-2f3f7c912c9e
+  - 734c9c28-b105-5768-b94c-89ceab07546a
+  time_raw: 765年
+  labels:
+    kind:
+    - event
+    code:
+    - RI06
+    review:
+    - 待复核
+- id: 6736b927-427e-5ad0-a7aa-2f3f7c912c9e
+  title: 法蒂玛王朝与伊斯玛仪派
+  brief: 909年伊斯玛仪派在北非建立法蒂玛王朝，969年攻克埃及并建都开罗；王朝支持伊斯玛仪派宣教，形成尼扎里派与穆斯塔利派等分支，尼扎里派在后来的阿萨辛派活动中知名。
+  time: 0909
+  places:
+  - 突尼斯
+  - 开罗
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Fatimid_Caliphate
+  - https://en.wikipedia.org/wiki/Isma%27ilism
+  related_events:
+  - a3a2dc3d-1b4a-54f2-9191-22a8bbcc50d0
+  - b8cd2a70-10ef-51a3-89dd-bfb706a150f7
+  time_raw: 909年
+  labels:
+    kind:
+    - event
+    code:
+    - RI07
+    review:
+    - 待复核
+- id: a3a2dc3d-1b4a-54f2-9191-22a8bbcc50d0
+  title: 德鲁兹派形成
+  brief: 11世纪初，法蒂玛王朝哈里发哈基姆的追随者形成德鲁兹派，尊哈基姆为隐遁伊玛目，教义融合伊斯玛仪派、新柏拉图主义与诺斯替因素；该派主要分布于黎巴嫩、叙利亚和以色列，不向外传教。
+  time: '1017'
+  places:
+  - 开罗
+  - 黎巴嫩
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Druze
+  related_events:
+  - 6736b927-427e-5ad0-a7aa-2f3f7c912c9e
+  time_raw: 1017年
+  labels:
+    kind:
+    - event
+    code:
+    - RI08
+    review:
+    - 待复核
+- id: 734c9c28-b105-5768-b94c-89ceab07546a
+  title: 萨法维王朝确立十二伊玛目派国教
+  brief: 1501年萨法维王朝征服伊朗并定都大不里士，将十二伊玛目派什叶教定为国教，建立教士阶层与宗教基金体系；伊朗与逊尼派奥斯曼帝国长期对抗，强化了什叶派在伊朗和南亚的边界。
+  time: '1501'
+  places:
+  - 大不里士
+  - 伊朗
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Safavid_dynasty
+  - https://en.wikipedia.org/wiki/Twelver_Shia
+  related_events:
+  - 848aad2a-7a3f-5abe-8016-6b6e0d12da88
+  - b8cd2a70-10ef-51a3-89dd-bfb706a150f7
+  time_raw: 1501年
+  labels:
+    kind:
+    - event
+    code:
+    - RI09
+    review:
+    - 待复核
+- id: bb2404f7-9d11-5d4d-94bf-2ed2610c2824
+  title: 苏非教团兴起
+  brief: 9—12世纪伊斯兰神秘主义发展为有组织教团，12—13世纪出现卡迪里耶、苏哈拉瓦迪耶、麦夫莱维等；苏非派强调内心净化和师徒传承，在逊尼与什叶社群中广泛存在，不宜简单等同为独立宗派。
+  time: '1200'
+  places:
+  - 巴格达
+  - 中亚
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Sufism
+  related_events:
+  - 22ae0ea1-47c7-51f3-a698-c38f6c64f30c
+  - 24ed8aa7-4733-5722-ac33-1ef250b29cf9
+  - 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  time_raw: 12—13世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RI10
+    review:
+    - 待复核
+- id: 24ed8aa7-4733-5722-ac33-1ef250b29cf9
+  title: 瓦哈比运动
+  brief: 1744年穆罕默德·伊本·阿卜杜勒·瓦哈卜与内志埃米尔穆罕默德·本·沙特结盟，主张回归经训、反对圣墓崇拜与后期习俗；瓦哈比派随沙特家族扩张成为现代沙特宗教意识形态的一翼。
+  time: '1744'
+  places:
+  - 德拉伊耶
+  - 阿拉伯半岛
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Wahhabism
+  related_events:
+  - bb2404f7-9d11-5d4d-94bf-2ed2610c2824
+  - f9683de8-f3f2-5861-b870-79ca32c2805b
+  time_raw: 1744年
+  labels:
+    kind:
+    - event
+    code:
+    - RI11
+    review:
+    - 待复核
+- id: 848aad2a-7a3f-5abe-8016-6b6e0d12da88
+  title: 巴布运动
+  brief: 1844年设拉子的巴布宣称自己是马赫迪与新的宗教启示者，吸引大批什叶派信徒，遭卡扎尔王朝镇压；巴布运动内部随后在领导权上分裂，支持巴哈乌拉者发展为巴哈伊教。
+  time: '1844'
+  places:
+  - 设拉子
+  - 伊朗
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/B%C3%A1bism
+  related_events:
+  - 734c9c28-b105-5768-b94c-89ceab07546a
+  - cc4ca813-4ee2-5b92-9db7-cbcbe1fbc2bf
+  time_raw: 1844年
+  labels:
+    kind:
+    - event
+    code:
+    - RI12
+    review:
+    - 待复核
+- id: f9683de8-f3f2-5861-b870-79ca32c2805b
+  title: 艾哈迈迪亚运动
+  brief: 1889年米尔扎·古拉姆·艾哈迈德在印度旁遮普创立艾哈迈迪亚运动，自称末世复兴者与先知；主流逊尼派多不承认其先知身份，巴基斯坦1974年修宪将艾哈迈迪亚派排除在穆斯林定义之外，运动内部也分化为卡迪安派与拉合尔派。
+  time: '1889'
+  places:
+  - 旁遮普
+  - 拉合尔
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Ahmadiyya
+  related_events:
+  - 24ed8aa7-4733-5722-ac33-1ef250b29cf9
+  time_raw: 1889年
+  labels:
+    kind:
+    - event
+    code:
+    - RI13
+    review:
+    - 待复核
+- id: dcb5609b-f00b-582a-aa37-8f95081d5182
+  title: 伊斯兰民族（Nation of Islam）
+  brief: 1930年华莱士·福特在底特律建立伊斯兰民族，后由以利亚·穆罕默德领导，主张非洲裔美国人独立认同与自我振兴；1975年后路易斯·法拉汗继任，部分成员转向逊尼派伊斯兰，形成多个分支。
+  time: '1930'
+  places:
+  - 底特律
+  - 芝加哥
+  tags:
+  - 伊斯兰教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Nation_of_Islam
+  related_events:
+  - 95c376cc-02ae-454d-bd53-0a14aa7c1c1f
+  time_raw: 1930年
+  labels:
+    kind:
+    - event
+    code:
+    - RI14
+    review:
+    - 待复核
+- id: cc4ca813-4ee2-5b92-9db7-cbcbe1fbc2bf
+  title: 巴哈伊教形成
+  brief: 1863年巴哈乌拉在巴格达公开宣称自己承担新的宗教使命，巴哈伊教从巴布运动中分化；教义强调唯一神、人类一体、宗教同源与消除偏见，后发展出世界正义院等教务机构，成为独立世界宗教。
+  time: '1863'
+  places:
+  - 巴格达
+  - 海法
+  tags:
+  - 巴哈伊教
+  - 分叉
+  references:
+  - https://www.britannica.com/topic/Bahai-Faith
+  related_events:
+  - 3197ae6d-b055-5b3f-b9e3-2faf57c267b7
+  - 848aad2a-7a3f-5abe-8016-6b6e0d12da88
+  time_raw: 1863年
+  labels:
+    kind:
+    - event
+    code:
+    - RY01
+    review:
+    - 待复核
+- id: 3197ae6d-b055-5b3f-b9e3-2faf57c267b7
+  title: 巴哈伊与阿扎里派分裂
+  brief: 1866年巴哈乌拉与其同父异母弟苏卜希·阿扎尔在奥斯曼帝国流亡中公开决裂，多数巴布教徒追随巴哈乌拉成为巴哈伊，少数忠于阿扎尔形成阿扎里派，现主要存于伊朗。
+  time: '1866'
+  places:
+  - 巴格达
+  - 阿卡
+  tags:
+  - 巴哈伊教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Subh-i-Azal
+  - https://en.wikipedia.org/wiki/B%C3%A1bism
+  related_events:
+  - cc4ca813-4ee2-5b92-9db7-cbcbe1fbc2bf
+  time_raw: 1866年
+  labels:
+    kind:
+    - event
+    code:
+    - RY02
+    review:
+    - 待复核
+- id: 6052a317-bffb-5f1e-85fa-1d36d3da1b96
+  title: 第一次结集与部派分裂
+  brief: 佛教传说佛灭后不久在王舍城举行第一次结集，由摩诃迦叶主持诵出经律；约百年后因戒律和教义争论分裂为上座部与大众部，继而形成诸多部派，史称部派佛教。
+  time: -0480
+  places:
+  - 王舍城
+  - 印度
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/First_Buddhist_council
+  - https://en.wikipedia.org/wiki/Buddhist_councils
+  related_events:
+  - 5731a94b-260a-51fb-992b-91e4f2c4f487
+  - 58468c42-0a06-4cd3-b3e1-abfd9f4c8fe2
+  - 5ca8e1b4-dbcf-5233-a1c8-ebe7e0f27e22
+  - 74a9864e-4d58-50d2-801a-82743148b863
+  time_raw: 约公元前5世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB02
+    review:
+    - 待复核
+- id: 5ca8e1b4-dbcf-5233-a1c8-ebe7e0f27e22
+  title: 阿育王支持佛教传播
+  brief: 孔雀王朝阿育王在羯陵伽战争后皈依佛教，广建佛塔、石柱法敕，并派传教师前往斯里兰卡、中亚和希腊化世界；佛教由恒河流域地方教团发展为跨区域宗教。
+  time: '-0250'
+  places:
+  - 华氏城
+  - 印度
+  tags:
+  - 佛教
+  - 传播
+  references:
+  - https://en.wikipedia.org/wiki/Ashoka
+  - https://en.wikipedia.org/wiki/History_of_Buddhism
+  related_events:
+  - 53e5e283-5a90-575d-8b0c-61edcce2f681
+  - 5731a94b-260a-51fb-992b-91e4f2c4f487
+  - 6052a317-bffb-5f1e-85fa-1d36d3da1b96
+  time_raw: 公元前3世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB03
+    review:
+    - 待复核
+- id: 5731a94b-260a-51fb-992b-91e4f2c4f487
+  title: 上座部在斯里兰卡定型
+  brief: 阿育王之子摩哂陀将佛教传入斯里兰卡，大寺派上座部保存巴利三藏与注释传统；5世纪佛音论师整理巴利文经典，奠定南传上座部佛教的正统地位。
+  time: -0250/0400
+  places:
+  - 斯里兰卡
+  - 阿努拉德普勒
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Theravada
+  related_events:
+  - 5ca8e1b4-dbcf-5233-a1c8-ebe7e0f27e22
+  - 6052a317-bffb-5f1e-85fa-1d36d3da1b96
+  - 74a9864e-4d58-50d2-801a-82743148b863
+  time_raw: 公元前3世纪—5世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB04
+    review:
+    - 待复核
+- id: 74a9864e-4d58-50d2-801a-82743148b863
+  title: 大乘佛教兴起
+  brief: 约公元前后，印度佛教中出现强调菩萨道、空性与普度一切众生的大乘经论，与强调阿罗汉果的部派传统并行；大乘并非单一时点的分裂，而是在数百年间通过经典创作和教团网络扩散。
+  time: -0100/0100
+  places:
+  - 印度
+  - 中亚
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Mahayana
+  related_events:
+  - 2c15373b-1124-5a02-91fe-489d78f4a77c
+  - 5731a94b-260a-51fb-992b-91e4f2c4f487
+  - 6052a317-bffb-5f1e-85fa-1d36d3da1b96
+  - 9ca03a14-d5af-56a2-ae43-1477b57870bd
+  - cebe4ae8-5085-5ee0-b007-4b6089536021
+  time_raw: 公元前1世纪—公元1世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB05
+    review:
+    - 待复核
+- id: cebe4ae8-5085-5ee0-b007-4b6089536021
+  title: 中观与唯识学派
+  brief: 龙树（约2世纪）以《中论》阐述缘起性空，奠定中观学派；无著、世亲在4—5世纪发展唯识学派，强调识所现与三性。两派成为印度大乘佛教的两大哲学主流，后传入中国和西藏。
+  time: '0150'
+  places:
+  - 印度
+  - 那烂陀
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Madhyamaka
+  - https://en.wikipedia.org/wiki/Yogachara
+  related_events:
+  - 74a9864e-4d58-50d2-801a-82743148b863
+  - b6aa28e4-86d4-5560-976f-85263f8a2c10
+  time_raw: 2—5世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB06
+    review:
+    - 待复核
+- id: 2c15373b-1124-5a02-91fe-489d78f4a77c
+  title: 佛教传入中国
+  brief: 东汉时期佛教经西域传入中国，传说67年汉明帝遣使求法、建白马寺；2世纪安世高、支娄迦谶等译经，佛教与儒道思想接触，逐渐形成汉传佛教。
+  time: 0068
+  places:
+  - 洛阳
+  - 西域
+  tags:
+  - 佛教
+  - 传播
+  references:
+  - https://en.wikipedia.org/wiki/Buddhism_in_China
+  related_events:
+  - 74a9864e-4d58-50d2-801a-82743148b863
+  - b6aa28e4-86d4-5560-976f-85263f8a2c10
+  - e86e10e0-c9dd-5e4a-9016-0287086e4d96
+  time_raw: 公元1—2世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB07
+    review:
+    - 待复核
+- id: b6aa28e4-86d4-5560-976f-85263f8a2c10
+  title: 鸠摩罗什译经与汉传大乘
+  brief: 401年鸠摩罗什抵达后秦长安，主持译出《般若》《法华》《维摩》《中论》等经论，培养道生、僧肇等弟子；其译经奠定中国大乘佛教的义理基础，推动三论宗、天台宗等形成。
+  time: '0401'
+  places:
+  - 长安
+  - 龟兹
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Kumarajiva
+  - https://en.wikipedia.org/wiki/Chinese_Buddhism
+  related_events:
+  - 2c15373b-1124-5a02-91fe-489d78f4a77c
+  - cebe4ae8-5085-5ee0-b007-4b6089536021
+  - f58cbcda-8278-55bd-b138-680a918c7420
+  time_raw: 401年
+  labels:
+    kind:
+    - event
+    code:
+    - RB08
+    review:
+    - 待复核
+- id: f58cbcda-8278-55bd-b138-680a918c7420
+  title: 禅宗兴起
+  brief: 传说菩提达摩在6世纪将禅法传入中国；6—7世纪道信、弘忍形成东山法门，后分北宗神秀与南宗慧能；南宗以顿悟和师徒心印为核心，发展出沩仰、临济、曹洞、云门、法眼等五家七宗。
+  time: '0520'
+  places:
+  - 少林寺
+  - 韶州
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Chan_Buddhism
+  related_events:
+  - 53e5e283-5a90-575d-8b0c-61edcce2f681
+  - b6aa28e4-86d4-5560-976f-85263f8a2c10
+  - e86e10e0-c9dd-5e4a-9016-0287086e4d96
+  time_raw: 6—7世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB09
+    review:
+    - 待复核
+- id: 9ca03a14-d5af-56a2-ae43-1477b57870bd
+  title: 藏传佛教前弘期
+  brief: 7—8世纪吐蕃赞普松赞干布、赤松德赞引进印度佛教，779年建桑耶寺并首次剃度僧人；9世纪中叶朗达玛灭佛后，前弘期结束，佛教在西藏中断近百年。
+  time: 0779
+  places:
+  - 拉萨
+  - 桑耶寺
+  tags:
+  - 佛教
+  - 传播
+  references:
+  - https://en.wikipedia.org/wiki/Tibetan_Buddhism
+  related_events:
+  - 18890904-82d3-528e-95d8-38a19224fb85
+  - 74a9864e-4d58-50d2-801a-82743148b863
+  time_raw: 8—9世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB10
+    review:
+    - 待复核
+- id: 18890904-82d3-528e-95d8-38a19224fb85
+  title: 藏传佛教后弘期与教派形成
+  brief: 10世纪末佛教从安多和阿里重新传入西藏，进入后弘期；1042年阿底峡入藏推动噶当派，萨迦、噶举、宁玛等传承相继形成，藏传佛教进入教派林立的时代。
+  time: '1042'
+  places:
+  - 西藏
+  - 阿里
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Tibetan_Buddhism
+  related_events:
+  - 40947a56-1804-5fe7-8264-3dd4ddd4764b
+  - 9ca03a14-d5af-56a2-ae43-1477b57870bd
+  time_raw: 10—11世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB11
+    review:
+    - 待复核
+- id: 40947a56-1804-5fe7-8264-3dd4ddd4764b
+  title: 格鲁派创立
+  brief: 宗喀巴1409年在拉萨建甘丹寺，创立格鲁派，强调戒律与显密次第；16世纪索南嘉措获达赖喇嘛称号，17世纪五世达赖建立甘丹颇章政权，格鲁派成为西藏主导教派。
+  time: '1409'
+  places:
+  - 拉萨
+  - 甘丹寺
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Gelug
+  related_events:
+  - 18890904-82d3-528e-95d8-38a19224fb85
+  time_raw: 1409年
+  labels:
+    kind:
+    - event
+    code:
+    - RB12
+    review:
+    - 待复核
+- id: e86e10e0-c9dd-5e4a-9016-0287086e4d96
+  title: 日本镰仓新佛教：净土真宗与日莲宗
+  brief: 日本镰仓时代社会动荡，法然、亲鸾发展他力念佛的净土宗与净土真宗，亲鸾1224年《教行信证》成书；1253年日莲宣称《法华经》为正法，创立日莲宗，形成日本佛教新分支。
+  time: '1224'
+  places:
+  - 京都
+  - 镰仓
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Pure_Land_Buddhism
+  - https://en.wikipedia.org/wiki/Nichiren
+  related_events:
+  - 2c15373b-1124-5a02-91fe-489d78f4a77c
+  - f58cbcda-8278-55bd-b138-680a918c7420
+  time_raw: 13世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RB13
+    review:
+    - 待复核
+- id: 53e5e283-5a90-575d-8b0c-61edcce2f681
+  title: 近代佛教复兴与纳瓦亚纳
+  brief: 19世纪末斯里兰卡达摩波罗创立摩诃菩提会，推动佛教教育与西方传播；1956年印度宪法起草人安贝德卡在那格浦尔率大批达利特改信佛教，形成强调社会平等的纳瓦亚纳佛教。
+  time: '1891'
+  places:
+  - 科伦坡
+  - 那格浦尔
+  tags:
+  - 佛教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Maha_Bodhi_Society
+  - https://en.wikipedia.org/wiki/Navayana
+  related_events:
+  - 5ca8e1b4-dbcf-5233-a1c8-ebe7e0f27e22
+  - f58cbcda-8278-55bd-b138-680a918c7420
+  time_raw: 1891年、1956年
+  labels:
+    kind:
+    - event
+    code:
+    - RB14
+    review:
+    - 待复核
+- id: 381d0b3d-707e-5b5f-baf2-e088dad3b6fa
+  title: 吠陀宗教与《梨俱吠陀》
+  brief: 雅利安人迁入印度次大陆后形成吠陀宗教，以火祭、颂诗和祭司阶层为核心；《梨俱吠陀》约成书于公元前1500—前1200年，是现存最早的印度宗教经典，后世《娑摩》《夜柔》《阿闼婆》续成。
+  time: -1499/-1199
+  places:
+  - 印度河流域
+  - 恒河流域
+  tags:
+  - 印度教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Historical_Vedic_religion
+  - https://en.wikipedia.org/wiki/Rigveda
+  related_events:
+  - e35c91ec-c96f-590c-b650-5d4e809d931e
+  - f2904d03-87da-515b-ba53-491abb6a31b2
+  time_raw: 约公元前1500—前1200年
+  labels:
+    kind:
+    - event
+    code:
+    - RH01
+    review:
+    - 待复核
+- id: e35c91ec-c96f-590c-b650-5d4e809d931e
+  title: 婆罗门教与奥义书
+  brief: 《梵书》《森林书》《奥义书》发展出祭祀内在化、梵我同一、业与轮回思想；婆罗门祭司阶层与种姓秩序结合，形成后世所称婆罗门教，佛陀和耆那教正是对其祭祀权威的回应。
+  time: -0800
+  places:
+  - 印度
+  - 恒河流域
+  tags:
+  - 印度教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Brahmanism
+  - https://en.wikipedia.org/wiki/Upanishads
+  related_events:
+  - 381d0b3d-707e-5b5f-baf2-e088dad3b6fa
+  - 86a18dd2-972b-52f0-8343-39cbb27dc526
+  - f2904d03-87da-515b-ba53-491abb6a31b2
+  time_raw: 约公元前1000—前500年
+  labels:
+    kind:
+    - event
+    code:
+    - RH02
+    review:
+    - 待复核
+- id: f2904d03-87da-515b-ba53-491abb6a31b2
+  title: 沙门思潮
+  brief: 恒河流域城市化和手工业商业发展，刹帝利与吠舍对婆罗门祭祀垄断不满，沙门思想家云游弘法，佛教、耆那教、顺世论等派别涌现；印度宗教由此形成婆罗门教与沙门传统并立的格局。
+  time: '-0500'
+  places:
+  - 恒河流域
+  - 摩揭陀
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Shramana
+  related_events:
+  - 1fa71bdf-a1ae-5649-b0e0-ab7d4f6c9dfa
+  - 381d0b3d-707e-5b5f-baf2-e088dad3b6fa
+  - 58468c42-0a06-4cd3-b3e1-abfd9f4c8fe2
+  - e35c91ec-c96f-590c-b650-5d4e809d931e
+  time_raw: 公元前6—前5世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH03
+    review:
+    - 待复核
+- id: 86a18dd2-972b-52f0-8343-39cbb27dc526
+  title: 六派正统哲学
+  brief: 印度教形成数论、瑜伽、胜论、正理、弥曼差、吠檀多六派正统哲学，虽各自侧重宇宙论、逻辑、语法与解脱论，但共同承认吠陀权威、业报轮回与解脱目标。
+  time: -0200/0400
+  places:
+  - 印度
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Hindu_philosophy
+  related_events:
+  - e35c91ec-c96f-590c-b650-5d4e809d931e
+  - f91958c7-c338-543e-9887-2ab5c021b9ef
+  time_raw: 公元前2世纪—公元4世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH04
+    review:
+    - 待复核
+- id: 97e91723-8d75-5e4f-9df5-0e33964e2b59
+  title: 虔信运动兴起
+  brief: 南印度泰米尔地区阿尔瓦尔（毗湿奴）和纳亚纳尔（湿婆）圣者以地方语言创作虔信颂诗，推动Bhakti虔信运动；它强调个人对神的爱与皈依，反对形式祭祀与种姓高下，后传播到北印度。
+  time: '0700'
+  places:
+  - 南印度
+  - 泰米尔纳德
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Bhakti_movement
+  related_events:
+  - 564f9373-66ff-5b89-82d1-c0d9543d422f
+  - 7c50b8f8-05ef-5a64-96af-235faef50c11
+  time_raw: 7—9世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH05
+    review:
+    - 待复核
+- id: 7c50b8f8-05ef-5a64-96af-235faef50c11
+  title: 三大崇拜支派形成
+  brief: 往世书、寺庙与祭司传统发展出以毗湿奴、湿婆和女神（性力）为中心的三大崇拜支派；同时存在崇拜多神的Smarta传统，印度教内部并非单一教会，而是经典、神观与实践多元的宗教集合。
+  time: 0700/1200
+  places:
+  - 印度
+  - 南印度
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Vaishnavism
+  - https://en.wikipedia.org/wiki/Shaivism
+  - https://en.wikipedia.org/wiki/Shaktism
+  related_events:
+  - 33852260-dfa4-5f87-bb52-5ebb8e78e8e4
+  - 97e91723-8d75-5e4f-9df5-0e33964e2b59
+  - f91958c7-c338-543e-9887-2ab5c021b9ef
+  time_raw: 7—12世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH06
+    review:
+    - 待复核
+- id: f91958c7-c338-543e-9887-2ab5c021b9ef
+  title: 商羯罗与不二论
+  brief: 商羯罗（约788—820）系统化吠檀多不二论（Advaita Vedanta），主张梵我同一、世界为幻现，建立四大传法寺院，推动印度教哲学的整合，并在辩论中回应佛教与耆那教。
+  time: 0788
+  places:
+  - 南印度
+  - 迦拉迪
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Advaita_Vedanta
+  - https://en.wikipedia.org/wiki/Adi_Shankara
+  related_events:
+  - 6eb7d6a3-9e33-5e98-8f57-4ed907b83c30
+  - 7c50b8f8-05ef-5a64-96af-235faef50c11
+  - 86a18dd2-972b-52f0-8343-39cbb27dc526
+  - a7504147-0734-502e-827f-8e2021551e17
+  time_raw: 约8世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH07
+    review:
+    - 待复核
+- id: 6eb7d6a3-9e33-5e98-8f57-4ed907b83c30
+  title: 罗摩奴阇与限制不二论
+  brief: 罗摩奴阇（1017—1137）反对商羯罗的绝对不二论，提出限制不二论（Vishishtadvaita），认为梵、个体灵魂与物质既有区别又统一，强调对毗湿奴的虔信与皈依；影响罗摩派和克里希纳派。
+  time: '1100'
+  places:
+  - 斯里兰卡
+  - 南印度
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Ramanuja
+  - https://en.wikipedia.org/wiki/Vishishtadvaita
+  related_events:
+  - 75840a5d-297f-54b5-8928-c3f6d0d741cb
+  - f91958c7-c338-543e-9887-2ab5c021b9ef
+  time_raw: 11—12世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RH08
+    review:
+    - 待复核
+- id: 33852260-dfa4-5f87-bb52-5ebb8e78e8e4
+  title: 梵社与印度教改革
+  brief: 罗姆·莫汉·罗伊1828年在加尔各答创立梵社（Brahmo Samaj），反对偶像崇拜、种姓歧视与寡妇殉夫，主张理性一神和现代教育；后因教义分歧分裂为真梵社等派，推动孟加拉文艺复兴。
+  time: '1828'
+  places:
+  - 加尔各答
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Brahmo_Samaj
+  related_events:
+  - 193e60e8-cb3a-56c8-87e0-ca91ecc25b55
+  - 7c50b8f8-05ef-5a64-96af-235faef50c11
+  time_raw: 1828年
+  labels:
+    kind:
+    - event
+    code:
+    - RH09
+    review:
+    - 待复核
+- id: 193e60e8-cb3a-56c8-87e0-ca91ecc25b55
+  title: 雅利安社
+  brief: 达亚南德·萨拉斯瓦蒂1875年在孟买创立雅利安社，主张回归吠陀权威、改革种姓与女性地位、反对偶像崇拜和外来宗教；其教育网络和“净化”运动在北印度影响广泛。
+  time: '1875'
+  places:
+  - 孟买
+  - 拉合尔
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Arya_Samaj
+  related_events:
+  - 33852260-dfa4-5f87-bb52-5ebb8e78e8e4
+  time_raw: 1875年
+  labels:
+    kind:
+    - event
+    code:
+    - RH10
+    review:
+    - 待复核
+- id: a7504147-0734-502e-827f-8e2021551e17
+  title: 罗摩克里希纳使命与西方传播
+  brief: 辨喜（维韦卡南达）1893年在芝加哥世界宗教议会演讲后，1897年在加尔各答创立罗摩克里希纳使命，传播不二论吠檀多、瑜伽与社会服务；他同时批判种姓压迫，推动印度教现代形象。
+  time: '1897'
+  places:
+  - 加尔各答
+  - 芝加哥
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Ramakrishna_Mission
+  - https://en.wikipedia.org/wiki/Swami_Vivekananda
+  related_events:
+  - f91958c7-c338-543e-9887-2ab5c021b9ef
+  time_raw: 1897年
+  labels:
+    kind:
+    - event
+    code:
+    - RH11
+    review:
+    - 待复核
+- id: 75840a5d-297f-54b5-8928-c3f6d0d741cb
+  title: 国际克里希纳意识会
+  brief: 1965年A.C.巴克提维丹塔·斯瓦米·帕布帕德在纽约创立国际克里希纳意识会（ISKCON），将高迪亚毗湿奴派虔信、唱诵与素食传播到西方，成为现代印度教全球化的重要分支。
+  time: '1965'
+  places:
+  - 纽约
+  - 印度
+  tags:
+  - 印度教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/International_Society_for_Krishna_Consciousness
+  related_events:
+  - 6eb7d6a3-9e33-5e98-8f57-4ed907b83c30
+  time_raw: 1965年
+  labels:
+    kind:
+    - event
+    code:
+    - RH12
+    review:
+    - 待复核
+- id: 564f9373-66ff-5b89-82d1-c0d9543d422f
+  title: 锡克教创立
+  brief: 1469年那纳克生于旁遮普，后创立锡克教，强调唯一神、反对种姓歧视与偶像祭祀，提倡诚实劳动、分享与冥想神名；其思想产生于印度教与伊斯兰教交界的桑特传统。
+  time: '1469'
+  places:
+  - 旁遮普
+  - 喀尔达布尔
+  tags:
+  - 锡克教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Sikhism
+  - https://en.wikipedia.org/wiki/Guru_Nanak
+  related_events:
+  - 97e91723-8d75-5e4f-9df5-0e33964e2b59
+  - 9da0da6f-27a3-5421-8e16-ac417d965706
+  time_raw: 1469年
+  labels:
+    kind:
+    - event
+    code:
+    - RS01
+    review:
+    - 待复核
+- id: 9da0da6f-27a3-5421-8e16-ac417d965706
+  title: 《阿迪格兰特》编纂
+  brief: 第五位古鲁阿尔詹1604年编纂《阿迪格兰特》，收录十位古鲁及印度教、伊斯兰教圣者的颂诗；1708年第十位古鲁戈宾德·辛格指定《古鲁·格兰特·萨希卜》为永久古鲁，锡克教经典权威定型。
+  time: '1604'
+  places:
+  - 阿姆利则
+  - 旁遮普
+  tags:
+  - 锡克教
+  - 经典
+  references:
+  - https://en.wikipedia.org/wiki/Guru_Granth_Sahib
+  related_events:
+  - 1722bd41-36fd-54da-ac5b-839765cfbcb8
+  - 564f9373-66ff-5b89-82d1-c0d9543d422f
+  time_raw: 1604年
+  labels:
+    kind:
+    - event
+    code:
+    - RS02
+    review:
+    - 待复核
+- id: 1722bd41-36fd-54da-ac5b-839765cfbcb8
+  title: 卡尔萨成立
+  brief: 1699年戈宾德·辛格建立卡尔萨（Khalsa）兄弟会，规定“五K”标记、成人洗礼和集体决策制度；面对莫卧儿迫害，锡克教由宗教社群转向武装共同体，后来建立锡克帝国，1849年被英国吞并。
+  time: '1699'
+  places:
+  - 阿南德普尔萨希卜
+  - 旁遮普
+  tags:
+  - 锡克教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Khalsa
+  related_events:
+  - 9da0da6f-27a3-5421-8e16-ac417d965706
+  time_raw: 1699年
+  labels:
+    kind:
+    - event
+    code:
+    - RS03
+    review:
+    - 待复核
+- id: 1fa71bdf-a1ae-5649-b0e0-ab7d4f6c9dfa
+  title: 耆那教创立
+  brief: 传统称筏驮摩那（大雄）约公元前599—前527年生于北印度，30岁出家，弘扬不害（ahimsa）、不妄语、不盗、不淫与不执着的五戒及苦行；他改革前代尼犍陀传统，被尊为耆那教第24位蒂尔丹嘉拉。
+  time: -0599
+  places:
+  - 吠舍离
+  - 恒河流域
+  tags:
+  - 耆那教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Jainism
+  - https://en.wikipedia.org/wiki/Mahavira
+  related_events:
+  - 37a4337b-601c-54d0-b8e4-9adbd0bec5b4
+  - f2904d03-87da-515b-ba53-491abb6a31b2
+  time_raw: 约公元前599年
+  labels:
+    kind:
+    - event
+    code:
+    - RN01
+    review:
+    - 待复核
+- id: 37a4337b-601c-54d0-b8e4-9adbd0bec5b4
+  title: 白衣派与天衣派分裂
+  brief: 耆那教因戒律与经典传承发生分裂：天衣派（Digambara）主张裸身苦行、妇女不得解脱、拒绝白衣派经典；白衣派（Śvetāmbara）着白衣、承认女性宗教能力并保存经典。两派此后各自发展。
+  time: -0300/0100
+  places:
+  - 印度
+  - 摩揭陀
+  tags:
+  - 耆那教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Digambara
+  - https://en.wikipedia.org/wiki/%C5%9Avet%C4%81mbara
+  related_events:
+  - 1fa71bdf-a1ae-5649-b0e0-ab7d4f6c9dfa
+  - eee22008-fa66-560a-9770-703ff3281fed
+  time_raw: 约公元前3世纪—公元1世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RN02
+    review:
+    - 待复核
+- id: eee22008-fa66-560a-9770-703ff3281fed
+  title: 白衣派正典定型
+  brief: 白衣派约5世纪在瓦拉比举行结集，编纂《阿含》经典与注释；天衣派不接受白衣派正典，以《根本经》等独立传述，耆那教两支的经典体系与寺院传统进一步分化。
+  time: '0453'
+  places:
+  - 瓦拉比
+  - 古吉拉特
+  tags:
+  - 耆那教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Jain_Agamas
+  related_events:
+  - 37a4337b-601c-54d0-b8e4-9adbd0bec5b4
+  time_raw: 5世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RN03
+    review:
+    - 待复核
+- id: 54eb6482-71c3-5a31-8751-ab10bc55ec23
+  title: 老子与《道德经》
+  brief: 传统认为老子（李耳）著《道德经》；现代学界多主张其成书于战国时期（约公元前4世纪），《庄子》继承发展其思想。东汉以后老子逐渐被神化为太上老君，成为道教最高神之一。
+  time: '-0500'
+  places:
+  - 楚国
+  - 洛阳
+  tags:
+  - 道教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Tao_Te_Ching
+  - https://en.wikipedia.org/wiki/Laozi
+  related_events:
+  - 4cb9a19a-6aff-5f97-a934-2531ef7a4867
+  - ad18dbd8-5ed7-5a04-9803-c63f5d6645a2
+  time_raw: 约公元前6—前4世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RD01
+    review:
+    - 待复核
+- id: 4cb9a19a-6aff-5f97-a934-2531ef7a4867
+  title: 张道陵与天师道
+  brief: 142年张道陵在四川鹤鸣山创立五斗米道（天师道），设立二十四治、祭酒与符水治病制度；其孙张鲁在汉中建立政教合一政权，天师道成为最早制度化的道教教团。
+  time: '0142'
+  places:
+  - 鹤鸣山
+  - 汉中
+  tags:
+  - 道教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Way_of_the_Celestial_Masters
+  related_events:
+  - 54eb6482-71c3-5a31-8751-ab10bc55ec23
+  - c6e79723-6046-504b-9433-1e32f2bc8f10
+  - e4397ed6-beb7-50af-a89e-11bf757089b1
+  time_raw: 142年
+  labels:
+    kind:
+    - event
+    code:
+    - RD02
+    review:
+    - 待复核
+- id: e4397ed6-beb7-50af-a89e-11bf757089b1
+  title: 太平道与黄巾起义
+  brief: 184年张角以《太平经》和符水疗病组织太平道，发动黄巾起义，席卷东汉北方；起义失败后太平道遭禁，但天师道与民间道教继续发展，道教与王朝政权的张力延续。
+  time: 0184
+  places:
+  - 巨鹿
+  - 河北
+  tags:
+  - 道教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion
+  related_events:
+  - 4cb9a19a-6aff-5f97-a934-2531ef7a4867
+  - c6e79723-6046-504b-9433-1e32f2bc8f10
+  time_raw: 184年
+  labels:
+    kind:
+    - event
+    code:
+    - RD03
+    review:
+    - 待复核
+- id: c6e79723-6046-504b-9433-1e32f2bc8f10
+  title: 上清派与灵宝派
+  brief: 4世纪江南出现上清派与灵宝派：上清派强调存思、内观与成仙，灵宝派发展斋醮、度人和普度仪式；两派与天师道并立，吸收佛教地狱、轮回与仪式元素，推动道教仪式与经典扩张。
+  time: '0364'
+  places:
+  - 茅山
+  - 江南
+  tags:
+  - 道教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Shangqing_School
+  - https://en.wikipedia.org/wiki/Lingbao_School
+  related_events:
+  - 4cb9a19a-6aff-5f97-a934-2531ef7a4867
+  - 503d81ad-a1e2-5208-a9db-f97f793648b0
+  - e4397ed6-beb7-50af-a89e-11bf757089b1
+  time_raw: 4世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RD04
+    review:
+    - 待复核
+- id: 503d81ad-a1e2-5208-a9db-f97f793648b0
+  title: 陆修静整理道经
+  brief: 471年陆修静受宋明帝征召整理道教经书，编《三洞经书目录》，确立“三洞四辅”经典分类与斋醮仪范；他整合天师道、上清、灵宝传统，为南朝道教正典化奠定基础。
+  time: '0471'
+  places:
+  - 建康
+  tags:
+  - 道教
+  - 经典
+  references:
+  - https://en.wikipedia.org/wiki/Lu_Xiujing
+  - https://en.wikipedia.org/wiki/Taoism
+  related_events:
+  - ad18dbd8-5ed7-5a04-9803-c63f5d6645a2
+  - c6e79723-6046-504b-9433-1e32f2bc8f10
+  - f517dcd7-1b1a-552c-84f3-7ef979e810d1
+  time_raw: 471年
+  labels:
+    kind:
+    - event
+    code:
+    - RD05
+    review:
+    - 待复核
+- id: ad18dbd8-5ed7-5a04-9803-c63f5d6645a2
+  title: 唐代尊老子与道教国教化
+  brief: 李唐皇室追尊老子李耳为祖先，625年后修建老子庙；666年唐高宗封老子为“太上玄元皇帝”，道教获得国家祭祀地位，宫观、度牒与科举道举制度发展，道教成为官方认可的三大宗教之一。
+  time: '0666'
+  places:
+  - 长安
+  - 洛阳
+  tags:
+  - 道教
+  - 政策
+  references:
+  - https://en.wikipedia.org/wiki/Taoism
+  related_events:
+  - 503d81ad-a1e2-5208-a9db-f97f793648b0
+  - 54eb6482-71c3-5a31-8751-ab10bc55ec23
+  time_raw: 666年
+  labels:
+    kind:
+    - event
+    code:
+    - RD06
+    review:
+    - 待复核
+- id: f517dcd7-1b1a-552c-84f3-7ef979e810d1
+  title: 全真道兴起
+  brief: 王重阳1167年在终南山创立全真道，融合儒释道三教，强调清修、出家、内丹与济世；弟子丘处机西行见成吉思汗后，全真道在元代获得优遇，形成龙门等七大派，与正一道并立。
+  time: '1167'
+  places:
+  - 终南山
+  - 山东
+  tags:
+  - 道教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Quanzhen_School
+  related_events:
+  - 0071f777-de35-5749-9be4-151b49e6d52b
+  - 503d81ad-a1e2-5208-a9db-f97f793648b0
+  time_raw: 1167年
+  labels:
+    kind:
+    - event
+    code:
+    - RD07
+    review:
+    - 待复核
+- id: 0071f777-de35-5749-9be4-151b49e6d52b
+  title: 正一道形成
+  brief: 元代敕封龙虎山张天师为“正一教主”，统领符箓诸派；正一道以符箓斋醮、家庭传承和火居道士为特点，与全真道出家清修传统形成道教南北两大系统。
+  time: '1304'
+  places:
+  - 龙虎山
+  - 江西
+  tags:
+  - 道教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Zhengyi_Dao
+  related_events:
+  - f517dcd7-1b1a-552c-84f3-7ef979e810d1
+  time_raw: 1304年
+  labels:
+    kind:
+    - event
+    code:
+    - RD08
+    review:
+    - 待复核
+- id: e6714a6a-dc33-592f-bddc-9c5501673a45
+  title: 神道与神社祭祀形成
+  brief: 日本古代以氏神、祖先神和自然神为中心举行祭祀；7—8世纪律令国家编《古事记》《日本书纪》，整理神祇谱系与伊势神宫、出云大社等祭祀体系，神道作为日本本土宗教传统逐步成形。
+  time: '0700'
+  places:
+  - 伊势
+  - 出云
+  - 日本
+  tags:
+  - 神道
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Shinto
+  related_events:
+  - ff87cc13-85e7-5f54-82f9-939b89a7e970
+  time_raw: 7—8世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RT01
+    review:
+    - 待复核
+- id: ff87cc13-85e7-5f54-82f9-939b89a7e970
+  title: 神佛习合
+  brief: 佛教传入日本后，神道神灵被解释为佛菩萨的本地垂迹，形成神佛习合；神社与佛寺同处，僧侣管理神社，净土宗、禅宗等影响神道仪式，直到明治维新前长期延续。
+  time: 0750/1500
+  places:
+  - 日本
+  - 奈良
+  tags:
+  - 神道
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Shinbutsu-sh%C5%ABg%C5%8D
+  related_events:
+  - 954d6d97-0bb8-565e-b0ac-b03c8522fd26
+  - e6714a6a-dc33-592f-bddc-9c5501673a45
+  time_raw: 8—16世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RT02
+    review:
+    - 待复核
+- id: 954d6d97-0bb8-565e-b0ac-b03c8522fd26
+  title: 国家神道与神佛分离
+  brief: 明治维新发布神佛分离令，引发“废佛毁释”运动；政府将神社纳入国家祭祀，以伊势神宫为中心建立国家神道，天皇被神格化为现人神，1870年代确立神社非宗教化的国家管理框架。
+  time: '1868'
+  places:
+  - 东京
+  - 伊势
+  tags:
+  - 神道
+  - 政策
+  references:
+  - https://en.wikipedia.org/wiki/State_Shinto
+  related_events:
+  - 27c431df-4602-5a32-bf20-053b7bd9c15f
+  - ff87cc13-85e7-5f54-82f9-939b89a7e970
+  time_raw: 1868年
+  labels:
+    kind:
+    - event
+    code:
+    - RT03
+    review:
+    - 待复核
+- id: 27c431df-4602-5a32-bf20-053b7bd9c15f
+  title: 战后国家神道废止与政教分离
+  brief: 1945年12月GHQ发布神道指令，废除国家神道与国家补助；1946年昭和天皇发表《人间宣言》否定神格，日本国宪法确立政教分离，神社神道重组为民间宗教法人，新兴神道系教团也重新组织。
+  time: '1945'
+  places:
+  - 东京
+  - 日本
+  tags:
+  - 神道
+  - 政策
+  references:
+  - https://en.wikipedia.org/wiki/Shinto_directive
+  related_events:
+  - 954d6d97-0bb8-565e-b0ac-b03c8522fd26
+  - ab57d00a-3726-5709-86b4-81aba572af98
+  time_raw: 1945年
+  labels:
+    kind:
+    - event
+    code:
+    - RT04
+    review:
+    - 待复核
+- id: ab57d00a-3726-5709-86b4-81aba572af98
+  title: 天理教等神道系新宗教
+  brief: 1838年中山美伎创立天理教，后有1859年金光教、1892年大本教等；这些教团吸收神道与民间信仰，常被政府视为“类似宗教”或异端，战后作为独立宗教法人发展。
+  time: '1838'
+  places:
+  - 天理
+  - 日本
+  tags:
+  - 神道
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Tenrikyo
+  related_events:
+  - 27c431df-4602-5a32-bf20-053b7bd9c15f
+  time_raw: 1838年
+  labels:
+    kind:
+    - event
+    code:
+    - RT05
+    review:
+    - 待复核
+- id: 5b04a76c-4122-56b1-855b-bc1249a05cde
+  title: 琐罗亚斯德与《伽萨》
+  brief: 先知琐罗亚斯德活动年代有争议（传统一说前6世纪，学界多倾向公元前1200—前1000年）；《伽萨》赞颂阿胡拉·马兹达、反对旧神与血祭，从提婆崇拜中分化出善恶二元与最终救赎的教义。
+  time: '-1000'
+  places:
+  - 伊朗高原
+  - 波斯
+  tags:
+  - 琐罗亚斯德教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Zoroastrianism
+  - https://en.wikipedia.org/wiki/Zarathustra
+  related_events:
+  - fc9bbce5-d0b7-5816-9c39-600de7075315
+  time_raw: 约公元前1200—前1000年
+  labels:
+    kind:
+    - event
+    code:
+    - RZ01
+    review:
+    - 待复核
+- id: fc9bbce5-d0b7-5816-9c39-600de7075315
+  title: 萨珊王朝国教化
+  brief: 224年萨珊王朝取代帕提亚，阿胡拉·马兹达崇拜与琐罗亚斯德教祭司阶层逐步国教化；《阿维斯塔》编写与注释、火庙网络和宗教法制度形成，琐罗亚斯德教成为帝国身份标志。
+  time: 0224/0651
+  places:
+  - 波斯
+  - 泰西封
+  tags:
+  - 琐罗亚斯德教
+  - 政策
+  references:
+  - https://en.wikipedia.org/wiki/Sasanian_Empire
+  - https://en.wikipedia.org/wiki/Zoroastrianism
+  related_events:
+  - 151aa0e9-beb3-5061-9cf6-838227e037b1
+  - 5b04a76c-4122-56b1-855b-bc1249a05cde
+  - 9f246319-56f9-58a2-8a0c-e5ea5b106c66
+  time_raw: 224—651年
+  labels:
+    kind:
+    - event
+    code:
+    - RZ02
+    review:
+    - 待复核
+- id: 9f246319-56f9-58a2-8a0c-e5ea5b106c66
+  title: 阿拉伯征服与帕西人迁徙
+  brief: 651年萨珊帝国被阿拉伯穆斯林征服，波斯琐罗亚斯德教逐步失去国家支持，许多信徒改宗；8—10世纪部分信徒迁往印度古吉拉特，形成帕西人社群，另部分留在伊朗亚兹德等地。
+  time: 0651/0936
+  places:
+  - 亚兹德
+  - 古吉拉特
+  tags:
+  - 琐罗亚斯德教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Parsis
+  - https://en.wikipedia.org/wiki/Zoroastrianism
+  related_events:
+  - 0faea8fd-5839-5a9c-8384-90f21e86d5a0
+  - fc9bbce5-d0b7-5816-9c39-600de7075315
+  time_raw: 651—10世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RZ03
+    review:
+    - 待复核
+- id: 0faea8fd-5839-5a9c-8384-90f21e86d5a0
+  title: 帕西与伊朗琐罗亚斯德教分歧
+  brief: 帕西人社群在印度发展出改革派与正统派，围绕历法、葬礼、入教与祭司制度争论；伊朗琐罗亚斯德教社群人数较少，双方在现代化与跨群体通婚问题上形成不同路径。
+  time: '1900'
+  places:
+  - 孟买
+  - 亚兹德
+  tags:
+  - 琐罗亚斯德教
+  - 分叉
+  references:
+  - https://en.wikipedia.org/wiki/Parsis
+  - https://en.wikipedia.org/wiki/Zoroastrianism
+  related_events:
+  - 9f246319-56f9-58a2-8a0c-e5ea5b106c66
+  time_raw: 19—20世纪
+  labels:
+    kind:
+    - event
+    code:
+    - RZ04
+    review:
+    - 待复核
+- id: 151aa0e9-beb3-5061-9cf6-838227e037b1
+  title: 摩尼创立摩尼教
+  brief: 3世纪中叶摩尼在萨珊波斯宣扬融合琐罗亚斯德教、基督教与佛教的二元论教义，称光与暗相争、精神通过知识得救；遭琐罗亚斯德教祭司反对并被处死，但教团传播到中亚、地中海和中国。
+  time: '0240'
+  places:
+  - 泰西封
+  - 波斯
+  tags:
+  - 摩尼教
+  - 源流
+  references:
+  - https://en.wikipedia.org/wiki/Manichaeism
+  - https://en.wikipedia.org/wiki/Mani_(prophet)
+  related_events:
+  - bc3d5337-2740-54e2-abbb-e759e8928636
+  - fc9bbce5-d0b7-5816-9c39-600de7075315
+  time_raw: 约240年
+  labels:
+    kind:
+    - event
+    code:
+    - RM01
+    review:
+    - 待复核
+- id: bc3d5337-2740-54e2-abbb-e759e8928636
+  title: 摩尼教传入中国与明教
+  brief: 7—8世纪摩尼教经中亚传入唐朝，694年得到官方接纳并建寺；会昌灭佛（845）后转为民间宗教，宋代称明教，与道教、佛教及民间信仰融合，后逐渐消失。
+  time: 0694
+  places:
+  - 长安
+  - 中国
+  tags:
+  - 摩尼教
+  - 传播
+  references:
+  - https://en.wikipedia.org/wiki/Chinese_Manichaeism
+  related_events:
+  - 151aa0e9-beb3-5061-9cf6-838227e037b1
+  time_raw: 694年
+  labels:
+    kind:
+    - event
+    code:
+    - RM02
+    review:
+    - 待复核
