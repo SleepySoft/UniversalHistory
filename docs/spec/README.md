@@ -1,6 +1,6 @@
 # UniversalHistory WHY / WHAT / HOW 规格
 
-> 当前交付为 FastAPI 服务和浏览器工作台。本文档中的 Qt 控件、桌面入口和打包方式仅用于追溯原有行为。运行与测试见 [README](../../README.zh_CN.md)。
+> 当前交付为 FastAPI 服务和浏览器工作台。本文档中的 Qt 控件、桌面入口和打包方式仅用于追溯原有行为。运行与测试见 [README](../../README.md)。
 
 本目录是 UniversalHistory 的结构化规格文档，与旧版规格 `HistoryMigration/docs/history_legacy_spec/` 配套：前者描述「旧软件是什么」，本目录描述「新软件是什么、要成为什么」。
 
